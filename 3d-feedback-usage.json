@@ -1,0 +1,155 @@
+{
+  "workflow": "3D feedback",
+  "model": "gpt-6.3-astra",
+  "usd_per_million_tokens": {
+    "fresh_input": 8,
+    "cached_input": 0.4,
+    "output": 40
+  },
+  "instance_usd_per_hour": 2.24208,
+  "model_usage_source": "Unique response IDs joined by thread ID to the task records. Each session covers one task. The model estimate uses the response sums, including in sessions with a discrepancy.",
+  "timing_source": "Geometry runs from dispatch to the recorded geometry result file timestamp. Appearance covers the remaining active time, including any offline recovery. Inventory and shell work overlap.",
+  "rooms": {
+    "arkit-42444953": {
+      "geometry_seconds": 2109.4523487091064,
+      "appearance_seconds": 1339.0943162441254,
+      "offline_seconds_included_in_appearance": 653.1072969436646,
+      "sessions": {
+        "inventory": {
+          "turns": 1,
+          "responses": 13,
+          "fresh_input": 41475,
+          "cached_input": 343375,
+          "output": 7264,
+          "model_usd": 0.75971,
+          "compactions": 0,
+          "response_sum_minus_session_summary_usd": 0
+        },
+        "room_shell": {
+          "turns": 5,
+          "responses": 40,
+          "fresh_input": 136371,
+          "cached_input": 3086065,
+          "output": 15470,
+          "model_usd": 2.944194,
+          "compactions": 0,
+          "response_sum_minus_session_summary_usd": 0
+        },
+        "geometry_editing": {
+          "turns": 24,
+          "responses": 110,
+          "fresh_input": 418013,
+          "cached_input": 12073181,
+          "output": 49865,
+          "model_usd": 10.1679764,
+          "compactions": 1,
+          "response_sum_minus_session_summary_usd": 0.223144
+        },
+        "appearance_authoring": {
+          "turns": 1,
+          "responses": 66,
+          "fresh_input": 108279,
+          "cached_input": 4539442,
+          "output": 16382,
+          "model_usd": 3.3372888,
+          "compactions": 0,
+          "response_sum_minus_session_summary_usd": 0
+        }
+      }
+    },
+    "mushroom-honka": {
+      "geometry_seconds": 4368.860162973404,
+      "appearance_seconds": 1638.0588006973267,
+      "offline_seconds_included_in_appearance": 0,
+      "sessions": {
+        "inventory": {
+          "turns": 1,
+          "responses": 15,
+          "fresh_input": 57444,
+          "cached_input": 530271,
+          "output": 12324,
+          "model_usd": 1.1646204,
+          "compactions": 0,
+          "response_sum_minus_session_summary_usd": 0
+        },
+        "room_shell": {
+          "turns": 4,
+          "responses": 29,
+          "fresh_input": 96394,
+          "cached_input": 1540332,
+          "output": 10678,
+          "model_usd": 1.8144048,
+          "compactions": 0,
+          "response_sum_minus_session_summary_usd": 0
+        },
+        "geometry_editing": {
+          "turns": 38,
+          "responses": 260,
+          "fresh_input": 939380,
+          "cached_input": 35658180,
+          "output": 120903,
+          "model_usd": 26.614432,
+          "compactions": 3,
+          "response_sum_minus_session_summary_usd": 0.840152
+        },
+        "appearance_authoring": {
+          "turns": 1,
+          "responses": 75,
+          "fresh_input": 136713,
+          "cached_input": 6097563,
+          "output": 22259,
+          "model_usd": 4.4230892,
+          "compactions": 0,
+          "response_sum_minus_session_summary_usd": 0
+        }
+      }
+    },
+    "replica-room1": {
+      "geometry_seconds": 1986.0882296562195,
+      "appearance_seconds": 1715.485021352768,
+      "offline_seconds_included_in_appearance": 0,
+      "sessions": {
+        "inventory": {
+          "turns": 1,
+          "responses": 16,
+          "fresh_input": 51619,
+          "cached_input": 485796,
+          "output": 6429,
+          "model_usd": 0.8644304,
+          "compactions": 0,
+          "response_sum_minus_session_summary_usd": 0
+        },
+        "room_shell": {
+          "turns": 4,
+          "responses": 19,
+          "fresh_input": 62282,
+          "cached_input": 715508,
+          "output": 6884,
+          "model_usd": 1.0598192,
+          "compactions": 0,
+          "response_sum_minus_session_summary_usd": 0
+        },
+        "geometry_editing": {
+          "turns": 22,
+          "responses": 120,
+          "fresh_input": 406169,
+          "cached_input": 14179992,
+          "output": 54536,
+          "model_usd": 11.1027888,
+          "compactions": 1,
+          "response_sum_minus_session_summary_usd": 0.223408
+        },
+        "appearance_authoring": {
+          "turns": 1,
+          "responses": 75,
+          "fresh_input": 126165,
+          "cached_input": 5564320,
+          "output": 21584,
+          "model_usd": 4.098408,
+          "compactions": 0,
+          "response_sum_minus_session_summary_usd": 0
+        }
+      }
+    }
+  }
+}

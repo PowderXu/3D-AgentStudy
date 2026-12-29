@@ -1,0 +1,307 @@
+﻿房间,ARKit标注编号,标注类别,配置,IoU025匹配,IoU050匹配,IoU025配对IoU,网格名
+arkit-42444953,3smIBUZw0SkFPmjm,toilet,规划初稿,True,False,0.4729670,I39_Close_coupled_WC
+arkit-42444953,566vtimWvY3a8slM,bathtub,规划初稿,True,True,0.7607034,I31_Enamel_bath
+arkit-42444953,yQsodLJjUqjIzouE,sink,规划初稿,False,False,,
+arkit-42444953,3smIBUZw0SkFPmjm,toilet,Vanilla Agent,False,False,,
+arkit-42444953,566vtimWvY3a8slM,bathtub,Vanilla Agent,True,True,0.7849688,I021_Bath_apron_and_access_panel
+arkit-42444953,yQsodLJjUqjIzouE,sink,Vanilla Agent,True,False,0.4445262,I041_Hand_basin
+arkit-42444953,3smIBUZw0SkFPmjm,toilet,3DHome · Guided,True,False,0.4729670,I39_Close_coupled_WC
+arkit-42444953,566vtimWvY3a8slM,bathtub,3DHome · Guided,True,True,0.7642666,I31_Enamel_bath
+arkit-42444953,yQsodLJjUqjIzouE,sink,3DHome · Guided,False,False,,
+arkit-42444953,3smIBUZw0SkFPmjm,toilet,规划 + Self,True,False,0.4729670,I39_Close_coupled_WC
+arkit-42444953,566vtimWvY3a8slM,bathtub,规划 + Self,True,True,0.7586288,I31_Enamel_bath
+arkit-42444953,yQsodLJjUqjIzouE,sink,规划 + Self,False,False,,
+arkit-42444953,3smIBUZw0SkFPmjm,toilet,无规划初稿,True,False,0.4064117,I039_Close_coupled_WC
+arkit-42444953,566vtimWvY3a8slM,bathtub,无规划初稿,True,True,0.6788986,I031_Soaking_bath
+arkit-42444953,yQsodLJjUqjIzouE,sink,无规划初稿,False,False,,
+arkit-42444953,3smIBUZw0SkFPmjm,toilet,无规划 + Self,True,False,0.4064117,I039_Close_coupled_WC
+arkit-42444953,566vtimWvY3a8slM,bathtub,无规划 + Self,True,True,0.6850225,I031_Soaking_bath
+arkit-42444953,yQsodLJjUqjIzouE,sink,无规划 + Self,False,False,,
+arkit-42444953,3smIBUZw0SkFPmjm,toilet,Object-wise,False,False,,
+arkit-42444953,566vtimWvY3a8slM,bathtub,Object-wise,True,True,0.7506086,Bathtub | moulded basin and apron
+arkit-42444953,yQsodLJjUqjIzouE,sink,Object-wise,False,False,,
+arkit-42444953,3smIBUZw0SkFPmjm,toilet,3D feedback,False,False,,
+arkit-42444953,566vtimWvY3a8slM,bathtub,3D feedback,True,True,0.6045695,Rolled rim and bathing well
+arkit-42444953,yQsodLJjUqjIzouE,sink,3D feedback,True,True,0.5725950,Cast basin and recessed bowl
+arkit-47430023,4yW7zn3p4EYfTBqW,chair,规划初稿,False,False,,
+arkit-47430023,83Rn1zbyobLnAmV3,tv_monitor,规划初稿,True,False,0.3975140,I52_Black_flat_screen_television_with_silver_lower_bezel
+arkit-47430023,B5QKPLydzXRkBNdl,chair,规划初稿,False,False,,
+arkit-47430023,CgeZDZzLBML8Ls5H,chair,规划初稿,False,False,,
+arkit-47430023,EaUQfD20gymJIN3Y,chair,规划初稿,True,True,0.7733261,I129_Dark_gray_dining_chair_nearest_rug_and_outer_table_co
+arkit-47430023,Gcr94hVwZafajkWO,chair,规划初稿,True,True,0.6285048,I131_Dark_gray_dining_chair_on_far_side_near_flower_vase
+arkit-47430023,IERSxloRNFZ6wz3H,cabinet,规划初稿,False,False,,
+arkit-47430023,N1lIAPCFbi1k0vUH,sofa,规划初稿,True,True,0.8312880,I170_Gray_upholstered_sofa_with_dark_sides
+arkit-47430023,cf16OSPORw4z1cUE,cabinet,规划初稿,True,True,0.9185489,I47_Upper_right_wall_cabinet_with_glass_and_dark_brown_doo
+arkit-47430023,iY31Ebeq1gY8xQDk,tv_monitor,规划初稿,False,False,,
+arkit-47430023,ilc0gyHdfzErH0e7,table,规划初稿,True,True,0.9328011,I127_Light_oak_rectangular_dining_table_with_thick_square_
+arkit-47430023,mlnxg1S7L0C0yeo4,chair,规划初稿,True,True,0.6779838,I130_Dark_gray_dining_chair_nearest_sofa_and_wall
+arkit-47430023,p3y8ZxJ2G5kejJu4,cabinet,规划初稿,True,True,0.8556683,I48_Tall_two_tone_cupboard_beside_window
+arkit-47430023,wlbGKxE91qhD8pW1,cabinet,规划初稿,True,True,0.6587577,I45_Long_light_oak_and_dark_walnut_low_television_console
+arkit-47430023,ybzJPmPKWwneVTHo,cabinet,规划初稿,False,False,,
+arkit-47430023,4yW7zn3p4EYfTBqW,chair,Vanilla Agent,False,False,,
+arkit-47430023,83Rn1zbyobLnAmV3,tv_monitor,Vanilla Agent,True,False,0.2712796,I045_Wall_mounted_LED_television
+arkit-47430023,B5QKPLydzXRkBNdl,chair,Vanilla Agent,False,False,,
+arkit-47430023,CgeZDZzLBML8Ls5H,chair,Vanilla Agent,False,False,,
+arkit-47430023,EaUQfD20gymJIN3Y,chair,Vanilla Agent,True,True,0.7235922,I111_Chocolate_high_back_chrome_chair
+arkit-47430023,Gcr94hVwZafajkWO,chair,Vanilla Agent,True,True,0.8544161,I110_Chocolate_high_back_chrome_chair
+arkit-47430023,IERSxloRNFZ6wz3H,cabinet,Vanilla Agent,False,False,,
+arkit-47430023,N1lIAPCFbi1k0vUH,sofa,Vanilla Agent,True,True,0.9158091,I141_Taupe_convertible_sofa
+arkit-47430023,cf16OSPORw4z1cUE,cabinet,Vanilla Agent,True,True,0.7930910,I046_Suspended_glass_display
+arkit-47430023,iY31Ebeq1gY8xQDk,tv_monitor,Vanilla Agent,False,False,,
+arkit-47430023,ilc0gyHdfzErH0e7,table,Vanilla Agent,True,True,0.9052209,I107_Extending_sonoma_dining_table
+arkit-47430023,mlnxg1S7L0C0yeo4,chair,Vanilla Agent,True,True,0.7969885,I112_Chocolate_high_back_chrome_chair
+arkit-47430023,p3y8ZxJ2G5kejJu4,cabinet,Vanilla Agent,True,True,0.8262033,I037_Two_tone_tall_cupboard
+arkit-47430023,wlbGKxE91qhD8pW1,cabinet,Vanilla Agent,True,True,0.8325684,I040_Sideboard_three_drawers
+arkit-47430023,ybzJPmPKWwneVTHo,cabinet,Vanilla Agent,False,False,,
+arkit-47430023,4yW7zn3p4EYfTBqW,chair,3DHome · Guided,False,False,,
+arkit-47430023,83Rn1zbyobLnAmV3,tv_monitor,3DHome · Guided,True,False,0.3975140,I52_Black_flat_screen_television_with_silver_lower_bezel
+arkit-47430023,B5QKPLydzXRkBNdl,chair,3DHome · Guided,False,False,,
+arkit-47430023,CgeZDZzLBML8Ls5H,chair,3DHome · Guided,False,False,,
+arkit-47430023,EaUQfD20gymJIN3Y,chair,3DHome · Guided,True,True,0.7733261,I129_Dark_gray_dining_chair_nearest_rug_and_outer_table_co
+arkit-47430023,Gcr94hVwZafajkWO,chair,3DHome · Guided,True,True,0.6285048,I131_Dark_gray_dining_chair_on_far_side_near_flower_vase
+arkit-47430023,IERSxloRNFZ6wz3H,cabinet,3DHome · Guided,False,False,,
+arkit-47430023,N1lIAPCFbi1k0vUH,sofa,3DHome · Guided,True,True,0.8306412,I170_Gray_upholstered_sofa_with_dark_sides
+arkit-47430023,cf16OSPORw4z1cUE,cabinet,3DHome · Guided,True,True,0.9185489,I47_Upper_right_wall_cabinet_with_glass_and_dark_brown_doo
+arkit-47430023,iY31Ebeq1gY8xQDk,tv_monitor,3DHome · Guided,False,False,,
+arkit-47430023,ilc0gyHdfzErH0e7,table,3DHome · Guided,True,True,0.9328011,I127_Light_oak_rectangular_dining_table_with_thick_square_
+arkit-47430023,mlnxg1S7L0C0yeo4,chair,3DHome · Guided,True,True,0.6779838,I130_Dark_gray_dining_chair_nearest_sofa_and_wall
+arkit-47430023,p3y8ZxJ2G5kejJu4,cabinet,3DHome · Guided,True,True,0.8556683,I48_Tall_two_tone_cupboard_beside_window
+arkit-47430023,wlbGKxE91qhD8pW1,cabinet,3DHome · Guided,True,True,0.6587576,I45_Long_light_oak_and_dark_walnut_low_television_console
+arkit-47430023,ybzJPmPKWwneVTHo,cabinet,3DHome · Guided,False,False,,
+arkit-47430023,4yW7zn3p4EYfTBqW,chair,规划 + Self,False,False,,
+arkit-47430023,83Rn1zbyobLnAmV3,tv_monitor,规划 + Self,True,False,0.3975140,I52_Black_flat_screen_television_with_silver_lower_bezel
+arkit-47430023,B5QKPLydzXRkBNdl,chair,规划 + Self,False,False,,
+arkit-47430023,CgeZDZzLBML8Ls5H,chair,规划 + Self,False,False,,
+arkit-47430023,EaUQfD20gymJIN3Y,chair,规划 + Self,True,True,0.7733261,I129_Dark_gray_dining_chair_nearest_rug_and_outer_table_co
+arkit-47430023,Gcr94hVwZafajkWO,chair,规划 + Self,True,True,0.6285048,I131_Dark_gray_dining_chair_on_far_side_near_flower_vase
+arkit-47430023,IERSxloRNFZ6wz3H,cabinet,规划 + Self,False,False,,
+arkit-47430023,N1lIAPCFbi1k0vUH,sofa,规划 + Self,True,True,0.8312880,I170_Gray_upholstered_sofa_with_dark_sides
+arkit-47430023,cf16OSPORw4z1cUE,cabinet,规划 + Self,True,True,0.9185489,I47_Upper_right_wall_cabinet_with_glass_and_dark_brown_doo
+arkit-47430023,iY31Ebeq1gY8xQDk,tv_monitor,规划 + Self,False,False,,
+arkit-47430023,ilc0gyHdfzErH0e7,table,规划 + Self,True,True,0.9328011,I127_Light_oak_rectangular_dining_table_with_thick_square_
+arkit-47430023,mlnxg1S7L0C0yeo4,chair,规划 + Self,True,True,0.6779838,I130_Dark_gray_dining_chair_nearest_sofa_and_wall
+arkit-47430023,p3y8ZxJ2G5kejJu4,cabinet,规划 + Self,True,True,0.8556683,I48_Tall_two_tone_cupboard_beside_window
+arkit-47430023,wlbGKxE91qhD8pW1,cabinet,规划 + Self,True,True,0.6587577,I45_Long_light_oak_and_dark_walnut_low_television_console
+arkit-47430023,ybzJPmPKWwneVTHo,cabinet,规划 + Self,False,False,,
+arkit-47430023,4yW7zn3p4EYfTBqW,chair,无规划初稿,False,False,,
+arkit-47430023,83Rn1zbyobLnAmV3,tv_monitor,无规划初稿,True,False,0.4114992,I52_Black_flat_screen_television_with_silver_lower_beze
+arkit-47430023,B5QKPLydzXRkBNdl,chair,无规划初稿,False,False,,
+arkit-47430023,CgeZDZzLBML8Ls5H,chair,无规划初稿,False,False,,
+arkit-47430023,EaUQfD20gymJIN3Y,chair,无规划初稿,True,True,0.7799576,I129_Dark_gray_dining_chair_nearest_rug_and_outer_table_
+arkit-47430023,Gcr94hVwZafajkWO,chair,无规划初稿,True,True,0.8314562,I131_Dark_gray_dining_chair_on_far_side_near_flower_vase
+arkit-47430023,IERSxloRNFZ6wz3H,cabinet,无规划初稿,False,False,,
+arkit-47430023,N1lIAPCFbi1k0vUH,sofa,无规划初稿,True,True,0.8465115,I170_Gray_upholstered_sofa_with_dark_sides
+arkit-47430023,cf16OSPORw4z1cUE,cabinet,无规划初稿,True,True,0.8794477,I47_Upper_right_wall_cabinet_with_glass_and_dark_brown_
+arkit-47430023,iY31Ebeq1gY8xQDk,tv_monitor,无规划初稿,False,False,,
+arkit-47430023,ilc0gyHdfzErH0e7,table,无规划初稿,True,True,0.9154719,I127_Light_oak_rectangular_dining_table_with_thick_squar
+arkit-47430023,mlnxg1S7L0C0yeo4,chair,无规划初稿,True,True,0.7412795,I130_Dark_gray_dining_chair_nearest_sofa_and_wall
+arkit-47430023,p3y8ZxJ2G5kejJu4,cabinet,无规划初稿,True,True,0.7559743,I48_Tall_two_tone_cupboard_beside_window
+arkit-47430023,wlbGKxE91qhD8pW1,cabinet,无规划初稿,True,True,0.6472435,I45_Long_light_oak_and_dark_walnut_low_television_conso
+arkit-47430023,ybzJPmPKWwneVTHo,cabinet,无规划初稿,True,False,0.4039703,Corner_display_plinth
+arkit-47430023,4yW7zn3p4EYfTBqW,chair,无规划 + Self,False,False,,
+arkit-47430023,83Rn1zbyobLnAmV3,tv_monitor,无规划 + Self,True,False,0.4114992,I52_Black_flat_screen_television_with_silver_lower_beze
+arkit-47430023,B5QKPLydzXRkBNdl,chair,无规划 + Self,False,False,,
+arkit-47430023,CgeZDZzLBML8Ls5H,chair,无规划 + Self,False,False,,
+arkit-47430023,EaUQfD20gymJIN3Y,chair,无规划 + Self,True,True,0.8511189,I129_Dark_gray_dining_chair_nearest_rug_and_outer_table_
+arkit-47430023,Gcr94hVwZafajkWO,chair,无规划 + Self,True,True,0.8364857,I131_Dark_gray_dining_chair_on_far_side_near_flower_vase
+arkit-47430023,IERSxloRNFZ6wz3H,cabinet,无规划 + Self,False,False,,
+arkit-47430023,N1lIAPCFbi1k0vUH,sofa,无规划 + Self,True,True,0.8364587,I170_Gray_upholstered_sofa_with_dark_sides
+arkit-47430023,cf16OSPORw4z1cUE,cabinet,无规划 + Self,True,True,0.8794477,I47_Upper_right_wall_cabinet_with_glass_and_dark_brown_
+arkit-47430023,iY31Ebeq1gY8xQDk,tv_monitor,无规划 + Self,False,False,,
+arkit-47430023,ilc0gyHdfzErH0e7,table,无规划 + Self,True,True,0.9154719,I127_Light_oak_rectangular_dining_table_with_thick_squar
+arkit-47430023,mlnxg1S7L0C0yeo4,chair,无规划 + Self,True,True,0.8370542,I130_Dark_gray_dining_chair_nearest_sofa_and_wall
+arkit-47430023,p3y8ZxJ2G5kejJu4,cabinet,无规划 + Self,True,True,0.7559743,I48_Tall_two_tone_cupboard_beside_window
+arkit-47430023,wlbGKxE91qhD8pW1,cabinet,无规划 + Self,True,True,0.6472435,I45_Long_light_oak_and_dark_walnut_low_television_conso
+arkit-47430023,ybzJPmPKWwneVTHo,cabinet,无规划 + Self,True,False,0.4039703,Corner_display_plinth
+arkit-48018375,1gdSIlzWfmgGzRJv,cabinet,规划初稿,True,True,0.5686871,I164_Honey_brown_chest_of_drawers_near_window
+arkit-48018375,3DQHDH5i1mzevpjB,cabinet,规划初稿,True,True,0.7333440,I060_Tall_honey_wood_glass_front_display_cupboard
+arkit-48018375,A1NOd4ZmVkoOyiX7,shelf,规划初稿,False,False,,
+arkit-48018375,KSbKlFC3rqEkHpwL,cabinet,规划初稿,True,False,0.3964308,I114_Tall_brown_bookcase_with_drop_front_and_lower_cupbo
+arkit-48018375,OQqWsFBwIFttoeUU,shelf,规划初稿,True,False,0.4825471,I150_Low_wooden_TV_console_with_open_shelves_and_doors
+arkit-48018375,QgmN8aHsH7K18sRv,cabinet,规划初稿,False,False,,
+arkit-48018375,XGkPuBABrWST6URD,table,规划初稿,True,True,0.8888308,I112_Brown_wooden_coffee_table_with_rounded_corners
+arkit-48018375,XeiWBkbG1uN4nadS,oven,规划初稿,True,True,0.6998011,I038_White_kitchen_cooker_with_dark_burner_grates
+arkit-48018375,faelNeatsr2LGR1o,stove,规划初稿,False,False,,
+arkit-48018375,gbVH0Z5mbYNPs96D,tv_monitor,规划初稿,False,False,,
+arkit-48018375,p8Ak10uBwsb1duLD,sofa,规划初稿,True,True,0.8104999,I077_Charcoal_gray_upholstered_armchair
+arkit-48018375,ryp3zCKTaWsqC0e8,cabinet,规划初稿,False,False,,
+arkit-48018375,xwZKgiO0jcGiowav,cabinet,规划初稿,True,False,0.3130250,I036_Cream_upper_kitchen_cabinet_above_extractor
+arkit-48018375,y2Xq6axiJA5Aya97,sofa,规划初稿,True,True,0.8446458,I079_Dark_gray_two_seat_sofa
+arkit-48018375,1gdSIlzWfmgGzRJv,cabinet,Vanilla Agent,True,True,0.7032750,I172_Four_drawer_chest
+arkit-48018375,3DQHDH5i1mzevpjB,cabinet,Vanilla Agent,True,True,0.7440843,I177_Corner_display_cabinet
+arkit-48018375,A1NOd4ZmVkoOyiX7,shelf,Vanilla Agent,False,False,,
+arkit-48018375,KSbKlFC3rqEkHpwL,cabinet,Vanilla Agent,True,False,0.4161937,I077_Secretary_bookcase
+arkit-48018375,OQqWsFBwIFttoeUU,shelf,Vanilla Agent,True,True,0.2854352,I169_Signal_cables
+arkit-48018375,QgmN8aHsH7K18sRv,cabinet,Vanilla Agent,True,False,0.2688880,I159_Media_console
+arkit-48018375,XGkPuBABrWST6URD,table,Vanilla Agent,True,True,0.9348458,I063_Rounded_coffee_table
+arkit-48018375,XeiWBkbG1uN4nadS,oven,Vanilla Agent,False,False,,
+arkit-48018375,faelNeatsr2LGR1o,stove,Vanilla Agent,False,False,,
+arkit-48018375,gbVH0Z5mbYNPs96D,tv_monitor,Vanilla Agent,False,False,,
+arkit-48018375,p8Ak10uBwsb1duLD,sofa,Vanilla Agent,True,True,0.8637600,I058_Lounge_chair
+arkit-48018375,ryp3zCKTaWsqC0e8,cabinet,Vanilla Agent,False,False,,
+arkit-48018375,xwZKgiO0jcGiowav,cabinet,Vanilla Agent,False,False,,
+arkit-48018375,y2Xq6axiJA5Aya97,sofa,Vanilla Agent,True,True,0.9384785,I059_Two_seat_sofa
+arkit-48018375,1gdSIlzWfmgGzRJv,cabinet,3DHome · Guided,True,True,0.5686871,I164_Honey_brown_chest_of_drawers_near_window
+arkit-48018375,3DQHDH5i1mzevpjB,cabinet,3DHome · Guided,True,True,0.7333440,I060_Tall_honey_wood_glass_front_display_cupboard
+arkit-48018375,A1NOd4ZmVkoOyiX7,shelf,3DHome · Guided,False,False,,
+arkit-48018375,KSbKlFC3rqEkHpwL,cabinet,3DHome · Guided,True,False,0.3964308,I114_Tall_brown_bookcase_with_drop_front_and_lower_cupbo
+arkit-48018375,OQqWsFBwIFttoeUU,shelf,3DHome · Guided,True,False,0.4825471,I150_Low_wooden_TV_console_with_open_shelves_and_doors
+arkit-48018375,QgmN8aHsH7K18sRv,cabinet,3DHome · Guided,False,False,,
+arkit-48018375,XGkPuBABrWST6URD,table,3DHome · Guided,True,True,0.8888309,I112_Brown_wooden_coffee_table_with_rounded_corners
+arkit-48018375,XeiWBkbG1uN4nadS,oven,3DHome · Guided,True,True,0.6677236,I038_White_kitchen_cooker_with_dark_burner_grates
+arkit-48018375,faelNeatsr2LGR1o,stove,3DHome · Guided,False,False,,
+arkit-48018375,gbVH0Z5mbYNPs96D,tv_monitor,3DHome · Guided,False,False,,
+arkit-48018375,p8Ak10uBwsb1duLD,sofa,3DHome · Guided,True,True,0.8104999,I077_Charcoal_gray_upholstered_armchair
+arkit-48018375,ryp3zCKTaWsqC0e8,cabinet,3DHome · Guided,False,False,,
+arkit-48018375,xwZKgiO0jcGiowav,cabinet,3DHome · Guided,True,False,0.3130250,I036_Cream_upper_kitchen_cabinet_above_extractor
+arkit-48018375,y2Xq6axiJA5Aya97,sofa,3DHome · Guided,True,True,0.8446458,I079_Dark_gray_two_seat_sofa
+arkit-48018375,1gdSIlzWfmgGzRJv,cabinet,规划 + Self,True,True,0.5686871,I164_Honey_brown_chest_of_drawers_near_window
+arkit-48018375,3DQHDH5i1mzevpjB,cabinet,规划 + Self,True,True,0.7333440,I060_Tall_honey_wood_glass_front_display_cupboard
+arkit-48018375,A1NOd4ZmVkoOyiX7,shelf,规划 + Self,False,False,,
+arkit-48018375,KSbKlFC3rqEkHpwL,cabinet,规划 + Self,True,False,0.3964308,I114_Tall_brown_bookcase_with_drop_front_and_lower_cupbo
+arkit-48018375,OQqWsFBwIFttoeUU,shelf,规划 + Self,True,False,0.4921918,I150_Low_wooden_TV_console_with_open_shelves_and_doors
+arkit-48018375,QgmN8aHsH7K18sRv,cabinet,规划 + Self,False,False,,
+arkit-48018375,XGkPuBABrWST6URD,table,规划 + Self,True,True,0.8921269,I112_Brown_wooden_coffee_table_with_rounded_corners
+arkit-48018375,XeiWBkbG1uN4nadS,oven,规划 + Self,True,True,0.6998011,I038_White_kitchen_cooker_with_dark_burner_grates
+arkit-48018375,faelNeatsr2LGR1o,stove,规划 + Self,False,False,,
+arkit-48018375,gbVH0Z5mbYNPs96D,tv_monitor,规划 + Self,False,False,,
+arkit-48018375,p8Ak10uBwsb1duLD,sofa,规划 + Self,True,True,0.8104999,I077_Charcoal_gray_upholstered_armchair
+arkit-48018375,ryp3zCKTaWsqC0e8,cabinet,规划 + Self,False,False,,
+arkit-48018375,xwZKgiO0jcGiowav,cabinet,规划 + Self,True,False,0.3130250,I036_Cream_upper_kitchen_cabinet_above_extractor
+arkit-48018375,y2Xq6axiJA5Aya97,sofa,规划 + Self,True,True,0.8446458,I079_Dark_gray_two_seat_sofa
+arkit-48018375,1gdSIlzWfmgGzRJv,cabinet,无规划初稿,True,True,0.7313438,I164_Honey_brown_chest_of_drawers_near_window
+arkit-48018375,3DQHDH5i1mzevpjB,cabinet,无规划初稿,True,True,0.7830234,I60_Tall_honey_wood_glass_front_display_cupboard
+arkit-48018375,A1NOd4ZmVkoOyiX7,shelf,无规划初稿,False,False,,
+arkit-48018375,KSbKlFC3rqEkHpwL,cabinet,无规划初稿,True,False,0.4166211,I114_Tall_brown_bookcase_with_drop_front_and_lower_cupboar
+arkit-48018375,OQqWsFBwIFttoeUU,shelf,无规划初稿,True,False,0.4987266,I150_Low_wooden_TV_console_with_open_shelves_and_doors
+arkit-48018375,QgmN8aHsH7K18sRv,cabinet,无规划初稿,False,False,,
+arkit-48018375,XGkPuBABrWST6URD,table,无规划初稿,True,True,0.8646578,I112_Brown_wooden_coffee_table_with_rounded_corners
+arkit-48018375,XeiWBkbG1uN4nadS,oven,无规划初稿,True,True,0.6299961,I38_White_kitchen_cooker_with_dark_burner_grates
+arkit-48018375,faelNeatsr2LGR1o,stove,无规划初稿,False,False,,
+arkit-48018375,gbVH0Z5mbYNPs96D,tv_monitor,无规划初稿,True,False,0.2693176,I151_Black_flat_screen_television_with_silver_V_stand
+arkit-48018375,p8Ak10uBwsb1duLD,sofa,无规划初稿,True,True,0.7716851,I77_Charcoal_gray_upholstered_armchair
+arkit-48018375,ryp3zCKTaWsqC0e8,cabinet,无规划初稿,False,False,,
+arkit-48018375,xwZKgiO0jcGiowav,cabinet,无规划初稿,True,False,0.3482736,I36_Cream_upper_kitchen_cabinet_above_extractor
+arkit-48018375,y2Xq6axiJA5Aya97,sofa,无规划初稿,True,True,0.8180028,I79_Dark_gray_two_seat_sofa
+arkit-48018375,1gdSIlzWfmgGzRJv,cabinet,无规划 + Self,True,True,0.7334873,I164_Honey_brown_chest_of_drawers_near_window
+arkit-48018375,3DQHDH5i1mzevpjB,cabinet,无规划 + Self,True,True,0.7830234,I60_Tall_honey_wood_glass_front_display_cupboard
+arkit-48018375,A1NOd4ZmVkoOyiX7,shelf,无规划 + Self,False,False,,
+arkit-48018375,KSbKlFC3rqEkHpwL,cabinet,无规划 + Self,True,False,0.4166212,I114_Tall_brown_bookcase_with_drop_front_and_lower_cupboar
+arkit-48018375,OQqWsFBwIFttoeUU,shelf,无规划 + Self,True,False,0.4987262,I150_Low_wooden_TV_console_with_open_shelves_and_doors
+arkit-48018375,QgmN8aHsH7K18sRv,cabinet,无规划 + Self,False,False,,
+arkit-48018375,XGkPuBABrWST6URD,table,无规划 + Self,True,True,0.9032588,I112_Brown_wooden_coffee_table_with_rounded_corners
+arkit-48018375,XeiWBkbG1uN4nadS,oven,无规划 + Self,True,True,0.6299961,I38_White_kitchen_cooker_with_dark_burner_grates
+arkit-48018375,faelNeatsr2LGR1o,stove,无规划 + Self,False,False,,
+arkit-48018375,gbVH0Z5mbYNPs96D,tv_monitor,无规划 + Self,True,False,0.2693176,I151_Black_flat_screen_television_with_silver_V_stand
+arkit-48018375,p8Ak10uBwsb1duLD,sofa,无规划 + Self,True,True,0.7699639,I77_Charcoal_gray_upholstered_armchair
+arkit-48018375,ryp3zCKTaWsqC0e8,cabinet,无规划 + Self,False,False,,
+arkit-48018375,xwZKgiO0jcGiowav,cabinet,无规划 + Self,True,False,0.3482736,I36_Cream_upper_kitchen_cabinet_above_extractor
+arkit-48018375,y2Xq6axiJA5Aya97,sofa,无规划 + Self,True,True,0.8123294,I79_Dark_gray_two_seat_sofa
+arkit-41069021,6wkDEUU2uUskLubg,table,规划初稿,True,True,0.6517885,I75_Round_white_dining_table_with_chrome_pedestal_base
+arkit-41069021,Dq3Qr37UakwpIQYp,oven,规划初稿,True,True,0.5959809,I118_Built_in_stainless_steel_oven_with_black_glass_door
+arkit-41069021,GcfYdYqtjyq84VJj,cabinet,规划初稿,True,False,0.2858412,I119_Wide_light_wood_base_cabinet_below_microwave
+arkit-41069021,Kg3TN3RKt41TRexs,cabinet,规划初稿,False,False,,
+arkit-41069021,M4Ol8lWaaxIEwXO8,cabinet,规划初稿,False,False,,
+arkit-41069021,PC2Khr2pMVIlP7j8,cabinet,规划初稿,True,True,0.6256926,I89_Light_maple_upper_cupboard_to_right_of_sink
+arkit-41069021,WVmShO3aRJN76BVc,chair,规划初稿,True,True,0.7931289,I76_Brown_molded_dining_chair_with_chrome_sled_legs_by_consol
+arkit-41069021,X8PyoT9WztVOsC1U,table,规划初稿,True,True,0.8751614,I56_Dark_wood_console_desk_with_pale_frosted_glass_top
+arkit-41069021,cFKzW4AKdupmjk8Z,cabinet,规划初稿,True,True,0.7436038,I91_Maple_upper_cupboard_right_of_extractor_hood
+arkit-41069021,f94dTOoz97XNsmGI,cabinet,规划初稿,True,True,0.7074361,I88_Light_maple_upper_kitchen_cupboard_above_microwave
+arkit-41069021,mPJvI0Pxiil86iIa,sofa,规划初稿,True,True,0.8432749,I32_Dark_brown_two_seat_leather_sofa
+arkit-41069021,mwAWyOf0oPO85Zwm,cabinet,规划初稿,True,False,0.2883686,I126_Deep_bottom_maple_drawer_right_of_oven
+arkit-41069021,n53EBc28Jgmi3hDf,tv_monitor,规划初稿,False,False,,
+arkit-41069021,nedxKuGFavRwqIfx,chair,规划初稿,True,True,0.5670287,I77_Second_brown_dining_chair_beside_tall_kitchen_cabinet
+arkit-41069021,rTjFVVlcOptJSo1b,table,规划初稿,True,True,0.8357986,I41_Long_rectangular_oak_framed_glass_coffee_table
+arkit-41069021,ttby0uMQcAKubH4Q,table,规划初稿,True,True,0.6030719,I35_Square_wood_framed_glass_side_table_by_door
+arkit-41069021,uMD5e11v5QhIgNvm,cabinet,规划初稿,True,True,0.6236624,I90_Maple_upper_corner_cupboard_left_of_extractor_hood
+arkit-41069021,wasebR6RH6RCPTTj,cabinet,规划初稿,True,True,0.8439778,I94_Tall_two_section_maple_pantry_cabinet_at_kitchen_end
+arkit-41069021,6wkDEUU2uUskLubg,table,Vanilla Agent,True,True,0.5874998,I039_Bistro_pedestal_table
+arkit-41069021,Dq3Qr37UakwpIQYp,oven,Vanilla Agent,False,False,,
+arkit-41069021,GcfYdYqtjyq84VJj,cabinet,Vanilla Agent,False,False,,
+arkit-41069021,Kg3TN3RKt41TRexs,cabinet,Vanilla Agent,False,False,,
+arkit-41069021,M4Ol8lWaaxIEwXO8,cabinet,Vanilla Agent,False,False,,
+arkit-41069021,PC2Khr2pMVIlP7j8,cabinet,Vanilla Agent,False,False,,
+arkit-41069021,WVmShO3aRJN76BVc,chair,Vanilla Agent,True,True,0.6553726,I040_Brown_sled_chair
+arkit-41069021,X8PyoT9WztVOsC1U,table,Vanilla Agent,True,True,0.8012236,I034_Frosted_console
+arkit-41069021,cFKzW4AKdupmjk8Z,cabinet,Vanilla Agent,False,False,,
+arkit-41069021,f94dTOoz97XNsmGI,cabinet,Vanilla Agent,False,False,,
+arkit-41069021,mPJvI0Pxiil86iIa,sofa,Vanilla Agent,True,True,0.8589536,I027_Espresso_leather_sofa
+arkit-41069021,mwAWyOf0oPO85Zwm,cabinet,Vanilla Agent,False,False,,
+arkit-41069021,n53EBc28Jgmi3hDf,tv_monitor,Vanilla Agent,False,False,,
+arkit-41069021,nedxKuGFavRwqIfx,chair,Vanilla Agent,True,True,0.6037677,I041_Pantry_sled_chair
+arkit-41069021,rTjFVVlcOptJSo1b,table,Vanilla Agent,True,True,0.7791309,I020_Coffee_table
+arkit-41069021,ttby0uMQcAKubH4Q,table,Vanilla Agent,True,True,0.6356233,I021_End_table
+arkit-41069021,uMD5e11v5QhIgNvm,cabinet,Vanilla Agent,False,False,,
+arkit-41069021,wasebR6RH6RCPTTj,cabinet,Vanilla Agent,True,True,0.8203580,I061_Tall_pantry
+arkit-41069021,6wkDEUU2uUskLubg,table,3DHome · Guided,True,True,0.6517885,I75_Round_white_dining_table_with_chrome_pedestal_base
+arkit-41069021,Dq3Qr37UakwpIQYp,oven,3DHome · Guided,True,True,0.5959809,I118_Built_in_stainless_steel_oven_with_black_glass_door
+arkit-41069021,GcfYdYqtjyq84VJj,cabinet,3DHome · Guided,True,False,0.2858412,I119_Wide_light_wood_base_cabinet_below_microwave
+arkit-41069021,Kg3TN3RKt41TRexs,cabinet,3DHome · Guided,False,False,,
+arkit-41069021,M4Ol8lWaaxIEwXO8,cabinet,3DHome · Guided,False,False,,
+arkit-41069021,PC2Khr2pMVIlP7j8,cabinet,3DHome · Guided,True,True,0.6256926,I89_Light_maple_upper_cupboard_to_right_of_sink
+arkit-41069021,WVmShO3aRJN76BVc,chair,3DHome · Guided,True,True,0.7931289,I76_Brown_molded_dining_chair_with_chrome_sled_legs_by_consol
+arkit-41069021,X8PyoT9WztVOsC1U,table,3DHome · Guided,True,True,0.8751614,I56_Dark_wood_console_desk_with_pale_frosted_glass_top
+arkit-41069021,cFKzW4AKdupmjk8Z,cabinet,3DHome · Guided,True,True,0.7436038,I91_Maple_upper_cupboard_right_of_extractor_hood
+arkit-41069021,f94dTOoz97XNsmGI,cabinet,3DHome · Guided,True,True,0.7074361,I88_Light_maple_upper_kitchen_cupboard_above_microwave
+arkit-41069021,mPJvI0Pxiil86iIa,sofa,3DHome · Guided,True,True,0.8400769,I32_Dark_brown_two_seat_leather_sofa
+arkit-41069021,mwAWyOf0oPO85Zwm,cabinet,3DHome · Guided,True,False,0.2883686,I126_Deep_bottom_maple_drawer_right_of_oven
+arkit-41069021,n53EBc28Jgmi3hDf,tv_monitor,3DHome · Guided,False,False,,
+arkit-41069021,nedxKuGFavRwqIfx,chair,3DHome · Guided,True,True,0.5670287,I77_Second_brown_dining_chair_beside_tall_kitchen_cabinet
+arkit-41069021,rTjFVVlcOptJSo1b,table,3DHome · Guided,True,True,0.8357986,I41_Long_rectangular_oak_framed_glass_coffee_table
+arkit-41069021,ttby0uMQcAKubH4Q,table,3DHome · Guided,True,True,0.6030719,I35_Square_wood_framed_glass_side_table_by_door
+arkit-41069021,uMD5e11v5QhIgNvm,cabinet,3DHome · Guided,True,True,0.6236624,I90_Maple_upper_corner_cupboard_left_of_extractor_hood
+arkit-41069021,wasebR6RH6RCPTTj,cabinet,3DHome · Guided,True,True,0.8439778,I94_Tall_two_section_maple_pantry_cabinet_at_kitchen_end
+arkit-41069021,6wkDEUU2uUskLubg,table,规划 + Self,True,True,0.6517885,I75_Round_white_dining_table_with_chrome_pedestal_base
+arkit-41069021,Dq3Qr37UakwpIQYp,oven,规划 + Self,True,True,0.5959809,I118_Built_in_stainless_steel_oven_with_black_glass_door
+arkit-41069021,GcfYdYqtjyq84VJj,cabinet,规划 + Self,True,False,0.2858412,I119_Wide_light_wood_base_cabinet_below_microwave
+arkit-41069021,Kg3TN3RKt41TRexs,cabinet,规划 + Self,False,False,,
+arkit-41069021,M4Ol8lWaaxIEwXO8,cabinet,规划 + Self,False,False,,
+arkit-41069021,PC2Khr2pMVIlP7j8,cabinet,规划 + Self,True,True,0.6256926,I89_Light_maple_upper_cupboard_to_right_of_sink
+arkit-41069021,WVmShO3aRJN76BVc,chair,规划 + Self,True,True,0.7931289,I76_Brown_molded_dining_chair_with_chrome_sled_legs_by_consol
+arkit-41069021,X8PyoT9WztVOsC1U,table,规划 + Self,True,True,0.8751614,I56_Dark_wood_console_desk_with_pale_frosted_glass_top
+arkit-41069021,cFKzW4AKdupmjk8Z,cabinet,规划 + Self,True,True,0.7436038,I91_Maple_upper_cupboard_right_of_extractor_hood
+arkit-41069021,f94dTOoz97XNsmGI,cabinet,规划 + Self,True,True,0.7074361,I88_Light_maple_upper_kitchen_cupboard_above_microwave
+arkit-41069021,mPJvI0Pxiil86iIa,sofa,规划 + Self,True,True,0.8460923,I32_Dark_brown_two_seat_leather_sofa
+arkit-41069021,mwAWyOf0oPO85Zwm,cabinet,规划 + Self,True,False,0.2883686,I126_Deep_bottom_maple_drawer_right_of_oven
+arkit-41069021,n53EBc28Jgmi3hDf,tv_monitor,规划 + Self,False,False,,
+arkit-41069021,nedxKuGFavRwqIfx,chair,规划 + Self,True,True,0.5670287,I77_Second_brown_dining_chair_beside_tall_kitchen_cabinet
+arkit-41069021,rTjFVVlcOptJSo1b,table,规划 + Self,True,True,0.8357986,I41_Long_rectangular_oak_framed_glass_coffee_table
+arkit-41069021,ttby0uMQcAKubH4Q,table,规划 + Self,True,True,0.6030718,I35_Square_wood_framed_glass_side_table_by_door
+arkit-41069021,uMD5e11v5QhIgNvm,cabinet,规划 + Self,True,True,0.6236624,I90_Maple_upper_corner_cupboard_left_of_extractor_hood
+arkit-41069021,wasebR6RH6RCPTTj,cabinet,规划 + Self,True,True,0.8580067,I94_Tall_two_section_maple_pantry_cabinet_at_kitchen_end
+arkit-41069021,6wkDEUU2uUskLubg,table,无规划初稿,True,True,0.6509818,I75_Round_white_dining_table_with_chrome_pedestal_base
+arkit-41069021,Dq3Qr37UakwpIQYp,oven,无规划初稿,True,True,0.6262903,I118_Built_in_stainless_steel_oven_with_black_glass_door
+arkit-41069021,GcfYdYqtjyq84VJj,cabinet,无规划初稿,True,False,0.2783459,I119_Wide_light_wood_base_cabinet_below_microwave
+arkit-41069021,Kg3TN3RKt41TRexs,cabinet,无规划初稿,False,False,,
+arkit-41069021,M4Ol8lWaaxIEwXO8,cabinet,无规划初稿,True,True,0.5007127,I122_Narrow_maple_corner_base_cupboard_left_of_oven
+arkit-41069021,PC2Khr2pMVIlP7j8,cabinet,无规划初稿,True,False,0.4985321,I89_Light_maple_upper_cupboard_to_right_of_sink
+arkit-41069021,WVmShO3aRJN76BVc,chair,无规划初稿,True,True,0.7716332,I76_Brown_molded_dining_chair_with_chrome_sled_legs_by_c
+arkit-41069021,X8PyoT9WztVOsC1U,table,无规划初稿,True,True,0.8505259,I56_Dark_wood_console_desk_with_pale_frosted_glass_top
+arkit-41069021,cFKzW4AKdupmjk8Z,cabinet,无规划初稿,True,True,0.7216810,I91_Maple_upper_cupboard_right_of_extractor_hood
+arkit-41069021,f94dTOoz97XNsmGI,cabinet,无规划初稿,True,True,0.6554138,I88_Light_maple_upper_kitchen_cupboard_above_microwave
+arkit-41069021,mPJvI0Pxiil86iIa,sofa,无规划初稿,True,True,0.8836294,I32_Dark_brown_two_seat_leather_sofa
+arkit-41069021,mwAWyOf0oPO85Zwm,cabinet,无规划初稿,True,False,0.2861394,I126_Deep_bottom_maple_drawer_right_of_oven
+arkit-41069021,n53EBc28Jgmi3hDf,tv_monitor,无规划初稿,False,False,,
+arkit-41069021,nedxKuGFavRwqIfx,chair,无规划初稿,True,True,0.5281164,I77_Second_brown_dining_chair_beside_tall_kitchen_cabine
+arkit-41069021,rTjFVVlcOptJSo1b,table,无规划初稿,True,True,0.8713221,I41_Long_rectangular_oak_framed_glass_coffee_table
+arkit-41069021,ttby0uMQcAKubH4Q,table,无规划初稿,True,True,0.6119149,I35_Square_wood_framed_glass_side_table_by_door
+arkit-41069021,uMD5e11v5QhIgNvm,cabinet,无规划初稿,True,True,0.5948524,I90_Maple_upper_corner_cupboard_left_of_extractor_hood
+arkit-41069021,wasebR6RH6RCPTTj,cabinet,无规划初稿,True,True,0.7095046,I94_Tall_two_section_maple_pantry_cabinet_at_kitchen_end
+arkit-41069021,6wkDEUU2uUskLubg,table,无规划 + Self,True,True,0.6509818,I75_Round_white_dining_table_with_chrome_pedestal_base
+arkit-41069021,Dq3Qr37UakwpIQYp,oven,无规划 + Self,True,True,0.6262903,I118_Built_in_stainless_steel_oven_with_black_glass_door
+arkit-41069021,GcfYdYqtjyq84VJj,cabinet,无规划 + Self,True,False,0.2787995,I119_Wide_light_wood_base_cabinet_below_microwave
+arkit-41069021,Kg3TN3RKt41TRexs,cabinet,无规划 + Self,False,False,,
+arkit-41069021,M4Ol8lWaaxIEwXO8,cabinet,无规划 + Self,True,True,0.5007127,I122_Narrow_maple_corner_base_cupboard_left_of_oven
+arkit-41069021,PC2Khr2pMVIlP7j8,cabinet,无规划 + Self,True,False,0.4973894,I89_Light_maple_upper_cupboard_to_right_of_sink
+arkit-41069021,WVmShO3aRJN76BVc,chair,无规划 + Self,True,True,0.7716332,I76_Brown_molded_dining_chair_with_chrome_sled_legs_by_c
+arkit-41069021,X8PyoT9WztVOsC1U,table,无规划 + Self,True,True,0.8505258,I56_Dark_wood_console_desk_with_pale_frosted_glass_top
+arkit-41069021,cFKzW4AKdupmjk8Z,cabinet,无规划 + Self,True,True,0.7238266,I91_Maple_upper_cupboard_right_of_extractor_hood
+arkit-41069021,f94dTOoz97XNsmGI,cabinet,无规划 + Self,True,True,0.6573771,I88_Light_maple_upper_kitchen_cupboard_above_microwave
+arkit-41069021,mPJvI0Pxiil86iIa,sofa,无规划 + Self,True,True,0.8806863,I32_Dark_brown_two_seat_leather_sofa
+arkit-41069021,mwAWyOf0oPO85Zwm,cabinet,无规划 + Self,True,False,0.2866361,I126_Deep_bottom_maple_drawer_right_of_oven
+arkit-41069021,n53EBc28Jgmi3hDf,tv_monitor,无规划 + Self,False,False,,
+arkit-41069021,nedxKuGFavRwqIfx,chair,无规划 + Self,True,True,0.5281164,I77_Second_brown_dining_chair_beside_tall_kitchen_cabine
+arkit-41069021,rTjFVVlcOptJSo1b,table,无规划 + Self,True,True,0.8713221,I41_Long_rectangular_oak_framed_glass_coffee_table
+arkit-41069021,ttby0uMQcAKubH4Q,table,无规划 + Self,True,True,0.6119149,I35_Square_wood_framed_glass_side_table_by_door
+arkit-41069021,uMD5e11v5QhIgNvm,cabinet,无规划 + Self,True,True,0.5967624,I90_Maple_upper_corner_cupboard_left_of_extractor_hood
+arkit-41069021,wasebR6RH6RCPTTj,cabinet,无规划 + Self,True,True,0.7107060,I94_Tall_two_section_maple_pantry_cabinet_at_kitchen_end

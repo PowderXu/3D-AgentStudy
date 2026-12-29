@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the draft below and identify the Git commit you used."
+type: software
+title: 3D-AgentStudy
+authors:
+  - family-names: Xu
+    given-names: Fangze
+    affiliation: Independent Researcher
+repository-code: "https://github.com/PowderXu/3D-AgentStudy"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "3D-AgentStudy: Planning and Feedback in Coding Agents for 3D Room Reconstruction"
+  authors:
+    - family-names: Xu
+      given-names: Fangze
+      affiliation: Independent Researcher
+  year: 2026
+  status: in-preparation
+  notes: "Research draft. This manuscript has not been peer reviewed."
+  url: "https://github.com/PowderXu/3D-AgentStudy/blob/main/paper/3D-AgentStudy.pdf"

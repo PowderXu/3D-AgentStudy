@@ -1,0 +1,13 @@
+{
+  "type": "dispatch exclusion (regular file, no experiment or trial receipt)",
+  "reason": "User reduced LiteReality-Agent to six attempted rooms including failures. The old queue must yield at this first excluded key. Resume through rev2/controller.sh.",
+  "registration": "f6524ee080836c6ce9b10896b8b5a2bcc7307427fd997d54588ace710089644c",
+  "allowed": [
+    "lr-mushroom-kokko",
+    "lr-arkit-42444953",
+    "lr-arkit-45663149",
+    "lr-replica-room1",
+    "lr-replica-room2",
+    "lr-mushroom-honka"
+  ]
+}

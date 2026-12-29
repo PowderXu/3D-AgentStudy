@@ -1,0 +1,1169 @@
+﻿房间,清单ID,建模观测名称,配置,合格机位数,首命中网格编号,区域内首命中占比最高的网格名_不保证语义一致,该网格在区域内的平均占比,预测偏远超10cm占比含未命中,预测偏近超10cm占比,未命中网格占比
+arkit-42444953,25,White overhead boxed cupboard across rear of bathroom,规划初稿,8,21,I25_Overhead_boxing,1.0000000,0.1250000,0.0000000,0.0000000
+arkit-42444953,25,White overhead boxed cupboard across rear of bathroom,Vanilla Agent,8,10,I010_High_storage_cupboard,1.0000000,0.0162040,0.6103110,0.0000000
+arkit-42444953,25,White overhead boxed cupboard across rear of bathroom,3DHome · Guided,8,21,I25_Overhead_boxing,1.0000000,0.1250000,0.0000000,0.0000000
+arkit-42444953,25,White overhead boxed cupboard across rear of bathroom,规划 + Self,8,21,I25_Overhead_boxing,1.0000000,0.1250000,0.0000000,0.0000000
+arkit-42444953,25,White overhead boxed cupboard across rear of bathroom,无规划初稿,8,23,I025_Overhead_bulkhead,1.0000000,0.1250000,0.1006940,0.0000000
+arkit-42444953,25,White overhead boxed cupboard across rear of bathroom,无规划 + Self,8,23,I025_Overhead_bulkhead,1.0000000,0.1250000,0.1006940,0.0000000
+arkit-42444953,25,White overhead boxed cupboard across rear of bathroom,Object-wise,8,252,Cabinet_Carcass,1.0000000,0.1099540,0.4134410,0.0000000
+arkit-42444953,25,White overhead boxed cupboard across rear of bathroom,3D feedback,8,260,Enclosure,0.9776200,0.1030090,0.0143390,0.0000000
+arkit-42444953,30,Vertical chrome shower riser rail with sliding fitting,规划初稿,3,12,I24_Wet_wall,0.5256100,0.0716850,0.0000000,0.0000000
+arkit-42444953,30,Vertical chrome shower riser rail with sliding fitting,Vanilla Agent,3,18,I024_Shower_slide_rail,0.4397100,0.0000000,0.0000000,0.0000000
+arkit-42444953,30,Vertical chrome shower riser rail with sliding fitting,3DHome · Guided,3,12,I24_Wet_wall,0.5256100,0.0716850,0.0000000,0.0000000
+arkit-42444953,30,Vertical chrome shower riser rail with sliding fitting,规划 + Self,3,12,I24_Wet_wall,0.5256100,0.0716850,0.0000000,0.0000000
+arkit-42444953,30,Vertical chrome shower riser rail with sliding fitting,无规划初稿,3,15,I024_Rear_wall,0.5044800,0.7032600,0.0000000,0.0000000
+arkit-42444953,30,Vertical chrome shower riser rail with sliding fitting,无规划 + Self,3,15,I024_Rear_wall,0.5044800,0.7032600,0.0000000,0.0000000
+arkit-42444953,30,Vertical chrome shower riser rail with sliding fitting,Object-wise,3,42,Safety glass,0.6098100,0.0000000,0.6937090,0.0000000
+arkit-42444953,30,Vertical chrome shower riser rail with sliding fitting,3D feedback,3,155,Glazed wall tile.165,0.4455600,0.0000000,0.0000000,0.0000000
+arkit-42444953,39,White toilet with rectangular cistern and closed seat,规划初稿,7,12,I24_Wet_wall,0.4572900,0.5365840,0.1996580,0.0060400
+arkit-42444953,39,White toilet with rectangular cistern and closed seat,Vanilla Agent,7,22,I031_Toilet_lid_and_seat,0.7390700,0.1358470,0.8519510,0.0000000
+arkit-42444953,39,White toilet with rectangular cistern and closed seat,3DHome · Guided,7,12,I24_Wet_wall,0.4582400,0.5365840,0.1996580,0.0019160
+arkit-42444953,39,White toilet with rectangular cistern and closed seat,规划 + Self,7,12,I24_Wet_wall,0.4582400,0.5365840,0.1996580,0.0041480
+arkit-42444953,39,White toilet with rectangular cistern and closed seat,无规划初稿,7,46,I039_Close_coupled_WC,0.6760200,0.2847260,0.6544900,0.0018080
+arkit-42444953,39,White toilet with rectangular cistern and closed seat,无规划 + Self,7,46,I039_Close_coupled_WC,0.6760200,0.2847260,0.6544900,0.0018080
+arkit-42444953,39,White toilet with rectangular cistern and closed seat,Object-wise,7,172,Duroplast lid,0.5930200,0.0339540,0.8837560,0.0000000
+arkit-42444953,39,White toilet with rectangular cistern and closed seat,3D feedback,7,144,Glazed wall tile.154,0.2581500,0.7201140,0.2485910,0.0000000
+arkit-42444953,31,White rectangular bathtub with rounded interior,规划初稿,7,27,I31_Enamel_bath,0.7181300,0.1856650,0.1752380,0.0000000
+arkit-42444953,31,White rectangular bathtub with rounded interior,Vanilla Agent,7,12,I020_Steel_bath,0.5728700,0.2934980,0.1931400,0.0000000
+arkit-42444953,31,White rectangular bathtub with rounded interior,3DHome · Guided,7,27,I31_Enamel_bath,0.7220200,0.1856650,0.1752380,0.0000000
+arkit-42444953,31,White rectangular bathtub with rounded interior,规划 + Self,7,27,I31_Enamel_bath,0.7171400,0.1856650,0.1752380,0.0000000
+arkit-42444953,31,White rectangular bathtub with rounded interior,无规划初稿,7,35,I031_Soaking_bath,0.3913200,0.4192090,0.2147260,0.0000000
+arkit-42444953,31,White rectangular bathtub with rounded interior,无规划 + Self,7,35,I031_Soaking_bath,0.3945900,0.4216840,0.2204720,0.0000000
+arkit-42444953,31,White rectangular bathtub with rounded interior,Object-wise,7,32,Bathtub | moulded basin and apron,0.6904300,0.6410360,0.2657060,0.0000000
+arkit-42444953,31,White rectangular bathtub with rounded interior,3D feedback,7,447,Rolled rim and bathing well,0.8617800,0.2198260,0.1619790,0.0000000
+arkit-42444953,54,White ribbed panel radiator with slotted top grille,规划初稿,5,47,I54_Panel_radiator,1.0000000,0.0000000,0.9801250,0.0000000
+arkit-42444953,54,White ribbed panel radiator with slotted top grille,Vanilla Agent,5,33,I050_Panel_radiator,0.6465900,0.0567200,0.2090650,0.0000000
+arkit-42444953,54,White ribbed panel radiator with slotted top grille,3DHome · Guided,5,47,I54_Panel_radiator,1.0000000,0.0000000,0.9801250,0.0000000
+arkit-42444953,54,White ribbed panel radiator with slotted top grille,规划 + Self,5,47,I54_Panel_radiator,1.0000000,0.0000000,0.8685120,0.0000000
+arkit-42444953,54,White ribbed panel radiator with slotted top grille,无规划初稿,5,49,I054_Panel_radiator,0.8128800,0.0000000,0.7612500,0.0000000
+arkit-42444953,54,White ribbed panel radiator with slotted top grille,无规划 + Self,5,49,I054_Panel_radiator,0.8128800,0.0000000,0.7253200,0.0000000
+arkit-42444953,54,White ribbed panel radiator with slotted top grille,Object-wise,5,227,Radiator0.001,0.8577700,0.0951540,0.4292800,0.0000000
+arkit-42444953,54,White ribbed panel radiator with slotted top grille,3D feedback,5,42,Square stone tile.033,0.3021900,0.3602490,0.1632000,0.0000000
+arkit-42444953,33,Long cream bathtub side cladding facing toilet,规划初稿,3,1,I3_Bathroom_floor,0.9172300,0.4979680,0.0000000,0.0000000
+arkit-42444953,33,Long cream bathtub side cladding facing toilet,Vanilla Agent,3,1,I001_Bathroom_floor,0.9214500,0.5594070,0.0000000,0.0000000
+arkit-42444953,33,Long cream bathtub side cladding facing toilet,3DHome · Guided,3,1,I3_Bathroom_floor,0.9172300,0.4875800,0.0000000,0.0000000
+arkit-42444953,33,Long cream bathtub side cladding facing toilet,规划 + Self,3,1,I3_Bathroom_floor,0.9172300,0.4875800,0.0000000,0.0000000
+arkit-42444953,33,Long cream bathtub side cladding facing toilet,无规划初稿,3,1,I003_Ceramic_floor,1.0000000,0.1537860,0.0000000,0.0000000
+arkit-42444953,33,Long cream bathtub side cladding facing toilet,无规划 + Self,3,1,I003_Ceramic_floor,1.0000000,0.1537860,0.0000000,0.0000000
+arkit-42444953,33,Long cream bathtub side cladding facing toilet,Object-wise,3,1,Floor0,1.0000000,0.9501660,0.0000000,0.0000000
+arkit-42444953,33,Long cream bathtub side cladding facing toilet,3D feedback,3,40,Square stone tile.031,0.7587300,0.7744220,0.0516530,0.0000000
+mushroom-honka,16,White surface cable trunking along display wall,规划初稿,3,17,I016_White_surface_cable_trunking_along_display_wall,0.6048600,0.0028490,0.3132440,0.0000000
+mushroom-honka,16,White surface cable trunking along display wall,Vanilla Agent,3,56,I056_Electrical_trunking,0.5901200,0.0071230,0.1607630,0.0000000
+mushroom-honka,16,White surface cable trunking along display wall,3DHome · Guided,3,16,I016_White_surface_cable_trunking_along_display_wall,0.6847800,0.0028490,0.2226440,0.0000000
+mushroom-honka,16,White surface cable trunking along display wall,规划 + Self,3,16,I016_White_surface_cable_trunking_along_display_wall,0.6644800,0.0028490,0.2447930,0.0000000
+mushroom-honka,16,White surface cable trunking along display wall,无规划初稿,3,17,I16_White_surface_cable_trunking_along_display_wall,0.8068400,0.0028490,0.0292970,0.0000000
+mushroom-honka,16,White surface cable trunking along display wall,无规划 + Self,3,17,I16_White_surface_cable_trunking_along_display_wall,0.8062600,0.0028490,0.0294390,0.0000000
+mushroom-honka,16,White surface cable trunking along display wall,Object-wise,3,150,Low wall raceway parts,0.4214500,0.0614600,0.1157700,0.0000000
+mushroom-honka,16,White surface cable trunking along display wall,3D feedback,3,138,display_trunking • white,0.3647000,0.0258620,0.0440910,0.0000000
+mushroom-honka,50,Black wall-mounted flat panel display,规划初稿,8,54,I050_Black_wall-mounted_flat_panel_display,0.9837400,0.0116710,0.0006920,0.0000000
+mushroom-honka,50,Black wall-mounted flat panel display,Vanilla Agent,8,53,I053_Conference_display,0.9695400,0.0236450,0.0002060,0.0000000
+mushroom-honka,50,Black wall-mounted flat panel display,3DHome · Guided,8,53,I050_Black_wall-mounted_flat_panel_display,0.9837400,0.0116380,0.0006920,0.0000000
+mushroom-honka,50,Black wall-mounted flat panel display,规划 + Self,8,53,I050_Black_wall-mounted_flat_panel_display,0.9837400,0.0116710,0.0006920,0.0000000
+mushroom-honka,50,Black wall-mounted flat panel display,无规划初稿,8,54,I50_Black_wall_mounted_flat_panel_display,0.9682300,0.0201360,0.0002680,0.0000000
+mushroom-honka,50,Black wall-mounted flat panel display,无规划 + Self,8,54,I50_Black_wall_mounted_flat_panel_display,0.9682300,0.0201360,0.0002680,0.0000000
+mushroom-honka,50,Black wall-mounted flat panel display,Object-wise,8,206,Television0_Display,0.9858700,0.0116970,0.0009320,0.0000000
+mushroom-honka,50,Black wall-mounted flat panel display,3D feedback,8,130,display • screen,0.9591900,0.0147020,0.0004890,0.0000000
+mushroom-honka,51,Black conference camera and speaker bar below display,规划初稿,6,55,I051_Black_conference_camera_and_speaker_bar_below_display,0.9015600,0.0065990,0.1890970,0.0000000
+mushroom-honka,51,Black conference camera and speaker bar below display,Vanilla Agent,6,54,I054_Videobar_and_lens,0.8480100,0.0156710,0.5188170,0.0000000
+mushroom-honka,51,Black conference camera and speaker bar below display,3DHome · Guided,6,54,I051_Black_conference_camera_and_speaker_bar_below_display,0.9039000,0.0065990,0.1897890,0.0000000
+mushroom-honka,51,Black conference camera and speaker bar below display,规划 + Self,6,54,I051_Black_conference_camera_and_speaker_bar_below_display,0.9015600,0.0065990,0.1904800,0.0000000
+mushroom-honka,51,Black conference camera and speaker bar below display,无规划初稿,6,55,I51_Black_conference_camera_and_speaker_bar_below_display,0.9469900,0.0055330,0.2285720,0.0000000
+mushroom-honka,51,Black conference camera and speaker bar below display,无规划 + Self,6,55,I51_Black_conference_camera_and_speaker_bar_below_display,0.9469900,0.0055330,0.2297500,0.0000000
+mushroom-honka,51,Black conference camera and speaker bar below display,Object-wise,6,148,Conference bar parts,0.8699000,0.0356490,0.2681200,0.0000000
+mushroom-honka,51,Black conference camera and speaker bar below display,3D feedback,6,134,conference_bar • graphite,0.6489300,0.0130800,0.0609110,0.0000000
+mushroom-honka,78,Light wood conference table nearest display,规划初稿,10,88,I078_Light_wood_conference_table_nearest_display,0.8203800,0.1068000,0.0783530,0.0000000
+mushroom-honka,78,Light wood conference table nearest display,Vanilla Agent,10,77,I077_Meeting_table_2,0.8188500,0.0769020,0.1010160,0.0000000
+mushroom-honka,78,Light wood conference table nearest display,3DHome · Guided,10,87,I078_Light_wood_conference_table_nearest_display,0.8436600,0.0885330,0.0689680,0.0000000
+mushroom-honka,78,Light wood conference table nearest display,规划 + Self,10,87,I078_Light_wood_conference_table_nearest_display,0.8193700,0.1060050,0.0777350,0.0000000
+mushroom-honka,78,Light wood conference table nearest display,无规划初稿,10,83,I78_Light_wood_conference_table_nearest_display,0.8719700,0.0768570,0.0678290,0.0000000
+mushroom-honka,78,Light wood conference table nearest display,无规划 + Self,10,84,I78_Light_wood_conference_table_nearest_display,0.8790700,0.0769250,0.0651370,0.0000000
+mushroom-honka,78,Light wood conference table nearest display,Object-wise,10,56,Table1_Top,0.8655200,0.0938600,0.0576010,0.0000000
+mushroom-honka,78,Light wood conference table nearest display,3D feedback,10,197,table_display • oak,0.9324900,0.0476160,0.0599590,0.0000000
+mushroom-honka,108,Black woven wood armchair standing alone by display and blinds,规划初稿,5,1,I108_Woven_armchair_by_blinds,0.6180600,0.1780450,0.5176750,0.0000000
+mushroom-honka,108,Black woven wood armchair standing alone by display and blinds,Vanilla Agent,5,74,I074_Bent_birch_web_armchair_13,0.5828200,0.3260180,0.2758190,0.0067800
+mushroom-honka,108,Black woven wood armchair standing alone by display and blinds,3DHome · Guided,5,100,I108_Woven_armchair_by_blinds,0.6766700,0.1675140,0.4799570,0.0000000
+mushroom-honka,108,Black woven wood armchair standing alone by display and blinds,规划 + Self,5,100,I108_Woven_armchair_by_blinds,0.6599400,0.1920240,0.4800460,0.0000000
+mushroom-honka,108,Black woven wood armchair standing alone by display and blinds,无规划初稿,5,97,I108_Black_woven_wood_armchair_standing_alone_by_display_and_,0.7388400,0.2024320,0.3340760,0.0000000
+mushroom-honka,108,Black woven wood armchair standing alone by display and blinds,无规划 + Self,5,98,I108_Black_woven_wood_armchair_standing_alone_by_display_and_,0.7699200,0.1764760,0.3969030,0.0000000
+mushroom-honka,108,Black woven wood armchair standing alone by display and blinds,Object-wise,5,6,geometry_0.012,0.7699900,0.1999370,0.2235520,0.0034330
+mushroom-honka,108,Black woven wood armchair standing alone by display and blinds,3D feedback,5,212,chair_spare • web,0.4537900,0.1952380,0.2514810,0.0000000
+mushroom-honka,109,Black woven wood chair first on blind side by display,规划初稿,7,101,I109_Black_woven_wood_chair_first_on_blind_side_by_display,0.5774700,0.2794650,0.4694240,0.0000000
+mushroom-honka,109,Black woven wood chair first on blind side by display,Vanilla Agent,7,73,I073_Bent_birch_web_armchair_12,0.5400900,0.3456890,0.2944610,0.0000000
+mushroom-honka,109,Black woven wood chair first on blind side by display,3DHome · Guided,7,101,I109_Black_woven_wood_chair_first_on_blind_side_by_display,0.6722600,0.2512200,0.3786770,0.0000000
+mushroom-honka,109,Black woven wood chair first on blind side by display,规划 + Self,7,101,I109_Black_woven_wood_chair_first_on_blind_side_by_display,0.5311600,0.3429330,0.3622240,0.0000000
+mushroom-honka,109,Black woven wood chair first on blind side by display,无规划初稿,7,98,I109_Black_woven_wood_chair_first_on_blind_side_by_display,0.6964600,0.2612800,0.1892440,0.0000000
+mushroom-honka,109,Black woven wood chair first on blind side by display,无规划 + Self,7,99,I109_Black_woven_wood_chair_first_on_blind_side_by_display,0.7052300,0.2585410,0.1907100,0.0000000
+mushroom-honka,109,Black woven wood chair first on blind side by display,Object-wise,7,10,geometry_0.005,0.7172900,0.2196090,0.2159990,0.0000000
+mushroom-honka,109,Black woven wood chair first on blind side by display,3D feedback,7,216,chair_entry_1 • web,0.5210400,0.1553530,0.2774490,0.0000000
+mushroom-honka,110,Black woven wood chair second from display on blind side,规划初稿,7,103,I110_Black_woven_wood_chair_second_from_display_on_blind_side,0.7639600,0.1688540,0.2628300,0.0000000
+mushroom-honka,110,Black woven wood chair second from display on blind side,Vanilla Agent,7,72,I072_Bent_birch_web_armchair_11,0.7209500,0.2048620,0.1972160,0.0000000
+mushroom-honka,110,Black woven wood chair second from display on blind side,3DHome · Guided,7,103,I110_Black_woven_wood_chair_second_from_display_on_blind_side,0.8387400,0.1747090,0.2017690,0.0000000
+mushroom-honka,110,Black woven wood chair second from display on blind side,规划 + Self,7,103,I110_Black_woven_wood_chair_second_from_display_on_blind_side,0.6659400,0.3168840,0.1956950,0.0000000
+mushroom-honka,110,Black woven wood chair second from display on blind side,无规划初稿,7,99,I110_Black_woven_wood_chair_second_from_display_on_blind_side,0.7625200,0.2728200,0.1100920,0.0000000
+mushroom-honka,110,Black woven wood chair second from display on blind side,无规划 + Self,7,100,I110_Black_woven_wood_chair_second_from_display_on_blind_side,0.7482600,0.2850320,0.1121630,0.0000000
+mushroom-honka,110,Black woven wood chair second from display on blind side,Object-wise,7,9,geometry_0.004,0.7374400,0.2510720,0.1019500,0.0000000
+mushroom-honka,110,Black woven wood chair second from display on blind side,3D feedback,7,220,chair_entry_2 • web,0.6984100,0.1297470,0.2209190,0.0000000
+mushroom-honka,25,White-framed exterior window nearest display,规划初稿,3,27,I025_White-framed_exterior_window_nearest_display,0.5956700,0.0000000,0.6236050,0.0000000
+mushroom-honka,25,White-framed exterior window nearest display,Vanilla Agent,3,31,I031_Daylight_sash,0.9377400,0.0138210,0.5107890,0.0076050
+mushroom-honka,25,White-framed exterior window nearest display,3DHome · Guided,3,26,I025_White-framed_exterior_window_nearest_display,0.6093200,0.0000000,0.6210700,0.0000000
+mushroom-honka,25,White-framed exterior window nearest display,规划 + Self,3,26,I025_White-framed_exterior_window_nearest_display,0.5956700,0.0000000,0.6236050,0.0000000
+mushroom-honka,25,White-framed exterior window nearest display,无规划初稿,3,25,I25_White_framed_exterior_window_nearest_display,0.6509500,0.0110710,0.5525660,0.0006340
+mushroom-honka,25,White-framed exterior window nearest display,无规划 + Self,3,25,I25_White_framed_exterior_window_nearest_display,0.6509500,0.0110710,0.5525660,0.0006340
+mushroom-honka,25,White-framed exterior window nearest display,Object-wise,3,81,Left_Casement,0.5664300,0.0000000,0.2437110,0.0000000
+mushroom-honka,25,White-framed exterior window nearest display,3D feedback,3,20,window_1 • white,0.3156600,0.0000000,0.7347810,0.0000000
+mushroom-honka,27,White horizontal blind in display-side exterior window,规划初稿,3,28,I027_White_horizontal_blind_in_display-side_exterior_window,0.8075700,0.0000000,0.6396400,0.0000000
+mushroom-honka,27,White horizontal blind in display-side exterior window,Vanilla Agent,3,31,I031_Daylight_sash,0.9733300,0.0133330,0.6039640,0.0000000
+mushroom-honka,27,White horizontal blind in display-side exterior window,3DHome · Guided,3,27,I027_White_horizontal_blind_in_display-side_exterior_window,0.5284700,0.0000000,0.6082880,0.0000000
+mushroom-honka,27,White horizontal blind in display-side exterior window,规划 + Self,3,27,I027_White_horizontal_blind_in_display-side_exterior_window,0.8075700,0.0000000,0.6396400,0.0000000
+mushroom-honka,27,White horizontal blind in display-side exterior window,无规划初稿,3,26,I27_White_horizontal_blind_in_display_side_exterior_window,0.6553800,0.0355560,0.5455860,0.0000000
+mushroom-honka,27,White horizontal blind in display-side exterior window,无规划 + Self,3,26,I27_White_horizontal_blind_in_display_side_exterior_window,0.6553800,0.0355560,0.5455860,0.0000000
+mushroom-honka,27,White horizontal blind in display-side exterior window,Object-wise,3,81,Left_Casement,0.9733300,0.0000000,0.6666670,0.0000000
+mushroom-honka,27,White horizontal blind in display-side exterior window,3D feedback,3,21,window_blind_1 • ice,0.4897900,0.0000000,0.8111110,0.0000000
+mushroom-honka,30,Long white panel radiator below windows,规划初稿,4,34,I030_Long_white_panel_radiator_below_windows,0.7984500,0.0252930,0.2786850,0.0000000
+mushroom-honka,30,Long white panel radiator below windows,Vanilla Agent,4,32,I032_Panel_radiator,0.5345900,0.0461800,0.3881280,0.0000000
+mushroom-honka,30,Long white panel radiator below windows,3DHome · Guided,4,33,I030_Long_white_panel_radiator_below_windows,0.7856400,0.0252930,0.2855620,0.0000000
+mushroom-honka,30,Long white panel radiator below windows,规划 + Self,4,33,I030_Long_white_panel_radiator_below_windows,0.8008500,0.0252930,0.2747660,0.0000000
+mushroom-honka,30,Long white panel radiator below windows,无规划初稿,4,31,I30_Long_white_panel_radiator_below_windows,0.8283400,0.0336280,0.1173700,0.0000000
+mushroom-honka,30,Long white panel radiator below windows,无规划 + Self,4,31,I30_Long_white_panel_radiator_below_windows,0.8400700,0.0332710,0.1056370,0.0000000
+mushroom-honka,30,Long white panel radiator below windows,Object-wise,4,71,Radiator0.001,0.7615800,0.0395360,0.0760710,0.0000000
+mushroom-honka,30,Long white panel radiator below windows,3D feedback,4,111,radiator • paper,0.4449900,0.0350610,0.0729090,0.0000000
+mushroom-honka,32,White vertical heating pipes at display corner,规划初稿,3,9,I008_White_corner_column_beside_display_and_exterior_windows,0.8509300,0.0062110,0.2753620,0.0000000
+mushroom-honka,32,White vertical heating pipes at display corner,Vanilla Agent,3,19,I019_White_return_pier,0.6920000,0.0000000,0.2503630,0.0000000
+mushroom-honka,32,White vertical heating pipes at display corner,3DHome · Guided,3,8,I008_White_corner_column_beside_display_and_exterior_windows,0.8164500,0.0062110,0.3098450,0.0000000
+mushroom-honka,32,White vertical heating pipes at display corner,规划 + Self,3,8,I008_White_corner_column_beside_display_and_exterior_windows,0.8509300,0.0062110,0.2753620,0.0000000
+mushroom-honka,32,White vertical heating pipes at display corner,无规划初稿,3,8,I8_White_corner_column_beside_display_and_exterior_windows,0.9813700,0.0041410,0.2505180,0.0000000
+mushroom-honka,32,White vertical heating pipes at display corner,无规划 + Self,3,8,I8_White_corner_column_beside_display_and_exterior_windows,0.9813700,0.0041410,0.2505180,0.0000000
+mushroom-honka,32,White vertical heating pipes at display corner,Object-wise,3,84,Wall5,0.6516400,0.0455490,0.0695490,0.0000000
+mushroom-honka,32,White vertical heating pipes at display corner,3D feedback,3,8,wall_display_corner_side_structure,0.6997900,0.0621120,0.0393370,0.0000000
+mushroom-honka,80,Recessed rectangular cable well in display-side table,规划初稿,5,89,I080_Recessed_rectangular_cable_well_in_display-side_table,0.8208500,0.0097300,0.0341330,0.0000000
+mushroom-honka,80,Recessed rectangular cable well in display-side table,Vanilla Agent,5,78,I078_Inset_cable_trough,0.8196000,0.0385610,0.0947840,0.0000000
+mushroom-honka,80,Recessed rectangular cable well in display-side table,3DHome · Guided,5,88,I080_Recessed_rectangular_cable_well_in_display-side_table,0.8208500,0.0097300,0.0341330,0.0000000
+mushroom-honka,80,Recessed rectangular cable well in display-side table,规划 + Self,5,88,I080_Recessed_rectangular_cable_well_in_display-side_table,0.8312700,0.0126720,0.0400150,0.0000000
+mushroom-honka,80,Recessed rectangular cable well in display-side table,无规划初稿,5,84,I80_Recessed_rectangular_cable_well_in_display_side_table,0.7834700,0.0245080,0.0326170,0.0000000
+mushroom-honka,80,Recessed rectangular cable well in display-side table,无规划 + Self,5,85,I80_Recessed_rectangular_cable_well_in_display_side_table,0.7783800,0.0245080,0.0296760,0.0000000
+mushroom-honka,80,Recessed rectangular cable well in display-side table,Object-wise,5,55,Recessed cable tray parts,0.8141400,0.0073680,0.0846080,0.0000000
+mushroom-honka,80,Recessed rectangular cable well in display-side table,3D feedback,5,199,cable_box_display • silver,0.6646100,0.0107030,0.0199640,0.0000000
+mushroom-honka,81,Detached silver cable well cover at display end,规划初稿,5,4,I003_Teal_display_end_wall,0.9078300,0.4030620,0.0119550,0.0000000
+mushroom-honka,81,Detached silver cable well cover at display end,Vanilla Agent,5,16,I016_Lagoon_display_wall,0.9367400,0.4742480,0.0000000,0.0000000
+mushroom-honka,81,Detached silver cable well cover at display end,3DHome · Guided,5,3,I003_Teal_display_end_wall,0.9349500,0.4200110,0.0017860,0.0000000
+mushroom-honka,81,Detached silver cable well cover at display end,规划 + Self,5,3,I003_Teal_display_end_wall,0.9078300,0.4030620,0.0119550,0.0000000
+mushroom-honka,81,Detached silver cable well cover at display end,无规划初稿,5,87,I81_Detached_silver_cable_well_cover_at_display_end,0.4935200,0.1265000,0.0560230,0.0000000
+mushroom-honka,81,Detached silver cable well cover at display end,无规划 + Self,5,88,I81_Detached_silver_cable_well_cover_at_display_end,0.4935200,0.1265000,0.0560230,0.0000000
+mushroom-honka,81,Detached silver cable well cover at display end,Object-wise,5,49,Loose cable lid parts,0.6920700,0.0874420,0.0508470,0.0000000
+mushroom-honka,81,Detached silver cable well cover at display end,3D feedback,5,201,cable_lid_display • silver,0.7987900,0.0533990,0.1107570,0.0000000
+mushroom-honka,90,White and purple printed conference instruction sheet,规划初稿,4,100,I090_White_and_purple_printed_conference_instruction_sheet,0.8920000,0.0000000,0.0000000,0.0000000
+mushroom-honka,90,White and purple printed conference instruction sheet,Vanilla Agent,4,80,I080_AV_instructions,0.8069000,0.0000000,0.0000000,0.0000000
+mushroom-honka,90,White and purple printed conference instruction sheet,3DHome · Guided,4,99,I090_White_and_purple_printed_conference_instruction_sheet,0.8920000,0.0000000,0.0000000,0.0000000
+mushroom-honka,90,White and purple printed conference instruction sheet,规划 + Self,4,99,I090_White_and_purple_printed_conference_instruction_sheet,0.8920000,0.0000000,0.0000000,0.0000000
+mushroom-honka,90,White and purple printed conference instruction sheet,无规划初稿,4,96,I90_White_and_purple_printed_conference_instruction_sheet,0.9276700,0.0000000,0.0000000,0.0000000
+mushroom-honka,90,White and purple printed conference instruction sheet,无规划 + Self,4,97,I90_White_and_purple_printed_conference_instruction_sheet,0.9276700,0.0000000,0.0000000,0.0000000
+mushroom-honka,90,White and purple printed conference instruction sheet,Object-wise,4,44,Connection guide parts,0.6706100,0.0000000,0.0000000,0.0000000
+mushroom-honka,90,White and purple printed conference instruction sheet,3D feedback,4,263,table_instructions • paper,0.7259900,0.0000000,0.0000000,0.0000000
+mushroom-honka,115,Black woven wood chair first on window side by display,规划初稿,3,102,I115_Black_woven_wood_chair_first_on_window_side_by_display,0.7044500,0.2167410,0.3001130,0.0000000
+mushroom-honka,115,Black woven wood chair first on window side by display,Vanilla Agent,3,67,I067_Bent_birch_web_armchair_06,0.6764700,0.2928370,0.2939680,0.0000000
+mushroom-honka,115,Black woven wood chair first on window side by display,3DHome · Guided,3,102,I115_Black_woven_wood_chair_first_on_window_side_by_display,0.6258400,0.2958930,0.1680640,0.0000000
+mushroom-honka,115,Black woven wood chair first on window side by display,规划 + Self,3,102,I115_Black_woven_wood_chair_first_on_window_side_by_display,0.5849800,0.3427780,0.1344230,0.0000000
+mushroom-honka,115,Black woven wood chair first on window side by display,无规划初稿,3,104,I115_Black_woven_wood_chair_first_on_window_side_by_display,0.7287500,0.2174930,0.1876970,0.0000000
+mushroom-honka,115,Black woven wood chair first on window side by display,无规划 + Self,3,105,I115_Black_woven_wood_chair_first_on_window_side_by_display,0.7664100,0.1853080,0.1575320,0.0000000
+mushroom-honka,115,Black woven wood chair first on window side by display,Object-wise,3,5,geometry_0.011,0.7073400,0.1670330,0.2999200,0.0000000
+mushroom-honka,115,Black woven wood chair first on window side by display,3D feedback,3,240,chair_window_1 • web,0.6581300,0.0139040,0.3848030,0.0000000
+mushroom-honka,116,Black woven wood chair second from display on window side,规划初稿,5,104,I116_Black_woven_wood_chair_second_from_display_on_window_side,0.6534700,0.1159040,0.1099660,0.0000000
+mushroom-honka,116,Black woven wood chair second from display on window side,Vanilla Agent,5,66,I066_Bent_birch_web_armchair_05,0.6058400,0.3416440,0.1791920,0.0000000
+mushroom-honka,116,Black woven wood chair second from display on window side,3DHome · Guided,5,104,I116_Black_woven_wood_chair_second_from_display_on_window_side,0.5752200,0.2570670,0.1428000,0.0000000
+mushroom-honka,116,Black woven wood chair second from display on window side,规划 + Self,5,104,I116_Black_woven_wood_chair_second_from_display_on_window_side,0.5510000,0.2659620,0.0983200,0.0000000
+mushroom-honka,116,Black woven wood chair second from display on window side,无规划初稿,5,105,I116_Black_woven_wood_chair_second_from_display_on_window_sid,0.9140700,0.0544720,0.0347720,0.0000000
+mushroom-honka,116,Black woven wood chair second from display on window side,无规划 + Self,5,106,I116_Black_woven_wood_chair_second_from_display_on_window_sid,0.9084700,0.0579560,0.0290030,0.0000000
+mushroom-honka,116,Black woven wood chair second from display on window side,Object-wise,5,4,geometry_0.010,0.5546200,0.4876820,0.1454150,0.0000000
+mushroom-honka,116,Black woven wood chair second from display on window side,3D feedback,5,244,chair_window_2 • web,0.7276700,0.1264630,0.1935080,0.0000000
+mushroom-honka,49,Large framed pine forest photograph,规划初稿,5,53,I049_Large_framed_pine_forest_photograph,0.9981000,0.0003480,0.0000000,0.0000000
+mushroom-honka,49,Large framed pine forest photograph,Vanilla Agent,5,38,I038_Sunlit_pines_framed_print,0.9984700,0.0000000,0.0000000,0.0000000
+mushroom-honka,49,Large framed pine forest photograph,3DHome · Guided,5,52,I049_Large_framed_pine_forest_photograph,0.9981000,0.0003480,0.0000000,0.0000000
+mushroom-honka,49,Large framed pine forest photograph,规划 + Self,5,52,I049_Large_framed_pine_forest_photograph,0.9981000,0.0003480,0.0000000,0.0000000
+mushroom-honka,49,Large framed pine forest photograph,无规划初稿,5,53,I49_Large_framed_pine_forest_photograph,0.9958200,0.0003480,0.0000000,0.0000000
+mushroom-honka,49,Large framed pine forest photograph,无规划 + Self,5,53,I49_Large_framed_pine_forest_photograph,0.9958200,0.0003480,0.0000000,0.0000000
+mushroom-honka,49,Large framed pine forest photograph,Object-wise,5,70,Forest_Print_on_Board,0.9732700,0.0002610,0.0000000,0.0000000
+mushroom-honka,49,Large framed pine forest photograph,3D feedback,5,78,forest_print • print,0.9886300,0.0000000,0.0000000,0.0000000
+mushroom-honka,79,Light wood conference table nearest refreshments,规划初稿,9,90,I079_Light_wood_conference_table_nearest_refreshments,0.8533900,0.0489440,0.0383340,0.0000000
+mushroom-honka,79,Light wood conference table nearest refreshments,Vanilla Agent,9,75,I075_Meeting_table_1,0.8644500,0.0358220,0.0424110,0.0000000
+mushroom-honka,79,Light wood conference table nearest refreshments,3DHome · Guided,9,89,I079_Light_wood_conference_table_nearest_refreshments,0.8672400,0.0451640,0.0331470,0.0000000
+mushroom-honka,79,Light wood conference table nearest refreshments,规划 + Self,9,89,I079_Light_wood_conference_table_nearest_refreshments,0.8595200,0.0479340,0.0210580,0.0000000
+mushroom-honka,79,Light wood conference table nearest refreshments,无规划初稿,9,85,I79_Light_wood_conference_table_nearest_refreshments,0.9039300,0.0466000,0.0479640,0.0000000
+mushroom-honka,79,Light wood conference table nearest refreshments,无规划 + Self,9,86,I79_Light_wood_conference_table_nearest_refreshments,0.9070300,0.0463680,0.0438330,0.0000000
+mushroom-honka,79,Light wood conference table nearest refreshments,Object-wise,9,26,Table0.001,0.8468700,0.0418940,0.0146530,0.0000000
+mushroom-honka,79,Light wood conference table nearest refreshments,3D feedback,9,202,table_buffet • oak,0.8434400,0.0086600,0.0409240,0.0000000
+mushroom-honka,83,Silver flap over refreshment-side cable well,规划初稿,3,93,I083_Silver_flap_over_refreshment-side_cable_well,0.5486400,0.0000000,0.0212770,0.0000000
+mushroom-honka,83,Silver flap over refreshment-side cable well,Vanilla Agent,3,76,I076_Inset_cable_trough,0.7505500,0.1329760,0.0000000,0.0000000
+mushroom-honka,83,Silver flap over refreshment-side cable well,3DHome · Guided,3,89,I079_Light_wood_conference_table_nearest_refreshments,0.4737400,0.0000000,0.0141840,0.0000000
+mushroom-honka,83,Silver flap over refreshment-side cable well,规划 + Self,3,92,I083_Silver_flap_over_refreshment-side_cable_well,0.5628200,0.0000000,0.0070920,0.0000000
+mushroom-honka,83,Silver flap over refreshment-side cable well,无规划初稿,3,88,I83_Silver_flap_over_refreshment_side_cable_well,0.5773700,0.0570920,0.0283690,0.0000000
+mushroom-honka,83,Silver flap over refreshment-side cable well,无规划 + Self,3,89,I83_Silver_flap_over_refreshment_side_cable_well,0.5107000,0.1375790,0.0000000,0.0000000
+mushroom-honka,83,Silver flap over refreshment-side cable well,Object-wise,3,33,Cable_Cover,0.3850300,0.0000000,0.0070920,0.0000000
+mushroom-honka,83,Silver flap over refreshment-side cable well,3D feedback,3,206,cable_lid_buffet • silver,0.6821400,0.1163060,0.0283690,0.0000000
+mushroom-honka,88,Gray cable looping across display-side table,规划初稿,4,88,I078_Light_wood_conference_table_nearest_display,0.8958700,0.0032470,0.0047170,0.0000000
+mushroom-honka,88,Gray cable looping across display-side table,Vanilla Agent,4,77,I077_Meeting_table_2,0.8155800,0.0000000,0.0047170,0.0000000
+mushroom-honka,88,Gray cable looping across display-side table,3DHome · Guided,4,87,I078_Light_wood_conference_table_nearest_display,0.9105600,0.0032470,0.0047170,0.0000000
+mushroom-honka,88,Gray cable looping across display-side table,规划 + Self,4,87,I078_Light_wood_conference_table_nearest_display,0.7550500,0.0032470,0.0047170,0.0000000
+mushroom-honka,88,Gray cable looping across display-side table,无规划初稿,4,83,I78_Light_wood_conference_table_nearest_display,0.8025500,0.0064940,0.0047170,0.0000000
+mushroom-honka,88,Gray cable looping across display-side table,无规划 + Self,4,84,I78_Light_wood_conference_table_nearest_display,0.7431700,0.0064940,0.0047170,0.0000000
+mushroom-honka,88,Gray cable looping across display-side table,Object-wise,4,56,Table1_Top,0.8881500,0.0000000,0.0047170,0.0000000
+mushroom-honka,88,Gray cable looping across display-side table,3D feedback,4,197,table_display • oak,0.7509700,0.0000000,0.0047170,0.0000000
+mushroom-honka,98,Clear tumbler beside blind-side cable cover mug,规划初稿,3,90,I079_Light_wood_conference_table_nearest_refreshments,0.6196000,0.1098720,0.0714290,0.0000000
+mushroom-honka,98,Clear tumbler beside blind-side cable cover mug,Vanilla Agent,3,87,I087_Ribbed_tumbler,0.3732300,0.0000000,0.1512610,0.0000000
+mushroom-honka,98,Clear tumbler beside blind-side cable cover mug,3DHome · Guided,3,89,I079_Light_wood_conference_table_nearest_refreshments,0.6196000,0.1213660,0.0714290,0.0000000
+mushroom-honka,98,Clear tumbler beside blind-side cable cover mug,规划 + Self,3,89,I079_Light_wood_conference_table_nearest_refreshments,0.6098000,0.1213660,0.0714290,0.0000000
+mushroom-honka,98,Clear tumbler beside blind-side cable cover mug,无规划初稿,3,85,I79_Light_wood_conference_table_nearest_refreshments,0.6849700,0.1771470,0.0119050,0.0000000
+mushroom-honka,98,Clear tumbler beside blind-side cable cover mug,无规划 + Self,3,86,I79_Light_wood_conference_table_nearest_refreshments,0.4790900,0.0392160,0.0476190,0.0000000
+mushroom-honka,98,Clear tumbler beside blind-side cable cover mug,Object-wise,3,26,Table0.001,0.4102900,0.0311020,0.0507100,0.0000000
+mushroom-honka,98,Clear tumbler beside blind-side cable cover mug,3D feedback,3,202,table_buffet • oak,0.4470000,0.0000000,0.0392160,0.0000000
+mushroom-honka,99,White square plate near blind-side cable cover,规划初稿,3,135,I099_White_square_plate_near_blind-side_cable_cover,0.8636600,0.0000000,0.0481100,0.0000000
+mushroom-honka,99,White square plate near blind-side cable cover,Vanilla Agent,3,97,I097_Square_saucer,0.7640400,0.0000000,0.1500290,0.0000000
+mushroom-honka,99,White square plate near blind-side cable cover,3DHome · Guided,3,135,I099_White_square_plate_near_blind-side_cable_cover,0.8670900,0.0000000,0.0446740,0.0000000
+mushroom-honka,99,White square plate near blind-side cable cover,规划 + Self,3,135,I099_White_square_plate_near_blind-side_cable_cover,0.7983500,0.0000000,0.0446740,0.0000000
+mushroom-honka,99,White square plate near blind-side cable cover,无规划初稿,3,132,I99_White_square_plate_near_blind_side_cable_cover,0.8421600,0.0157820,0.0000000,0.0000000
+mushroom-honka,99,White square plate near blind-side cable cover,无规划 + Self,3,133,I99_White_square_plate_near_blind_side_cable_cover,0.7734300,0.0157820,0.0962200,0.0000000
+mushroom-honka,99,White square plate near blind-side cable cover,Object-wise,3,20,Empty square plate parts,0.5231400,0.0000000,0.1374570,0.0000000
+mushroom-honka,99,White square plate near blind-side cable cover,3D feedback,3,288,table_plate_1 • porcelain,0.7501700,0.0000000,0.1271480,0.0000000
+mushroom-honka,102,Clear tumbler beside brown-end mug,规划初稿,4,90,I079_Light_wood_conference_table_nearest_refreshments,0.4759300,0.0150000,0.2552130,0.0000000
+mushroom-honka,102,Clear tumbler beside brown-end mug,Vanilla Agent,4,75,I075_Meeting_table_1,0.4637000,0.0098700,0.2292550,0.0000000
+mushroom-honka,102,Clear tumbler beside brown-end mug,3DHome · Guided,4,89,I079_Light_wood_conference_table_nearest_refreshments,0.4796300,0.0203190,0.2498940,0.0000000
+mushroom-honka,102,Clear tumbler beside brown-end mug,规划 + Self,4,89,I079_Light_wood_conference_table_nearest_refreshments,0.4696300,0.0100000,0.2652130,0.0000000
+mushroom-honka,102,Clear tumbler beside brown-end mug,无规划初稿,4,134,I102_Clear_tumbler_beside_brown_end_mug,0.3958800,0.0279870,0.2126130,0.0000000
+mushroom-honka,102,Clear tumbler beside brown-end mug,无规划 + Self,4,135,I102_Clear_tumbler_beside_brown_end_mug,0.4101900,0.0279870,0.2072930,0.0000000
+mushroom-honka,102,Clear tumbler beside brown-end mug,Object-wise,4,26,Table0.001,0.6600300,0.0456980,0.1378720,0.0000000
+mushroom-honka,102,Clear tumbler beside brown-end mug,3D feedback,4,202,table_buffet • oak,0.4887600,0.0198700,0.2239360,0.0000000
+mushroom-honka,104,Crumpled bright red napkin on table plate,规划初稿,3,139,I104_Crumpled_bright_red_napkin_on_table_plate,0.6269400,0.1678160,0.0166670,0.0000000
+mushroom-honka,104,Crumpled bright red napkin on table plate,Vanilla Agent,3,100,I100_Used_napkin,0.6350600,0.1083330,0.0416670,0.0000000
+mushroom-honka,104,Crumpled bright red napkin on table plate,3DHome · Guided,3,139,I104_Crumpled_bright_red_napkin_on_table_plate,0.6180300,0.1876440,0.0083330,0.0000000
+mushroom-honka,104,Crumpled bright red napkin on table plate,规划 + Self,3,139,I104_Crumpled_bright_red_napkin_on_table_plate,0.6269400,0.1678160,0.0166670,0.0000000
+mushroom-honka,104,Crumpled bright red napkin on table plate,无规划初稿,3,136,I104_Crumpled_bright_red_napkin_on_table_plate,0.6842800,0.2074710,0.0000000,0.0000000
+mushroom-honka,104,Crumpled bright red napkin on table plate,无规划 + Self,3,137,I104_Crumpled_bright_red_napkin_on_table_plate,0.6842800,0.2074710,0.0000000,0.0000000
+mushroom-honka,104,Crumpled bright red napkin on table plate,Object-wise,3,25,Short water glass parts,0.4080500,0.1000000,0.1399430,0.0000000
+mushroom-honka,104,Crumpled bright red napkin on table plate,3D feedback,3,292,table_plate_2 • porcelain,0.4039500,0.2063220,0.0416670,0.0000000
+mushroom-honka,106,White square plate beneath refreshment-end mug,规划初稿,4,141,I106_White_square_plate_beneath_refreshment-end_mug,0.7480200,0.0344830,0.0238460,0.0000000
+mushroom-honka,106,White square plate beneath refreshment-end mug,Vanilla Agent,4,94,I094_Square_saucer,0.6484500,0.0000000,0.0138460,0.0000000
+mushroom-honka,106,White square plate beneath refreshment-end mug,3DHome · Guided,4,141,I106_White_square_plate_beneath_refreshment-end_mug,0.7892800,0.0344830,0.0138460,0.0000000
+mushroom-honka,106,White square plate beneath refreshment-end mug,规划 + Self,4,141,I106_White_square_plate_beneath_refreshment-end_mug,0.5710700,0.0431030,0.0238460,0.0000000
+mushroom-honka,106,White square plate beneath refreshment-end mug,无规划初稿,4,138,I106_White_square_plate_beneath_refreshment_end_mug,0.5662900,0.0258620,0.0238460,0.0000000
+mushroom-honka,106,White square plate beneath refreshment-end mug,无规划 + Self,4,139,I106_White_square_plate_beneath_refreshment_end_mug,0.5861800,0.0258620,0.0238460,0.0000000
+mushroom-honka,106,White square plate beneath refreshment-end mug,Object-wise,4,42,Window saucer parts,0.4491100,0.0000000,0.0115380,0.0000000
+mushroom-honka,106,White square plate beneath refreshment-end mug,3D feedback,4,295,table_plate_3 • porcelain,0.3948200,0.0000000,0.0000000,0.0000000
+mushroom-honka,111,Black woven wood chair third from display on blind side,规划初稿,6,105,I111_Black_woven_wood_chair_third_from_display_on_blind_side,0.8581500,0.1343630,0.1373480,0.0000000
+mushroom-honka,111,Black woven wood chair third from display on blind side,Vanilla Agent,6,71,I071_Bent_birch_web_armchair_10,0.7307500,0.1313730,0.1563770,0.0000000
+mushroom-honka,111,Black woven wood chair third from display on blind side,3DHome · Guided,6,105,I111_Black_woven_wood_chair_third_from_display_on_blind_side,0.8961500,0.0743670,0.1629990,0.0000000
+mushroom-honka,111,Black woven wood chair third from display on blind side,规划 + Self,6,105,I111_Black_woven_wood_chair_third_from_display_on_blind_side,0.8403400,0.2012900,0.0734090,0.0000000
+mushroom-honka,111,Black woven wood chair third from display on blind side,无规划初稿,6,100,I111_Black_woven_wood_chair_third_from_display_on_blind_side,0.8704900,0.1060490,0.1153390,0.0000000
+mushroom-honka,111,Black woven wood chair third from display on blind side,无规划 + Self,6,101,I111_Black_woven_wood_chair_third_from_display_on_blind_side,0.8879600,0.0890850,0.1007630,0.0000000
+mushroom-honka,111,Black woven wood chair third from display on blind side,Object-wise,6,8,geometry_0.003,0.8594100,0.2002340,0.2338260,0.0000000
+mushroom-honka,111,Black woven wood chair third from display on blind side,3D feedback,6,224,chair_entry_3 • web,0.7088400,0.0455480,0.1800850,0.0000000
+mushroom-honka,112,Black woven wood chair fourth from display on blind side,规划初稿,3,107,I112_Black_woven_wood_chair_fourth_from_display_on_blind_side,0.8388900,0.1591870,0.1742430,0.0000000
+mushroom-honka,112,Black woven wood chair fourth from display on blind side,Vanilla Agent,3,70,I070_Bent_birch_web_armchair_09,0.9242400,0.0776840,0.2489740,0.0000000
+mushroom-honka,112,Black woven wood chair fourth from display on blind side,3DHome · Guided,3,107,I112_Black_woven_wood_chair_fourth_from_display_on_blind_side,0.7446600,0.2831370,0.1034940,0.0000000
+mushroom-honka,112,Black woven wood chair fourth from display on blind side,规划 + Self,3,107,I112_Black_woven_wood_chair_fourth_from_display_on_blind_side,0.7441900,0.2432890,0.1212120,0.0000000
+mushroom-honka,112,Black woven wood chair fourth from display on blind side,无规划初稿,3,101,I112_Black_woven_wood_chair_fourth_from_display_on_blind_side,0.5980100,0.4859770,0.1139570,0.0000000
+mushroom-honka,112,Black woven wood chair fourth from display on blind side,无规划 + Self,3,102,I112_Black_woven_wood_chair_fourth_from_display_on_blind_side,0.6197200,0.4488540,0.1196070,0.0000000
+mushroom-honka,112,Black woven wood chair fourth from display on blind side,Object-wise,3,7,geometry_0.002,0.7039600,0.3142080,0.1230130,0.0000000
+mushroom-honka,112,Black woven wood chair fourth from display on blind side,3D feedback,3,228,chair_entry_4 • web,0.8289500,0.0380100,0.2439700,0.0000000
+mushroom-honka,113,Black woven wood chair fifth from display on blind side,规划初稿,4,109,I113_Black_woven_wood_chair_fifth_from_display_on_blind_side,0.7541600,0.1037500,0.4756000,0.0000000
+mushroom-honka,113,Black woven wood chair fifth from display on blind side,Vanilla Agent,4,69,I069_Bent_birch_web_armchair_08,0.8046600,0.0743270,0.4265610,0.0000000
+mushroom-honka,113,Black woven wood chair fifth from display on blind side,3DHome · Guided,4,109,I113_Black_woven_wood_chair_fifth_from_display_on_blind_side,0.7041700,0.1461070,0.4769130,0.0000000
+mushroom-honka,113,Black woven wood chair fifth from display on blind side,规划 + Self,4,109,I113_Black_woven_wood_chair_fifth_from_display_on_blind_side,0.6825300,0.1914590,0.4141760,0.0000000
+mushroom-honka,113,Black woven wood chair fifth from display on blind side,无规划初稿,4,102,I113_Black_woven_wood_chair_fifth_from_display_on_blind_side,0.6434000,0.3250520,0.4576280,0.0000000
+mushroom-honka,113,Black woven wood chair fifth from display on blind side,无规划 + Self,4,103,I113_Black_woven_wood_chair_fifth_from_display_on_blind_side,0.6532900,0.3130850,0.4629820,0.0000000
+mushroom-honka,113,Black woven wood chair fifth from display on blind side,Object-wise,4,3,geometry_0.001,0.6792200,0.2181330,0.2393630,0.0000000
+mushroom-honka,113,Black woven wood chair fifth from display on blind side,3D feedback,4,232,chair_entry_5 • web,0.5553000,0.0457060,0.3412670,0.0000000
+mushroom-honka,114,Black woven wood chair nearest refreshments on blind side,规划初稿,4,111,I114_Black_woven_wood_chair_nearest_refreshments_on_blind_side,0.4188000,0.0835550,0.5917160,0.0000000
+mushroom-honka,114,Black woven wood chair nearest refreshments on blind side,Vanilla Agent,4,68,I068_Bent_birch_web_armchair_07,0.4286700,0.1696780,0.3438280,0.0000000
+mushroom-honka,114,Black woven wood chair nearest refreshments on blind side,3DHome · Guided,4,111,I114_Black_woven_wood_chair_nearest_refreshments_on_blind_side,0.3984900,0.1390830,0.4634670,0.0000000
+mushroom-honka,114,Black woven wood chair nearest refreshments on blind side,规划 + Self,4,111,I114_Black_woven_wood_chair_nearest_refreshments_on_blind_side,0.4042400,0.1378430,0.4329180,0.0000000
+mushroom-honka,114,Black woven wood chair nearest refreshments on blind side,无规划初稿,4,103,I114_Black_woven_wood_chair_nearest_refreshments_on_blind_sid,0.3335200,0.2799480,0.4991690,0.0000000
+mushroom-honka,114,Black woven wood chair nearest refreshments on blind side,无规划 + Self,4,104,I114_Black_woven_wood_chair_nearest_refreshments_on_blind_sid,0.3460900,0.2566290,0.5157660,0.0000000
+mushroom-honka,114,Black woven wood chair nearest refreshments on blind side,Object-wise,4,2,geometry_0,0.4537200,0.3985420,0.3054160,0.0000000
+mushroom-honka,114,Black woven wood chair nearest refreshments on blind side,3D feedback,4,236,chair_entry_6 • web,0.2446000,0.1716650,0.2622830,0.0000000
+mushroom-honka,118,Black woven wood chair fourth from display on window side,规划初稿,7,108,I118_Black_woven_wood_chair_fourth_from_display_on_window_side,0.5021900,0.2821150,0.1654330,0.0000000
+mushroom-honka,118,Black woven wood chair fourth from display on window side,Vanilla Agent,7,64,I064_Bent_birch_web_armchair_03,0.4981400,0.3068410,0.1885000,0.0000000
+mushroom-honka,118,Black woven wood chair fourth from display on window side,3DHome · Guided,7,108,I118_Black_woven_wood_chair_fourth_from_display_on_window_side,0.4370500,0.4604220,0.1479210,0.0000000
+mushroom-honka,118,Black woven wood chair fourth from display on window side,规划 + Self,7,108,I118_Black_woven_wood_chair_fourth_from_display_on_window_side,0.4407500,0.4709000,0.1089950,0.0000000
+mushroom-honka,118,Black woven wood chair fourth from display on window side,无规划初稿,7,107,I118_Black_woven_wood_chair_fourth_from_display_on_window_sid,0.5617700,0.2155530,0.0691990,0.0000000
+mushroom-honka,118,Black woven wood chair fourth from display on window side,无规划 + Self,7,108,I118_Black_woven_wood_chair_fourth_from_display_on_window_sid,0.5751400,0.1805580,0.1015200,0.0000000
+mushroom-honka,118,Black woven wood chair fourth from display on window side,Object-wise,7,13,geometry_0.008,0.4590000,0.4008630,0.1487240,0.0000000
+mushroom-honka,118,Black woven wood chair fourth from display on window side,3D feedback,7,252,chair_window_4 • web,0.4554000,0.1601230,0.2446390,0.0000000
+mushroom-honka,119,Black woven wood chair fifth from display on window side,规划初稿,6,110,I119_Black_woven_wood_chair_fifth_from_display_on_window_side,0.7584800,0.0935170,0.2049440,0.0000000
+mushroom-honka,119,Black woven wood chair fifth from display on window side,Vanilla Agent,6,63,I063_Bent_birch_web_armchair_02,0.7613100,0.0967420,0.1716140,0.0000000
+mushroom-honka,119,Black woven wood chair fifth from display on window side,3DHome · Guided,6,110,I119_Black_woven_wood_chair_fifth_from_display_on_window_side,0.7313500,0.1654730,0.1869040,0.0000000
+mushroom-honka,119,Black woven wood chair fifth from display on window side,规划 + Self,6,110,I119_Black_woven_wood_chair_fifth_from_display_on_window_side,0.7222000,0.1957200,0.1445940,0.0000000
+mushroom-honka,119,Black woven wood chair fifth from display on window side,无规划初稿,6,108,I119_Black_woven_wood_chair_fifth_from_display_on_window_side,0.7320200,0.1924600,0.1108490,0.0000000
+mushroom-honka,119,Black woven wood chair fifth from display on window side,无规划 + Self,6,109,I119_Black_woven_wood_chair_fifth_from_display_on_window_side,0.7383800,0.1509680,0.1236980,0.0000000
+mushroom-honka,119,Black woven wood chair fifth from display on window side,Object-wise,6,12,geometry_0.007,0.7345300,0.1350090,0.2001930,0.0000000
+mushroom-honka,119,Black woven wood chair fifth from display on window side,3D feedback,6,256,chair_window_5 • web,0.6175300,0.1113260,0.1973520,0.0000000
+mushroom-honka,120,Black woven wood chair nearest refreshments on window side,规划初稿,6,112,I120_Black_woven_wood_chair_nearest_refreshments_on_window_sid,0.7888700,0.2723380,0.1129780,0.0000000
+mushroom-honka,120,Black woven wood chair nearest refreshments on window side,Vanilla Agent,6,62,I062_Bent_birch_web_armchair_01,0.8689600,0.1754200,0.1461100,0.0000000
+mushroom-honka,120,Black woven wood chair nearest refreshments on window side,3DHome · Guided,6,112,I120_Black_woven_wood_chair_nearest_refreshments_on_window_sid,0.7690400,0.2908010,0.1308240,0.0000000
+mushroom-honka,120,Black woven wood chair nearest refreshments on window side,规划 + Self,6,112,I120_Black_woven_wood_chair_nearest_refreshments_on_window_sid,0.6984000,0.3727220,0.0927670,0.0000000
+mushroom-honka,120,Black woven wood chair nearest refreshments on window side,无规划初稿,6,109,I120_Black_woven_wood_chair_nearest_refreshments_on_window_si,0.7731900,0.3130830,0.0738860,0.0000000
+mushroom-honka,120,Black woven wood chair nearest refreshments on window side,无规划 + Self,6,110,I120_Black_woven_wood_chair_nearest_refreshments_on_window_si,0.8024700,0.2744000,0.0825360,0.0000000
+mushroom-honka,120,Black woven wood chair nearest refreshments on window side,Object-wise,6,11,geometry_0.006,0.8214600,0.2486240,0.1262790,0.0000000
+mushroom-honka,120,Black woven wood chair nearest refreshments on window side,3D feedback,6,260,chair_window_6 • web,0.7282000,0.1736500,0.1340860,0.0000000
+mushroom-honka,12,Pale wood baseboard on brown wall,规划初稿,8,13,I012_Pale_wood_baseboard_on_brown_wall,0.6485700,0.0010680,0.0000000,0.0000000
+mushroom-honka,12,Pale wood baseboard on brown wall,Vanilla Agent,8,22,I022_Maple_skirting,0.6235200,0.0010680,0.0000000,0.0000000
+mushroom-honka,12,Pale wood baseboard on brown wall,3DHome · Guided,8,12,I012_Pale_wood_baseboard_on_brown_wall,0.6485700,0.0010680,0.0000000,0.0000000
+mushroom-honka,12,Pale wood baseboard on brown wall,规划 + Self,8,12,I012_Pale_wood_baseboard_on_brown_wall,0.6485700,0.0010680,0.0000000,0.0000000
+mushroom-honka,12,Pale wood baseboard on brown wall,无规划初稿,8,12,I12_Pale_wood_baseboard_on_brown_wall,0.7113200,0.0010680,0.0000000,0.0000000
+mushroom-honka,12,Pale wood baseboard on brown wall,无规划 + Self,8,12,I12_Pale_wood_baseboard_on_brown_wall,0.7113200,0.0010680,0.0000000,0.0000000
+mushroom-honka,12,Pale wood baseboard on brown wall,Object-wise,8,126,Birch skirting 0 parts,0.6637000,0.0010680,0.0000000,0.0000000
+mushroom-honka,12,Pale wood baseboard on brown wall,3D feedback,8,14,trim_buffet • maple,0.5366700,0.0010680,0.0000000,0.0000000
+mushroom-honka,34,Pair of white vertical pipes at brown wall corner,规划初稿,4,38,I034_Pair_of_white_vertical_pipes_at_brown_wall_corner,0.4425800,0.0003650,0.0023070,0.0000000
+mushroom-honka,34,Pair of white vertical pipes at brown wall corner,Vanilla Agent,4,23,I023_White_return_pier,0.9018600,0.0003650,0.0644240,0.0000000
+mushroom-honka,34,Pair of white vertical pipes at brown wall corner,3DHome · Guided,4,37,I034_Pair_of_white_vertical_pipes_at_brown_wall_corner,0.4424200,0.0003650,0.0026370,0.0000000
+mushroom-honka,34,Pair of white vertical pipes at brown wall corner,规划 + Self,4,37,I034_Pair_of_white_vertical_pipes_at_brown_wall_corner,0.4414300,0.0003650,0.0032960,0.0000000
+mushroom-honka,34,Pair of white vertical pipes at brown wall corner,无规划初稿,4,9,I9_White_projecting_column_at_refreshment_and_plant_corner,0.4058600,0.0061790,0.0001650,0.0000000
+mushroom-honka,34,Pair of white vertical pipes at brown wall corner,无规划 + Self,4,9,I9_White_projecting_column_at_refreshment_and_plant_corner,0.3987700,0.0061790,0.0001650,0.0000000
+mushroom-honka,34,Pair of white vertical pipes at brown wall corner,Object-wise,4,66,Wall1,0.4593900,0.0119930,0.0161360,0.0000000
+mushroom-honka,34,Pair of white vertical pipes at brown wall corner,3D feedback,4,4,wall_refreshment_corner_return_structure,0.2801500,0.0119930,0.0011540,0.0000000
+mushroom-honka,60,Long floating maple refreshment shelf,规划初稿,7,64,I060_Long_floating_maple_refreshment_shelf,0.7025400,0.0080570,0.2257580,0.0000000
+mushroom-honka,60,Long floating maple refreshment shelf,Vanilla Agent,7,103,I103_Floating_beech_serving_shelf,0.5738500,0.1249030,0.2507580,0.0000000
+mushroom-honka,60,Long floating maple refreshment shelf,3DHome · Guided,7,63,I060_Long_floating_maple_refreshment_shelf,0.6565500,0.0252770,0.1931530,0.0000000
+mushroom-honka,60,Long floating maple refreshment shelf,规划 + Self,7,63,I060_Long_floating_maple_refreshment_shelf,0.7077800,0.0085520,0.2274790,0.0000000
+mushroom-honka,60,Long floating maple refreshment shelf,无规划初稿,7,64,I60_Long_floating_maple_refreshment_shelf,0.7580900,0.0248000,0.1903840,0.0000000
+mushroom-honka,60,Long floating maple refreshment shelf,无规划 + Self,7,64,I60_Long_floating_maple_refreshment_shelf,0.8124000,0.0400270,0.1843850,0.0000000
+mushroom-honka,60,Long floating maple refreshment shelf,Object-wise,7,191,Shelf0.001,0.5774100,0.1125250,0.1569300,0.0000000
+mushroom-honka,60,Long floating maple refreshment shelf,3D feedback,7,297,buffet_shelf • maple,0.6938500,0.1730360,0.0767200,0.0000000
+mushroom-honka,134,Tall cylindrical clear vase with pale beige filling,规划初稿,4,143,I134_Tall_cylindrical_clear_vase_with_pale_beige_filling,0.9566000,0.0000000,0.2260860,0.0000000
+mushroom-honka,134,Tall cylindrical clear vase with pale beige filling,Vanilla Agent,4,113,I113_Orchid_arrangement,0.8852100,0.0241950,0.3330420,0.0000000
+mushroom-honka,134,Tall cylindrical clear vase with pale beige filling,3DHome · Guided,4,143,I134_Tall_cylindrical_clear_vase_with_pale_beige_filling,0.9564000,0.0000000,0.2265860,0.0000000
+mushroom-honka,134,Tall cylindrical clear vase with pale beige filling,规划 + Self,4,143,I134_Tall_cylindrical_clear_vase_with_pale_beige_filling,0.9566000,0.0000000,0.2260860,0.0000000
+mushroom-honka,134,Tall cylindrical clear vase with pale beige filling,无规划初稿,4,143,I134_Tall_cylindrical_clear_vase_with_pale_beige_filling,0.9512800,0.0096460,0.1397080,0.0000000
+mushroom-honka,134,Tall cylindrical clear vase with pale beige filling,无规划 + Self,4,144,I134_Tall_cylindrical_clear_vase_with_pale_beige_filling,0.9507800,0.0106460,0.1402080,0.0000000
+mushroom-honka,134,Tall cylindrical clear vase with pale beige filling,Object-wise,4,185,Sand filled vase parts,0.9041400,0.0340830,0.2915790,0.0000000
+mushroom-honka,134,Tall cylindrical clear vase with pale beige filling,3D feedback,4,307,flower_vase • glass,0.9203600,0.0063960,0.1562910,0.0000000
+mushroom-honka,136,Tall green fern fronds in flower arrangement,规划初稿,3,144,I135_White_orchid-like_flower_spray_in_shelf_vase,0.5808200,0.1610250,0.4306530,0.0000000
+mushroom-honka,136,Tall green fern fronds in flower arrangement,Vanilla Agent,3,113,I113_Orchid_arrangement,0.6526800,0.0075760,0.4542230,0.0000000
+mushroom-honka,136,Tall green fern fronds in flower arrangement,3DHome · Guided,3,4,I004_Rust_brown_refreshment_end_wall,0.5612600,0.1210510,0.1800700,0.0000000
+mushroom-honka,136,Tall green fern fronds in flower arrangement,规划 + Self,3,4,I004_Rust_brown_refreshment_end_wall,0.4929400,0.0354610,0.2280170,0.0000000
+mushroom-honka,136,Tall green fern fronds in flower arrangement,无规划初稿,3,4,I4_Rust_brown_refreshment_end_wall,0.6355100,0.1038040,0.0536130,0.0000000
+mushroom-honka,136,Tall green fern fronds in flower arrangement,无规划 + Self,3,146,I136_Tall_green_fern_fronds_in_flower_arrangement,0.4600600,0.0465830,0.1591160,0.0000000
+mushroom-honka,136,Tall green fern fronds in flower arrangement,Object-wise,3,184,Orchid arrangement parts,0.6404300,0.0000000,0.2391260,0.0000000
+mushroom-honka,136,Tall green fern fronds in flower arrangement,3D feedback,3,3,wall_refreshment_structure,0.4419700,0.0886520,0.2537440,0.0000000
+mushroom-honka,137,Small pale berry and broad-leaf filler spray in vase,规划初稿,4,146,I137_Small_pale_berry_and_broad-leaf_filler_spray_in_vase,0.5888000,0.0442200,0.1460470,0.0000000
+mushroom-honka,137,Small pale berry and broad-leaf filler spray in vase,Vanilla Agent,4,113,I113_Orchid_arrangement,0.7137600,0.0595630,0.2013950,0.0000000
+mushroom-honka,137,Small pale berry and broad-leaf filler spray in vase,3DHome · Guided,4,146,I137_Small_pale_berry_and_broad-leaf_filler_spray_in_vase,0.5550500,0.0331680,0.0983380,0.0000000
+mushroom-honka,137,Small pale berry and broad-leaf filler spray in vase,规划 + Self,4,146,I137_Small_pale_berry_and_broad-leaf_filler_spray_in_vase,0.6714800,0.0402520,0.1100110,0.0000000
+mushroom-honka,137,Small pale berry and broad-leaf filler spray in vase,无规划初稿,4,144,I135_White_orchid_like_flower_spray_in_shelf_vase,0.4382800,0.0629370,0.1188560,0.0000000
+mushroom-honka,137,Small pale berry and broad-leaf filler spray in vase,无规划 + Self,4,145,I135_White_orchid_like_flower_spray_in_shelf_vase,0.3989500,0.0321380,0.1343810,0.0000000
+mushroom-honka,137,Small pale berry and broad-leaf filler spray in vase,Object-wise,4,184,Orchid arrangement parts,0.5601600,0.1605250,0.1139350,0.0000000
+mushroom-honka,137,Small pale berry and broad-leaf filler spray in vase,3D feedback,4,3,wall_refreshment_structure,0.4613100,0.1607510,0.1039080,0.0000000
+mushroom-honka,138,Top folded gray textile with black branching motif,规划初稿,5,149,I138_Top_folded_gray_textile_with_black_branching_motif,0.7388800,0.0589900,0.3126010,0.0000000
+mushroom-honka,138,Top folded gray textile with black branching motif,Vanilla Agent,5,107,I107_Folded_wool_throw,0.5281500,0.0000000,0.8354180,0.0000000
+mushroom-honka,138,Top folded gray textile with black branching motif,3DHome · Guided,5,149,I138_Top_folded_gray_textile_with_black_branching_motif,0.7389800,0.0592010,0.3220810,0.0000000
+mushroom-honka,138,Top folded gray textile with black branching motif,规划 + Self,5,149,I138_Top_folded_gray_textile_with_black_branching_motif,0.7490700,0.0589900,0.2647050,0.0000000
+mushroom-honka,138,Top folded gray textile with black branching motif,无规划初稿,5,142,I138_Top_folded_gray_textile_with_black_branching_motif,0.6591800,0.1538380,0.0932240,0.0000000
+mushroom-honka,138,Top folded gray textile with black branching motif,无规划 + Self,5,143,I138_Top_folded_gray_textile_with_black_branching_motif,0.5728100,0.1692720,0.1049790,0.0000000
+mushroom-honka,138,Top folded gray textile with black branching motif,Object-wise,5,164,Folded throw 4 parts,0.6892900,0.0119810,0.4849140,0.0000000
+mushroom-honka,138,Top folded gray textile with black branching motif,3D feedback,5,304,shelf_cloth_1 • cloth,0.4739200,0.0753200,0.2781310,0.0000000
+mushroom-honka,151,Black rectangular bottled drinks tray,规划初稿,3,160,I151_Black_rectangular_bottled_drinks_tray,0.6563000,0.0085470,0.3355660,0.0000000
+mushroom-honka,151,Black rectangular bottled drinks tray,Vanilla Agent,3,123,I123_Lacquer_service_tray,0.6727600,0.0000000,0.6179530,0.0000000
+mushroom-honka,151,Black rectangular bottled drinks tray,3DHome · Guided,3,160,I151_Black_rectangular_bottled_drinks_tray,0.6563000,0.0085470,0.3355660,0.0000000
+mushroom-honka,151,Black rectangular bottled drinks tray,规划 + Self,3,160,I151_Black_rectangular_bottled_drinks_tray,0.5962900,0.0256410,0.4131760,0.0000000
+mushroom-honka,151,Black rectangular bottled drinks tray,无规划初稿,3,157,I151_Black_rectangular_bottled_drinks_tray,0.7390300,0.0683760,0.2689950,0.0000000
+mushroom-honka,151,Black rectangular bottled drinks tray,无规划 + Self,3,158,I151_Black_rectangular_bottled_drinks_tray,0.7335000,0.0256410,0.2612000,0.0000000
+mushroom-honka,151,Black rectangular bottled drinks tray,Object-wise,3,198,Soda service tray parts,0.6420300,0.0002660,0.4456330,0.0000000
+mushroom-honka,151,Black rectangular bottled drinks tray,3D feedback,3,327,bottle_tray • graphite,0.5735900,0.0382180,0.2823350,0.0000000
+mushroom-honka,174,Large shallow black serving bowl,规划初稿,3,183,I174_Large_shallow_black_serving_bowl,0.6102800,0.0219780,0.2914400,0.0000000
+mushroom-honka,174,Large shallow black serving bowl,Vanilla Agent,3,148,I148_Black_serving_bowl,0.5978400,0.0219780,0.5547160,0.0000000
+mushroom-honka,174,Large shallow black serving bowl,3DHome · Guided,3,183,I174_Large_shallow_black_serving_bowl,0.5985600,0.0219780,0.2914400,0.0000000
+mushroom-honka,174,Large shallow black serving bowl,规划 + Self,3,183,I174_Large_shallow_black_serving_bowl,0.6102800,0.0219780,0.2914400,0.0000000
+mushroom-honka,174,Large shallow black serving bowl,无规划初稿,3,180,I174_Large_shallow_black_serving_bowl,0.6139200,0.0109890,0.2652150,0.0000000
+mushroom-honka,174,Large shallow black serving bowl,无规划 + Self,3,181,I174_Large_shallow_black_serving_bowl,0.6139200,0.0109890,0.2652150,0.0000000
+mushroom-honka,174,Large shallow black serving bowl,Object-wise,3,189,Serving bowl parts,0.4153600,0.0256410,0.2861720,0.0000000
+mushroom-honka,174,Large shallow black serving bowl,3D feedback,3,385,serving_bowl • black,0.6394200,0.0073260,0.3098130,0.0000000
+mushroom-honka,130,Spiky green plant in black square pot nearest windows,规划初稿,4,122,I130_Spiky_green_plant_in_black_square_pot_nearest_windows,0.4895200,0.0308870,0.1837040,0.0000000
+mushroom-honka,130,Spiky green plant in black square pot nearest windows,Vanilla Agent,4,111,I111_Papyrus_planter_4,0.4565200,0.0519870,0.1445620,0.0000000
+mushroom-honka,130,Spiky green plant in black square pot nearest windows,3DHome · Guided,4,5,I005_White_exterior_window_and_picture_wall,0.4588000,0.0311960,0.0998940,0.0000000
+mushroom-honka,130,Spiky green plant in black square pot nearest windows,规划 + Self,4,5,I005_White_exterior_window_and_picture_wall,0.4669100,0.0373570,0.0868960,0.0000000
+mushroom-honka,130,Spiky green plant in black square pot nearest windows,无规划初稿,4,5,I5_White_exterior_window_and_picture_wall,0.4223300,0.0465910,0.1366730,0.0000000
+mushroom-honka,130,Spiky green plant in black square pot nearest windows,无规划 + Self,4,5,I5_White_exterior_window_and_picture_wall,0.4668200,0.0297850,0.0961760,0.0000000
+mushroom-honka,130,Spiky green plant in black square pot nearest windows,Object-wise,4,218,Papyrus 4 parts,0.4395300,0.0295080,0.1321510,0.0000000
+mushroom-honka,130,Spiky green plant in black square pot nearest windows,3D feedback,4,6,wall_windows_structure,0.4243800,0.0131920,0.1431060,0.0000000
+mushroom-honka,131,Second spiky green plant in black square pot,规划初稿,4,6,I005_White_exterior_window_and_picture_wall,0.5332300,0.0363320,0.3098840,0.0000000
+mushroom-honka,131,Second spiky green plant in black square pot,Vanilla Agent,4,29,I029_Window_and_gallery_wall,0.4701100,0.0532970,0.2883480,0.0000000
+mushroom-honka,131,Second spiky green plant in black square pot,3DHome · Guided,4,5,I005_White_exterior_window_and_picture_wall,0.6730800,0.0752210,0.1612590,0.0000000
+mushroom-honka,131,Second spiky green plant in black square pot,规划 + Self,4,5,I005_White_exterior_window_and_picture_wall,0.6881700,0.0702110,0.1463460,0.0000000
+mushroom-honka,131,Second spiky green plant in black square pot,无规划初稿,4,5,I5_White_exterior_window_and_picture_wall,0.5411800,0.0442380,0.2363540,0.0000000
+mushroom-honka,131,Second spiky green plant in black square pot,无规划 + Self,4,5,I5_White_exterior_window_and_picture_wall,0.7156900,0.0863320,0.1246110,0.0000000
+mushroom-honka,131,Second spiky green plant in black square pot,Object-wise,4,68,Wall3,0.6455900,0.0665640,0.1643050,0.0000000
+mushroom-honka,131,Second spiky green plant in black square pot,3D feedback,4,6,wall_windows_structure,0.5953400,0.0463530,0.2089850,0.0000000
+mushroom-honka,132,Third spiky green plant in black square pot,规划初稿,3,6,I005_White_exterior_window_and_picture_wall,0.5642100,0.1124070,0.2999300,0.0000000
+mushroom-honka,132,Third spiky green plant in black square pot,Vanilla Agent,3,29,I029_Window_and_gallery_wall,0.4928900,0.1469430,0.2987290,0.0000000
+mushroom-honka,132,Third spiky green plant in black square pot,3DHome · Guided,3,5,I005_White_exterior_window_and_picture_wall,0.6537100,0.1265280,0.1723870,0.0000000
+mushroom-honka,132,Third spiky green plant in black square pot,规划 + Self,3,5,I005_White_exterior_window_and_picture_wall,0.6708000,0.1567880,0.1771690,0.0000000
+mushroom-honka,132,Third spiky green plant in black square pot,无规划初稿,3,5,I5_White_exterior_window_and_picture_wall,0.6325200,0.1071810,0.1742980,0.0000000
+mushroom-honka,132,Third spiky green plant in black square pot,无规划 + Self,3,5,I5_White_exterior_window_and_picture_wall,0.6855800,0.1653990,0.1442370,0.0000000
+mushroom-honka,132,Third spiky green plant in black square pot,Object-wise,3,68,Wall3,0.5847900,0.1278400,0.2035820,0.0000000
+mushroom-honka,132,Third spiky green plant in black square pot,3D feedback,3,6,wall_windows_structure,0.5053300,0.1146190,0.2832210,0.0000000
+mushroom-honka,133,Spiky green plant in black square pot nearest brown wall,规划初稿,3,125,I133_Spiky_green_plant_in_black_square_pot_nearest_brown_wall,0.4739500,0.2352640,0.1966800,0.0000000
+mushroom-honka,133,Spiky green plant in black square pot nearest brown wall,Vanilla Agent,3,108,I108_Papyrus_planter_1,0.4931400,0.2706520,0.1465240,0.0000000
+mushroom-honka,133,Spiky green plant in black square pot nearest brown wall,3DHome · Guided,3,5,I005_White_exterior_window_and_picture_wall,0.4882400,0.3227060,0.1066440,0.0000000
+mushroom-honka,133,Spiky green plant in black square pot nearest brown wall,规划 + Self,3,5,I005_White_exterior_window_and_picture_wall,0.4984100,0.3151990,0.1260140,0.0000000
+mushroom-honka,133,Spiky green plant in black square pot nearest brown wall,无规划初稿,3,122,I133_Spiky_green_plant_in_black_square_pot_nearest_brown_wall,0.5264700,0.2167600,0.1370970,0.0000000
+mushroom-honka,133,Spiky green plant in black square pot nearest brown wall,无规划 + Self,3,123,I133_Spiky_green_plant_in_black_square_pot_nearest_brown_wall,0.4423100,0.3082610,0.0939880,0.0000000
+mushroom-honka,133,Spiky green plant in black square pot nearest brown wall,Object-wise,3,215,Papyrus 1 parts,0.4755600,0.2614680,0.0858420,0.0000000
+mushroom-honka,133,Spiky green plant in black square pot nearest brown wall,3D feedback,3,6,wall_windows_structure,0.3428100,0.2057240,0.1662310,0.0000000
+mushroom-honka,135,White orchid-like flower spray in shelf vase,规划初稿,3,144,I135_White_orchid-like_flower_spray_in_shelf_vase,0.7556400,0.1868960,0.0099500,0.0000000
+mushroom-honka,135,White orchid-like flower spray in shelf vase,Vanilla Agent,3,113,I113_Orchid_arrangement,0.8484000,0.1535290,0.2244610,0.0000000
+mushroom-honka,135,White orchid-like flower spray in shelf vase,3DHome · Guided,3,144,I135_White_orchid-like_flower_spray_in_shelf_vase,0.7255300,0.1954360,0.0298510,0.0000000
+mushroom-honka,135,White orchid-like flower spray in shelf vase,规划 + Self,3,144,I135_White_orchid-like_flower_spray_in_shelf_vase,0.5373700,0.3076150,0.1100330,0.0000000
+mushroom-honka,135,White orchid-like flower spray in shelf vase,无规划初稿,3,4,I4_Rust_brown_refreshment_end_wall,0.4723800,0.4623440,0.0049750,0.0000000
+mushroom-honka,135,White orchid-like flower spray in shelf vase,无规划 + Self,3,145,I135_White_orchid_like_flower_spray_in_shelf_vase,0.4511900,0.4407930,0.0099500,0.0000000
+mushroom-honka,135,White orchid-like flower spray in shelf vase,Object-wise,3,184,Orchid arrangement parts,0.8464400,0.2053620,0.1697350,0.0000000
+mushroom-honka,135,White orchid-like flower spray in shelf vase,3D feedback,3,315,flower_arrangement • porcelain,0.6534000,0.1148180,0.2194860,0.0000000
+mushroom-honka,26,White-framed exterior window nearest forest picture,规划初稿,3,30,I026_White-framed_exterior_window_nearest_forest_picture,0.6550000,0.0114930,0.1285460,0.0000000
+mushroom-honka,26,White-framed exterior window nearest forest picture,Vanilla Agent,3,30,I030_Daylight_sash,1.0000000,0.0228680,0.2823470,0.0000000
+mushroom-honka,26,White-framed exterior window nearest forest picture,3DHome · Guided,3,29,I026_White-framed_exterior_window_nearest_forest_picture,0.7261100,0.0344800,0.1285460,0.0000000
+mushroom-honka,26,White-framed exterior window nearest forest picture,规划 + Self,3,29,I026_White-framed_exterior_window_nearest_forest_picture,0.6550000,0.0114930,0.1285460,0.0000000
+mushroom-honka,26,White-framed exterior window nearest forest picture,无规划初稿,3,27,I26_White_framed_exterior_window_nearest_forest_picture,0.7156000,0.0288640,0.0287720,0.0000000
+mushroom-honka,26,White-framed exterior window nearest forest picture,无规划 + Self,3,27,I26_White_framed_exterior_window_nearest_forest_picture,0.7156000,0.0288640,0.0287720,0.0000000
+mushroom-honka,26,White-framed exterior window nearest forest picture,Object-wise,3,77,Sash_Right,0.7862100,0.0000000,0.1621410,0.0000000
+mushroom-honka,26,White-framed exterior window nearest forest picture,3D feedback,3,26,window_2 • white,0.4146800,0.0000000,0.5793330,0.0000000
+mushroom-honka,117,Black woven wood chair third from display on window side,规划初稿,3,106,I117_Black_woven_wood_chair_third_from_display_on_window_side,0.8170700,0.1923110,0.3859970,0.0000000
+mushroom-honka,117,Black woven wood chair third from display on window side,Vanilla Agent,3,65,I065_Bent_birch_web_armchair_04,0.8894900,0.0908630,0.5426520,0.0000000
+mushroom-honka,117,Black woven wood chair third from display on window side,3DHome · Guided,3,106,I117_Black_woven_wood_chair_third_from_display_on_window_side,0.7594500,0.2530200,0.3879240,0.0000000
+mushroom-honka,117,Black woven wood chair third from display on window side,规划 + Self,3,106,I117_Black_woven_wood_chair_third_from_display_on_window_side,0.6809000,0.3559630,0.2090300,0.0000000
+mushroom-honka,117,Black woven wood chair third from display on window side,无规划初稿,3,106,I117_Black_woven_wood_chair_third_from_display_on_window_side,0.7729400,0.2499420,0.3968200,0.0000000
+mushroom-honka,117,Black woven wood chair third from display on window side,无规划 + Self,3,107,I117_Black_woven_wood_chair_third_from_display_on_window_side,0.8291100,0.1649790,0.4096760,0.0000000
+mushroom-honka,117,Black woven wood chair third from display on window side,Object-wise,3,14,geometry_0.009,0.8612800,0.1506380,0.3272340,0.0000000
+mushroom-honka,117,Black woven wood chair third from display on window side,3D feedback,3,248,chair_window_3 • web,0.5278000,0.1538440,0.3392170,0.0000000
+replica-room1,17,Illuminated ceiling panel near forest picture end,规划初稿,13,17,I17_Illuminated_ceiling_panel_near_forest_picture_end,0.9372700,0.0000000,0.0000000,0.0000000
+replica-room1,17,Illuminated ceiling panel near forest picture end,Vanilla Agent,13,28,I057_Bed_panel_lamp,0.9963000,0.0000000,0.0000000,0.0000000
+replica-room1,17,Illuminated ceiling panel near forest picture end,3DHome · Guided,13,17,I17_Illuminated_ceiling_panel_near_forest_picture_end,0.9372700,0.0000000,0.0000000,0.0000000
+replica-room1,17,Illuminated ceiling panel near forest picture end,规划 + Self,13,17,I17_Illuminated_ceiling_panel_near_forest_picture_end,0.9372700,0.0000000,0.0000000,0.0000000
+replica-room1,17,Illuminated ceiling panel near forest picture end,无规划初稿,13,15,I17_Prismatic_troffer,0.9913600,0.0000000,0.0000000,0.0000000
+replica-room1,17,Illuminated ceiling panel near forest picture end,无规划 + Self,13,15,I17_Prismatic_troffer,0.9913600,0.0000000,0.0000000,0.0000000
+replica-room1,17,Illuminated ceiling panel near forest picture end,Object-wise,13,601,Inset lens.002,0.9289100,0.0000000,0.0000000,0.0000000
+replica-room1,17,Illuminated ceiling panel near forest picture end,3D feedback,13,20,ceiling_light_bed_foot • diffusing lens,0.9172800,0.0000000,0.0000000,0.0000000
+replica-room1,18,Unlit rectangular ceiling panel over headboard end,规划初稿,13,18,I18_Unlit_rectangular_ceiling_panel_over_headboard_end,0.9629800,0.0000000,0.0020580,0.0000000
+replica-room1,18,Unlit rectangular ceiling panel over headboard end,Vanilla Agent,13,29,I058_Unlit_ceiling_panel,0.9656100,0.0000000,0.0013460,0.0000000
+replica-room1,18,Unlit rectangular ceiling panel over headboard end,3DHome · Guided,13,18,I18_Unlit_rectangular_ceiling_panel_over_headboard_end,0.9629800,0.0000000,0.0020580,0.0000000
+replica-room1,18,Unlit rectangular ceiling panel over headboard end,规划 + Self,13,18,I18_Unlit_rectangular_ceiling_panel_over_headboard_end,0.9629800,0.0000000,0.0020580,0.0000000
+replica-room1,18,Unlit rectangular ceiling panel over headboard end,无规划初稿,13,16,I18_Prismatic_troffer,0.9769000,0.0000000,0.0010390,0.0000000
+replica-room1,18,Unlit rectangular ceiling panel over headboard end,无规划 + Self,13,16,I18_Prismatic_troffer,0.9769000,0.0000000,0.0010390,0.0000000
+replica-room1,18,Unlit rectangular ceiling panel over headboard end,Object-wise,13,607,Inset lens.003,0.9092500,0.0000000,0.0000000,0.0000000
+replica-room1,18,Unlit rectangular ceiling panel over headboard end,3D feedback,13,22,ceiling_light_bed_head • diffusing lens,0.9178400,0.0000000,0.0000000,0.0000000
+replica-room1,25,Single recessed window by far bedside table,规划初稿,12,3,I3_Cream_end_wall,0.6883900,0.0171670,0.2313420,0.0000000
+replica-room1,25,Single recessed window by far bedside table,Vanilla Agent,12,20,I014_Window_reveal_and_glazing,0.5032000,0.0171670,0.0854140,0.0000000
+replica-room1,25,Single recessed window by far bedside table,3DHome · Guided,12,3,I3_Cream_end_wall,0.6861300,0.0000000,0.2313420,0.0000000
+replica-room1,25,Single recessed window by far bedside table,规划 + Self,12,3,I3_Cream_end_wall,0.6861300,0.0051020,0.2313420,0.0000000
+replica-room1,25,Single recessed window by far bedside table,无规划初稿,12,26,I25_Recessed_window_and_glass,0.5373700,0.1123870,0.0942470,0.1000350
+replica-room1,25,Single recessed window by far bedside table,无规划 + Self,12,26,I25_Recessed_window_and_glass,0.6362200,0.0171670,0.0942470,0.0011900
+replica-room1,25,Single recessed window by far bedside table,Object-wise,12,440,Window | Mitred frame,0.4143700,0.0033330,0.0039680,0.0000000
+replica-room1,25,Single recessed window by far bedside table,3D feedback,12,72,blind_side • headrail,0.7209200,0.0000000,0.0113170,0.0000000
+replica-room1,40,Large silver-framed monochrome forest print,规划初稿,18,40,I40_Large_silver-framed_monochrome_forest_print,0.9973800,0.0000000,0.0142380,0.0000000
+replica-room1,40,Large silver-framed monochrome forest print,Vanilla Agent,18,34,I022_Matted_forest_photograph,0.9810800,0.0042150,0.0043870,0.0000000
+replica-room1,40,Large silver-framed monochrome forest print,3DHome · Guided,18,40,I40_Large_silver-framed_monochrome_forest_print,0.9973800,0.0000000,0.0142380,0.0000000
+replica-room1,40,Large silver-framed monochrome forest print,规划 + Self,18,40,I40_Large_silver-framed_monochrome_forest_print,0.9973800,0.0000000,0.0142380,0.0000000
+replica-room1,40,Large silver-framed monochrome forest print,无规划初稿,18,43,I40_Matted_silver_forest_print,0.9984000,0.0000000,0.0163890,0.0000000
+replica-room1,40,Large silver-framed monochrome forest print,无规划 + Self,18,43,I40_Matted_silver_forest_print,0.9984000,0.0000000,0.0163890,0.0000000
+replica-room1,40,Large silver-framed monochrome forest print,Object-wise,18,389,Forest photograph,0.4329300,0.0005910,0.0025960,0.0000000
+replica-room1,40,Large silver-framed monochrome forest print,3D feedback,18,76,art_forest • backing and mat,0.3425500,0.0068840,0.0009600,0.0000000
+replica-room1,52,Large beige upholstered bed frame with low side rails,规划初稿,18,55,I55_Pale_gray_and_white_checked_duvet,0.7723600,0.1013110,0.0870120,0.0000000
+replica-room1,52,Large beige upholstered bed frame with low side rails,Vanilla Agent,18,61,I048_Gingham_duvet,0.8622200,0.0233270,0.0535270,0.0000000
+replica-room1,52,Large beige upholstered bed frame with low side rails,3DHome · Guided,18,55,I55_Pale_gray_and_white_checked_duvet,0.7755400,0.1121340,0.0847050,0.0000000
+replica-room1,52,Large beige upholstered bed frame with low side rails,规划 + Self,18,55,I55_Pale_gray_and_white_checked_duvet,0.7745200,0.1082620,0.0926070,0.0000000
+replica-room1,52,Large beige upholstered bed frame with low side rails,无规划初稿,18,54,I55_Gingham_down_coverlet,0.8407100,0.0263600,0.0494080,0.0000000
+replica-room1,52,Large beige upholstered bed frame with low side rails,无规划 + Self,18,54,I55_Gingham_down_coverlet,0.8370100,0.0269920,0.0267960,0.0000000
+replica-room1,52,Large beige upholstered bed frame with low side rails,Object-wise,18,15,Rounded down comforter,0.8089000,0.0270820,0.0330080,0.0000000
+replica-room1,52,Large beige upholstered bed frame with low side rails,3D feedback,18,268,gingham_duvet • gingham duvet,0.8380400,0.0319450,0.0169670,0.0000000
+replica-room1,53,Beige upholstered headboard with dark nailhead trim,规划初稿,19,53,I53_Beige_upholstered_headboard,0.7834900,0.0594630,0.1308050,0.0000000
+replica-room1,53,Beige upholstered headboard with dark nailhead trim,Vanilla Agent,19,59,I046_Upholstered_king_frame,0.8923700,0.0083330,0.0748740,0.0000000
+replica-room1,53,Beige upholstered headboard with dark nailhead trim,3DHome · Guided,19,53,I53_Beige_upholstered_headboard,0.8110700,0.0595250,0.0938030,0.0000000
+replica-room1,53,Beige upholstered headboard with dark nailhead trim,规划 + Self,19,53,I53_Beige_upholstered_headboard,0.7804900,0.0594630,0.1366020,0.0000000
+replica-room1,53,Beige upholstered headboard with dark nailhead trim,无规划初稿,19,52,I53_Nailhead_linen_headboard,0.8495000,0.0000000,0.1218110,0.0000000
+replica-room1,53,Beige upholstered headboard with dark nailhead trim,无规划 + Self,19,52,I53_Nailhead_linen_headboard,0.9387500,0.0000000,0.0438670,0.0000000
+replica-room1,53,Beige upholstered headboard with dark nailhead trim,Object-wise,19,4,Headboard | padded linen,0.5965200,0.0003290,0.1659640,0.0000000
+replica-room1,53,Beige upholstered headboard with dark nailhead trim,3D feedback,19,263,headboard • upholstered headboard,0.9455800,0.0004950,0.0055540,0.0000000
+replica-room1,54,White bed sheet exposed around pillows and mattress edges,规划初稿,14,54,I54_White_bed_sheet_exposed_around_pillows_and_mattres,0.6225100,0.0638090,0.4680810,0.0000000
+replica-room1,54,White bed sheet exposed around pillows and mattress edges,Vanilla Agent,14,60,I047_White_fitted_mattress,0.4827400,0.0529810,0.4301380,0.0000000
+replica-room1,54,White bed sheet exposed around pillows and mattress edges,3DHome · Guided,14,54,I54_White_bed_sheet_exposed_around_pillows_and_mattres,0.6157300,0.0628170,0.4671610,0.0000000
+replica-room1,54,White bed sheet exposed around pillows and mattress edges,规划 + Self,14,54,I54_White_bed_sheet_exposed_around_pillows_and_mattres,0.5093200,0.0638090,0.5378900,0.0000000
+replica-room1,54,White bed sheet exposed around pillows and mattress edges,无规划初稿,14,53,I54_White_fitted_sheet_and_mattress,0.4332900,0.0764070,0.4364880,0.0000000
+replica-room1,54,White bed sheet exposed around pillows and mattress edges,无规划 + Self,14,53,I54_White_fitted_sheet_and_mattress,0.7189900,0.0824830,0.1661920,0.0000000
+replica-room1,54,White bed sheet exposed around pillows and mattress edges,Object-wise,14,10,Mattress | gingham and percale,0.8284400,0.0527760,0.1010730,0.0000000
+replica-room1,54,White bed sheet exposed around pillows and mattress edges,3D feedback,14,265,white_sheet • fitted sheet,0.7448700,0.0178750,0.1589680,0.0000000
+replica-room1,55,Pale gray and white checked duvet,规划初稿,18,55,I55_Pale_gray_and_white_checked_duvet,0.7333100,0.0743630,0.0542820,0.0000000
+replica-room1,55,Pale gray and white checked duvet,Vanilla Agent,18,61,I048_Gingham_duvet,0.8722100,0.0386850,0.0308160,0.0000000
+replica-room1,55,Pale gray and white checked duvet,3DHome · Guided,18,55,I55_Pale_gray_and_white_checked_duvet,0.9296200,0.0822740,0.0005500,0.0000000
+replica-room1,55,Pale gray and white checked duvet,规划 + Self,18,55,I55_Pale_gray_and_white_checked_duvet,0.9218100,0.0756710,0.0162190,0.0000000
+replica-room1,55,Pale gray and white checked duvet,无规划初稿,18,54,I55_Gingham_down_coverlet,0.9301800,0.0045900,0.0101880,0.0000000
+replica-room1,55,Pale gray and white checked duvet,无规划 + Self,18,54,I55_Gingham_down_coverlet,0.9801900,0.0066480,0.0098960,0.0000000
+replica-room1,55,Pale gray and white checked duvet,Object-wise,18,15,Rounded down comforter,0.7925400,0.0583740,0.0418840,0.0000000
+replica-room1,55,Pale gray and white checked duvet,3D feedback,18,268,gingham_duvet • gingham duvet,0.9183700,0.0001520,0.0311820,0.0000000
+replica-room1,56,Taupe plush striped throw across foot of bed,规划初稿,14,56,I56_Taupe_plush_striped_throw_across_foot_of_bed,0.8857500,0.0050640,0.0641430,0.0000000
+replica-room1,56,Taupe plush striped throw across foot of bed,Vanilla Agent,14,69,I056_Ribbed_fur_throw,0.9353100,0.0087270,0.1272260,0.0000000
+replica-room1,56,Taupe plush striped throw across foot of bed,3DHome · Guided,14,56,I56_Taupe_plush_striped_throw_across_foot_of_bed,0.9810000,0.0189730,0.0180060,0.0000000
+replica-room1,56,Taupe plush striped throw across foot of bed,规划 + Self,14,56,I56_Taupe_plush_striped_throw_across_foot_of_bed,0.9380100,0.0077030,0.1443760,0.0000000
+replica-room1,56,Taupe plush striped throw across foot of bed,无规划初稿,14,55,I56_Channelled_taupe_plush_throw,0.8900100,0.0356450,0.0041750,0.0000000
+replica-room1,56,Taupe plush striped throw across foot of bed,无规划 + Self,14,55,I56_Channelled_taupe_plush_throw,0.9218800,0.0240620,0.0292500,0.0000000
+replica-room1,56,Taupe plush striped throw across foot of bed,Object-wise,14,14,Channelled faux fur throw,0.8644400,0.0088000,0.1277040,0.0000000
+replica-room1,56,Taupe plush striped throw across foot of bed,3D feedback,14,269,bed_throw • rumpled ribbed throw,0.9934800,0.0067160,0.0073480,0.0000000
+replica-room1,57,Large ivory shag rug under bed,规划初稿,14,57,I57_Large_ivory_shag_rug_under_bed,0.7577700,0.0914870,0.0794240,0.0000000
+replica-room1,57,Large ivory shag rug under bed,Vanilla Agent,14,58,I045_Ivory_pile_rug,0.7262600,0.0866850,0.1359070,0.0000000
+replica-room1,57,Large ivory shag rug under bed,3DHome · Guided,14,57,I57_Large_ivory_shag_rug_under_bed,0.8208000,0.1227800,0.0052720,0.0000000
+replica-room1,57,Large ivory shag rug under bed,规划 + Self,14,57,I57_Large_ivory_shag_rug_under_bed,0.7832600,0.1096880,0.0427800,0.0000000
+replica-room1,57,Large ivory shag rug under bed,无规划初稿,14,50,I57_Ivory_high_pile_rug,0.7125100,0.0216530,0.1988240,0.0000000
+replica-room1,57,Large ivory shag rug under bed,无规划 + Self,14,50,I57_Ivory_high_pile_rug,0.7710600,0.0230810,0.1300060,0.0000000
+replica-room1,57,Large ivory shag rug under bed,Object-wise,14,75,Rug • sculpted footprint,0.5874000,0.0026990,0.3662830,0.0000000
+replica-room1,57,Large ivory shag rug under bed,3D feedback,14,253,rug • shag pile,0.9055900,0.0819750,0.0071000,0.0000000
+replica-room1,58,White sleeping pillow on entrance side,规划初稿,9,60,I60_Gray_checked_pillow_sham_on_entrance_side,0.6251100,0.0000000,0.6500330,0.0000000
+replica-room1,58,White sleeping pillow on entrance side,Vanilla Agent,9,62,I049_White_pillow_A,0.4148000,0.0555980,0.2549050,0.0000000
+replica-room1,58,White sleeping pillow on entrance side,3DHome · Guided,9,60,I60_Gray_checked_pillow_sham_on_entrance_side,0.6834000,0.0000000,0.7257490,0.0000000
+replica-room1,58,White sleeping pillow on entrance side,规划 + Self,9,60,I60_Gray_checked_pillow_sham_on_entrance_side,0.7234100,0.0000000,0.7310200,0.0000000
+replica-room1,58,White sleeping pillow on entrance side,无规划初稿,9,57,I60_Flanged_checked_sham,0.4909300,0.0307040,0.4583440,0.0000000
+replica-room1,58,White sleeping pillow on entrance side,无规划 + Self,9,56,I58_Ivory_sleeping_pillow,0.6609100,0.0136900,0.1004290,0.0000000
+replica-room1,58,White sleeping pillow on entrance side,Object-wise,9,70,Cotton ticking,0.5514400,0.0902300,0.4917030,0.0000000
+replica-room1,58,White sleeping pillow on entrance side,3D feedback,9,271,pillow_white_door • puffed fabric,0.5264300,0.1423750,0.1381450,0.0000000
+replica-room1,60,Gray checked pillow sham on entrance side,规划初稿,11,60,I60_Gray_checked_pillow_sham_on_entrance_side,0.6884700,0.0068900,0.1613670,0.0000000
+replica-room1,60,Gray checked pillow sham on entrance side,Vanilla Agent,11,63,I051_Check_sham_A,0.7731400,0.0635720,0.0406740,0.0000000
+replica-room1,60,Gray checked pillow sham on entrance side,3DHome · Guided,11,60,I60_Gray_checked_pillow_sham_on_entrance_side,0.6059300,0.0131940,0.2312000,0.0000000
+replica-room1,60,Gray checked pillow sham on entrance side,规划 + Self,11,60,I60_Gray_checked_pillow_sham_on_entrance_side,0.8086300,0.0061220,0.0623910,0.0000000
+replica-room1,60,Gray checked pillow sham on entrance side,无规划初稿,11,57,I60_Flanged_checked_sham,0.6490000,0.1149850,0.1228490,0.0000000
+replica-room1,60,Gray checked pillow sham on entrance side,无规划 + Self,11,57,I60_Flanged_checked_sham,0.6599700,0.0818370,0.1097520,0.0000000
+replica-room1,60,Gray checked pillow sham on entrance side,Object-wise,11,72,Pinched cushion.002,0.3890200,0.2685610,0.1141590,0.0000000
+replica-room1,60,Gray checked pillow sham on entrance side,3D feedback,11,275,pillow_check_door • puffed fabric,0.6402100,0.0775890,0.0032030,0.0000000
+replica-room1,62,Solid gray cushion on entrance side,规划初稿,13,62,I62_Solid_gray_cushion_on_entrance_side,0.8050500,0.0520350,0.0124210,0.0000000
+replica-room1,62,Solid gray cushion on entrance side,Vanilla Agent,13,64,I053_Linen_square_A,0.8526200,0.0660840,0.0119790,0.0000000
+replica-room1,62,Solid gray cushion on entrance side,3DHome · Guided,13,62,I62_Solid_gray_cushion_on_entrance_side,0.8456500,0.0314510,0.0131430,0.0000000
+replica-room1,62,Solid gray cushion on entrance side,规划 + Self,13,62,I62_Solid_gray_cushion_on_entrance_side,0.8683500,0.0309020,0.0122070,0.0000000
+replica-room1,62,Solid gray cushion on entrance side,无规划初稿,13,58,I62_Mushroom_linen_cushion,0.7674300,0.1157500,0.0011280,0.0000000
+replica-room1,62,Solid gray cushion on entrance side,无规划 + Self,13,58,I62_Mushroom_linen_cushion,0.8291200,0.0701760,0.0007460,0.0000000
+replica-room1,62,Solid gray cushion on entrance side,Object-wise,13,72,Pinched cushion.002,0.7803300,0.2241320,0.0041530,0.0000000
+replica-room1,62,Solid gray cushion on entrance side,3D feedback,13,279,pillow_gray_door • puffed fabric,0.8606100,0.0371990,0.0000000,0.0000000
+replica-room1,63,Solid gray cushion on window side,规划初稿,20,63,I63_Solid_gray_cushion_on_window_side,0.7382000,0.1433920,0.1703740,0.0000000
+replica-room1,63,Solid gray cushion on window side,Vanilla Agent,20,67,I054_Linen_square_B,0.7169600,0.0691310,0.1449470,0.0000000
+replica-room1,63,Solid gray cushion on window side,3DHome · Guided,20,63,I63_Solid_gray_cushion_on_window_side,0.6498200,0.2446410,0.0762500,0.0000000
+replica-room1,63,Solid gray cushion on window side,规划 + Self,20,63,I63_Solid_gray_cushion_on_window_side,0.8441400,0.0961520,0.1284520,0.0000000
+replica-room1,63,Solid gray cushion on window side,无规划初稿,20,61,I63_Mushroom_linen_cushion,0.7205600,0.0946010,0.2078270,0.0000000
+replica-room1,63,Solid gray cushion on window side,无规划 + Self,20,61,I63_Mushroom_linen_cushion,0.7246300,0.1700300,0.1563100,0.0000000
+replica-room1,63,Solid gray cushion on window side,Object-wise,20,73,Pinched cushion.003,0.7206400,0.4906410,0.0467160,0.0000000
+replica-room1,63,Solid gray cushion on window side,3D feedback,20,281,pillow_gray_window • puffed fabric,0.7641700,0.0408180,0.0122860,0.0000000
+replica-room1,64,Dark teal accent cushion with tan embroidered motif,规划初稿,17,64,I64_Dark_teal_accent_cushion,0.8893000,0.0646500,0.5229170,0.0000000
+replica-room1,64,Dark teal accent cushion with tan embroidered motif,Vanilla Agent,17,68,I055_Teal_lumbar,0.7259000,0.0546100,0.2134840,0.0000000
+replica-room1,64,Dark teal accent cushion with tan embroidered motif,3DHome · Guided,17,64,I64_Dark_teal_accent_cushion,0.8789900,0.0258320,0.1061040,0.0000000
+replica-room1,64,Dark teal accent cushion with tan embroidered motif,规划 + Self,17,64,I64_Dark_teal_accent_cushion,0.8841500,0.0307930,0.4718270,0.0000000
+replica-room1,64,Dark teal accent cushion with tan embroidered motif,无规划初稿,17,62,I64_Embroidered_peacock_cushion,0.8310300,0.0170050,0.5535310,0.0000000
+replica-room1,64,Dark teal accent cushion with tan embroidered motif,无规划 + Self,17,62,I64_Embroidered_peacock_cushion,0.8967200,0.0355000,0.2621030,0.0000000
+replica-room1,64,Dark teal accent cushion with tan embroidered motif,Object-wise,17,74,Pinched cushion.004,0.8984600,0.2277980,0.0458330,0.0000000
+replica-room1,64,Dark teal accent cushion with tan embroidered motif,3D feedback,17,283,pillow_teal • puffed fabric,0.8548600,0.0318050,0.0298920,0.0000000
+replica-room1,65,Natural wood nightstand with dark pulls on entrance side,规划初稿,4,65,I65_Natural_wood_nightstand,0.9353900,0.0078790,0.0000000,0.0000000
+replica-room1,65,Natural wood nightstand with dark pulls on entrance side,Vanilla Agent,4,54,I041_Three_drawer_nightstand,0.9578100,0.0110800,0.0201580,0.0000000
+replica-room1,65,Natural wood nightstand with dark pulls on entrance side,3DHome · Guided,4,65,I65_Natural_wood_nightstand,0.9260000,0.0126970,0.0118670,0.0000000
+replica-room1,65,Natural wood nightstand with dark pulls on entrance side,规划 + Self,4,65,I65_Natural_wood_nightstand,0.9165800,0.0078790,0.0218690,0.0000000
+replica-room1,65,Natural wood nightstand with dark pulls on entrance side,无规划初稿,4,46,I65_Oak_bedside_chest,0.9929200,0.0042370,0.0000000,0.0000000
+replica-room1,65,Natural wood nightstand with dark pulls on entrance side,无规划 + Self,4,46,I65_Oak_bedside_chest,0.9929200,0.0042370,0.0000000,0.0000000
+replica-room1,65,Natural wood nightstand with dark pulls on entrance side,Object-wise,4,80,Nightstand_Case,0.8539400,0.0197370,0.0272370,0.0000000
+replica-room1,65,Natural wood nightstand with dark pulls on entrance side,3D feedback,4,284,nightstand_door • cap,0.7379200,0.0397120,0.0207380,0.0000000
+replica-room1,66,Lit entrance-side lamp with patterned ceramic base and dark drum shade,规划初稿,4,66,I66_Lit_entrance-side_lamp,0.9137900,0.0845720,0.0071350,0.0000000
+replica-room1,66,Lit entrance-side lamp with patterned ceramic base and dark drum shade,Vanilla Agent,4,55,I042_Ceramic_drum_lamp,0.8955400,0.1152400,0.0097760,0.0000000
+replica-room1,66,Lit entrance-side lamp with patterned ceramic base and dark drum shade,3DHome · Guided,4,66,I66_Lit_entrance-side_lamp,0.9395400,0.0419940,0.0111330,0.0000000
+replica-room1,66,Lit entrance-side lamp with patterned ceramic base and dark drum shade,规划 + Self,4,66,I66_Lit_entrance-side_lamp,0.9356200,0.0556460,0.0074150,0.0000000
+replica-room1,66,Lit entrance-side lamp with patterned ceramic base and dark drum shade,无规划初稿,4,47,I66_Painted_porcelain_table_lamp,0.9103600,0.0997830,0.0000000,0.0000000
+replica-room1,66,Lit entrance-side lamp with patterned ceramic base and dark drum shade,无规划 + Self,4,47,I66_Painted_porcelain_table_lamp,0.9103600,0.0997830,0.0000000,0.0000000
+replica-room1,66,Lit entrance-side lamp with patterned ceramic base and dark drum shade,Object-wise,4,90,Shade • open above and below,0.5455900,0.0641740,0.0011220,0.0000000
+replica-room1,66,Lit entrance-side lamp with patterned ceramic base and dark drum shade,3D feedback,4,324,lamp_door • drum shade,0.5505900,0.0475840,0.0000000,0.0000000
+replica-room1,68,Lit window-side lamp with patterned ceramic base and dark drum shade,规划初稿,20,68,I68_Lit_window-side_lamp,0.8040700,0.1327380,0.0300010,0.0000000
+replica-room1,68,Lit window-side lamp with patterned ceramic base and dark drum shade,Vanilla Agent,20,57,I044_Ceramic_drum_lamp,0.8463100,0.0994740,0.0371340,0.0000000
+replica-room1,68,Lit window-side lamp with patterned ceramic base and dark drum shade,3DHome · Guided,20,68,I68_Lit_window-side_lamp,0.8227200,0.0911200,0.0300010,0.0000000
+replica-room1,68,Lit window-side lamp with patterned ceramic base and dark drum shade,规划 + Self,20,68,I68_Lit_window-side_lamp,0.8216000,0.0897870,0.0305510,0.0000000
+replica-room1,68,Lit window-side lamp with patterned ceramic base and dark drum shade,无规划初稿,20,49,I68_Painted_porcelain_table_lamp,0.7990500,0.1128910,0.0055790,0.0018050
+replica-room1,68,Lit window-side lamp with patterned ceramic base and dark drum shade,无规划 + Self,20,49,I68_Painted_porcelain_table_lamp,0.8015500,0.1156160,0.0017950,0.0000000
+replica-room1,68,Lit window-side lamp with patterned ceramic base and dark drum shade,Object-wise,20,108,Shade • open above and below.001,0.6106000,0.0896770,0.0230780,0.0000000
+replica-room1,68,Lit window-side lamp with patterned ceramic base and dark drum shade,3D feedback,20,332,lamp_window • drum shade,0.6063400,0.0793100,0.0008490,0.0000000
+replica-room1,61,Gray checked pillow sham on window side,规划初稿,18,61,I61_Gray_checked_pillow_sham_on_window_side,0.5056300,0.0116060,0.5495920,0.0000000
+replica-room1,61,Gray checked pillow sham on window side,Vanilla Agent,18,66,I052_Check_sham_B,0.7142000,0.0701930,0.2176930,0.0000000
+replica-room1,61,Gray checked pillow sham on window side,3DHome · Guided,18,61,I61_Gray_checked_pillow_sham_on_window_side,0.5112300,0.0718090,0.3440530,0.0000000
+replica-room1,61,Gray checked pillow sham on window side,规划 + Self,18,61,I61_Gray_checked_pillow_sham_on_window_side,0.6636700,0.0099730,0.3846340,0.0000000
+replica-room1,61,Gray checked pillow sham on window side,无规划初稿,18,60,I61_Flanged_checked_sham,0.6083100,0.0213910,0.3630360,0.0000000
+replica-room1,61,Gray checked pillow sham on window side,无规划 + Self,18,60,I61_Flanged_checked_sham,0.5103100,0.1069520,0.3040730,0.0000000
+replica-room1,61,Gray checked pillow sham on window side,Object-wise,18,74,Pinched cushion.004,0.4103000,0.0205400,0.3864450,0.0000000
+replica-room1,61,Gray checked pillow sham on window side,3D feedback,18,277,pillow_check_window • puffed fabric,0.6060900,0.0681840,0.0845710,0.0000000
+replica-room1,19,Square patterned ceiling air diffuser near bed,规划初稿,3,19,I19_Square_patterned_ceiling_air_diffuser_near_bed,1.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,19,Square patterned ceiling air diffuser near bed,Vanilla Agent,3,30,I059_Air_diffuser,1.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,19,Square patterned ceiling air diffuser near bed,3DHome · Guided,3,19,I19_Square_patterned_ceiling_air_diffuser_near_bed,1.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,19,Square patterned ceiling air diffuser near bed,规划 + Self,3,19,I19_Square_patterned_ceiling_air_diffuser_near_bed,1.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,19,Square patterned ceiling air diffuser near bed,无规划初稿,3,20,I19_Four_way_diffuser,1.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,19,Square patterned ceiling air diffuser near bed,无规划 + Self,3,20,I19_Four_way_diffuser,1.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,19,Square patterned ceiling air diffuser near bed,Object-wise,3,574,Deflector.011,0.1704400,0.0000000,0.0000000,0.0000000
+replica-room1,19,Square patterned ceiling air diffuser near bed,3D feedback,3,27,ceiling_supply • air opening,0.4166400,0.0000000,0.0000000,0.0000000
+replica-room1,67,Natural wood nightstand on single-window side,规划初稿,14,67,I67_Natural_wood_nightstand_on_single-window_side,0.8477700,0.2462370,0.0000000,0.0000000
+replica-room1,67,Natural wood nightstand on single-window side,Vanilla Agent,14,56,I043_Three_drawer_nightstand,0.7206500,0.2917130,0.0095130,0.0000000
+replica-room1,67,Natural wood nightstand on single-window side,3DHome · Guided,14,67,I67_Natural_wood_nightstand_on_single-window_side,0.8486700,0.2462370,0.0000000,0.0000000
+replica-room1,67,Natural wood nightstand on single-window side,规划 + Self,14,67,I67_Natural_wood_nightstand_on_single-window_side,0.8429500,0.2417830,0.0029210,0.0000000
+replica-room1,67,Natural wood nightstand on single-window side,无规划初稿,14,48,I67_Oak_bedside_chest,0.8312800,0.2035050,0.0010350,0.0000000
+replica-room1,67,Natural wood nightstand on single-window side,无规划 + Self,14,48,I67_Oak_bedside_chest,0.8345400,0.2129870,0.0010350,0.0000000
+replica-room1,67,Natural wood nightstand on single-window side,Object-wise,14,98,Nightstand_Carcass,0.4275800,0.1959960,0.0537440,0.0000000
+replica-room1,67,Natural wood nightstand on single-window side,3D feedback,14,304,nightstand_window • cap,0.2929100,0.1588470,0.0308940,0.0000000
+replica-room1,59,White sleeping pillow on window side,规划初稿,10,61,I61_Gray_checked_pillow_sham_on_window_side,0.6116000,0.1316410,0.5751790,0.0000000
+replica-room1,59,White sleeping pillow on window side,Vanilla Agent,10,65,I050_White_pillow_B,0.5290100,0.0484950,0.2633970,0.0000000
+replica-room1,59,White sleeping pillow on window side,3DHome · Guided,10,61,I61_Gray_checked_pillow_sham_on_window_side,0.6359000,0.1570640,0.5159370,0.0000000
+replica-room1,59,White sleeping pillow on window side,规划 + Self,10,61,I61_Gray_checked_pillow_sham_on_window_side,0.7515400,0.0958240,0.6694560,0.0000000
+replica-room1,59,White sleeping pillow on window side,无规划初稿,10,60,I61_Flanged_checked_sham,0.4993800,0.0118000,0.4425450,0.0000000
+replica-room1,59,White sleeping pillow on window side,无规划 + Self,10,59,I59_Ivory_sleeping_pillow,0.6844200,0.0973460,0.0844430,0.0000000
+replica-room1,59,White sleeping pillow on window side,Object-wise,10,71,Cotton ticking.001,0.6666500,0.0078170,0.6444230,0.0000000
+replica-room1,59,White sleeping pillow on window side,3D feedback,10,273,pillow_white_window • puffed fabric,0.5235900,0.1748690,0.1146500,0.0000000
+replica-room1,9,Black baseboard along double-window and picture wall,规划初稿,3,9,I9_Black_baseboard_along_double-window_and_picture_wa,0.8914700,0.0000000,0.0000000,0.0000000
+replica-room1,9,Black baseboard along double-window and picture wall,Vanilla Agent,3,12,I063_Gallery_skirting,0.9876500,0.0000000,0.0000000,0.0000000
+replica-room1,9,Black baseboard along double-window and picture wall,3DHome · Guided,3,9,I9_Black_baseboard_along_double-window_and_picture_wa,0.8914700,0.0000000,0.0000000,0.0000000
+replica-room1,9,Black baseboard along double-window and picture wall,规划 + Self,3,9,I9_Black_baseboard_along_double-window_and_picture_wa,0.8914700,0.0000000,0.0000000,0.0000000
+replica-room1,9,Black baseboard along double-window and picture wall,无规划初稿,3,9,I9_South_vinyl_skirting,0.8914700,0.0000000,0.0000000,0.0000000
+replica-room1,9,Black baseboard along double-window and picture wall,无规划 + Self,3,9,I9_South_vinyl_skirting,0.8914700,0.0000000,0.0000000,0.0000000
+replica-room1,9,Black baseboard along double-window and picture wall,Object-wise,3,372,Vinyl skirting,0.7940500,0.0000000,0.0000000,0.0000000
+replica-room1,9,Black baseboard along double-window and picture wall,3D feedback,3,12,base_foot • vinyl skirting,0.8803600,0.0000000,0.0000000,0.0000000
+arkit-47430023,131,Dark gray dining chair on far side near flower vase,规划初稿,7,7,I5_Gray_wall_behind_dining_table_and_sofa,0.3597200,0.1030910,0.1313890,0.0000000
+arkit-47430023,131,Dark gray dining chair on far side near flower vase,Vanilla Agent,7,110,I110_Chocolate_high_back_chrome_chair,0.4042400,0.0872490,0.1334110,0.0000000
+arkit-47430023,131,Dark gray dining chair on far side near flower vase,3DHome · Guided,7,7,I5_Gray_wall_behind_dining_table_and_sofa,0.3597200,0.1030910,0.1313890,0.0000000
+arkit-47430023,131,Dark gray dining chair on far side near flower vase,规划 + Self,7,7,I5_Gray_wall_behind_dining_table_and_sofa,0.3597200,0.1030910,0.1313890,0.0000000
+arkit-47430023,131,Dark gray dining chair on far side near flower vase,无规划初稿,7,131,I131_Dark_gray_dining_chair_on_far_side_near_flower_vase,0.3732300,0.0700220,0.2368230,0.0000000
+arkit-47430023,131,Dark gray dining chair on far side near flower vase,无规划 + Self,7,7,I5_Gray_wall_behind_dining_table_and_sofa,0.3880800,0.1437030,0.1259630,0.0000000
+arkit-47430023,127,Light oak rectangular dining table with thick square legs,规划初稿,3,128,I127_Light_oak_rectangular_dining_table_with_thick_square_,0.8645900,0.0158350,0.0061470,0.0000000
+arkit-47430023,127,Light oak rectangular dining table with thick square legs,Vanilla Agent,3,107,I107_Extending_sonoma_dining_table,0.9323100,0.0022690,0.0295250,0.0000000
+arkit-47430023,127,Light oak rectangular dining table with thick square legs,3DHome · Guided,3,118,I127_Light_oak_rectangular_dining_table_with_thick_square_,0.8645900,0.0158350,0.0061470,0.0000000
+arkit-47430023,127,Light oak rectangular dining table with thick square legs,规划 + Self,3,128,I127_Light_oak_rectangular_dining_table_with_thick_square_,0.8645900,0.0158350,0.0061470,0.0000000
+arkit-47430023,127,Light oak rectangular dining table with thick square legs,无规划初稿,3,127,I127_Light_oak_rectangular_dining_table_with_thick_squar,0.7819200,0.0703330,0.0101430,0.0000000
+arkit-47430023,127,Light oak rectangular dining table with thick square legs,无规划 + Self,3,127,I127_Light_oak_rectangular_dining_table_with_thick_squar,0.8071300,0.0451170,0.0101430,0.0000000
+arkit-47430023,128,Turquoise fabric dining table runner,规划初稿,6,129,I128_Turquoise_fabric_dining_table_runner,0.7364600,0.0816600,0.0799670,0.0000000
+arkit-47430023,128,Turquoise fabric dining table runner,Vanilla Agent,6,108,I108_Turquoise_runner,0.6337600,0.1108610,0.0729730,0.0000000
+arkit-47430023,128,Turquoise fabric dining table runner,3DHome · Guided,6,119,I128_Turquoise_fabric_dining_table_runner,0.7364600,0.0816600,0.0799670,0.0000000
+arkit-47430023,128,Turquoise fabric dining table runner,规划 + Self,6,129,I128_Turquoise_fabric_dining_table_runner,0.7364600,0.0816600,0.0799670,0.0000000
+arkit-47430023,128,Turquoise fabric dining table runner,无规划初稿,6,128,I128_Turquoise_fabric_dining_table_runner,0.7127300,0.0366820,0.2484050,0.0000000
+arkit-47430023,128,Turquoise fabric dining table runner,无规划 + Self,6,128,I128_Turquoise_fabric_dining_table_runner,0.8671500,0.0387070,0.0770950,0.0000000
+arkit-47430023,133,Leafy green dining table plant in white tapered pot,规划初稿,5,128,I127_Light_oak_rectangular_dining_table_with_thick_square_,0.8716300,0.0000000,0.1283690,0.0000000
+arkit-47430023,133,Leafy green dining table plant in white tapered pot,Vanilla Agent,5,107,I107_Extending_sonoma_dining_table,0.9341800,0.0000000,0.0658230,0.0000000
+arkit-47430023,133,Leafy green dining table plant in white tapered pot,3DHome · Guided,5,118,I127_Light_oak_rectangular_dining_table_with_thick_square_,0.8716300,0.0000000,0.1283690,0.0000000
+arkit-47430023,133,Leafy green dining table plant in white tapered pot,规划 + Self,5,128,I127_Light_oak_rectangular_dining_table_with_thick_square_,0.8716300,0.0000000,0.1283690,0.0000000
+arkit-47430023,133,Leafy green dining table plant in white tapered pot,无规划初稿,5,127,I127_Light_oak_rectangular_dining_table_with_thick_squar,0.6918400,0.0000000,0.3081620,0.0000000
+arkit-47430023,133,Leafy green dining table plant in white tapered pot,无规划 + Self,5,127,I127_Light_oak_rectangular_dining_table_with_thick_squar,0.8791000,0.0000000,0.1209050,0.0000000
+arkit-47430023,136,Small clear glass vase at back of table,规划初稿,4,138,I136_Small_clear_glass_vase_at_back_of_table,0.6114100,0.0000000,0.3623430,0.0000000
+arkit-47430023,136,Small clear glass vase at back of table,Vanilla Agent,4,116,I116_Roses_in_slender_glass_vase,0.6570400,0.0000000,0.0856060,0.0000000
+arkit-47430023,136,Small clear glass vase at back of table,3DHome · Guided,4,128,I136_Small_clear_glass_vase_at_back_of_table,0.6114100,0.0000000,0.3623430,0.0000000
+arkit-47430023,136,Small clear glass vase at back of table,规划 + Self,4,138,I136_Small_clear_glass_vase_at_back_of_table,0.6114100,0.0000000,0.3623430,0.0000000
+arkit-47430023,136,Small clear glass vase at back of table,无规划初稿,4,136,I136_Small_clear_glass_vase_at_back_of_table,0.6031800,0.0000000,0.0919700,0.0000000
+arkit-47430023,136,Small clear glass vase at back of table,无规划 + Self,4,136,I136_Small_clear_glass_vase_at_back_of_table,0.6031800,0.0000000,0.0919700,0.0000000
+arkit-47430023,137,Tall pink and red flowering arrangement with looping ribbon,规划初稿,5,7,I5_Gray_wall_behind_dining_table_and_sofa,0.5985500,0.0000000,0.0927680,0.0000000
+arkit-47430023,137,Tall pink and red flowering arrangement with looping ribbon,Vanilla Agent,5,5,I005_Warm_grey_gallery_wall,0.6557500,0.0012320,0.1643230,0.0000000
+arkit-47430023,137,Tall pink and red flowering arrangement with looping ribbon,3DHome · Guided,5,7,I5_Gray_wall_behind_dining_table_and_sofa,0.6752300,0.0000000,0.0887550,0.0000000
+arkit-47430023,137,Tall pink and red flowering arrangement with looping ribbon,规划 + Self,5,7,I5_Gray_wall_behind_dining_table_and_sofa,0.5985500,0.0000000,0.0927680,0.0000000
+arkit-47430023,137,Tall pink and red flowering arrangement with looping ribbon,无规划初稿,5,7,I5_Gray_wall_behind_dining_table_and_sofa,0.7192600,0.0004130,0.0717380,0.0000000
+arkit-47430023,137,Tall pink and red flowering arrangement with looping ribbon,无规划 + Self,5,7,I5_Gray_wall_behind_dining_table_and_sofa,0.5613100,0.0004130,0.0705870,0.0000000
+arkit-47430023,132,Dark gray dining chair under opposite side of table,规划初稿,3,4,I1_Honey_brown_wood_plank_floor,0.6167400,0.0060610,0.3333330,0.0000000
+arkit-47430023,132,Dark gray dining chair under opposite side of table,Vanilla Agent,3,1,I001_Parquet_floor,0.5368200,0.0012120,0.3996030,0.0000000
+arkit-47430023,132,Dark gray dining chair under opposite side of table,3DHome · Guided,3,4,I1_Honey_brown_wood_plank_floor,0.6167400,0.0060610,0.3333330,0.0000000
+arkit-47430023,132,Dark gray dining chair under opposite side of table,规划 + Self,3,4,I1_Honey_brown_wood_plank_floor,0.6167400,0.0060610,0.3333330,0.0000000
+arkit-47430023,132,Dark gray dining chair under opposite side of table,无规划初稿,3,3,I1_Honey_brown_wood_plank_floor,0.5841900,0.0024240,0.3623820,0.0000000
+arkit-47430023,132,Dark gray dining chair under opposite side of table,无规划 + Self,3,3,I1_Honey_brown_wood_plank_floor,0.5841900,0.0024240,0.3623820,0.0000000
+mushroom-coffee_room,19,Dark brown entrance door,规划初稿,3,21,I19_Dark_brown_entrance_door,0.9667300,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,19,Dark brown entrance door,Vanilla Agent,3,23,A16_Flush_entry_door,0.9845500,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,19,Dark brown entrance door,3DHome · Guided,3,21,I19_Dark_brown_entrance_door,0.9667300,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,19,Dark brown entrance door,规划 + Self,3,21,I19_Dark_brown_entrance_door,0.9667300,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,19,Dark brown entrance door,无规划初稿,3,11,I19_Dark_brown_entrance_door,0.9655400,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,19,Dark brown entrance door,无规划 + Self,3,11,I19_Dark_brown_entrance_door,0.9655400,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,28,Venetian blind nearest entrance door,规划初稿,6,16,I28_Venetian_blind_nearest_entrance_door,0.8346000,0.0000000,0.1481220,0.0000000
+mushroom-coffee_room,28,Venetian blind nearest entrance door,Vanilla Agent,6,18,B14_Venetian_blind,0.9126200,0.0010810,0.0781460,0.0000000
+mushroom-coffee_room,28,Venetian blind nearest entrance door,3DHome · Guided,6,16,I28_Venetian_blind_nearest_entrance_door,0.8346000,0.0000000,0.1481220,0.0000000
+mushroom-coffee_room,28,Venetian blind nearest entrance door,规划 + Self,6,16,I28_Venetian_blind_nearest_entrance_door,0.8346000,0.0000000,0.1481220,0.0000000
+mushroom-coffee_room,28,Venetian blind nearest entrance door,无规划初稿,6,32,I28_Venetian_blind_nearest_entrance_door,0.9073500,0.0011300,0.0641050,0.0000000
+mushroom-coffee_room,28,Venetian blind nearest entrance door,无规划 + Self,6,32,I28_Venetian_blind_nearest_entrance_door,0.9277500,0.0011300,0.0475300,0.0000000
+mushroom-coffee_room,29,Middle Venetian blind with open horizontal gap,规划初稿,6,15,I29_Middle_Venetian_blind_with_open_horizontal_gap,0.9514300,0.0000000,0.0110070,0.0000000
+mushroom-coffee_room,29,Middle Venetian blind with open horizontal gap,Vanilla Agent,6,17,B13_Venetian_blind,0.9588000,0.0000000,0.0060650,0.0000000
+mushroom-coffee_room,29,Middle Venetian blind with open horizontal gap,3DHome · Guided,6,15,I29_Middle_Venetian_blind_with_open_horizontal_gap,0.9514300,0.0000000,0.0110070,0.0000000
+mushroom-coffee_room,29,Middle Venetian blind with open horizontal gap,规划 + Self,6,15,I29_Middle_Venetian_blind_with_open_horizontal_gap,0.9514300,0.0000000,0.0110070,0.0000000
+mushroom-coffee_room,29,Middle Venetian blind with open horizontal gap,无规划初稿,6,29,I29_Middle_Venetian_blind_with_open_horizontal_gap,0.9061600,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,29,Middle Venetian blind with open horizontal gap,无规划 + Self,6,29,I29_Middle_Venetian_blind_with_open_horizontal_gap,0.9109900,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,45,Recessed strip light above blind-side sofa,规划初稿,3,48,I45_Recessed_strip_light_above_blind_side_sofa,0.9918000,0.0000000,0.3255930,0.0000000
+mushroom-coffee_room,45,Recessed strip light above blind-side sofa,Vanilla Agent,3,90,A33_Louvre_luminaire,0.8784700,0.0000000,0.2297240,0.0000000
+mushroom-coffee_room,45,Recessed strip light above blind-side sofa,3DHome · Guided,3,48,I45_Recessed_strip_light_above_blind_side_sofa,0.9918000,0.0000000,0.3255930,0.0000000
+mushroom-coffee_room,45,Recessed strip light above blind-side sofa,规划 + Self,3,48,I45_Recessed_strip_light_above_blind_side_sofa,0.9918000,0.0000000,0.3255930,0.0000000
+mushroom-coffee_room,45,Recessed strip light above blind-side sofa,无规划初稿,3,60,I45_Recessed_strip_light_above_blind-side_sofa,0.8300300,0.0000000,0.0320110,0.0000000
+mushroom-coffee_room,45,Recessed strip light above blind-side sofa,无规划 + Self,3,60,I45_Recessed_strip_light_above_blind-side_sofa,0.9469000,0.0000000,0.0732800,0.0000000
+mushroom-coffee_room,103,Three-seat burnt-orange sofa against blinds,规划初稿,8,103,I103_Three_seat_burnt_orange_sofa_against_blinds,0.9867200,0.0631210,0.1149390,0.0000000
+mushroom-coffee_room,103,Three-seat burnt-orange sofa against blinds,Vanilla Agent,8,34,I010_Cinnabar_sofa_south,0.9672500,0.0963140,0.3786830,0.0000000
+mushroom-coffee_room,103,Three-seat burnt-orange sofa against blinds,3DHome · Guided,8,103,I103_Three_seat_burnt_orange_sofa_against_blinds,0.9867200,0.0631210,0.1149390,0.0000000
+mushroom-coffee_room,103,Three-seat burnt-orange sofa against blinds,规划 + Self,8,103,I103_Three_seat_burnt_orange_sofa_against_blinds,0.9867200,0.0631210,0.1149390,0.0000000
+mushroom-coffee_room,103,Three-seat burnt-orange sofa against blinds,无规划初稿,8,68,I103_Three-seat_burnt-orange_sofa_against_blinds,0.9571900,0.0941400,0.0889010,0.0000000
+mushroom-coffee_room,103,Three-seat burnt-orange sofa against blinds,无规划 + Self,8,68,I103_Three-seat_burnt-orange_sofa_against_blinds,0.9515500,0.1096720,0.0203390,0.0000000
+mushroom-coffee_room,107,Large pale wood oval table between orange sofas,规划初稿,8,107,I107_Large_pale_wood_oval_table_between_orange_sofas,0.9058900,0.0759860,0.0438310,0.0000000
+mushroom-coffee_room,107,Large pale wood oval table between orange sofas,Vanilla Agent,8,38,I020_Oval_meeting_table,0.9613100,0.0253610,0.0569670,0.0000000
+mushroom-coffee_room,107,Large pale wood oval table between orange sofas,3DHome · Guided,8,107,I107_Large_pale_wood_oval_table_between_orange_sofas,0.9058900,0.0759860,0.0438310,0.0000000
+mushroom-coffee_room,107,Large pale wood oval table between orange sofas,规划 + Self,8,107,I107_Large_pale_wood_oval_table_between_orange_sofas,0.9058900,0.0759860,0.0438310,0.0000000
+mushroom-coffee_room,107,Large pale wood oval table between orange sofas,无规划初稿,8,72,I107_Large_pale_wood_oval_table_between_orange_sofas,0.9598600,0.0202520,0.0526310,0.0000000
+mushroom-coffee_room,107,Large pale wood oval table between orange sofas,无规划 + Self,8,72,I107_Large_pale_wood_oval_table_between_orange_sofas,0.9559100,0.0253240,0.0481830,0.0000000
+mushroom-coffee_room,30,Wide Venetian blind toward display end of sofa,规划初稿,5,14,I30_Wide_Venetian_blind_toward_display_end_of_sofa,0.9040600,0.0001780,0.0187510,0.0000000
+mushroom-coffee_room,30,Wide Venetian blind toward display end of sofa,Vanilla Agent,5,16,B12_Venetian_blind,0.7668000,0.0062390,0.0818020,0.0000000
+mushroom-coffee_room,30,Wide Venetian blind toward display end of sofa,3DHome · Guided,5,14,I30_Wide_Venetian_blind_toward_display_end_of_sofa,0.9040600,0.0001780,0.0187510,0.0000000
+mushroom-coffee_room,30,Wide Venetian blind toward display end of sofa,规划 + Self,5,14,I30_Wide_Venetian_blind_toward_display_end_of_sofa,0.9040600,0.0001780,0.0187510,0.0000000
+mushroom-coffee_room,30,Wide Venetian blind toward display end of sofa,无规划初稿,5,26,I30_Wide_Venetian_blind_toward_display_end_of_sofa,0.8590500,0.0072430,0.0129970,0.0000000
+mushroom-coffee_room,30,Wide Venetian blind toward display end of sofa,无规划 + Self,5,26,I30_Wide_Venetian_blind_toward_display_end_of_sofa,0.8635700,0.0074050,0.0127140,0.0000000
+mushroom-coffee_room,31,Narrow corner Venetian blind beside sofa,规划初稿,3,13,I31_Narrow_corner_Venetian_blind_beside_sofa,0.8096100,0.0015430,0.0401710,0.0000000
+mushroom-coffee_room,31,Narrow corner Venetian blind beside sofa,Vanilla Agent,3,15,B11_Venetian_blind,0.8191600,0.0130350,0.1347020,0.0000000
+mushroom-coffee_room,31,Narrow corner Venetian blind beside sofa,3DHome · Guided,3,13,I31_Narrow_corner_Venetian_blind_beside_sofa,0.8096100,0.0015430,0.0401710,0.0000000
+mushroom-coffee_room,31,Narrow corner Venetian blind beside sofa,规划 + Self,3,13,I31_Narrow_corner_Venetian_blind_beside_sofa,0.8096100,0.0015430,0.0401710,0.0000000
+mushroom-coffee_room,31,Narrow corner Venetian blind beside sofa,无规划初稿,3,23,I31_Narrow_corner_Venetian_blind_beside_sofa,0.8740100,0.0022320,0.0651110,0.0000000
+mushroom-coffee_room,31,Narrow corner Venetian blind beside sofa,无规划 + Self,3,23,I31_Narrow_corner_Venetian_blind_beside_sofa,0.8800200,0.0022320,0.0643670,0.0000000
+mushroom-coffee_room,53,Large white magnetic writing board with metal frame,规划初稿,3,54,I53_Large_white_magnetic_writing_board_with_metal_frame,0.9895800,0.0000000,0.0123990,0.0000000
+mushroom-coffee_room,53,Large white magnetic writing board with metal frame,Vanilla Agent,3,65,A21_Magnetic_whiteboard,1.0000000,0.0000000,0.0143060,0.0000000
+mushroom-coffee_room,53,Large white magnetic writing board with metal frame,3DHome · Guided,3,54,I53_Large_white_magnetic_writing_board_with_metal_frame,0.9895800,0.0000000,0.0123990,0.0000000
+mushroom-coffee_room,53,Large white magnetic writing board with metal frame,规划 + Self,3,54,I53_Large_white_magnetic_writing_board_with_metal_frame,0.9895800,0.0000000,0.0123990,0.0000000
+mushroom-coffee_room,53,Large white magnetic writing board with metal frame,无规划初稿,3,103,I53_Large_white_magnetic_writing_board_with_metal_frame,0.9995200,0.0000000,0.0076300,0.0000000
+mushroom-coffee_room,53,Large white magnetic writing board with metal frame,无规划 + Self,3,103,I53_Large_white_magnetic_writing_board_with_metal_frame,0.9995200,0.0000000,0.0076300,0.0000000
+mushroom-coffee_room,54,Long upper whiteboard wall rail,规划初稿,3,55,I54_Long_upper_whiteboard_wall_rail,0.6968600,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,54,Long upper whiteboard wall rail,Vanilla Agent,3,12,A12_West_skirting_and_picture_rail,0.5683400,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,54,Long upper whiteboard wall rail,3DHome · Guided,3,55,I54_Long_upper_whiteboard_wall_rail,0.6968600,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,54,Long upper whiteboard wall rail,规划 + Self,3,55,I54_Long_upper_whiteboard_wall_rail,0.6968600,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,54,Long upper whiteboard wall rail,无规划初稿,3,104,I54_Long_upper_whiteboard_wall_rail,0.6044700,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,54,Long upper whiteboard wall rail,无规划 + Self,3,104,I54_Long_upper_whiteboard_wall_rail,0.6044700,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,67,Gray horizontal power raceway beneath whiteboard,规划初稿,4,66,I67_Gray_horizontal_power_raceway_beneath_whiteboard,0.7513800,0.0126450,0.0000000,0.0000000
+mushroom-coffee_room,67,Gray horizontal power raceway beneath whiteboard,Vanilla Agent,4,71,A22_AV_power_dado,0.7401900,0.0000000,0.0022120,0.0000000
+mushroom-coffee_room,67,Gray horizontal power raceway beneath whiteboard,3DHome · Guided,4,66,I67_Gray_horizontal_power_raceway_beneath_whiteboard,0.7513800,0.0126450,0.0000000,0.0000000
+mushroom-coffee_room,67,Gray horizontal power raceway beneath whiteboard,规划 + Self,4,66,I67_Gray_horizontal_power_raceway_beneath_whiteboard,0.7513800,0.0126450,0.0000000,0.0000000
+mushroom-coffee_room,67,Gray horizontal power raceway beneath whiteboard,无规划初稿,4,119,I67_Gray_horizontal_power_raceway_beneath_whiteboard,0.9014300,0.0000000,0.0017570,0.0000000
+mushroom-coffee_room,67,Gray horizontal power raceway beneath whiteboard,无规划 + Self,4,119,I67_Gray_horizontal_power_raceway_beneath_whiteboard,0.9014300,0.0000000,0.0017570,0.0000000
+mushroom-coffee_room,97,Large black flat-panel display,规划初稿,3,97,I97_Large_black_flat_panel_display,1.0000000,0.0000000,0.0195490,0.0000000
+mushroom-coffee_room,97,Large black flat-panel display,Vanilla Agent,3,49,I031_Mobile_display,0.9996200,0.0003760,0.0196840,0.0000000
+mushroom-coffee_room,97,Large black flat-panel display,3DHome · Guided,3,97,I97_Large_black_flat_panel_display,1.0000000,0.0000000,0.0195490,0.0000000
+mushroom-coffee_room,97,Large black flat-panel display,规划 + Self,3,97,I97_Large_black_flat_panel_display,1.0000000,0.0000000,0.0195490,0.0000000
+mushroom-coffee_room,97,Large black flat-panel display,无规划初稿,3,77,I97_Large_black_flat-panel_display,0.9858100,0.0141930,0.0226530,0.0000000
+mushroom-coffee_room,97,Large black flat-panel display,无规划 + Self,3,77,I97_Large_black_flat-panel_display,0.9858100,0.0141930,0.0226530,0.0000000
+mushroom-coffee_room,98,Black wheeled display stand with central column,规划初稿,3,98,I98_Black_wheeled_display_stand_with_central_column,0.6206800,0.0000000,0.5169400,0.0000000
+mushroom-coffee_room,98,Black wheeled display stand with central column,Vanilla Agent,3,49,I031_Mobile_display,0.4456400,0.0241940,0.3569300,0.0000000
+mushroom-coffee_room,98,Black wheeled display stand with central column,3DHome · Guided,3,98,I98_Black_wheeled_display_stand_with_central_column,0.6206800,0.0000000,0.5169400,0.0000000
+mushroom-coffee_room,98,Black wheeled display stand with central column,规划 + Self,3,98,I98_Black_wheeled_display_stand_with_central_column,0.6206800,0.0000000,0.5169400,0.0000000
+mushroom-coffee_room,98,Black wheeled display stand with central column,无规划初稿,3,1,I1_Orange_mottled_resilient_floor,0.5269200,0.0161290,0.2682770,0.0000000
+mushroom-coffee_room,98,Black wheeled display stand with central column,无规划 + Self,3,1,I1_Orange_mottled_resilient_floor,0.5269200,0.0161290,0.2682770,0.0000000
+mushroom-coffee_room,104,Freestanding three-seat rust-orange sofa,规划初稿,10,104,I104_Freestanding_three_seat_rust_orange_sofa,0.9754100,0.0327520,0.1490310,0.0000000
+mushroom-coffee_room,104,Freestanding three-seat rust-orange sofa,Vanilla Agent,10,35,I011_Cinnabar_sofa_centre,0.9784600,0.0277380,0.1589850,0.0000000
+mushroom-coffee_room,104,Freestanding three-seat rust-orange sofa,3DHome · Guided,10,104,I104_Freestanding_three_seat_rust_orange_sofa,0.9754100,0.0327520,0.1490310,0.0000000
+mushroom-coffee_room,104,Freestanding three-seat rust-orange sofa,规划 + Self,10,104,I104_Freestanding_three_seat_rust_orange_sofa,0.9754100,0.0327520,0.1490310,0.0000000
+mushroom-coffee_room,104,Freestanding three-seat rust-orange sofa,无规划初稿,10,69,I104_Freestanding_three-seat_rust-orange_sofa,0.9757800,0.0361700,0.2065540,0.0000000
+mushroom-coffee_room,104,Freestanding three-seat rust-orange sofa,无规划 + Self,10,69,I104_Freestanding_three-seat_rust-orange_sofa,0.9761600,0.0397580,0.0637620,0.0000000
+mushroom-coffee_room,106,Low red upholstered bench under whiteboard,规划初稿,3,106,I106_Low_red_upholstered_bench_under_whiteboard,0.9425100,0.0492480,0.0006420,0.0000000
+mushroom-coffee_room,106,Low red upholstered bench under whiteboard,Vanilla Agent,3,37,I013_Crimson_bench,0.9188100,0.0798790,0.0402920,0.0000000
+mushroom-coffee_room,106,Low red upholstered bench under whiteboard,3DHome · Guided,3,106,I106_Low_red_upholstered_bench_under_whiteboard,0.9425100,0.0492480,0.0006420,0.0000000
+mushroom-coffee_room,106,Low red upholstered bench under whiteboard,规划 + Self,3,106,I106_Low_red_upholstered_bench_under_whiteboard,0.9425100,0.0492480,0.0006420,0.0000000
+mushroom-coffee_room,106,Low red upholstered bench under whiteboard,无规划初稿,3,71,I106_Low_red_upholstered_bench_under_whiteboard,0.9012500,0.1639500,0.0000000,0.0000000
+mushroom-coffee_room,106,Low red upholstered bench under whiteboard,无规划 + Self,3,71,I106_Low_red_upholstered_bench_under_whiteboard,0.9012500,0.1639500,0.0000000,0.0000000
+mushroom-coffee_room,34,Left full-length orange gold and cream curtain panel,规划初稿,4,36,I34_Left_full_length_orange_gold_and_cream_curtain_panel,0.9652300,0.0236780,0.0358340,0.0000000
+mushroom-coffee_room,34,Left full-length orange gold and cream curtain panel,Vanilla Agent,4,28,F01_Wave_print_drape,0.5660300,0.2244130,0.0065870,0.0000000
+mushroom-coffee_room,34,Left full-length orange gold and cream curtain panel,3DHome · Guided,4,36,I34_Left_full_length_orange_gold_and_cream_curtain_panel,0.9652300,0.0236780,0.0358340,0.0000000
+mushroom-coffee_room,34,Left full-length orange gold and cream curtain panel,规划 + Self,4,36,I34_Left_full_length_orange_gold_and_cream_curtain_panel,0.9652300,0.0236780,0.0358340,0.0000000
+mushroom-coffee_room,34,Left full-length orange gold and cream curtain panel,无规划初稿,4,48,I34_Left_full-length_orange_gold_and_cream_curtain_panel,0.8775800,0.1142720,0.0231930,0.0000000
+mushroom-coffee_room,34,Left full-length orange gold and cream curtain panel,无规划 + Self,4,48,I34_Left_full-length_orange_gold_and_cream_curtain_panel,0.8666200,0.0814730,0.0305800,0.0000000
+mushroom-coffee_room,35,Middle full-length orange gold and cream curtain panel,规划初稿,6,37,I35_Middle_full_length_orange_gold_and_cream_curtain_panel,0.8682400,0.0646670,0.0020800,0.0000000
+mushroom-coffee_room,35,Middle full-length orange gold and cream curtain panel,Vanilla Agent,6,30,F03_Wave_print_drape,0.6613900,0.1083980,0.0018360,0.0000000
+mushroom-coffee_room,35,Middle full-length orange gold and cream curtain panel,3DHome · Guided,6,37,I35_Middle_full_length_orange_gold_and_cream_curtain_panel,0.8682400,0.0646670,0.0020800,0.0000000
+mushroom-coffee_room,35,Middle full-length orange gold and cream curtain panel,规划 + Self,6,37,I35_Middle_full_length_orange_gold_and_cream_curtain_panel,0.8682400,0.0646670,0.0020800,0.0000000
+mushroom-coffee_room,35,Middle full-length orange gold and cream curtain panel,无规划初稿,6,49,I35_Middle_full-length_orange_gold_and_cream_curtain_panel,0.9929900,0.0668290,0.0015790,0.0000000
+mushroom-coffee_room,35,Middle full-length orange gold and cream curtain panel,无规划 + Self,6,49,I35_Middle_full-length_orange_gold_and_cream_curtain_panel,0.9923200,0.0449430,0.0020000,0.0000000
+mushroom-coffee_room,36,Right full-length orange gold and cream curtain panel,规划初稿,5,38,I36_Right_full_length_orange_gold_and_cream_curtain_panel,0.9700000,0.0687850,0.0427570,0.0000000
+mushroom-coffee_room,36,Right full-length orange gold and cream curtain panel,Vanilla Agent,5,32,F05_Wave_print_drape,0.6520500,0.2291450,0.0274660,0.0000000
+mushroom-coffee_room,36,Right full-length orange gold and cream curtain panel,3DHome · Guided,5,38,I36_Right_full_length_orange_gold_and_cream_curtain_panel,0.9700000,0.0687850,0.0427570,0.0000000
+mushroom-coffee_room,36,Right full-length orange gold and cream curtain panel,规划 + Self,5,38,I36_Right_full_length_orange_gold_and_cream_curtain_panel,0.9700000,0.0687850,0.0427570,0.0000000
+mushroom-coffee_room,36,Right full-length orange gold and cream curtain panel,无规划初稿,5,51,Eastern_curtain_return,0.6949600,0.1547070,0.0271910,0.0000000
+mushroom-coffee_room,36,Right full-length orange gold and cream curtain panel,无规划 + Self,5,51,Eastern_curtain_return,0.7161200,0.1008660,0.0078810,0.0000000
+mushroom-coffee_room,105,Teal three-seat sofa against patterned curtains,规划初稿,6,105,I105_Teal_three_seat_sofa_against_patterned_curtains,0.9493500,0.0310500,0.8270080,0.0000000
+mushroom-coffee_room,105,Teal three-seat sofa against patterned curtains,Vanilla Agent,6,36,I012_Petrol_sofa,0.8860500,0.0659170,0.5157310,0.0000000
+mushroom-coffee_room,105,Teal three-seat sofa against patterned curtains,3DHome · Guided,6,105,I105_Teal_three_seat_sofa_against_patterned_curtains,0.9493500,0.0310500,0.8270080,0.0000000
+mushroom-coffee_room,105,Teal three-seat sofa against patterned curtains,规划 + Self,6,105,I105_Teal_three_seat_sofa_against_patterned_curtains,0.9493500,0.0310500,0.8270080,0.0000000
+mushroom-coffee_room,105,Teal three-seat sofa against patterned curtains,无规划初稿,6,70,I105_Teal_three-seat_sofa_against_patterned_curtains,0.9701200,0.0129930,0.8691880,0.0000000
+mushroom-coffee_room,105,Teal three-seat sofa against patterned curtains,无规划 + Self,6,70,I105_Teal_three-seat_sofa_against_patterned_curtains,0.9487000,0.0507570,0.0687370,0.0000000
+mushroom-coffee_room,108,Pale wood oval two-pedestal table in front of teal sofa,规划初稿,6,108,I108_Pale_wood_oval_two_pedestal_table_in_front_of_teal_sofa,0.9591000,0.0279450,0.0476690,0.0000000
+mushroom-coffee_room,108,Pale wood oval two-pedestal table in front of teal sofa,Vanilla Agent,6,39,I021_Oval_reading_table,0.9731800,0.0104500,0.0496720,0.0000000
+mushroom-coffee_room,108,Pale wood oval two-pedestal table in front of teal sofa,3DHome · Guided,6,108,I108_Pale_wood_oval_two_pedestal_table_in_front_of_teal_sofa,0.9591000,0.0279450,0.0476690,0.0000000
+mushroom-coffee_room,108,Pale wood oval two-pedestal table in front of teal sofa,规划 + Self,6,108,I108_Pale_wood_oval_two_pedestal_table_in_front_of_teal_sofa,0.9591000,0.0279450,0.0476690,0.0000000
+mushroom-coffee_room,108,Pale wood oval two-pedestal table in front of teal sofa,无规划初稿,6,73,I108_Pale_wood_oval_two-pedestal_table_in_front_of_teal_sofa,0.9698800,0.0137550,0.0507800,0.0000000
+mushroom-coffee_room,108,Pale wood oval two-pedestal table in front of teal sofa,无规划 + Self,6,73,I108_Pale_wood_oval_two-pedestal_table_in_front_of_teal_sofa,0.9698800,0.0138870,0.0484910,0.0000000
+mushroom-coffee_room,109,Small pale wood single-pedestal flower table,规划初稿,4,109,I109_Small_pale_wood_single_pedestal_flower_table,0.8170900,0.0729810,0.1417610,0.0000000
+mushroom-coffee_room,109,Small pale wood single-pedestal flower table,Vanilla Agent,4,40,I022_Maple_side_table,0.9134700,0.0405960,0.2066010,0.0000000
+mushroom-coffee_room,109,Small pale wood single-pedestal flower table,3DHome · Guided,4,109,I109_Small_pale_wood_single_pedestal_flower_table,0.8170900,0.0729810,0.1417610,0.0000000
+mushroom-coffee_room,109,Small pale wood single-pedestal flower table,规划 + Self,4,109,I109_Small_pale_wood_single_pedestal_flower_table,0.8170900,0.0729810,0.1417610,0.0000000
+mushroom-coffee_room,109,Small pale wood single-pedestal flower table,无规划初稿,4,74,I109_Small_pale_wood_single-pedestal_flower_table,0.7818000,0.0775480,0.1055070,0.0000000
+mushroom-coffee_room,109,Small pale wood single-pedestal flower table,无规划 + Self,4,74,I109_Small_pale_wood_single-pedestal_flower_table,0.7594800,0.0989100,0.0932870,0.0000000
+mushroom-coffee_room,111,Tall white orchids with red flowers and trailing foliage,规划初稿,4,1,I111_Tall_white_orchids_with_red_flowers_and_trailing_foliage,0.4787100,0.2856240,0.0995780,0.0000000
+mushroom-coffee_room,111,Tall white orchids with red flowers and trailing foliage,Vanilla Agent,4,6,A06_Presentation_wall,0.3978400,0.4592320,0.0837960,0.0000000
+mushroom-coffee_room,111,Tall white orchids with red flowers and trailing foliage,3DHome · Guided,4,1,I111_Tall_white_orchids_with_red_flowers_and_trailing_foliage,0.4787100,0.2856240,0.0995780,0.0000000
+mushroom-coffee_room,111,Tall white orchids with red flowers and trailing foliage,规划 + Self,4,1,I111_Tall_white_orchids_with_red_flowers_and_trailing_foliage,0.4787100,0.2856240,0.0995780,0.0000000
+mushroom-coffee_room,111,Tall white orchids with red flowers and trailing foliage,无规划初稿,4,149,I111_Tall_white_orchids_with_red_flowers_and_trailing_foliage,0.4532600,0.3575190,0.1793230,0.0000000
+mushroom-coffee_room,111,Tall white orchids with red flowers and trailing foliage,无规划 + Self,4,149,I111_Tall_white_orchids_with_red_flowers_and_trailing_foliage,0.4532600,0.3514860,0.1793230,0.0000000
+mushroom-coffee_room,14,White accordion folding partition,规划初稿,4,34,I14_White_accordion_folding_partition,0.9530100,0.0009390,0.0271470,0.0000000
+mushroom-coffee_room,14,White accordion folding partition,Vanilla Agent,4,26,A19_Folding_partition,0.9584800,0.0002920,0.0278010,0.0000000
+mushroom-coffee_room,14,White accordion folding partition,3DHome · Guided,4,34,I14_White_accordion_folding_partition,0.9530100,0.0009390,0.0271470,0.0000000
+mushroom-coffee_room,14,White accordion folding partition,规划 + Self,4,34,I14_White_accordion_folding_partition,0.9530100,0.0009390,0.0271470,0.0000000
+mushroom-coffee_room,14,White accordion folding partition,无规划初稿,4,43,I14_White_accordion_folding_partition,0.9458300,0.0107320,0.0385940,0.0016040
+mushroom-coffee_room,14,White accordion folding partition,无规划 + Self,4,43,I14_White_accordion_folding_partition,0.9691800,0.0040480,0.0155510,0.0000000
+mushroom-coffee_room,117,Small translucent blue and green packet,规划初稿,3,116,I117_Small_translucent_blue_and_green_packet,0.8101200,0.0000000,0.1839080,0.0000000
+mushroom-coffee_room,117,Small translucent blue and green packet,Vanilla Agent,3,42,I024_Blue_green_leaflet,0.7988900,0.0000000,0.0344830,0.0000000
+mushroom-coffee_room,117,Small translucent blue and green packet,3DHome · Guided,3,116,I117_Small_translucent_blue_and_green_packet,0.8101200,0.0000000,0.1839080,0.0000000
+mushroom-coffee_room,117,Small translucent blue and green packet,规划 + Self,3,116,I117_Small_translucent_blue_and_green_packet,0.8101200,0.0000000,0.1839080,0.0000000
+mushroom-coffee_room,117,Small translucent blue and green packet,无规划初稿,3,100,I117_Small_translucent_blue_and_green_packet,0.7627600,0.0000000,0.2068970,0.0000000
+mushroom-coffee_room,117,Small translucent blue and green packet,无规划 + Self,3,100,I117_Small_translucent_blue_and_green_packet,0.7627600,0.0000000,0.2068970,0.0000000
+mushroom-coffee_room,102,Narrow exposed floor channel beside service hatch,规划初稿,3,102,I102_Narrow_exposed_floor_channel_beside_service_hatch,0.5108500,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,102,Narrow exposed floor channel beside service hatch,Vanilla Agent,3,103,A45_Floor_service_access,0.7465500,0.0000000,0.0490200,0.0000000
+mushroom-coffee_room,102,Narrow exposed floor channel beside service hatch,3DHome · Guided,3,102,I102_Narrow_exposed_floor_channel_beside_service_hatch,0.5108500,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,102,Narrow exposed floor channel beside service hatch,规划 + Self,3,102,I102_Narrow_exposed_floor_channel_beside_service_hatch,0.5108500,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,102,Narrow exposed floor channel beside service hatch,无规划初稿,3,76,I102_Narrow_exposed_floor_channel_beside_service_hatch,0.6411300,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,102,Narrow exposed floor channel beside service hatch,无规划 + Self,3,76,I102_Narrow_exposed_floor_channel_beside_service_hatch,0.6411300,0.0000000,0.0000000,0.0000000
+replica-room0,10,Black baseboard behind armchairs,规划初稿,15,10,I10_Black_baseboard_behind_armchairs,0.6815100,0.0113150,0.0551310,0.0000000
+replica-room0,10,Black baseboard behind armchairs,Vanilla Agent,15,18,I018_Chair_window_wall,0.4128700,0.0113150,0.4763150,0.0000000
+replica-room0,10,Black baseboard behind armchairs,3DHome · Guided,15,10,I10_Black_baseboard_behind_armchairs,0.6302900,0.0113150,0.1174250,0.0000000
+replica-room0,10,Black baseboard behind armchairs,规划 + Self,15,10,I10_Black_baseboard_behind_armchairs,0.6792900,0.0113150,0.0573530,0.0000000
+replica-room0,10,Black baseboard behind armchairs,无规划初稿,15,11,I010_Black_baseboard_behind_armchairs,0.7286700,0.0083410,0.0224570,0.0000000
+replica-room0,10,Black baseboard behind armchairs,无规划 + Self,15,11,I010_Black_baseboard_behind_armchairs,0.7002500,0.0083410,0.0582890,0.0000000
+replica-room0,21,Large rectangular window assembly along sofa wall,规划初稿,20,25,I21_Large_rectangular_window_assembly_along_sofa_wall,0.7587000,0.0047180,0.0006490,0.0000000
+replica-room0,21,Large rectangular window assembly along sofa wall,Vanilla Agent,20,22,I022_North_blind_2,0.6051500,0.0000000,0.0297950,0.0000000
+replica-room0,21,Large rectangular window assembly along sofa wall,3DHome · Guided,20,25,I21_Large_rectangular_window_assembly_along_sofa_wall,0.8401400,0.0013510,0.0006490,0.0000000
+replica-room0,21,Large rectangular window assembly along sofa wall,规划 + Self,20,25,I21_Large_rectangular_window_assembly_along_sofa_wall,0.7013500,0.0026580,0.0006490,0.0000000
+replica-room0,21,Large rectangular window assembly along sofa wall,无规划初稿,20,25,I021_Large_rectangular_window_assembly_along_sofa_wall,0.9093100,0.0000000,0.1135840,0.0000000
+replica-room0,21,Large rectangular window assembly along sofa wall,无规划 + Self,20,25,I021_Large_rectangular_window_assembly_along_sofa_wall,0.9556200,0.0000000,0.1135840,0.0000000
+replica-room0,24,Middle blue-gray blind along sofa wall,规划初稿,19,29,I24_Middle_blue_gray_blind_along_sofa_wall,0.8850300,0.0000000,0.0000000,0.0000000
+replica-room0,24,Middle blue-gray blind along sofa wall,Vanilla Agent,19,22,I022_North_blind_2,0.9906500,0.0000000,0.0000000,0.0000000
+replica-room0,24,Middle blue-gray blind along sofa wall,3DHome · Guided,19,29,I24_Middle_blue_gray_blind_along_sofa_wall,0.8876100,0.0000000,0.0000000,0.0000000
+replica-room0,24,Middle blue-gray blind along sofa wall,规划 + Self,19,29,I24_Middle_blue_gray_blind_along_sofa_wall,0.9161600,0.0000000,0.0000000,0.0000000
+replica-room0,24,Middle blue-gray blind along sofa wall,无规划初稿,19,29,I024_Middle_blue-gray_blind_along_sofa_wall,0.8737600,0.0000000,0.0000000,0.0000000
+replica-room0,24,Middle blue-gray blind along sofa wall,无规划 + Self,19,29,I024_Middle_blue-gray_blind_along_sofa_wall,0.8790800,0.0000000,0.0000000,0.0000000
+replica-room0,25,Fourth blue-gray blind along sofa wall,规划初稿,20,30,I25_Fourth_blue_gray_blind_along_sofa_wall,0.8873800,0.0066850,0.0000000,0.0000000
+replica-room0,25,Fourth blue-gray blind along sofa wall,Vanilla Agent,20,21,I021_North_blind_1,0.8673200,0.0000000,0.0991110,0.0000000
+replica-room0,25,Fourth blue-gray blind along sofa wall,3DHome · Guided,20,30,I25_Fourth_blue_gray_blind_along_sofa_wall,0.8835900,0.0070440,0.0000000,0.0000000
+replica-room0,25,Fourth blue-gray blind along sofa wall,规划 + Self,20,30,I25_Fourth_blue_gray_blind_along_sofa_wall,0.9118200,0.0042250,0.0000000,0.0000000
+replica-room0,25,Fourth blue-gray blind along sofa wall,无规划初稿,20,30,I025_Fourth_blue-gray_blind_along_sofa_wall,0.8266100,0.0000000,0.0030960,0.0000000
+replica-room0,25,Fourth blue-gray blind along sofa wall,无规划 + Self,20,30,I025_Fourth_blue-gray_blind_along_sofa_wall,0.8304400,0.0000000,0.0030960,0.0000000
+replica-room0,26,Blue-gray blind nearest corner lamp on sofa wall,规划初稿,16,31,I26_Blue_gray_blind_nearest_corner_lamp_on_sofa_wall,0.7946000,0.0668040,0.0033940,0.0000000
+replica-room0,26,Blue-gray blind nearest corner lamp on sofa wall,Vanilla Agent,16,20,I020_North_blind_0,0.5480600,0.0142230,0.3669270,0.0000000
+replica-room0,26,Blue-gray blind nearest corner lamp on sofa wall,3DHome · Guided,16,31,I26_Blue_gray_blind_nearest_corner_lamp_on_sofa_wall,0.7538000,0.0750080,0.0033940,0.0000000
+replica-room0,26,Blue-gray blind nearest corner lamp on sofa wall,规划 + Self,16,31,I26_Blue_gray_blind_nearest_corner_lamp_on_sofa_wall,0.8192300,0.0522320,0.0033940,0.0000000
+replica-room0,26,Blue-gray blind nearest corner lamp on sofa wall,无规划初稿,16,31,I026_Blue-gray_blind_nearest_corner_lamp_on_sofa_wall,0.6644800,0.0199730,0.0158600,0.0000000
+replica-room0,26,Blue-gray blind nearest corner lamp on sofa wall,无规划 + Self,16,31,I026_Blue-gray_blind_nearest_corner_lamp_on_sofa_wall,0.6675300,0.0199730,0.0158600,0.0000000
+replica-room0,27,Three-section window assembly behind armchairs,规划初稿,20,32,I27_Three_section_window_assembly_behind_armchairs,0.5144400,0.0000000,0.1268530,0.0000000
+replica-room0,27,Three-section window assembly behind armchairs,Vanilla Agent,20,25,I025_East_window_reveal,0.5777900,0.0000000,0.3540580,0.0000000
+replica-room0,27,Three-section window assembly behind armchairs,3DHome · Guided,20,32,I27_Three_section_window_assembly_behind_armchairs,0.5407100,0.0000000,0.1271710,0.0000000
+replica-room0,27,Three-section window assembly behind armchairs,规划 + Self,20,32,I27_Three_section_window_assembly_behind_armchairs,0.4648400,0.0000000,0.1279090,0.0000000
+replica-room0,27,Three-section window assembly behind armchairs,无规划初稿,20,5,I005_White_end_wall_behind_pair_of_armchairs,0.6886200,0.0000000,0.5806210,0.0000000
+replica-room0,27,Three-section window assembly behind armchairs,无规划 + Self,20,5,I005_White_end_wall_behind_pair_of_armchairs,0.6886200,0.0000000,0.5813840,0.0000000
+replica-room0,37,Large recessed rectangular ceiling light over seating area,规划初稿,10,40,I37_Large_recessed_rectangular_ceiling_light_over_seating_ar,0.9974000,0.0000000,0.0000000,0.0000000
+replica-room0,37,Large recessed rectangular ceiling light over seating area,Vanilla Agent,10,37,I037_Recessed_troffer_2,0.9585800,0.0000000,0.0000000,0.0000000
+replica-room0,37,Large recessed rectangular ceiling light over seating area,3DHome · Guided,10,40,I37_Large_recessed_rectangular_ceiling_light_over_seating_ar,0.9974000,0.0000000,0.0000000,0.0000000
+replica-room0,37,Large recessed rectangular ceiling light over seating area,规划 + Self,10,40,I37_Large_recessed_rectangular_ceiling_light_over_seating_ar,0.9974000,0.0000000,0.0000000,0.0000000
+replica-room0,37,Large recessed rectangular ceiling light over seating area,无规划初稿,10,41,I037_Large_recessed_rectangular_ceiling_light_over_seating_,0.9751600,0.0000000,0.0000000,0.0000000
+replica-room0,37,Large recessed rectangular ceiling light over seating area,无规划 + Self,10,41,I037_Large_recessed_rectangular_ceiling_light_over_seating_,0.9751600,0.0000000,0.0000000,0.0000000
+replica-room0,38,Recessed rectangular ceiling light near armchair windows,规划初稿,13,41,I38_Recessed_rectangular_ceiling_light_near_armchair_windows,0.8592000,0.0000000,0.7305580,0.0000000
+replica-room0,38,Recessed rectangular ceiling light near armchair windows,Vanilla Agent,13,38,I038_Recessed_troffer_3,0.9335000,0.0000000,0.7635950,0.0000000
+replica-room0,38,Recessed rectangular ceiling light near armchair windows,3DHome · Guided,13,41,I38_Recessed_rectangular_ceiling_light_near_armchair_windows,0.8592000,0.0000000,0.7305580,0.0000000
+replica-room0,38,Recessed rectangular ceiling light near armchair windows,规划 + Self,13,41,I38_Recessed_rectangular_ceiling_light_near_armchair_windows,0.8592000,0.0000000,0.7305580,0.0000000
+replica-room0,38,Recessed rectangular ceiling light near armchair windows,无规划初稿,13,42,I038_Recessed_rectangular_ceiling_light_near_armchair_windo,0.8763700,0.0000000,0.7094640,0.0000000
+replica-room0,38,Recessed rectangular ceiling light near armchair windows,无规划 + Self,13,42,I038_Recessed_rectangular_ceiling_light_near_armchair_windo,0.8763700,0.0000000,0.7094640,0.0000000
+replica-room0,57,White two-seat sofa beneath boat canvas,规划初稿,19,60,I57_White_two_seat_sofa_beneath_boat_canvas,0.9280000,0.0533990,0.0187440,0.0000000
+replica-room0,57,White two-seat sofa beneath boat canvas,Vanilla Agent,19,48,I048_Canoe_sofa,0.9511600,0.0054360,0.2455990,0.0000000
+replica-room0,57,White two-seat sofa beneath boat canvas,3DHome · Guided,19,60,I57_White_two_seat_sofa_beneath_boat_canvas,0.9221900,0.0399740,0.0365280,0.0000000
+replica-room0,57,White two-seat sofa beneath boat canvas,规划 + Self,19,60,I57_White_two_seat_sofa_beneath_boat_canvas,0.9254500,0.0539480,0.0192460,0.0000000
+replica-room0,57,White two-seat sofa beneath boat canvas,无规划初稿,19,53,I057_White_two-seat_sofa_beneath_boat_canvas,0.9182100,0.0543100,0.0220970,0.0000000
+replica-room0,57,White two-seat sofa beneath boat canvas,无规划 + Self,19,53,I057_White_two-seat_sofa_beneath_boat_canvas,0.9235900,0.0546720,0.0201270,0.0000000
+replica-room0,58,Charcoal ribbed cushion at chair end of boat sofa,规划初稿,17,62,I58_Charcoal_ribbed_cushion_at_chair_end_of_boat_sofa,0.7438600,0.0855260,0.0034860,0.0000000
+replica-room0,58,Charcoal ribbed cushion at chair end of boat sofa,Vanilla Agent,17,52,I052_Wheat_print,0.5058900,0.0010870,0.5889070,0.0000000
+replica-room0,58,Charcoal ribbed cushion at chair end of boat sofa,3DHome · Guided,17,62,I58_Charcoal_ribbed_cushion_at_chair_end_of_boat_sofa,0.5204200,0.0713340,0.3461150,0.0000000
+replica-room0,58,Charcoal ribbed cushion at chair end of boat sofa,规划 + Self,17,62,I58_Charcoal_ribbed_cushion_at_chair_end_of_boat_sofa,0.7451400,0.0871240,0.0034860,0.0000000
+replica-room0,58,Charcoal ribbed cushion at chair end of boat sofa,无规划初稿,17,55,I058_Charcoal_ribbed_cushion_at_chair_end_of_boat_sofa,0.3612300,0.1729300,0.2590950,0.0000000
+replica-room0,58,Charcoal ribbed cushion at chair end of boat sofa,无规划 + Self,17,55,I058_Charcoal_ribbed_cushion_at_chair_end_of_boat_sofa,0.6214000,0.0307890,0.1834390,0.0000000
+replica-room0,59,Cream cushion with muted green woodland print,规划初稿,17,63,I59_Cream_cushion_with_muted_green_woodland_print,0.4701000,0.3483130,0.0060300,0.0000000
+replica-room0,59,Cream cushion with muted green woodland print,Vanilla Agent,17,52,I052_Wheat_print,0.6956900,0.1853440,0.1260800,0.0000000
+replica-room0,59,Cream cushion with muted green woodland print,3DHome · Guided,17,63,I59_Cream_cushion_with_muted_green_woodland_print,0.6418700,0.2275310,0.2594660,0.0000000
+replica-room0,59,Cream cushion with muted green woodland print,规划 + Self,17,63,I59_Cream_cushion_with_muted_green_woodland_print,0.7018700,0.1427910,0.0000000,0.0000000
+replica-room0,59,Cream cushion with muted green woodland print,无规划初稿,17,56,I059_Cream_cushion_with_muted_green_woodland_print,0.5676100,0.3187790,0.3746500,0.0000000
+replica-room0,59,Cream cushion with muted green woodland print,无规划 + Self,17,56,I059_Cream_cushion_with_muted_green_woodland_print,0.8298400,0.0385710,0.0001820,0.0000000
+replica-room0,67,White two-seat sofa beneath long windows,规划初稿,20,61,I67_White_two_seat_sofa_beneath_long_windows,0.8117800,0.0331810,0.0910300,0.0000000
+replica-room0,67,White two-seat sofa beneath long windows,Vanilla Agent,20,53,I053_Window_sofa,0.8240300,0.0499180,0.1476200,0.0000000
+replica-room0,67,White two-seat sofa beneath long windows,3DHome · Guided,20,61,I67_White_two_seat_sofa_beneath_long_windows,0.8104600,0.0270770,0.0998280,0.0000000
+replica-room0,67,White two-seat sofa beneath long windows,规划 + Self,20,61,I67_White_two_seat_sofa_beneath_long_windows,0.8480900,0.0341750,0.0640190,0.0000000
+replica-room0,67,White two-seat sofa beneath long windows,无规划初稿,20,54,I067_White_two-seat_sofa_beneath_long_windows,0.8126800,0.0325630,0.1168900,0.0000000
+replica-room0,67,White two-seat sofa beneath long windows,无规划 + Self,20,54,I067_White_two-seat_sofa_beneath_long_windows,0.9208800,0.0286580,0.0268610,0.0000000
+replica-room0,68,Brown-gray textured throw draped over window sofa arm,规划初稿,18,68,I68_Brown_gray_textured_throw_draped_over_window_sofa_arm,0.8865200,0.0266950,0.0239160,0.0000000
+replica-room0,68,Brown-gray textured throw draped over window sofa arm,Vanilla Agent,18,56,I056_Faux_fur_throw,0.8930900,0.0262560,0.1805350,0.0000000
+replica-room0,68,Brown-gray textured throw draped over window sofa arm,3DHome · Guided,18,68,I68_Brown_gray_textured_throw_draped_over_window_sofa_arm,0.9677200,0.0063890,0.0236220,0.0000000
+replica-room0,68,Brown-gray textured throw draped over window sofa arm,规划 + Self,18,68,I68_Brown_gray_textured_throw_draped_over_window_sofa_arm,0.7894800,0.0218660,0.0175310,0.0000000
+replica-room0,68,Brown-gray textured throw draped over window sofa arm,无规划初稿,18,66,I068_Brown-gray_textured_throw_draped_over_window_sofa_arm,0.9670400,0.0179580,0.0696320,0.0000000
+replica-room0,68,Brown-gray textured throw draped over window sofa arm,无规划 + Self,18,66,I068_Brown-gray_textured_throw_draped_over_window_sofa_arm,0.9374600,0.0181660,0.0074860,0.0000000
+replica-room0,69,Shiny mottled gold and gray cushion on throw,规划初稿,19,69,I69_Shiny_mottled_gold_and_gray_cushion_on_throw,0.7158200,0.1275500,0.0276780,0.0000000
+replica-room0,69,Shiny mottled gold and gray cushion on throw,Vanilla Agent,19,57,I057_Bronze_brocade,0.7136700,0.0973000,0.1456230,0.0000000
+replica-room0,69,Shiny mottled gold and gray cushion on throw,3DHome · Guided,19,69,I69_Shiny_mottled_gold_and_gray_cushion_on_throw,0.7295800,0.1533720,0.0481000,0.0000000
+replica-room0,69,Shiny mottled gold and gray cushion on throw,规划 + Self,19,69,I69_Shiny_mottled_gold_and_gray_cushion_on_throw,0.7898900,0.0544130,0.0256500,0.0000000
+replica-room0,69,Shiny mottled gold and gray cushion on throw,无规划初稿,19,59,I069_Shiny_mottled_gold_and_gray_cushion_on_throw,0.5375100,0.2461410,0.0199840,0.0000000
+replica-room0,69,Shiny mottled gold and gray cushion on throw,无规划 + Self,19,59,I069_Shiny_mottled_gold_and_gray_cushion_on_throw,0.8506600,0.0420170,0.0137860,0.0000000
+replica-room0,70,Cream cushion with dark tree silhouette on window sofa,规划初稿,20,66,I70_Cream_cushion_with_dark_tree_silhouette_on_window_sofa,0.6832500,0.2129910,0.0027010,0.0000000
+replica-room0,70,Cream cushion with dark tree silhouette on window sofa,Vanilla Agent,20,55,I055_Tree_embroidered,0.6176000,0.2844840,0.4079160,0.0000000
+replica-room0,70,Cream cushion with dark tree silhouette on window sofa,3DHome · Guided,20,66,I70_Cream_cushion_with_dark_tree_silhouette_on_window_sofa,0.7591000,0.1304020,0.0095340,0.0000000
+replica-room0,70,Cream cushion with dark tree silhouette on window sofa,规划 + Self,20,66,I70_Cream_cushion_with_dark_tree_silhouette_on_window_sofa,0.8306400,0.1022080,0.0066880,0.0000000
+replica-room0,70,Cream cushion with dark tree silhouette on window sofa,无规划初稿,20,60,I070_Cream_cushion_with_dark_tree_silhouette_on_window_sofa,0.6110500,0.2829440,0.0313570,0.0000000
+replica-room0,70,Cream cushion with dark tree silhouette on window sofa,无规划 + Self,20,60,I070_Cream_cushion_with_dark_tree_silhouette_on_window_sofa,0.9429400,0.0360670,0.0062770,0.0000000
+replica-room0,71,Rust orange square cushion on window sofa,规划初稿,20,67,I71_Rust_orange_square_cushion_on_window_sofa,0.7871800,0.0259130,0.0012200,0.0000000
+replica-room0,71,Rust orange square cushion on window sofa,Vanilla Agent,20,55,I055_Tree_embroidered,0.3346900,0.4998560,0.2774370,0.0000000
+replica-room0,71,Rust orange square cushion on window sofa,3DHome · Guided,20,67,I71_Rust_orange_square_cushion_on_window_sofa,0.6817500,0.0315500,0.0232270,0.0000000
+replica-room0,71,Rust orange square cushion on window sofa,规划 + Self,20,67,I71_Rust_orange_square_cushion_on_window_sofa,0.7416800,0.0160160,0.0065180,0.0000000
+replica-room0,71,Rust orange square cushion on window sofa,无规划初稿,20,61,I071_Rust_orange_square_cushion_on_window_sofa,0.4157100,0.2223160,0.0967110,0.0000000
+replica-room0,71,Rust orange square cushion on window sofa,无规划 + Self,20,61,I071_Rust_orange_square_cushion_on_window_sofa,0.7763400,0.0808200,0.0136420,0.0000000
+replica-room0,73,Left cream wingback armchair facing coffee table,规划初稿,20,71,I73_Left_cream_wingback_armchair_facing_coffee_table,0.8764300,0.0941010,0.0902630,0.0000000
+replica-room0,73,Left cream wingback armchair facing coffee table,Vanilla Agent,20,60,I060_Wingback_1,0.8274800,0.2120710,0.0791700,0.0000000
+replica-room0,73,Left cream wingback armchair facing coffee table,3DHome · Guided,20,71,I73_Left_cream_wingback_armchair_facing_coffee_table,0.8632400,0.0842020,0.0755440,0.0000000
+replica-room0,73,Left cream wingback armchair facing coffee table,规划 + Self,20,71,I73_Left_cream_wingback_armchair_facing_coffee_table,0.8986600,0.0709910,0.0537110,0.0000000
+replica-room0,73,Left cream wingback armchair facing coffee table,无规划初稿,20,64,I073_Left_cream_wingback_armchair_facing_coffee_table,0.8728400,0.0685660,0.0666260,0.0000000
+replica-room0,73,Left cream wingback armchair facing coffee table,无规划 + Self,20,64,I073_Left_cream_wingback_armchair_facing_coffee_table,0.8875100,0.0819450,0.0426410,0.0000000
+replica-room0,74,Right cream wingback armchair facing coffee table,规划初稿,20,73,I74_Right_cream_wingback_armchair_facing_coffee_table,0.8999800,0.0734980,0.0423860,0.0000000
+replica-room0,74,Right cream wingback armchair facing coffee table,Vanilla Agent,20,58,I058_Wingback_0,0.9177700,0.1764690,0.0100620,0.0000000
+replica-room0,74,Right cream wingback armchair facing coffee table,3DHome · Guided,20,73,I74_Right_cream_wingback_armchair_facing_coffee_table,0.8981500,0.0736510,0.0216770,0.0000000
+replica-room0,74,Right cream wingback armchair facing coffee table,规划 + Self,20,73,I74_Right_cream_wingback_armchair_facing_coffee_table,0.9140600,0.0747480,0.0223370,0.0000000
+replica-room0,74,Right cream wingback armchair facing coffee table,无规划初稿,20,65,I074_Right_cream_wingback_armchair_facing_coffee_table,0.9178600,0.0473160,0.0396690,0.0000000
+replica-room0,74,Right cream wingback armchair facing coffee table,无规划 + Self,20,65,I074_Right_cream_wingback_armchair_facing_coffee_table,0.9221800,0.0602640,0.0192350,0.0000000
+replica-room0,83,Large pale beige and gray geometric-patterned rug,规划初稿,20,86,I83_Large_pale_beige_and_gray_geometric_patterned_rug,0.9493700,0.0007520,0.0004810,0.0000000
+replica-room0,83,Large pale beige and gray geometric-patterned rug,Vanilla Agent,20,2,I002_Faded_quatrefoil_rug,0.9139100,0.0000000,0.0842790,0.0000000
+replica-room0,83,Large pale beige and gray geometric-patterned rug,3DHome · Guided,20,86,I83_Large_pale_beige_and_gray_geometric_patterned_rug,0.9488200,0.0007520,0.0014580,0.0000000
+replica-room0,83,Large pale beige and gray geometric-patterned rug,规划 + Self,20,86,I83_Large_pale_beige_and_gray_geometric_patterned_rug,0.9480100,0.0007520,0.0019790,0.0000000
+replica-room0,83,Large pale beige and gray geometric-patterned rug,无规划初稿,20,52,I083_Large_pale_beige_and_gray_geometric-patterned_rug,0.9960400,0.0000000,0.0009370,0.0000000
+replica-room0,83,Large pale beige and gray geometric-patterned rug,无规划 + Self,20,52,I083_Large_pale_beige_and_gray_geometric-patterned_rug,0.9926700,0.0000000,0.0023380,0.0000000
+replica-room0,86,Oval rustic brown coffee table with dark metal bands,规划初稿,20,89,I86_Oval_rustic_brown_coffee_table_with_dark_metal_bands,0.8273600,0.1547270,0.0154490,0.0000000
+replica-room0,86,Oval rustic brown coffee table with dark metal bands,Vanilla Agent,20,81,I081_Oval_industrial_coffee_table,0.9292300,0.0341200,0.0420720,0.0000000
+replica-room0,86,Oval rustic brown coffee table with dark metal bands,3DHome · Guided,20,89,I86_Oval_rustic_brown_coffee_table_with_dark_metal_bands,0.8381600,0.1542820,0.0164570,0.0000000
+replica-room0,86,Oval rustic brown coffee table with dark metal bands,规划 + Self,20,89,I86_Oval_rustic_brown_coffee_table_with_dark_metal_bands,0.8291200,0.1705970,0.0146620,0.0000000
+replica-room0,86,Oval rustic brown coffee table with dark metal bands,无规划初稿,20,89,I086_Oval_rustic_brown_coffee_table_with_dark_metal_bands,0.8168700,0.1620060,0.0368420,0.0000000
+replica-room0,86,Oval rustic brown coffee table with dark metal bands,无规划 + Self,20,89,I086_Oval_rustic_brown_coffee_table_with_dark_metal_bands,0.8168300,0.1626840,0.0347430,0.0000000
+replica-room0,88,Tall yellow flower and leafy branch arrangement,规划初稿,20,91,I88_Tall_yellow_flower_and_leafy_branch_arrangement,0.4922600,0.5607920,0.0592570,0.0000000
+replica-room0,88,Tall yellow flower and leafy branch arrangement,Vanilla Agent,20,87,I087_Pebble_vase_and_ginkgo,0.6130200,0.5308140,0.0425710,0.0000000
+replica-room0,88,Tall yellow flower and leafy branch arrangement,3DHome · Guided,20,91,I88_Tall_yellow_flower_and_leafy_branch_arrangement,0.6870200,0.3754870,0.0687870,0.0000000
+replica-room0,88,Tall yellow flower and leafy branch arrangement,规划 + Self,20,91,I88_Tall_yellow_flower_and_leafy_branch_arrangement,0.6068100,0.4209230,0.0549330,0.0000000
+replica-room0,88,Tall yellow flower and leafy branch arrangement,无规划初稿,20,96,I088_Tall_yellow_flower_and_leafy_branch_arrangement,0.5135600,0.5075080,0.0309070,0.0000000
+replica-room0,88,Tall yellow flower and leafy branch arrangement,无规划 + Self,20,96,I088_Tall_yellow_flower_and_leafy_branch_arrangement,0.5036100,0.5005620,0.0137890,0.0000000
+replica-room0,89,White rounded patterned ceramic pot with brown open rim,规划初稿,20,94,I89_White_rounded_patterned_ceramic_pot_with_brown_open_rim,0.9322100,0.0254890,0.0000000,0.0000000
+replica-room0,89,White rounded patterned ceramic pot with brown open rim,Vanilla Agent,20,84,I084_Dotted_stoneware_jar,0.8303400,0.1255740,0.0000000,0.0000000
+replica-room0,89,White rounded patterned ceramic pot with brown open rim,3DHome · Guided,20,94,I89_White_rounded_patterned_ceramic_pot_with_brown_open_rim,0.9349300,0.0381940,0.0000000,0.0000000
+replica-room0,89,White rounded patterned ceramic pot with brown open rim,规划 + Self,20,94,I89_White_rounded_patterned_ceramic_pot_with_brown_open_rim,0.9332000,0.0548960,0.0000000,0.0000000
+replica-room0,89,White rounded patterned ceramic pot with brown open rim,无规划初稿,20,92,I089_White_rounded_patterned_ceramic_pot_with_brown_open_ri,0.8410800,0.1393460,0.0000000,0.0000000
+replica-room0,89,White rounded patterned ceramic pot with brown open rim,无规划 + Self,20,92,I089_White_rounded_patterned_ceramic_pot_with_brown_open_ri,0.8348000,0.1466840,0.0000000,0.0000000
+replica-room0,77,White drum-shade lamp at window sofa and armchair corner,规划初稿,14,76,I77_White_drum_shade_lamp_at_window_sofa_and_armchair_corner,0.7875700,0.1831250,0.0076610,0.0000000
+replica-room0,77,White drum-shade lamp at window sofa and armchair corner,Vanilla Agent,14,79,I079_Crystal_table_lamp,0.8069700,0.2145000,0.0332450,0.0000000
+replica-room0,77,White drum-shade lamp at window sofa and armchair corner,3DHome · Guided,14,76,I77_White_drum_shade_lamp_at_window_sofa_and_armchair_corner,0.7875700,0.1784980,0.0133380,0.0000000
+replica-room0,77,White drum-shade lamp at window sofa and armchair corner,规划 + Self,14,76,I77_White_drum_shade_lamp_at_window_sofa_and_armchair_corner,0.7875700,0.1831250,0.0098250,0.0000000
+replica-room0,77,White drum-shade lamp at window sofa and armchair corner,无规划初稿,14,83,I077_White_drum-shade_lamp_at_window_sofa_and_armchair_corn,0.8414600,0.1848870,0.0343920,0.0000000
+replica-room0,77,White drum-shade lamp at window sofa and armchair corner,无规划 + Self,14,83,I077_White_drum-shade_lamp_at_window_sofa_and_armchair_corn,0.8414600,0.1848870,0.0343920,0.0000000
+replica-room0,76,Light blue rectangular lumbar cushion on right chair,规划初稿,3,74,I76_Light_blue_rectangular_lumbar_cushion_on_right_chair,0.8324100,0.0000000,0.0000000,0.0000000
+replica-room0,76,Light blue rectangular lumbar cushion on right chair,Vanilla Agent,3,59,I059_Duck_egg_lumbar,0.8226100,0.0000000,0.0000000,0.0000000
+replica-room0,76,Light blue rectangular lumbar cushion on right chair,3DHome · Guided,3,74,I76_Light_blue_rectangular_lumbar_cushion_on_right_chair,0.8482500,0.0000000,0.0000000,0.0000000
+replica-room0,76,Light blue rectangular lumbar cushion on right chair,规划 + Self,3,74,I76_Light_blue_rectangular_lumbar_cushion_on_right_chair,0.7962100,0.0000000,0.0098040,0.0000000
+replica-room0,76,Light blue rectangular lumbar cushion on right chair,无规划初稿,3,63,I076_Light_blue_rectangular_lumbar_cushion_on_right_chair,0.8976300,0.0000000,0.0000000,0.0000000
+replica-room0,76,Light blue rectangular lumbar cushion on right chair,无规划 + Self,3,63,I076_Light_blue_rectangular_lumbar_cushion_on_right_chair,0.9645600,0.0000000,0.0000000,0.0000000
+replica-room0,72,Dark brown open basket beside window sofa,规划初稿,5,70,I72_Dark_brown_open_basket_beside_window_sofa,0.9529300,0.0517440,0.0568170,0.0000000
+replica-room0,72,Dark brown open basket beside window sofa,Vanilla Agent,5,80,I080_Woven_storage_basket,0.6138100,0.3266320,0.0363440,0.0000000
+replica-room0,72,Dark brown open basket beside window sofa,3DHome · Guided,5,70,I72_Dark_brown_open_basket_beside_window_sofa,0.9493700,0.0478660,0.0609440,0.0000000
+replica-room0,72,Dark brown open basket beside window sofa,规划 + Self,5,70,I72_Dark_brown_open_basket_beside_window_sofa,0.9534200,0.0517440,0.0626920,0.0000000
+replica-room0,72,Dark brown open basket beside window sofa,无规划初稿,5,69,I072_Dark_brown_open_basket_beside_window_sofa,0.9516100,0.0846150,0.0641040,0.0000000
+replica-room0,72,Dark brown open basket beside window sofa,无规划 + Self,5,69,I072_Dark_brown_open_basket_beside_window_sofa,0.8664300,0.0812900,0.1497470,0.0000000
+replica-room0,87,Clear narrow-neck glass vase with rounded base on coffee table,规划初稿,12,90,I87_Clear_narrow_neck_glass_vase_with_rounded_base_on_coffee,0.7625300,0.0646740,0.0250290,0.0000000
+replica-room0,87,Clear narrow-neck glass vase with rounded base on coffee table,Vanilla Agent,12,87,I087_Pebble_vase_and_ginkgo,0.6822200,0.1140720,0.0025250,0.0000000
+replica-room0,87,Clear narrow-neck glass vase with rounded base on coffee table,3DHome · Guided,12,90,I87_Clear_narrow_neck_glass_vase_with_rounded_base_on_coffee,0.7820900,0.0646740,0.0274800,0.0000000
+replica-room0,87,Clear narrow-neck glass vase with rounded base on coffee table,规划 + Self,12,90,I87_Clear_narrow_neck_glass_vase_with_rounded_base_on_coffee,0.7614900,0.0646740,0.0274800,0.0000000
+replica-room0,87,Clear narrow-neck glass vase with rounded base on coffee table,无规划初稿,12,95,I087_Clear_narrow-neck_glass_vase_with_rounded_base_on_coff,0.7249400,0.0555760,0.0576040,0.0000000
+replica-room0,87,Clear narrow-neck glass vase with rounded base on coffee table,无规划 + Self,12,95,I087_Clear_narrow-neck_glass_vase_with_rounded_base_on_coff,0.7266600,0.0555760,0.0576040,0.0000000
+arkit-48018375,124,Brown leaning volume near center of top shelf,规划初稿,3,13,I008_White_partition_return_at_hallway_beside_bookcase,0.5067900,0.0000000,1.0000000,0.0000000
+arkit-48018375,124,Brown leaning volume near center of top shelf,Vanilla Agent,3,77,I077_Secretary_bookcase,0.3404000,0.0000000,1.0000000,0.0000000
+arkit-48018375,124,Brown leaning volume near center of top shelf,3DHome · Guided,3,12,I008_White_partition_return_at_hallway_beside_bookcase,0.5067900,0.0000000,1.0000000,0.0000000
+arkit-48018375,124,Brown leaning volume near center of top shelf,规划 + Self,3,11,I008_White_partition_return_at_hallway_beside_bookcase,0.5067900,0.0000000,1.0000000,0.0000000
+arkit-48018375,124,Brown leaning volume near center of top shelf,无规划初稿,3,128,I123_Black_upright_volume_with_white_edged_spine,0.6562000,0.0203210,0.0119810,0.0000000
+arkit-48018375,124,Brown leaning volume near center of top shelf,无规划 + Self,3,128,I123_Black_upright_volume_with_white_edged_spine,0.6562000,0.0000000,0.0119810,0.0000000
+arkit-48018375,127,Orange spined disc case toward left of middle shelf,规划初稿,3,13,I008_White_partition_return_at_hallway_beside_bookcase,0.3333300,0.0000000,1.0000000,0.0000000
+arkit-48018375,127,Orange spined disc case toward left of middle shelf,Vanilla Agent,3,96,I096_Film_case,0.2060300,0.0000000,0.9987530,0.0000000
+arkit-48018375,127,Orange spined disc case toward left of middle shelf,3DHome · Guided,3,12,I008_White_partition_return_at_hallway_beside_bookcase,0.3333300,0.0000000,1.0000000,0.0000000
+arkit-48018375,127,Orange spined disc case toward left of middle shelf,规划 + Self,3,11,I008_White_partition_return_at_hallway_beside_bookcase,0.3333300,0.0000000,1.0000000,0.0000000
+arkit-48018375,127,Orange spined disc case toward left of middle shelf,无规划初稿,3,117,I114_Tall_brown_bookcase_with_drop_front_and_lower_cupboar,0.1870300,0.0121210,0.5054030,0.0000000
+arkit-48018375,127,Orange spined disc case toward left of middle shelf,无规划 + Self,3,117,I114_Tall_brown_bookcase_with_drop_front_and_lower_cupboar,0.1870300,0.0000000,0.5054030,0.0000000
+arkit-48018375,114,Tall brown bookcase with drop front and lower cupboard,规划初稿,5,61,I114_Tall_brown_bookcase_with_drop_front_and_lower_cupbo,0.8822500,0.0273570,0.0546990,0.0000000
+arkit-48018375,114,Tall brown bookcase with drop front and lower cupboard,Vanilla Agent,5,77,I077_Secretary_bookcase,0.9111500,0.0015030,0.1268240,0.0000000
+arkit-48018375,114,Tall brown bookcase with drop front and lower cupboard,3DHome · Guided,5,60,I114_Tall_brown_bookcase_with_drop_front_and_lower_cupbo,0.8822500,0.0273570,0.0546990,0.0000000
+arkit-48018375,114,Tall brown bookcase with drop front and lower cupboard,规划 + Self,5,59,I114_Tall_brown_bookcase_with_drop_front_and_lower_cupbo,0.8822500,0.0273570,0.0546990,0.0000000
+arkit-48018375,114,Tall brown bookcase with drop front and lower cupboard,无规划初稿,5,117,I114_Tall_brown_bookcase_with_drop_front_and_lower_cupboar,0.9466400,0.0465850,0.0347540,0.0000000
+arkit-48018375,114,Tall brown bookcase with drop front and lower cupboard,无规划 + Self,5,117,I114_Tall_brown_bookcase_with_drop_front_and_lower_cupboar,0.9466400,0.0465850,0.0347540,0.0000000
+arkit-48018375,150,Low wooden TV console with open shelves and doors,规划初稿,7,62,I150_Low_wooden_TV_console_with_open_shelves_and_doors,0.9081300,0.0320070,0.1258580,0.0000000
+arkit-48018375,150,Low wooden TV console with open shelves and doors,Vanilla Agent,7,159,I159_Media_console,0.7363900,0.4501310,0.0831640,0.0000000
+arkit-48018375,150,Low wooden TV console with open shelves and doors,3DHome · Guided,7,61,I150_Low_wooden_TV_console_with_open_shelves_and_doors,0.9118800,0.0348570,0.1269640,0.0000000
+arkit-48018375,150,Low wooden TV console with open shelves and doors,规划 + Self,7,60,I150_Low_wooden_TV_console_with_open_shelves_and_doors,0.9241800,0.0622960,0.1075690,0.0000000
+arkit-48018375,150,Low wooden TV console with open shelves and doors,无规划初稿,7,197,I150_Low_wooden_TV_console_with_open_shelves_and_doors,0.9075200,0.0664080,0.0481590,0.0000000
+arkit-48018375,150,Low wooden TV console with open shelves and doors,无规划 + Self,7,197,I150_Low_wooden_TV_console_with_open_shelves_and_doors,0.9039500,0.0643460,0.0462410,0.0000000
+arkit-48018375,158,Black connected leads behind television,规划初稿,6,69,I151_Black_flat_screen_television_with_silver_V_stand,0.6889500,0.0000000,0.6904210,0.0000000
+arkit-48018375,158,Black connected leads behind television,Vanilla Agent,6,159,I159_Media_console,0.7077500,0.0000000,0.2628680,0.0000000
+arkit-48018375,158,Black connected leads behind television,3DHome · Guided,6,68,I151_Black_flat_screen_television_with_silver_V_stand,0.6889500,0.0000000,0.6904210,0.0000000
+arkit-48018375,158,Black connected leads behind television,规划 + Self,6,67,I151_Black_flat_screen_television_with_silver_V_stand,0.5388900,0.0000000,0.5418440,0.0000000
+arkit-48018375,158,Black connected leads behind television,无规划初稿,6,203,I151_Black_flat_screen_television_with_silver_V_stand,0.6980200,0.0000000,0.6897500,0.0000000
+arkit-48018375,158,Black connected leads behind television,无规划 + Self,6,206,I151_Black_flat_screen_television_with_silver_V_stand,0.5861800,0.0000000,0.5794000,0.0000000
+arkit-48018375,151,Black flat screen television with silver V stand,规划初稿,4,69,I151_Black_flat_screen_television_with_silver_V_stand,0.9644800,0.0330020,0.0061780,0.0000000
+arkit-48018375,151,Black flat screen television with silver V stand,Vanilla Agent,4,163,I163_Curved_LED_television,0.9651800,0.0175590,0.0017670,0.0000000
+arkit-48018375,151,Black flat screen television with silver V stand,3DHome · Guided,4,68,I151_Black_flat_screen_television_with_silver_V_stand,0.9644800,0.0330020,0.0061780,0.0000000
+arkit-48018375,151,Black flat screen television with silver V stand,规划 + Self,4,67,I151_Black_flat_screen_television_with_silver_V_stand,0.9974400,0.0025630,0.0069320,0.0000000
+arkit-48018375,151,Black flat screen television with silver V stand,无规划初稿,4,203,I151_Black_flat_screen_television_with_silver_V_stand,0.9324700,0.0610470,0.0017110,0.0000000
+arkit-48018375,151,Black flat screen television with silver V stand,无规划 + Self,4,206,I151_Black_flat_screen_television_with_silver_V_stand,0.9726000,0.0242420,0.0025760,0.0000000
+arkit-48018375,159,Looped black cable on floor below TV console,规划初稿,3,4,I001_Honey_colored_herringbone_parquet_floor,0.8643600,0.0000000,0.0000000,0.0000000
+arkit-48018375,159,Looped black cable on floor below TV console,Vanilla Agent,3,1,I001_Oak_herringbone_parquet,1.0000000,0.0000000,0.0000000,0.0000000
+arkit-48018375,159,Looped black cable on floor below TV console,3DHome · Guided,3,3,I001_Honey_colored_herringbone_parquet_floor,0.8643600,0.0000000,0.0000000,0.0000000
+arkit-48018375,159,Looped black cable on floor below TV console,规划 + Self,3,2,I001_Honey_colored_herringbone_parquet_floor,0.8643600,0.0000000,0.0000000,0.0000000
+arkit-48018375,159,Looped black cable on floor below TV console,无规划初稿,3,3,I1_Honey_colored_herringbone_parquet_floor,0.9152000,0.0000000,0.0000000,0.0000000
+arkit-48018375,159,Looped black cable on floor below TV console,无规划 + Self,3,3,I1_Honey_colored_herringbone_parquet_floor,0.9152000,0.0000000,0.0000000,0.0000000
+arkit-48018375,161,Red white snowflake square on TV console,规划初稿,3,62,I150_Low_wooden_TV_console_with_open_shelves_and_doors,0.4708700,0.0000000,0.0000000,0.0000000
+arkit-48018375,161,Red white snowflake square on TV console,Vanilla Agent,3,159,I159_Media_console,0.9157700,0.0000000,0.0207060,0.0000000
+arkit-48018375,161,Red white snowflake square on TV console,3DHome · Guided,3,61,I150_Low_wooden_TV_console_with_open_shelves_and_doors,0.4708700,0.0000000,0.0000000,0.0000000
+arkit-48018375,161,Red white snowflake square on TV console,规划 + Self,3,60,I150_Low_wooden_TV_console_with_open_shelves_and_doors,0.4410100,0.0000000,0.0000000,0.0000000
+arkit-48018375,161,Red white snowflake square on TV console,无规划初稿,3,197,I150_Low_wooden_TV_console_with_open_shelves_and_doors,0.6183800,0.0000000,0.0000000,0.0000000
+arkit-48018375,161,Red white snowflake square on TV console,无规划 + Self,3,197,I150_Low_wooden_TV_console_with_open_shelves_and_doors,0.6183800,0.0000000,0.0000000,0.0000000
+arkit-48018375,164,Honey brown chest of drawers near window,规划初稿,8,63,I164_Honey_brown_chest_of_drawers_near_window,0.9761800,0.0431250,0.2042850,0.0000000
+arkit-48018375,164,Honey brown chest of drawers near window,Vanilla Agent,8,172,I172_Four_drawer_chest,0.9751500,0.0000000,0.4268540,0.0000000
+arkit-48018375,164,Honey brown chest of drawers near window,3DHome · Guided,8,62,I164_Honey_brown_chest_of_drawers_near_window,0.9757200,0.0431250,0.2048760,0.0000000
+arkit-48018375,164,Honey brown chest of drawers near window,规划 + Self,8,61,I164_Honey_brown_chest_of_drawers_near_window,0.9759500,0.0431250,0.2047180,0.0000000
+arkit-48018375,164,Honey brown chest of drawers near window,无规划初稿,8,210,I164_Honey_brown_chest_of_drawers_near_window,0.9578800,0.0138400,0.1818550,0.0000000
+arkit-48018375,164,Honey brown chest of drawers near window,无规划 + Self,8,213,I164_Honey_brown_chest_of_drawers_near_window,0.9622900,0.0130210,0.2364620,0.0000000
+arkit-48018375,167,White cylindrical candle or cup on chest,规划初稿,4,186,I167_White_cylindrical_candle_or_cup_on_chest,0.9933300,0.0055560,0.0000000,0.0000000
+arkit-48018375,167,White cylindrical candle or cup on chest,Vanilla Agent,4,174,I174_Candle_and_coaster,0.9950700,0.0000000,0.0120240,0.0000000
+arkit-48018375,167,White cylindrical candle or cup on chest,3DHome · Guided,4,185,I167_White_cylindrical_candle_or_cup_on_chest,1.0000000,0.0000000,0.0000000,0.0000000
+arkit-48018375,167,White cylindrical candle or cup on chest,规划 + Self,4,184,I167_White_cylindrical_candle_or_cup_on_chest,0.9977800,0.0011110,0.0000000,0.0000000
+arkit-48018375,167,White cylindrical candle or cup on chest,无规划初稿,4,211,I168_Square_silver_gray_mat_beneath_white_cylinder,0.4105000,0.0729860,0.0000000,0.0000000
+arkit-48018375,167,White cylindrical candle or cup on chest,无规划 + Self,4,215,I167_White_cylindrical_candle_or_cup_on_chest,0.9988900,0.0000000,0.0089290,0.0000000
+arkit-48018375,168,Square silver gray mat beneath white cylinder,规划初稿,4,187,I168_Square_silver_gray_mat_beneath_white_cylinder,0.4409000,0.0000000,0.0000000,0.0000000
+arkit-48018375,168,Square silver gray mat beneath white cylinder,Vanilla Agent,4,174,I174_Candle_and_coaster,0.5024400,0.0000000,0.0000000,0.0000000
+arkit-48018375,168,Square silver gray mat beneath white cylinder,3DHome · Guided,4,186,I168_Square_silver_gray_mat_beneath_white_cylinder,0.4409000,0.0000000,0.0000000,0.0000000
+arkit-48018375,168,Square silver gray mat beneath white cylinder,规划 + Self,4,185,I168_Square_silver_gray_mat_beneath_white_cylinder,0.4409000,0.0000000,0.0000000,0.0000000
+arkit-48018375,168,Square silver gray mat beneath white cylinder,无规划初稿,4,210,I164_Honey_brown_chest_of_drawers_near_window,0.4406000,0.0000000,0.0000000,0.0000000
+arkit-48018375,168,Square silver gray mat beneath white cylinder,无规划 + Self,4,214,I168_Square_silver_gray_mat_beneath_white_cylinder,0.3792800,0.0000000,0.0000000,0.0000000
+arkit-48018375,166,Red flowerpot on chest of drawers,规划初稿,3,63,I164_Honey_brown_chest_of_drawers_near_window,0.3645800,0.0000000,0.3111960,0.0000000
+arkit-48018375,166,Red flowerpot on chest of drawers,Vanilla Agent,3,174,I174_Candle_and_coaster,0.5802500,0.0000000,0.5802470,0.0000000
+arkit-48018375,166,Red flowerpot on chest of drawers,3DHome · Guided,3,62,I164_Honey_brown_chest_of_drawers_near_window,0.3645800,0.0000000,0.3111960,0.0000000
+arkit-48018375,166,Red flowerpot on chest of drawers,规划 + Self,3,61,I164_Honey_brown_chest_of_drawers_near_window,0.3645800,0.0000000,0.3111960,0.0000000
+arkit-48018375,166,Red flowerpot on chest of drawers,无规划初稿,3,210,I164_Honey_brown_chest_of_drawers_near_window,0.7799100,0.0000000,0.1954020,0.0000000
+arkit-48018375,166,Red flowerpot on chest of drawers,无规划 + Self,3,215,I167_White_cylindrical_candle_or_cup_on_chest,0.3712200,0.0000000,0.3712220,0.0000000
+arkit-48018375,98,Polished dark reddish brown window sill,规划初稿,3,24,I098_Polished_dark_reddish_brown_window_sill,0.9596600,0.0000000,0.0000000,0.0000000
+arkit-48018375,98,Polished dark reddish brown window sill,Vanilla Agent,3,49,I049_Walnut_windowsill,0.8741500,0.0000000,0.0604960,0.0000000
+arkit-48018375,98,Polished dark reddish brown window sill,3DHome · Guided,3,23,I098_Polished_dark_reddish_brown_window_sill,0.9596600,0.0000000,0.0000000,0.0000000
+arkit-48018375,98,Polished dark reddish brown window sill,规划 + Self,3,22,I098_Polished_dark_reddish_brown_window_sill,0.9596600,0.0000000,0.0000000,0.0000000
+arkit-48018375,98,Polished dark reddish brown window sill,无规划初稿,3,36,I98_Polished_dark_reddish_brown_window_sill,0.9883000,0.0000000,0.0005050,0.0000000
+arkit-48018375,98,Polished dark reddish brown window sill,无规划 + Self,3,36,I98_Polished_dark_reddish_brown_window_sill,0.9883000,0.0000000,0.0005050,0.0000000
+arkit-48018375,109,Red glass candle holder left of sill plant,规划初稿,3,183,I109_Red_glass_candle_holder_left_of_sill_plant,0.9195200,0.0000000,0.0463740,0.0000000
+arkit-48018375,109,Red glass candle holder left of sill plant,Vanilla Agent,3,51,I051_Ruby_votive,0.6046500,0.0000000,0.3491860,0.0000000
+arkit-48018375,109,Red glass candle holder left of sill plant,3DHome · Guided,3,182,I109_Red_glass_candle_holder_left_of_sill_plant,0.9195200,0.0000000,0.0463740,0.0000000
+arkit-48018375,109,Red glass candle holder left of sill plant,规划 + Self,3,181,I109_Red_glass_candle_holder_left_of_sill_plant,0.9195200,0.0000000,0.0463740,0.0000000
+arkit-48018375,109,Red glass candle holder left of sill plant,无规划初稿,3,223,I109_Red_glass_candle_holder_left_of_sill_plant,0.9278500,0.0000000,0.0654880,0.0000000
+arkit-48018375,109,Red glass candle holder left of sill plant,无规划 + Self,3,226,I109_Red_glass_candle_holder_left_of_sill_plant,0.9278500,0.0000000,0.0654880,0.0000000
+arkit-41069021,55,Black wall-mounted flat-screen television,规划初稿,6,62,I55_Black_wall_mounted_flat_screen_television,0.6837800,0.1032700,0.0639000,0.0000000
+arkit-41069021,55,Black wall-mounted flat-screen television,Vanilla Agent,6,33,I033_Wall_TV,0.7057800,0.0586860,0.0608460,0.0000000
+arkit-41069021,55,Black wall-mounted flat-screen television,3DHome · Guided,6,60,I55_Black_wall_mounted_flat_screen_television,0.6837800,0.1032700,0.0639000,0.0000000
+arkit-41069021,55,Black wall-mounted flat-screen television,规划 + Self,6,60,I55_Black_wall_mounted_flat_screen_television,0.6837800,0.1032700,0.0639000,0.0000000
+arkit-41069021,55,Black wall-mounted flat-screen television,无规划初稿,6,61,I55_Black_wall_mounted_flat_screen_television,0.6840800,0.1012140,0.0591420,0.0000000
+arkit-41069021,55,Black wall-mounted flat-screen television,无规划 + Self,6,61,I55_Black_wall_mounted_flat_screen_television,0.6840800,0.1012140,0.0591420,0.0000000
+arkit-41069021,56,Dark wood console desk with pale frosted-glass top,规划初稿,5,63,I56_Dark_wood_console_desk_with_pale_frosted_glass_top,0.8844900,0.0195860,0.0970470,0.0000000
+arkit-41069021,56,Dark wood console desk with pale frosted-glass top,Vanilla Agent,5,34,I034_Frosted_console,0.8740600,0.0156780,0.0415410,0.0000000
+arkit-41069021,56,Dark wood console desk with pale frosted-glass top,3DHome · Guided,5,61,I56_Dark_wood_console_desk_with_pale_frosted_glass_top,0.8844900,0.0195860,0.0970470,0.0000000
+arkit-41069021,56,Dark wood console desk with pale frosted-glass top,规划 + Self,5,61,I56_Dark_wood_console_desk_with_pale_frosted_glass_top,0.8865100,0.0195860,0.0970470,0.0000000
+arkit-41069021,56,Dark wood console desk with pale frosted-glass top,无规划初稿,5,62,I56_Dark_wood_console_desk_with_pale_frosted_glass_top,0.9114100,0.0053130,0.0985970,0.0000000
+arkit-41069021,56,Dark wood console desk with pale frosted-glass top,无规划 + Self,5,62,I56_Dark_wood_console_desk_with_pale_frosted_glass_top,0.9127100,0.0053130,0.0996310,0.0000000
+arkit-41069021,76,Brown molded dining chair with chrome sled legs by console,规划初稿,10,3,I1_Light_oak_plank_floor_throughout_living_room_and_kitchen,0.4744000,0.0425430,0.0248320,0.0000000
+arkit-41069021,76,Brown molded dining chair with chrome sled legs by console,Vanilla Agent,10,40,I040_Brown_sled_chair,0.3663300,0.0301950,0.1392660,0.0000000
+arkit-41069021,76,Brown molded dining chair with chrome sled legs by console,3DHome · Guided,10,1,I1_Light_oak_plank_floor_throughout_living_room_and_kitchen,0.4744000,0.0425430,0.0248320,0.0000000
+arkit-41069021,76,Brown molded dining chair with chrome sled legs by console,规划 + Self,10,1,I1_Light_oak_plank_floor_throughout_living_room_and_kitchen,0.4744000,0.0425430,0.0248320,0.0000000
+arkit-41069021,76,Brown molded dining chair with chrome sled legs by console,无规划初稿,10,1,I1_Light_oak_plank_floor_throughout_living_room_and_kit,0.4823800,0.0494420,0.0268300,0.0000000
+arkit-41069021,76,Brown molded dining chair with chrome sled legs by console,无规划 + Self,10,1,I1_Light_oak_plank_floor_throughout_living_room_and_kit,0.4823800,0.0494420,0.0268300,0.0000000
+arkit-41069021,75,Round white dining table with chrome pedestal base,规划初稿,11,80,I75_Round_white_dining_table_with_chrome_pedestal_base,0.7887700,0.0009400,0.0257440,0.0000000
+arkit-41069021,75,Round white dining table with chrome pedestal base,Vanilla Agent,11,39,I039_Bistro_pedestal_table,0.8092000,0.0007010,0.2492210,0.0000000
+arkit-41069021,75,Round white dining table with chrome pedestal base,3DHome · Guided,11,80,I75_Round_white_dining_table_with_chrome_pedestal_base,0.7887700,0.0009400,0.0257440,0.0000000
+arkit-41069021,75,Round white dining table with chrome pedestal base,规划 + Self,11,80,I75_Round_white_dining_table_with_chrome_pedestal_base,0.7887700,0.0009400,0.0257440,0.0000000
+arkit-41069021,75,Round white dining table with chrome pedestal base,无规划初稿,11,79,I75_Round_white_dining_table_with_chrome_pedestal_base,0.8437400,0.0020490,0.0121860,0.0000000
+arkit-41069021,75,Round white dining table with chrome pedestal base,无规划 + Self,11,79,I75_Round_white_dining_table_with_chrome_pedestal_base,0.8437400,0.0020490,0.0121860,0.0000000
+arkit-41069021,40,Rectangular brown taupe and cream striped rug,规划初稿,3,50,I40_Rectangular_brown_taupe_and_cream_striped_rug,0.6479500,0.0000000,0.3481550,0.0000000
+arkit-41069021,40,Rectangular brown taupe and cream striped rug,Vanilla Agent,3,19,I019_Stripe_pile_rug,0.6255400,0.0000000,0.3325720,0.0000000
+arkit-41069021,40,Rectangular brown taupe and cream striped rug,3DHome · Guided,3,48,I40_Rectangular_brown_taupe_and_cream_striped_rug,0.6479500,0.0000000,0.3481550,0.0000000
+arkit-41069021,40,Rectangular brown taupe and cream striped rug,规划 + Self,3,48,I40_Rectangular_brown_taupe_and_cream_striped_rug,0.6479500,0.0000000,0.3481550,0.0000000
+arkit-41069021,40,Rectangular brown taupe and cream striped rug,无规划初稿,3,52,I40_Rectangular_brown_taupe_and_cream_striped_rug,0.6138400,0.0000000,0.3833530,0.0000000
+arkit-41069021,40,Rectangular brown taupe and cream striped rug,无规划 + Self,3,52,I40_Rectangular_brown_taupe_and_cream_striped_rug,0.6138400,0.0000000,0.3833530,0.0000000
+arkit-41069021,41,Long rectangular oak-framed glass coffee table,规划初稿,5,52,I41_Long_rectangular_oak_framed_glass_coffee_table,0.5272800,0.1770640,0.0457150,0.0000000
+arkit-41069021,41,Long rectangular oak-framed glass coffee table,Vanilla Agent,5,20,I020_Coffee_table,0.5006800,0.2005640,0.0467690,0.0000000
+arkit-41069021,41,Long rectangular oak-framed glass coffee table,3DHome · Guided,5,50,I41_Long_rectangular_oak_framed_glass_coffee_table,0.5272800,0.1770640,0.0457150,0.0000000
+arkit-41069021,41,Long rectangular oak-framed glass coffee table,规划 + Self,5,50,I41_Long_rectangular_oak_framed_glass_coffee_table,0.5272800,0.1770640,0.0457150,0.0000000
+arkit-41069021,41,Long rectangular oak-framed glass coffee table,无规划初稿,5,53,I41_Long_rectangular_oak_framed_glass_coffee_table,0.5850300,0.1234200,0.0511130,0.0000000
+arkit-41069021,41,Long rectangular oak-framed glass coffee table,无规划 + Self,5,53,I41_Long_rectangular_oak_framed_glass_coffee_table,0.5850300,0.1234200,0.0511130,0.0000000
+arkit-41069021,77,Second brown dining chair beside tall kitchen cabinet,规划初稿,8,82,I77_Second_brown_dining_chair_beside_tall_kitchen_cabinet,0.6616100,0.2797180,0.0040820,0.0000000
+arkit-41069021,77,Second brown dining chair beside tall kitchen cabinet,Vanilla Agent,8,41,I041_Pantry_sled_chair,0.6873300,0.0229170,0.0568070,0.0000000
+arkit-41069021,77,Second brown dining chair beside tall kitchen cabinet,3DHome · Guided,8,82,I77_Second_brown_dining_chair_beside_tall_kitchen_cabinet,0.6616100,0.2797180,0.0040820,0.0000000
+arkit-41069021,77,Second brown dining chair beside tall kitchen cabinet,规划 + Self,8,82,I77_Second_brown_dining_chair_beside_tall_kitchen_cabinet,0.6616100,0.2797180,0.0040820,0.0000000
+arkit-41069021,77,Second brown dining chair beside tall kitchen cabinet,无规划初稿,8,81,I77_Second_brown_dining_chair_beside_tall_kitchen_cabine,0.3784200,0.3080750,0.0018190,0.0000000
+arkit-41069021,77,Second brown dining chair beside tall kitchen cabinet,无规划 + Self,8,81,I77_Second_brown_dining_chair_beside_tall_kitchen_cabine,0.3784200,0.3080750,0.0018190,0.0000000
+arkit-41069021,94,Tall two-section maple pantry cabinet at kitchen end,规划初稿,4,108,I94_Tall_two_section_maple_pantry_cabinet_at_kitchen_end,0.9980000,0.0000000,0.8260970,0.0000000
+arkit-41069021,94,Tall two-section maple pantry cabinet at kitchen end,Vanilla Agent,4,63,I063_Pantry_upper,0.5555900,0.0000000,0.5470690,0.0000000
+arkit-41069021,94,Tall two-section maple pantry cabinet at kitchen end,3DHome · Guided,4,108,I94_Tall_two_section_maple_pantry_cabinet_at_kitchen_end,0.9980000,0.0000000,0.8260970,0.0000000
+arkit-41069021,94,Tall two-section maple pantry cabinet at kitchen end,规划 + Self,4,108,I94_Tall_two_section_maple_pantry_cabinet_at_kitchen_end,0.9980000,0.0000000,0.8260970,0.0000000
+arkit-41069021,94,Tall two-section maple pantry cabinet at kitchen end,无规划初稿,4,104,I94_Tall_two_section_maple_pantry_cabinet_at_kitchen_end,0.9941600,0.0000000,0.4140390,0.0000000
+arkit-41069021,94,Tall two-section maple pantry cabinet at kitchen end,无规划 + Self,4,104,I94_Tall_two_section_maple_pantry_cabinet_at_kitchen_end,0.9941600,0.0000000,0.4095630,0.0000000
+arkit-41069021,89,Light maple upper cupboard to right of sink,规划初稿,3,116,I89_Light_maple_upper_cupboard_to_right_of_sink,0.8138900,0.0031750,0.4869050,0.0000000
+arkit-41069021,89,Light maple upper cupboard to right of sink,Vanilla Agent,3,68,I068_Upper_sink_2,0.8432500,0.0581350,0.3289680,0.0000000
+arkit-41069021,89,Light maple upper cupboard to right of sink,3DHome · Guided,3,116,I89_Light_maple_upper_cupboard_to_right_of_sink,0.8138900,0.0031750,0.4869050,0.0000000
+arkit-41069021,89,Light maple upper cupboard to right of sink,规划 + Self,3,116,I89_Light_maple_upper_cupboard_to_right_of_sink,0.8138900,0.0031750,0.4869050,0.0000000
+arkit-41069021,89,Light maple upper cupboard to right of sink,无规划初稿,3,113,I89_Light_maple_upper_cupboard_to_right_of_sink,0.7321400,0.1065480,0.2466270,0.0000000
+arkit-41069021,89,Light maple upper cupboard to right of sink,无规划 + Self,3,113,I89_Light_maple_upper_cupboard_to_right_of_sink,0.7289700,0.1035710,0.2527780,0.0000000
+arkit-41069021,121,Wide light wood under-sink cupboard,规划初稿,3,96,I121_Wide_light_wood_under_sink_cupboard,0.9147600,0.0000000,0.0171010,0.0000000
+arkit-41069021,121,Wide light wood under-sink cupboard,Vanilla Agent,3,55,I055_Sink_base_3,0.7465500,0.0000000,0.0166670,0.0000000
+arkit-41069021,121,Wide light wood under-sink cupboard,3DHome · Guided,3,96,I121_Wide_light_wood_under_sink_cupboard,0.9147600,0.0000000,0.0171010,0.0000000
+arkit-41069021,121,Wide light wood under-sink cupboard,规划 + Self,3,96,I121_Wide_light_wood_under_sink_cupboard,0.9147600,0.0000000,0.0171010,0.0000000
+arkit-41069021,121,Wide light wood under-sink cupboard,无规划初稿,3,92,I121_Wide_light_wood_under_sink_cupboard,0.9234700,0.0000000,0.0250000,0.0000000
+arkit-41069021,121,Wide light wood under-sink cupboard,无规划 + Self,3,92,I121_Wide_light_wood_under_sink_cupboard,0.9239000,0.0000000,0.0250000,0.0000000
+arkit-41069021,127,Recessed silver toe kick under sink-wall cabinets,规划初稿,3,111,I127_Recessed_silver_toe_kick_under_sink_wall_cabinets,0.8224400,0.0189070,0.0309540,0.0000000
+arkit-41069021,127,Recessed silver toe kick under sink-wall cabinets,Vanilla Agent,3,52,I052_Kitchen_base_units,0.6447200,0.0000000,0.0134590,0.0000000
+arkit-41069021,127,Recessed silver toe kick under sink-wall cabinets,3DHome · Guided,3,111,I127_Recessed_silver_toe_kick_under_sink_wall_cabinets,0.8486700,0.0000000,0.0309540,0.0000000
+arkit-41069021,127,Recessed silver toe kick under sink-wall cabinets,规划 + Self,3,111,I127_Recessed_silver_toe_kick_under_sink_wall_cabinets,0.8224400,0.0189070,0.0309540,0.0000000
+arkit-41069021,127,Recessed silver toe kick under sink-wall cabinets,无规划初稿,3,107,I127_Recessed_silver_toe_kick_under_sink_wall_cabinets,0.8784300,0.0068580,0.0186670,0.0000000
+arkit-41069021,127,Recessed silver toe kick under sink-wall cabinets,无规划 + Self,3,107,I127_Recessed_silver_toe_kick_under_sink_wall_cabinets,0.8767800,0.0042540,0.0212720,0.0000000
+arkit-41069021,128,Recessed silver toe kick under cooker-wall cabinets,规划初稿,4,106,I126_Deep_bottom_maple_drawer_right_of_oven,0.4356100,0.0000000,0.9684410,0.0000000
+arkit-41069021,128,Recessed silver toe kick under cooker-wall cabinets,Vanilla Agent,4,74,I074_Fan_oven,0.3677200,0.0029760,0.8467030,0.0000000
+arkit-41069021,128,Recessed silver toe kick under cooker-wall cabinets,3DHome · Guided,4,106,I126_Deep_bottom_maple_drawer_right_of_oven,0.4356100,0.0000000,0.9684410,0.0000000
+arkit-41069021,128,Recessed silver toe kick under cooker-wall cabinets,规划 + Self,4,106,I126_Deep_bottom_maple_drawer_right_of_oven,0.4356100,0.0000000,0.9684410,0.0000000
+arkit-41069021,128,Recessed silver toe kick under cooker-wall cabinets,无规划初稿,4,130,I118_Built_in_stainless_steel_oven_with_black_glass_door,0.3689600,0.0029760,0.9222720,0.0000000
+arkit-41069021,128,Recessed silver toe kick under cooker-wall cabinets,无规划 + Self,4,130,I118_Built_in_stainless_steel_oven_with_black_glass_door,0.3689600,0.0029760,0.9252480,0.0000000
+mushroom-olohuone,329,Dark charcoal armchair facing central shelving,规划初稿,3,207,I329_Dark_charcoal_armchair_facing_central_shelving,0.9242400,0.0333330,0.8016840,0.0000000
+mushroom-olohuone,329,Dark charcoal armchair facing central shelving,Vanilla Agent,3,44,I044_denim_lounge_armchair,0.2963600,0.8921210,0.1012120,0.0000000
+mushroom-olohuone,329,Dark charcoal armchair facing central shelving,3DHome · Guided,3,207,I329_Dark_charcoal_armchair_facing_central_shelving,0.9242400,0.0333330,0.8016840,0.0000000
+mushroom-olohuone,329,Dark charcoal armchair facing central shelving,规划 + Self,3,207,I329_Dark_charcoal_armchair_facing_central_shelving,0.9242400,0.0333330,0.8016840,0.0000000
+mushroom-olohuone,329,Dark charcoal armchair facing central shelving,无规划初稿,3,251,I329_Dark_charcoal_armchair_facing_central_shelving,0.8326600,0.2586530,0.2866670,0.0000000
+mushroom-olohuone,329,Dark charcoal armchair facing central shelving,无规划 + Self,3,251,I329_Dark_charcoal_armchair_facing_central_shelving,0.8326600,0.2586530,0.2866670,0.0000000
+mushroom-olohuone,335,Small round light wood pedestal table by charcoal chairs,规划初稿,3,239,I335_Small_round_light_wood_pedestal_table_by_charcoal_ch,0.8280800,0.0000000,0.2026580,0.0000000
+mushroom-olohuone,335,Small round light wood pedestal table by charcoal chairs,Vanilla Agent,3,72,I072_Pedestal_cafe_table,0.6777500,0.0250000,0.2553760,0.0000000
+mushroom-olohuone,335,Small round light wood pedestal table by charcoal chairs,3DHome · Guided,3,239,I335_Small_round_light_wood_pedestal_table_by_charcoal_ch,0.8280800,0.0000000,0.2026580,0.0000000
+mushroom-olohuone,335,Small round light wood pedestal table by charcoal chairs,规划 + Self,3,239,I335_Small_round_light_wood_pedestal_table_by_charcoal_ch,0.8280800,0.0000000,0.2026580,0.0000000
+mushroom-olohuone,335,Small round light wood pedestal table by charcoal chairs,无规划初稿,3,266,I335_Small_round_light_wood_pedestal_table_by_charcoal_ch,0.6575000,0.1036140,0.2028080,0.0000000
+mushroom-olohuone,335,Small round light wood pedestal table by charcoal chairs,无规划 + Self,3,266,I335_Small_round_light_wood_pedestal_table_by_charcoal_ch,0.6431600,0.1024190,0.2087810,0.0000000
+mushroom-olohuone,339,Black and white swirl cushion on gray rear sofa,规划初稿,3,209,I337_Long_gray_rear_sofa_beneath_striped_window,0.7723000,0.0655330,0.4023600,0.0000000
+mushroom-olohuone,339,Black and white swirl cushion on gray rear sofa,Vanilla Agent,3,48,I048_ash_lounge_sofa,0.6750900,0.3113920,0.2368210,0.0000000
+mushroom-olohuone,339,Black and white swirl cushion on gray rear sofa,3DHome · Guided,3,209,I337_Long_gray_rear_sofa_beneath_striped_window,0.7723000,0.0655330,0.4023600,0.0000000
+mushroom-olohuone,339,Black and white swirl cushion on gray rear sofa,规划 + Self,3,209,I337_Long_gray_rear_sofa_beneath_striped_window,0.7723000,0.0655330,0.4023600,0.0000000
+mushroom-olohuone,339,Black and white swirl cushion on gray rear sofa,无规划初稿,3,254,I337_Long_gray_rear_sofa_beneath_striped_window,0.4955000,0.6909910,0.1531530,0.0000000
+mushroom-olohuone,339,Black and white swirl cushion on gray rear sofa,无规划 + Self,3,254,I337_Long_gray_rear_sofa_beneath_striped_window,0.4955000,0.6909910,0.1531530,0.0000000
+mushroom-olohuone,265,Pink sled chair facing beige couch at coffee table,规划初稿,4,233,I264_Pink_sled_chair_facing_beige_couch_at_shelf_end,0.4731300,0.6334880,0.1799020,0.0000000
+mushroom-olohuone,265,Pink sled chair facing beige couch at coffee table,Vanilla Agent,4,59,I059_Raspberry_sled_chair,0.4634300,0.6355380,0.1542360,0.0000000
+mushroom-olohuone,265,Pink sled chair facing beige couch at coffee table,3DHome · Guided,4,233,I264_Pink_sled_chair_facing_beige_couch_at_shelf_end,0.4731300,0.6334880,0.1799020,0.0000000
+mushroom-olohuone,265,Pink sled chair facing beige couch at coffee table,规划 + Self,4,233,I264_Pink_sled_chair_facing_beige_couch_at_shelf_end,0.4731300,0.6334880,0.1799020,0.0000000
+mushroom-olohuone,265,Pink sled chair facing beige couch at coffee table,无规划初稿,4,232,I265_Pink_sled_chair_facing_beige_couch_at_coffee_table,0.7844700,0.1750290,0.2431010,0.0000000
+mushroom-olohuone,265,Pink sled chair facing beige couch at coffee table,无规划 + Self,4,232,I265_Pink_sled_chair_facing_beige_couch_at_coffee_table,0.8099300,0.1467720,0.2828010,0.0000000
+mushroom-olohuone,141,Meeting table section toward lounge,规划初稿,4,186,I141_Meeting_table_section_toward_lounge,0.9758200,0.0193910,0.0003380,0.0000000
+mushroom-olohuone,141,Meeting table section toward lounge,Vanilla Agent,4,19,I019_Seminar_table,0.6915400,0.0000560,0.0043880,0.0000000
+mushroom-olohuone,141,Meeting table section toward lounge,3DHome · Guided,4,186,I141_Meeting_table_section_toward_lounge,0.9758200,0.0193910,0.0003380,0.0000000
+mushroom-olohuone,141,Meeting table section toward lounge,规划 + Self,4,186,I141_Meeting_table_section_toward_lounge,0.9758200,0.0193910,0.0003380,0.0000000
+mushroom-olohuone,141,Meeting table section toward lounge,无规划初稿,4,279,I141_Meeting_table_section_toward_lounge,0.9889000,0.0086500,0.0262700,0.0000000
+mushroom-olohuone,141,Meeting table section toward lounge,无规划 + Self,4,279,I141_Meeting_table_section_toward_lounge,0.9833100,0.0086500,0.0286660,0.0000000
+mushroom-olohuone,140,Meeting table section toward closed partition,规划初稿,3,185,I140_Meeting_table_section_toward_closed_partition,0.9342900,0.0034600,0.1568440,0.0000000
+mushroom-olohuone,140,Meeting table section toward closed partition,Vanilla Agent,3,17,I017_Seminar_table,0.6613800,0.0096500,0.1142260,0.0000000
+mushroom-olohuone,140,Meeting table section toward closed partition,3DHome · Guided,3,185,I140_Meeting_table_section_toward_closed_partition,0.9342900,0.0034600,0.1568440,0.0000000
+mushroom-olohuone,140,Meeting table section toward closed partition,规划 + Self,3,185,I140_Meeting_table_section_toward_closed_partition,0.9342900,0.0034600,0.1568440,0.0000000
+mushroom-olohuone,140,Meeting table section toward closed partition,无规划初稿,3,278,I140_Meeting_table_section_toward_closed_partition,0.9441900,0.0000000,0.6341630,0.0000000
+mushroom-olohuone,140,Meeting table section toward closed partition,无规划 + Self,3,278,I140_Meeting_table_section_toward_closed_partition,0.9322800,0.0000000,0.6385040,0.0000000
+mushroom-olohuone,169,Freestanding white wheeled drawing board covered in red and blue sketches,规划初稿,4,308,I169_Freestanding_white_wheeled_drawing_board_covered_in,0.8958500,0.0274460,0.7333010,0.0000000
+mushroom-olohuone,169,Freestanding white wheeled drawing board covered in red and blue sketches,Vanilla Agent,4,351,I351_Whiteboard,0.9837400,0.0108110,0.2701630,0.0000000
+mushroom-olohuone,169,Freestanding white wheeled drawing board covered in red and blue sketches,3DHome · Guided,4,308,I169_Freestanding_white_wheeled_drawing_board_covered_in,0.8958500,0.0274460,0.7333010,0.0000000
+mushroom-olohuone,169,Freestanding white wheeled drawing board covered in red and blue sketches,规划 + Self,4,308,I169_Freestanding_white_wheeled_drawing_board_covered_in,0.8958500,0.0274460,0.7333010,0.0000000
+mushroom-olohuone,169,Freestanding white wheeled drawing board covered in red and blue sketches,无规划初稿,4,521,I169_Freestanding_white_wheeled_drawing_board_covered_in_,0.9678700,0.0014610,0.7319820,0.0000000
+mushroom-olohuone,169,Freestanding white wheeled drawing board covered in red and blue sketches,无规划 + Self,4,521,I169_Freestanding_white_wheeled_drawing_board_covered_in_,0.9274000,0.0014610,0.7319820,0.0000000
+mushroom-olohuone,266,Rectangular pale wood coffee table with lower shelf,规划初稿,3,243,I266_Rectangular_pale_wood_coffee_table_with_lower_shelf,0.9300600,0.0327380,0.0777530,0.0000000
+mushroom-olohuone,266,Rectangular pale wood coffee table with lower shelf,Vanilla Agent,3,79,I079_Oak_magazine_table,0.9211300,0.0148810,0.0967260,0.0000000
+mushroom-olohuone,266,Rectangular pale wood coffee table with lower shelf,3DHome · Guided,3,243,I266_Rectangular_pale_wood_coffee_table_with_lower_shelf,0.9300600,0.0327380,0.0777530,0.0000000
+mushroom-olohuone,266,Rectangular pale wood coffee table with lower shelf,规划 + Self,3,243,I266_Rectangular_pale_wood_coffee_table_with_lower_shelf,0.9300600,0.0327380,0.0777530,0.0000000
+mushroom-olohuone,266,Rectangular pale wood coffee table with lower shelf,无规划初稿,3,274,I266_Rectangular_pale_wood_coffee_table_with_lower_shelf,0.6294600,0.3422620,0.1659230,0.0000000
+mushroom-olohuone,266,Rectangular pale wood coffee table with lower shelf,无规划 + Self,3,274,I266_Rectangular_pale_wood_coffee_table_with_lower_shelf,0.6220200,0.3392860,0.1733630,0.0000000

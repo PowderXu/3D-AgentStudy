@@ -1,0 +1,542 @@
+{
+  "rooms": {
+    "arkit-41069021": {
+      "source": "arkit",
+      "location": "arkit/41069021",
+      "visit": "381658",
+      "manifest": "6de9b0ac4b39f41d71b023c30f2264149fa6b075f877840d14354a08cbfe4d79",
+      "split": "ca339987dc1033d29fc933a9a3d89d1ddbf4c19ef4d28cdd13c9edc7ad6e211b",
+      "qc": {
+        "modeling": 56,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 1.0,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 30.486235252290417,
+        "reference": {
+          "labels": "1866e94764c2e79b4910a8ffed28ca039effa21374dc6cae042e9ef989210f01",
+          "total": 18,
+          "observable": 18,
+          "evidence": "bf9ea0b50181e833a25c7a63253bce577677b4e5b65cba359f9a34d464e7ac31"
+        }
+      },
+      "flags": []
+    },
+    "arkit-42444953": {
+      "source": "arkit",
+      "location": "arkit/42444953",
+      "visit": "421845",
+      "manifest": "2fd754f076e34f48621d9d154a678a216da93524144aa879a57dca347b82c7c5",
+      "split": "7db14fc8271d3f7cf861b7b2b68c0e83d04250316096e562df745be559c1531e",
+      "qc": {
+        "modeling": 56,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 1.0,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 15.876828581379819,
+        "reference": {
+          "labels": "3e70e9bc73d7ed91b1cfe5bd1b8bae3fb4d9b0b325e5d24a4de32eb007bf2095",
+          "total": 3,
+          "observable": 3,
+          "evidence": "b67468855138081618e563336341eb35557aa61413aa4f2f0403c3f847d14ec3"
+        }
+      },
+      "flags": []
+    },
+    "arkit-42897521": {
+      "source": "arkit",
+      "location": "arkit/42897521",
+      "visit": "422829",
+      "manifest": "e1c2c5cce3a5934bd70c61d97e31f28b7bf3c4b9423dc09e1b4bcc8a33ca2634",
+      "split": "24ff7bc1342569f2ebdc7627f2b626657977bc3db64b6c0c6fed1119e99ebc11",
+      "qc": {
+        "modeling": 56,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 1.0,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 13.99938859671538,
+        "reference": {
+          "labels": "3b3e2c0af3b050080e40c950443cdcc22ea31c031156fde681bd5f3b27f57df8",
+          "total": 15,
+          "observable": 15,
+          "evidence": "32dfe0b28932a51a9b2eeda4eded57350fe4728d70c7a008900963cfb157af8e"
+        }
+      },
+      "flags": []
+    },
+    "arkit-45260854": {
+      "source": "arkit",
+      "location": "arkit/45260854",
+      "visit": "466193",
+      "manifest": "75bd17c0167e7979ffd4163755b9fa20043ebddff6a47b0b057b083436595c69",
+      "split": "b0fcb3567924aafeeaf25d6c74bbc3fe749df54d95da86c44b9210cede3e674c",
+      "qc": {
+        "modeling": 56,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 1.0,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 21.039346452928328,
+        "reference": {
+          "labels": "f952f6439b59033794cc4e68128cc02e808b6d7fd9d68a7b4c36aa710103fe19",
+          "total": 10,
+          "observable": 10,
+          "evidence": "9d14a5c27ad993f5b5c506dcc399f4c5d4b95b37f70384458ee6cb6f4bb8bea4"
+        }
+      },
+      "flags": []
+    },
+    "arkit-45663149": {
+      "source": "arkit",
+      "location": "arkit/45663149",
+      "visit": "469021",
+      "manifest": "7f51cd39a8543764b60dbb7665a5ce9a40ee0acb44da027ed4798d474d701c6a",
+      "split": "3ff9ff2d1cdc05fc1f9d9105971fee1b4f5f6e2a2e48660a06355569c730bd2d",
+      "qc": {
+        "modeling": 56,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 1.0,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 19.252152869670553,
+        "reference": {
+          "labels": "cc7dd29dc4ca77bb43ee6c29d35cb66e3ebd13bba6fd4a9d40e121b0cbff2e79",
+          "total": 10,
+          "observable": 9,
+          "evidence": "672905594663a5229768d692b875b7e3081cad3ede06237d9860e5360655743b"
+        }
+      },
+      "flags": []
+    },
+    "arkit-47331651": {
+      "source": "arkit",
+      "location": "arkit/47331651",
+      "visit": "466849",
+      "manifest": "06a18dcaf55db2e2725b5799c0dcdbefbbc323bb3acf6c05cefefc13485f53b0",
+      "split": "aebe90749e74e51f0ef070a5dce0130394c14d632071d7b544a423a0e755459b",
+      "qc": {
+        "modeling": 56,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 1.0,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 21.351962382104066,
+        "reference": {
+          "labels": "f0c09b0f95c3be419707f2ef44bee28290f3d1c6f237bf62bc20d7df00dbf495",
+          "total": 27,
+          "observable": 23,
+          "evidence": "376415a963e3cab9699d91eb638d2da068b3b4a311e4d41ce5779ff0eda566f5"
+        }
+      },
+      "flags": []
+    },
+    "arkit-47430023": {
+      "source": "arkit",
+      "location": "arkit/47430023",
+      "visit": "470516",
+      "manifest": "896e67ae348e473246f050e54f98f169a464fbe0ccce7e4a8dde3cd22dea4e20",
+      "split": "f545f0df66976558b244f186bce8355d0371e22f675153fa65a1e3d433284c65",
+      "qc": {
+        "modeling": 56,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 1.0,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 25.710358996203983,
+        "reference": {
+          "labels": "ed6c618cb93fe118f083705aad99d6b67a7e7a2ce3bdcf59951aba32165715e5",
+          "total": 18,
+          "observable": 15,
+          "evidence": "0ad99d6dcead361c7333e1cb5152500225a97ac86ba5b2c867d75669c001e5ac"
+        }
+      },
+      "flags": []
+    },
+    "arkit-47895771": {
+      "source": "arkit",
+      "location": "arkit/47895771",
+      "visit": "482299",
+      "manifest": "2165f9f038a4ffb6815ec370003f2cf8a272c2a2c8a57c58ab67484fe3475b15",
+      "split": "679b1d41622d8c0f6eeb80a241b275bc416b08ad8f205bed4113e9c41302df0b",
+      "qc": {
+        "modeling": 56,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 1.0,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 21.758972132522235,
+        "reference": {
+          "labels": "7d61d92bc596061081d033670b341f0f74e12485d2e7180e265e6174df8139ce",
+          "total": 17,
+          "observable": 12,
+          "evidence": "f2591b5a59d6439e1c9f10ac11953ce430dbf669a3d8db156bbdf7df1bb98ef4"
+        }
+      },
+      "flags": []
+    },
+    "arkit-48018367": {
+      "source": "arkit",
+      "location": "arkit/48018367",
+      "visit": "483313",
+      "manifest": "b6ff90b7d4e723cd82cbced3e5b3c58bad0fe115f42875b8cb5d5ffd030dafa7",
+      "split": "55a9221ed6091f49d542273c768e552f4de1846a106ad79f119d8aa559e10b58",
+      "qc": {
+        "modeling": 56,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 1.0,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 11.469164961652284,
+        "reference": {
+          "labels": "49a820cd8c6e09a433e32fa0fed8c4b154d630d0005260b5d058ae5f8b19f5f4",
+          "total": 16,
+          "observable": 14,
+          "evidence": "de2943bfe6f4018dd21dc382bb79a6b61d87ee417ff4084df5e23479357e11bf"
+        }
+      },
+      "flags": []
+    },
+    "mushroom-classroom": {
+      "source": "mushroom",
+      "location": "mushroom/classroom",
+      "visit": null,
+      "manifest": "279f75ceeb6fb1b75ee6f5c29b5afa453bd2554ad061a703ba83a1f50d2cb6da",
+      "split": "6de44d72c7afe6956dad87201248b50a08173149bd3240a1359e4e8ca731c430",
+      "qc": {
+        "modeling": 56,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 0.9685546875,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 97.58547736554024,
+        "cross_track": {
+          "sampled": 20,
+          "with_overlap": 17,
+          "median_pair_mm": 74.0588329334333
+        },
+        "registration_p95_mm": [
+          169.91847303703767,
+          19.870226983919796
+        ]
+      },
+      "flags": [
+        "registration sensitivity"
+      ]
+    },
+    "mushroom-coffee_room": {
+      "source": "mushroom",
+      "location": "mushroom/coffee_room",
+      "visit": null,
+      "manifest": "8147fb9c7836aa87d3f3297d875d9f616228052a51989c95892968effb6b0f1a",
+      "split": "b10a3167820e0480925d51c418c89db1feeaa1537e297be3ad05c1d1260d795d",
+      "qc": {
+        "modeling": 56,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 1.0,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 43.40822330904021,
+        "cross_track": {
+          "sampled": 20,
+          "with_overlap": 19,
+          "median_pair_mm": 26.54644473519907
+        },
+        "registration_p95_mm": [
+          99.13772638816894,
+          38.45174381692932
+        ]
+      },
+      "flags": []
+    },
+    "mushroom-computer": {
+      "source": "mushroom",
+      "location": "mushroom/computer",
+      "visit": null,
+      "manifest": "30d2f80b3ccb1bf8da9df2c865f7ece15fed5c88acef92a0d753a0e05efeadc9",
+      "split": "2502d0bb74dbdc2fa8f9724d5dddc597fdef06e0a32b5315e8102a95c43b6d78",
+      "qc": {
+        "modeling": 56,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 0.8355674342105264,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 69.51381910421314,
+        "cross_track": {
+          "sampled": 20,
+          "with_overlap": 17,
+          "median_pair_mm": 54.67305196323768
+        },
+        "registration_p95_mm": [
+          206.97943024834944,
+          40.41150465564342
+        ]
+      },
+      "flags": [
+        "registration sensitivity"
+      ]
+    },
+    "mushroom-honka": {
+      "source": "mushroom",
+      "location": "mushroom/honka",
+      "visit": null,
+      "manifest": "825bb48e674e20186be8cd2a4faa337b822206baf599a8d432011711809bf05d",
+      "split": "565285446c041b4bd5af2dd5a4844545a8e61de498ee6b3e6a632ed2ec240123",
+      "qc": {
+        "modeling": 56,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 1.0,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 42.420872342443644,
+        "cross_track": {
+          "sampled": 20,
+          "with_overlap": 20,
+          "median_pair_mm": 18.92766243487898
+        },
+        "registration_p95_mm": [
+          80.13759642124333,
+          32.461206966782775
+        ]
+      },
+      "flags": []
+    },
+    "mushroom-kokko": {
+      "source": "mushroom",
+      "location": "mushroom/kokko",
+      "visit": null,
+      "manifest": "b21a2cc02edd6a2ba746c4ffffde7d8549f7370ee7b570384e767414c8d8812e",
+      "split": "aeccb00b2df96a9cb9f88b59a9595f2167e9b98e4a8a7fe122e5a8340ceefc93",
+      "qc": {
+        "modeling": 56,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 0.9881681743421054,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 48.141871820542676,
+        "cross_track": {
+          "sampled": 20,
+          "with_overlap": 19,
+          "median_pair_mm": 51.696593655821246
+        },
+        "registration_p95_mm": [
+          134.47099552450788,
+          42.02635256655704
+        ]
+      },
+      "flags": []
+    },
+    "mushroom-olohuone": {
+      "source": "mushroom",
+      "location": "mushroom/olohuone",
+      "visit": null,
+      "manifest": "1b904d62d5b80af91a528a261e1fcd2e9134a7e61fc1ca997d45bd1eb390443d",
+      "split": "6da4f21cf44aac13ca3aa350575748459c9e0df973fb703a46dd9411ad79394b",
+      "qc": {
+        "modeling": 56,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 0.7303145559210527,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 124.0345441973296,
+        "cross_track": {
+          "sampled": 20,
+          "with_overlap": 16,
+          "median_pair_mm": 50.036059429462654
+        },
+        "registration_p95_mm": [
+          86.9343947978556,
+          44.389514129508555
+        ]
+      },
+      "flags": []
+    },
+    "mushroom-sauna": {
+      "source": "mushroom",
+      "location": "mushroom/sauna",
+      "visit": null,
+      "manifest": "2de28b8ccfe76de51e36d82082cfe80432ae4a7f48ba33eb104bf1d66a73737e",
+      "split": "6184c4b8732b2956713aa51c340446aa091e6d09fc33d6a8575cc6edcb00c806",
+      "qc": {
+        "modeling": 56,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 1.0,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 66.80688030297881,
+        "cross_track": {
+          "sampled": 20,
+          "with_overlap": 18,
+          "median_pair_mm": 33.180877397394
+        },
+        "registration_p95_mm": [
+          110.6185309559751,
+          990.7400889259605
+        ]
+      },
+      "flags": [
+        "registration sensitivity"
+      ]
+    },
+    "mushroom-vr_room": {
+      "source": "mushroom",
+      "location": "mushroom/vr_room",
+      "visit": null,
+      "manifest": "de6abe5c4d34951840b803dc5a8b22d914fe6a0f780e0f963f5e73f4c3073292",
+      "split": "cb2a6fcfce4e9f03c650c780f55c9acc3140d01b29edbf0421b5efd9d88fdfab",
+      "qc": {
+        "modeling": 56,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 1.0,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 52.664855310919464,
+        "cross_track": {
+          "sampled": 20,
+          "with_overlap": 20,
+          "median_pair_mm": 18.783522991282332
+        },
+        "registration_p95_mm": [
+          16.309116295107714,
+          18.34707078436149
+        ]
+      },
+      "flags": []
+    },
+    "arkit-48018375": {
+      "source": "arkit",
+      "location": "arkit/48018375",
+      "visit": "483312",
+      "manifest": "0b12956d153484c8c0c48a15c2c0f3772ea037c4e3949b7767eef4b6947f0dfc",
+      "split": "5427c1f587856d122d69ce570d02c7df87a278a87796dce23cab41fe42747845",
+      "qc": {
+        "modeling": 56,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 1.0,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 25.261195252192948,
+        "reference": {
+          "labels": "231cb4a93c1168a6fb655dc981df018d553afe6cdd7b4929d365b3ff60972fd2",
+          "total": 17,
+          "observable": 14,
+          "evidence": "ee0d1ae1451d1da142c3c4be69a95290e6b4676eaf0504e5b3f7b12e5356028b"
+        }
+      },
+      "flags": []
+    },
+    "mushroom-activity": {
+      "source": "mushroom",
+      "location": "kinect-upright/activity",
+      "visit": null,
+      "manifest": "7e5633939473a49bb54bb2e36652238e24a688edbb4efc251ca8cfe634dc9853",
+      "split": "36db0895e2d4e11d795752f76e28cddd30dc7ce96c86ff074d477752122061e4",
+      "qc": {
+        "modeling": 56,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 0.4501832561728395,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 74.06005446215407,
+        "cross_track": {
+          "sampled": 20,
+          "with_overlap": 20,
+          "median_pair_mm": 18.403294781569656
+        },
+        "registration_p95_mm": [
+          40.36737212140407,
+          80.09625738440845
+        ]
+      },
+      "flags": []
+    },
+    "replica-room0": {
+      "source": "replica",
+      "location": "replica/room0",
+      "visit": null,
+      "manifest": "c71fe8475aee59a56e75d794d2c03bcabc11d1b2178b1aa5ed56d98cd4bc7b1d",
+      "split": "f1bfcd1ee7142cddb2f81db17198b96c801898a29e19d9bec9c320beef832c49",
+      "qc": {
+        "modeling": 180,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 0.9228067660550459,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 21.394748185172446
+      },
+      "flags": []
+    },
+    "replica-room1": {
+      "source": "replica",
+      "location": "replica/room1",
+      "visit": null,
+      "manifest": "fd416d4defb645a8238ae65bfa7901e91f42372110862e4a1d97efa9fb76a9ca",
+      "split": "2ca29c73e8c3152369f1bf2c8765b9b4ecb2838fd99a32a76e06d79e51182f77",
+      "qc": {
+        "modeling": 180,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 1.0,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 14.528810355048709
+      },
+      "flags": []
+    },
+    "replica-room2": {
+      "source": "replica",
+      "location": "replica/room2",
+      "visit": null,
+      "manifest": "65c3d24753f293820a3a27e7b5345b8d2acd952d1245c61bb0f783b5dbb4ed1c",
+      "split": "686c6b7583fabff2abc1bbd252654b59a1de1bf22bf7277cd09548e826d28cfa",
+      "qc": {
+        "modeling": 180,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 1.0,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 20.00214322710409
+      },
+      "flags": []
+    },
+    "replica-office3": {
+      "source": "replica",
+      "location": "replica/office3",
+      "visit": null,
+      "manifest": "74d203aacd4413e358e2fc76f3316ed65f648567d3209a54d0090460de0e0105",
+      "split": "c2770afeff790cf8b16d413c53520a461e758569ad91260425766cd1dd5386eb",
+      "qc": {
+        "modeling": 180,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 0.968773891437309,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 24.159640674395504
+      },
+      "flags": []
+    },
+    "replica-office4": {
+      "source": "replica",
+      "location": "replica/office4",
+      "visit": null,
+      "manifest": "7bc24e43e6f07cc3572a5acb4d7097c8275b74e917d1e2222cccb1f0ec65a094",
+      "split": "4f34e8c624bdeafcbe6379e0d1e981e59b66572225d91ee369a1fc1cd2bf36fa",
+      "qc": {
+        "modeling": 180,
+        "held": 20,
+        "near_pairs": 0,
+        "held_valid_median": 1.0,
+        "held_over_10pct": 20,
+        "trajectory_length_m": 22.543137306823667
+      },
+      "flags": []
+    }
+  },
+  "subset": [
+    "arkit-48018367",
+    "arkit-45260854",
+    "mushroom-coffee_room",
+    "mushroom-olohuone",
+    "replica-office3"
+  ]
+}

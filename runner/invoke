@@ -1,0 +1,14 @@
+#!/bin/bash
+set -eu
+job=$1
+dir=jobs/$job
+test ! -e "$dir/start"
+date +%s.%N > "$dir/start"
+trap 'status=$?; printf "%s %s\n" "$(date +%s.%N)" "$status" > "$dir/end"' EXIT
+set --
+for path in "$dir"/work/page*.jpg;do
+    if test -f "$path";then set -- "$@" "/work/${path##*/}";fi
+done
+bash "$(dirname "$0")/isolate" "$job" "$@" > "$dir/events.jsonl" 2> "$dir/status.log"
+test -s "$dir/work/last.txt"
+sha256sum "$dir"/work/{task.txt,last.txt} "$dir/events.jsonl" > "$dir/lock"

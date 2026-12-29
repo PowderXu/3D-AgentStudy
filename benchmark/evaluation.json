@@ -1,0 +1,74 @@
+{
+  "scope": "Prospective comparison on the frozen cohort. Development jobs and historical Office variants never enter the formal tables.",
+  "population": {
+    "candidates": 25,
+    "included": 24,
+    "exclude": "Koivu failed the independent pose check before any formal model call.",
+    "unit": "room or capture visit",
+    "sensitivity": "Report all 24 first, then omit the three flagged registrations. Report the one Kinect capture separately. Repeated views and runs are never independent rooms."
+  },
+  "estimands": [
+    "All attempts. Count initial, failed and resumed work once. Include every room in the delivery rate. Report total cost per technically and geometrically qualified room. Undefined if none qualify.",
+    "Same service limit. Use the terminal artifact at the full cost and duration of the attempt including any export fallback. Apply the common screen at each ceiling. Never assign a terminal preview to an earlier checkpoint or interpolate an unfinished result.",
+    "Paired visible quality. Compare separately on all jointly scorable frozen outputs, including explicitly labeled previews, and on jointly qualified deliveries. Report missing counts and both denominators. No zero imputation for visual scores."
+  ],
+  "qualified": {
+    "eligible_output": "Use the same independently reopened frozen GLB, geometry, appearance and mesh movement checks for both systems. Include scorable previews and seeds in this common quality screen, labeling their status. Report native publication, independent rebuild and group movement separately. For each system report its own publication rate and cost per published scene as separate operational results.",
+    "geometry": "At least 16 of 20 held frames with >=10% valid reference pixels, all 20 renders, a hit at 90% of valid held pixels, and mean agreement >=70% within 50 mm on valid depth (equal weight per scorable view).",
+    "appearance": "Mean luminance SSIM >=0.40 on registered valid image windows. This screen is a minimum for per-delivery accounting. It does not certify realism.",
+    "motion": "All observed mesh nodes must move and reset without moving unrelated meshes. Report movement of declared groups as a separate diagnostic. Missing support or group metadata is explicitly unassessed.",
+    "decision": "No quality claim from the technical screen alone. Disclose failed publication, critical missing structures, broken movement, gaps and incompletely metered endpoints."
+  },
+  "quality": {
+    "primary": "Equal-room paired mean change in held-view depth agreement at 5 cm. Missing predicted depth is incorrect on a valid reference pixel.",
+    "guards": {
+      "depth_fraction": 0.03,
+      "ssim_y": 0.03,
+      "pixel_coverage": 0.02,
+      "visible_surface_f1": 0.03,
+      "lpips_increase": 0.03,
+      "observable_arkit_iou25_recall": 0.05,
+      "qualified_rate": 0.05
+    },
+    "interpretation": "Tolerances are absolute. The largest observed within-development depth and SSIM ranges were 0.02684 and 0.02796. Other margins are prospective engineering choices. Preserve support, independent editing and scene completeness. Lower LPIPS and errors are better.",
+    "coverage": "For a combined claim require >=80% paired scorable rooms in each source and >=80% of eligible ARKit visits. Require complete billing attribution for both production methods. If insufficient, describe estimates and failure rates only.",
+    "instance": "One-to-one, class-agnostic mesh-node box matching at IoU 0.25 and 0.50. Report all and the preselected observable subset separately. Show depth inside the same boxes independently of mesh partition. Repeated overlaps are a proxy. Do not equate unassigned meshes with false positives.",
+    "visual_review": "One masked-identity, single-candidate subscription evaluation of all held pairs after each endpoint is frozen. Fixed 0 to 4 rubric, no tools, missing evidence remains null. Pair observations for each dimension and report limitations, omissions and unsupported additions. Cost is separate. Exclude judgments from repair. No human preference claims."
+  },
+  "resources": {
+    "model": "gpt-6.3-astra",
+    "provider": "ChatGPT",
+    "paid_api": false,
+    "per_million_usd": {
+      "fresh": 8,
+      "cached": 0.4,
+      "output": 40
+    },
+    "instance_hour_estimate_usd": 2.24208,
+    "budgets_equivalent_usd": [
+      5,
+      10,
+      20,
+      40,
+      80
+    ],
+    "elapsed_limits_min": [
+      30,
+      60,
+      120,
+      180
+    ],
+    "time": "From cold start through delivery checks. Include inference, construction, verification and recovery. Split queue delay, post-freeze diagnostics, independent assessment and setup out. Use time to last terminal state for failures. Report cost with and without amortized overhead.",
+    "accounting": "Sum unique receipt IDs. Model equivalents do not constitute AWS or API charges. Show storage, transfer, idle, subscription overhead and unallocated costs separately. Never replace unknown cash charges by zero.",
+    "efficiency": "A joint efficiency claim requires a reduction exceeding 6% in equivalent cost per qualified room and 8% in median paired delivery time. Observed development spread relative to the faster or cheaper run was <=5.3% and <=7.1%. Disclose estimated versus reconciled cash cost."
+  },
+  "statistics": {
+    "bootstrap_seed": 20261220,
+    "replicates": 10000,
+    "interval": "Stratified paired percentile 95% intervals. Sample whole room indices with replacement within source. Recompute ratios from numerator and denominator on each draw. Report undefined draws.",
+    "claims": "Require lower confidence bounds above negative margins for larger-is-better outcomes and the upper bound below the LPIPS margin. Require lower bounds above efficiency thresholds for a combined claim. Otherwise explain the trade-off or uncertainty. No formal superiority tests by subgroup.",
+    "ablations": "Five preselected rooms, full configuration and one removal per contrast. Show each room and the signed changes. Only the targeted-repair contrast is conditional on the same initial scene. All other variant effects include between-run variation.",
+    "robustness": "Keep the original denominators for each paired perturbation. Report post-perturbation observability, unsuccessful trials and spending. No retuning.",
+    "scaling": "Use eligible annotated box count and depth support of each box on ARKitScenes. Report training frame count, fixed image size and trajectory length on all sources. Group by source and public room label when available. Use continuous values and disclose missing labels. Do not infer asymptotic complexity."
+  }
+}

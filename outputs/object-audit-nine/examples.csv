@@ -1,0 +1,46 @@
+﻿对照图,房间,清单ID,物体区域,观测名称,配置,展示机位,展示机位参考点数,展示机位D5%,展示机位RGB均方误差,全部合格机位数,多机位D5%,多机位RGB均方误差
+repair.png,replica-room1,56,床尾条纹毯,Taupe plush striped throw across foot of bed,规划初稿,850,1337.0000000,52.1316380,9084.8451599,14,71.6569430,8148.7596387
+repair.png,replica-room1,56,床尾条纹毯,Taupe plush striped throw across foot of bed,规划 + Self,850,1337.0000000,33.4330591,1180.5316278,14,52.9424359,1142.6911194
+repair.png,replica-room1,56,床尾条纹毯,Taupe plush striped throw across foot of bed,3DHome · Guided,850,1337.0000000,66.2677636,1385.1442812,14,79.1090947,857.2388319
+repair.png,replica-room0,58,深灰条纹靠垫,Charcoal ribbed cushion at chair end of boat sofa,规划初稿,1149,269.0000000,73.9776952,8772.4202550,17,74.5273662,7581.0992820
+repair.png,replica-room0,58,深灰条纹靠垫,Charcoal ribbed cushion at chair end of boat sofa,规划 + Self,1149,269.0000000,72.8624535,8869.4002957,17,73.6753151,7746.8152237
+repair.png,replica-room0,58,深灰条纹靠垫,Charcoal ribbed cushion at chair end of boat sofa,3DHome · Guided,1149,269.0000000,35.6877323,14811.7484753,17,35.5680233,13503.5971216
+repair.png,replica-room1,64,蓝绿色刺绣靠垫,Dark teal accent cushion with tan embroidered motif,规划初稿,1086,527.0000000,18.7855787,5126.7529985,17,17.7099195,4757.5406186
+repair.png,replica-room1,64,蓝绿色刺绣靠垫,Dark teal accent cushion with tan embroidered motif,规划 + Self,1086,527.0000000,28.4629981,1148.5736816,17,25.9564323,849.6091631
+repair.png,replica-room1,64,蓝绿色刺绣靠垫,Dark teal accent cushion with tan embroidered motif,3DHome · Guided,1086,527.0000000,62.9981025,2594.6018862,17,59.3138799,2205.7908453
+paths.png,replica-room0,59,浅色林地图案靠垫,Cream cushion with muted green woodland print,无规划初稿,1149,556.0000000,8.4532374,4817.0578686,17,9.8180600,5338.1559157
+paths.png,replica-room0,59,浅色林地图案靠垫,Cream cushion with muted green woodland print,无规划 + Self,1149,556.0000000,87.7697842,1838.8443619,17,85.4431619,1979.6632799
+paths.png,replica-room0,59,浅色林地图案靠垫,Cream cushion with muted green woodland print,规划初稿,1149,556.0000000,50.8992806,5095.6831785,17,39.4767811,5208.8337187
+paths.png,replica-room0,59,浅色林地图案靠垫,Cream cushion with muted green woodland print,3DHome · Guided,1149,556.0000000,12.5899281,2913.9749746,17,13.5489039,3530.7126586
+paths.png,mushroom-coffee_room,105,青绿色三人沙发,Teal three-seat sofa against patterned curtains,无规划初稿,65,7900.0000000,14.7848101,1632.1569495,6,7.0279112,2286.2387618
+paths.png,mushroom-coffee_room,105,青绿色三人沙发,Teal three-seat sofa against patterned curtains,无规划 + Self,65,7900.0000000,80.1898734,1470.0695197,6,70.0451461,1692.2724484
+paths.png,mushroom-coffee_room,105,青绿色三人沙发,Teal three-seat sofa against patterned curtains,规划初稿,65,7900.0000000,15.6075949,1559.3464557,6,8.2942647,2018.6973358
+paths.png,mushroom-coffee_room,105,青绿色三人沙发,Teal three-seat sofa against patterned curtains,3DHome · Guided,65,7900.0000000,15.6075949,1559.3464557,6,8.2942647,2018.6973358
+paths.png,arkit-42444953,25,浴室上方白色柜体,White overhead boxed cupboard across rear of bathroom,无规划初稿,1858,449.0000000,12.4721604,510.3779920,8,13.8158916,989.6808908
+paths.png,arkit-42444953,25,浴室上方白色柜体,White overhead boxed cupboard across rear of bathroom,无规划 + Self,1858,449.0000000,12.4721604,332.7532361,8,13.8158916,810.4661041
+paths.png,arkit-42444953,25,浴室上方白色柜体,White overhead boxed cupboard across rear of bathroom,规划初稿,1858,449.0000000,100.0000000,1340.9367184,8,86.9767442,2043.8622823
+paths.png,arkit-42444953,25,浴室上方白色柜体,White overhead boxed cupboard across rear of bathroom,3DHome · Guided,1858,449.0000000,100.0000000,578.9648872,8,86.9767442,479.6338639
+architectures.png,replica-room1,62,靠入口侧的灰色靠垫,Solid gray cushion on entrance side,Vanilla Agent,1117,974.0000000,77.1047228,2757.3716061,13,76.4668911,2137.6633222
+architectures.png,replica-room1,62,靠入口侧的灰色靠垫,Solid gray cushion on entrance side,Object-wise,1117,974.0000000,50.3080082,6164.1794467,13,35.1541876,6256.9092517
+architectures.png,replica-room1,62,靠入口侧的灰色靠垫,Solid gray cushion on entrance side,3D feedback,1117,974.0000000,93.3264887,10197.9870677,13,92.6545745,10373.5507923
+architectures.png,replica-room1,62,靠入口侧的灰色靠垫,Solid gray cushion on entrance side,3DHome · Guided,1117,974.0000000,94.9691992,1911.2952465,13,86.9124650,1594.9040896
+architectures.png,replica-room1,54,枕头周边露出的床单,White bed sheet exposed around pillows and mattress edges,Vanilla Agent,1133,153.0000000,49.6732026,2599.7926312,14,45.6788075,3552.7685059
+architectures.png,replica-room1,54,枕头周边露出的床单,White bed sheet exposed around pillows and mattress edges,Object-wise,1133,153.0000000,88.2352941,3118.5943919,14,66.2018488,4248.6072849
+architectures.png,replica-room1,54,枕头周边露出的床单,White bed sheet exposed around pillows and mattress edges,3D feedback,1133,153.0000000,88.8888889,2722.3037724,14,78.7227273,3600.4974667
+architectures.png,replica-room1,54,枕头周边露出的床单,White bed sheet exposed around pillows and mattress edges,3DHome · Guided,1133,153.0000000,25.4901961,3948.1033583,14,7.8593694,4824.4695712
+architectures.png,mushroom-honka,109,百叶窗侧第一把餐椅,Black woven wood chair first on blind side by display,Vanilla Agent,66,1095.0000000,30.3196347,6346.1958382,7,13.2448588,6866.4011884
+architectures.png,mushroom-honka,109,百叶窗侧第一把餐椅,Black woven wood chair first on blind side by display,Object-wise,66,1095.0000000,16.3470320,6709.9168357,7,33.8177420,6906.4796138
+architectures.png,mushroom-honka,109,百叶窗侧第一把餐椅,Black woven wood chair first on blind side by display,3D feedback,66,1095.0000000,18.8127854,7776.2739991,7,31.5238063,7824.1807598
+architectures.png,mushroom-honka,109,百叶窗侧第一把餐椅,Black woven wood chair first on blind side by display,3DHome · Guided,66,1095.0000000,7.0319635,5740.7312747,7,24.2397797,5599.1432488
+construction.png,replica-room0,26,落地灯旁的百叶帘,Blue-gray blind nearest corner lamp on sofa wall,Vanilla Agent,1149,134.0000000,5.2238806,5499.1132698,16,7.6723508,5003.6864097
+construction.png,replica-room0,26,落地灯旁的百叶帘,Blue-gray blind nearest corner lamp on sofa wall,无规划初稿,1149,134.0000000,79.8507463,2423.8923497,16,83.0033106,3238.3093638
+construction.png,replica-room0,26,落地灯旁的百叶帘,Blue-gray blind nearest corner lamp on sofa wall,规划初稿,1149,134.0000000,82.0895522,5581.0940872,16,88.5981273,5097.9131988
+construction.png,replica-room0,26,落地灯旁的百叶帘,Blue-gray blind nearest corner lamp on sofa wall,3DHome · Guided,1149,134.0000000,81.3432836,1278.5783248,16,88.7896390,1188.7077885
+construction.png,replica-room1,25,床头柜旁的单窗,Single recessed window by far bedside table,Vanilla Agent,1054,78.0000000,85.8974359,2018.2467126,12,85.9445117,2067.0192585
+construction.png,replica-room1,25,床头柜旁的单窗,Single recessed window by far bedside table,无规划初稿,1054,78.0000000,76.9230769,2196.0417470,12,68.5516019,2250.2548170
+construction.png,replica-room1,25,床头柜旁的单窗,Single recessed window by far bedside table,规划初稿,1054,78.0000000,51.2820513,2177.6251284,12,46.9989945,2264.0962738
+construction.png,replica-room1,25,床头柜旁的单窗,Single recessed window by far bedside table,3DHome · Guided,1054,78.0000000,55.1282051,2462.7666437,12,47.9657658,2372.0091858
+construction.png,mushroom-coffee_room,45,靠窗沙发上方的灯带,Recessed strip light above blind-side sofa,Vanilla Agent,69,509.0000000,39.8821218,10557.2533444,3,38.7733698,8608.9285499
+construction.png,mushroom-coffee_room,45,靠窗沙发上方的灯带,Recessed strip light above blind-side sofa,无规划初稿,69,509.0000000,94.4990177,3486.0603277,3,66.0104788,3279.9562375
+construction.png,mushroom-coffee_room,45,靠窗沙发上方的灯带,Recessed strip light above blind-side sofa,规划初稿,69,509.0000000,8.2514735,9330.5545806,3,14.5727493,6403.3913955
+construction.png,mushroom-coffee_room,45,靠窗沙发上方的灯带,Recessed strip light above blind-side sofa,3DHome · Guided,69,509.0000000,8.2514735,9330.5545806,3,14.5727493,6403.3913955

@@ -1,0 +1,28 @@
+--- a/benchmark/genrecon.py
++++ b/benchmark/genrecon.py
+@@ -99,2 +99,4 @@
+ def convert(scan, split, out):
++    from capture_rgb import upright_intrinsics
++
+     manifest = json.loads(split.read_text())
+@@ -134,3 +136,3 @@
+             image.save(path)
+-            fx, fy, cx, cy = k[1, 1], k[0, 0], 1439 - k[1, 2], k[0, 2]
++            fx, fy, cx, cy = upright_intrinsics(data)
+             cameras.append(f"{idx} PINHOLE 1440 1920 {fx} {fy} {cx} {cy}")
+@@ -143,6 +145,12 @@
+             v, u = v[::3], u[::3]
+-            x, y = 1439 - 7.5 * v, 7.5 * u
+-            cam = np.column_stack(((x - cx) / fx, (y - cy) / fy, np.ones(len(x)))) * z[v, u, None]
++            ray_x = (k[1, 2] - 7.5 * v) / k[1, 1]
++            ray_y = (7.5 * u - k[0, 2]) / k[0, 0]
++            cam = np.column_stack((ray_x, ray_y, np.ones(len(u)))) * z[v, u, None]
+             world = (cam - t) @ r
+-            colors = np.asarray(image)[y.astype(int), x.astype(int)]
++            # Geometry uses depth samples. Project their rays separately into the photo.
++            px = fx * ray_x + cx
++            py = fy * ray_y + cy
++            # At an exact pixel edge, choose the higher index consistently.
++            cols, rows = np.floor(np.round([px, py], 9)).astype(int)
++            colors = np.asarray(image)[rows, cols]
+             for p, c in zip(world, colors):

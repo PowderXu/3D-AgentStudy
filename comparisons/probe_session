@@ -1,0 +1,15 @@
+#!/bin/bash
+# Inside the isolated development service. No GPU or shared writable directories.
+set -eu
+group="/sys/fs/cgroup$(cut -d: -f3 /proc/self/cgroup)"
+[[ "$group" == */office-ablation-room-*.service ]] || exit 76
+test -r "$group/memory.peak"
+test -r "$group/cpu.stat"
+test ! -e /dev/nvidiactl && test ! -e /dev/nvidia0 || exit 75
+export CUDA_VISIBLE_DEVICES=-1
+statistics() {
+    awk '/^usage_usec / {print "probe_cpu_us", $2}' "$group/cpu.stat" >&2
+    echo "probe_peak_bytes $(cat "$group/memory.peak")" >&2
+}
+trap statistics EXIT
+/bin/bash /tools/session "$@"

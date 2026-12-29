@@ -1,0 +1,1329 @@
+{
+  "protocol": "3954b06c58b25cc5a6c3dd70c72c00b025d05ec6",
+  "registration": "f6524ee080836c6ce9b10896b8b5a2bcc7307427fd997d54588ace710089644c",
+  "cutoff_utc": "2026-12-20T21:26:12Z",
+  "main_cutoff": "2026-12-20 20:59:00",
+  "cases": {
+    "replica-room1-release": {
+      "job": "replica-room1-release",
+      "export": "cfa68dc46a31a9a273e4dadd45057af02e0a8e63fe7b18664bf5abe359fea21d",
+      "dispatch": "1982ef89a18df20a54712c1fd8de2b4f2df39cc5bdfb56ee4cd0dbcfd7ab5d9b",
+      "split": "2ca29c73e8c3152369f1bf2c8765b9b4ecb2838fd99a32a76e06d79e51182f77",
+      "training_only": true,
+      "offline_diagnostic_pass": true,
+      "evidence": {
+        "changed_bytes": 48,
+        "accessors": [
+          {
+            "index": 315,
+            "max_abs": 3.725290298461914e-09,
+            "changed": 17
+          },
+          {
+            "index": 319,
+            "max_abs": 7.450580596923828e-09,
+            "changed": 31
+          }
+        ],
+        "source": "b16d0d42174c52b01a8f39404cd78b794b69175d6c02c4339720ac1183da9db6",
+        "rebuild": "ca6f6bac908a81bb8def6023058b32e8e9afd7806fd79861efe8faafa98f70b0",
+        "groups": "210fae4efdb7823622fb002c6e196d2593f05b45232da4418eeb840248bf6638",
+        "verifier": "5f264a6c891bb781685914c611317a5f09b698e7ab8f08b9f5c20f1c5a893fae",
+        "nodes": 75,
+        "families": 36,
+        "views": [
+          {
+            "frame": 0,
+            "max_abs": 0,
+            "mean_abs": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "png_sha256": [
+              "3e887a8b6ad25fd4a0136df6798c52a30b5818c71a0f9030a3aac32e8215bf26",
+              "5f3a4e5c01e18a0e632b5f33fa7a41981c0ee8a4c2c11911dbd0d423c2e52f4c"
+            ]
+          },
+          {
+            "frame": 388,
+            "max_abs": 0,
+            "mean_abs": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "png_sha256": [
+              "8525dfafb92ab0563d5953c75f350534cc5c808c1bf0d86bf0135c2be2652177",
+              "67384705399319e69631c81bc4b7efe5be9217d2306fbc8bdafb0987eacc84b0"
+            ]
+          },
+          {
+            "frame": 785,
+            "max_abs": 0,
+            "mean_abs": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "png_sha256": [
+              "7d9794828b9cd25b6b41c6e0267ca3a2920d3e11aa346d0be10b06ecd7b4ff36",
+              "a9730758905c009d4ebf2bb2a51a9362724364c17a1ee4e6998a3df08ad7bae3"
+            ]
+          },
+          {
+            "frame": 1602,
+            "max_abs": 0,
+            "mean_abs": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "png_sha256": [
+              "c218ac47a69f4f8b201ab1a745ec075bc9c36c1dd912c9722bc27e83f3dfddc2",
+              "32cb4c3890bdb7e7cdb951e9e3ed0b33b1f67eac939c88b3f4553a2d8525f850"
+            ]
+          },
+          {
+            "frame": 1999,
+            "max_abs": 0,
+            "mean_abs": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "png_sha256": [
+              "0bd4cfee44242875e27090b5e35fbfdaf9c6484735a48ebe38e522cff17362d9",
+              "fe37a4852572c08e32dbce9bd8031552113287cb5965f3eb19a6c9210f6c8c19"
+            ]
+          }
+        ],
+        "identical_depth_and_ids": true
+      },
+      "local_seconds": 106.25189458299428
+    },
+    "lr-replica-room2": {
+      "job": "lr-replica-room2",
+      "dispatch": "abf411e758810fbdcc99705f00a74c104583567ddf7d5a55cd9f385e60a61585",
+      "training_only": true,
+      "export": "431dd4ef012d22e18898cd2064ab725055d7cbb235dcc87d54ea07b567b27143",
+      "upstream": "fd45b75b0f993e02c463ff9c546df61fe38d6534044eb7251f4023475fcb15de",
+      "native_errors": [
+        {
+          "object": "Table0",
+          "kind": "floating",
+          "detail": "0.39 m above the floor",
+          "magnitude": 0.3905999999999996,
+          "other": null,
+          "severity": "error"
+        },
+        {
+          "object": "Chair0",
+          "kind": "floating",
+          "detail": "0.58 m above the floor",
+          "magnitude": 0.57795,
+          "other": null,
+          "severity": "error"
+        },
+        {
+          "object": "Chair1",
+          "kind": "floating",
+          "detail": "0.30 m above the floor",
+          "magnitude": 0.30249999999999977,
+          "other": null,
+          "severity": "error"
+        },
+        {
+          "object": "Chair2",
+          "kind": "floating",
+          "detail": "0.38 m above the floor",
+          "magnitude": 0.3832,
+          "other": null,
+          "severity": "error"
+        },
+        {
+          "object": "Chair3",
+          "kind": "floating",
+          "detail": "0.47 m above the floor",
+          "magnitude": 0.46694999999999975,
+          "other": null,
+          "severity": "error"
+        },
+        {
+          "object": "Chair4",
+          "kind": "floating",
+          "detail": "0.20 m above the floor",
+          "magnitude": 0.20290000000000008,
+          "other": null,
+          "severity": "error"
+        },
+        {
+          "object": "Chair5",
+          "kind": "floating",
+          "detail": "0.47 m above the floor",
+          "magnitude": 0.47319999999999984,
+          "other": null,
+          "severity": "error"
+        },
+        {
+          "object": "Chair6",
+          "kind": "floating",
+          "detail": "0.39 m above the floor",
+          "magnitude": 0.39144999999999985,
+          "other": null,
+          "severity": "error"
+        },
+        {
+          "object": "Chair7",
+          "kind": "floating",
+          "detail": "0.31 m above the floor",
+          "magnitude": 0.3051499999999998,
+          "other": null,
+          "severity": "error"
+        }
+      ],
+      "evidence": {
+        "frames": [
+          0,
+          88,
+          176,
+          264,
+          352,
+          441,
+          529,
+          617,
+          705,
+          1213,
+          1302,
+          1390,
+          1478,
+          1566,
+          1654,
+          1743,
+          1831,
+          1919
+        ],
+        "points_by_frame": [
+          5905,
+          3923,
+          7963,
+          6050,
+          6139,
+          1522,
+          2580,
+          3136,
+          3843,
+          684,
+          525,
+          938,
+          2874,
+          1586,
+          2777,
+          1821,
+          985,
+          387
+        ],
+        "points": 53638,
+        "layout_height_range_m": 0.8864339999999999,
+        "layout_deg": 8.727552306986055,
+        "depth_deg": 8.73771802179142,
+        "disagreement_deg": 0.11463974353991124,
+        "p95_m": 0.05213230057120647
+      },
+      "stop": "depth did not confirm the layout plane",
+      "offline_diagnostic_pass": false,
+      "local_seconds": 0.1729798330925405,
+      "diagnostic_only_after_stop": {
+        "rotation": [
+          [
+            0.9887509948142454,
+            0.0020036827407706502,
+            -0.1495575324392404
+          ],
+          [
+            0.0020036827407706502,
+            0.9996431022602119,
+            0.026639319793384034
+          ],
+          [
+            0.1495575324392404,
+            -0.026639319793384034,
+            0.9883940970744572
+          ]
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          2.044448893292398
+        ],
+        "max_inverse_m": 3.1086244689504383e-15,
+        "max_reprojection_px": 1.639614891002561e-12,
+        "supports": {
+          "Table0": {
+            "center_m": 0.027743418945819887,
+            "corners_m": [
+              -0.12490882842187867,
+              0.17738182698399596,
+              0.1803956663135189,
+              -0.12189498909235574
+            ],
+            "beyond_tolerance": 4
+          },
+          "ShelvingUnit0": {
+            "center_m": 0.011209024757993902,
+            "corners_m": [
+              0.032995768126637515,
+              0.036566601910323904,
+              -0.010577718610649267,
+              -0.014148552394335656
+            ],
+            "beyond_tolerance": 0
+          },
+          "Chair0": {
+            "center_m": 0.02900999133997706,
+            "corners_m": [
+              0.07408423073642734,
+              0.07601528226021581,
+              -0.016064248056473218,
+              -0.01799529958026147
+            ],
+            "beyond_tolerance": 0
+          },
+          "Chair1": {
+            "center_m": 0.028269509638847,
+            "corners_m": [
+              0.06186035835711312,
+              -0.003986368697936893,
+              -0.0053213390794195625,
+              0.06052538797563045
+            ],
+            "beyond_tolerance": 0
+          },
+          "Chair2": {
+            "center_m": 0.028082117523427375,
+            "corners_m": [
+              0.062053612745291975,
+              -0.0037828086974092123,
+              -0.00588937769843767,
+              0.05994704374426352
+            ],
+            "beyond_tolerance": 0
+          },
+          "Chair3": {
+            "center_m": 0.027981207171843714,
+            "corners_m": [
+              0.06283934713459449,
+              -0.0029545722450912137,
+              -0.006876932790907286,
+              0.05891698658877864
+            ],
+            "beyond_tolerance": 0
+          },
+          "Chair4": {
+            "center_m": 0.029267547686704365,
+            "corners_m": [
+              -0.015662774984641636,
+              -0.017869537232892085,
+              0.07419787035804992,
+              0.07640463260630037
+            ],
+            "beyond_tolerance": 0
+          },
+          "Chair5": {
+            "center_m": 0.030020060178297836,
+            "corners_m": [
+              -0.0034911895580225227,
+              0.062357102837335754,
+              0.06353130991461797,
+              -0.002316982480740304
+            ],
+            "beyond_tolerance": 0
+          },
+          "Chair6": {
+            "center_m": 0.030153153162238766,
+            "corners_m": [
+              -0.005201165104019356,
+              0.06055732943520331,
+              0.06550747142849733,
+              -0.00025102311072577876
+            ],
+            "beyond_tolerance": 0
+          },
+          "Chair7": {
+            "center_m": 0.030225668338619727,
+            "corners_m": [
+              -0.00470251092875662,
+              0.06108692277582861,
+              0.06515384760599541,
+              -0.0006355860985896022
+            ],
+            "beyond_tolerance": 0
+          }
+        },
+        "leveled_floor_min_m": -0.012317982597727983,
+        "leveled_floor_range_m": 0.00854516956759177
+      },
+      "additional_seconds": 0.16442445805296302,
+      "training_export": "823007344e22a32652076a227cd76db0aed0ca5c8073f6c685ef74d3cd430a32",
+      "native_report": "1fbc83567f331d74e2cb5d3110639dcb66908283912836562af2930b6ec66c2d",
+      "native_before": 9,
+      "native_after": 9
+    },
+    "lr-mushroom-kokko": {
+      "job": "lr-mushroom-kokko",
+      "dispatch": "2a3c6fefa3e3c91a168c945ee79ba389e466a481743d86b4296e91f9a073d3c9",
+      "training_only": true,
+      "export": "e031e69591fe99460379c703b968b088148ebc7b3da794e5ecf14409880c318d",
+      "upstream": "fd45b75b0f993e02c463ff9c546df61fe38d6534044eb7251f4023475fcb15de",
+      "native_errors": [
+        {
+          "object": "Chair5",
+          "kind": "object_clash",
+          "detail": "footprint into Chair6 ~0.34 m",
+          "magnitude": 0.3431819145270995,
+          "other": "Chair6",
+          "severity": "error"
+        }
+      ],
+      "evidence": {
+        "depth_m": 0.3431819145270995,
+        "axis": [
+          0.9967648659216468,
+          -0.08037289383991063
+        ],
+        "trace": [
+          {
+            "share": 0.5,
+            "errors": [
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.16710116644569936
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.16710146961269517
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.16279079538377628
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.4752245276237722,
+            "errors": [
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.17562992899624427
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.17563023210841763
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.15426203299775432
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.5247754723762278,
+            "errors": [
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.15857240389515445
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.15857270711697263
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.17131955776979813
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.4504490552475444,
+            "errors": [
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.1841586915467891
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.1841589946041401
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.14574130790111633
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.5495509447524556,
+            "errors": [
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.1500516797636016
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.1500519826629974
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.17984832015582009
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.4256735828713166,
+            "errors": [
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.1926874540973341
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.19268775709986266
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.13721254551509438
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.5743264171286834,
+            "errors": [
+              [
+                "Chair5",
+                "wall_clash",
+                "Wall1",
+                0.23136001650536925
+              ],
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.14152291721305665
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.14152322016727492
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.18057726634382298
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.40089811049508883,
+            "errors": [
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.2012162166478789
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.20121651959558506
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.12868378312907247
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.5991018895049112,
+            "errors": [
+              [
+                "Chair5",
+                "wall_clash",
+                "Wall1",
+                0.2313458049228568
+              ],
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.1329941546625118
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.13299445767155252
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.18059183215232855
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.37612263811886104,
+            "errors": [
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.20974497919842383
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.20974528209130758
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.12015502074305051
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.623877361881139,
+            "errors": [
+              [
+                "Chair5",
+                "wall_clash",
+                "Wall1",
+                0.23133159334034387
+              ],
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.12446539211196685
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.12446569517582994
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.18060639796083455
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.35134716574263325,
+            "errors": [
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.21826570332997672
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.2182660065452828
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.11162625835702861
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.6486528342573668,
+            "errors": [
+              [
+                "Chair5",
+                "wall_clash",
+                "Wall1",
+                0.23141705791052375
+              ],
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.11593662956142196
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.11593693268010749
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.1805212872827484
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.32657169336640546,
+            "errors": [
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.22679446588052155
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.22679476904100526
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.10309749597100665
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.6734283066335945,
+            "errors": [
+              [
+                "Chair5",
+                "wall_clash",
+                "Wall1",
+                0.23140284632801078
+              ],
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.10740786701087708
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.10740817018438502
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.18053585309125442
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.30179622099017767,
+            "errors": [
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.2353232284310665
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.22908008396786636
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.09456873358498474
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.6982037790098223,
+            "errors": [
+              [
+                "Chair5",
+                "wall_clash",
+                "Wall1",
+                0.23138863474549787
+              ],
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.09887910446033218
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.0988794076886625
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.18055041889976042
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.2770207486139499,
+            "errors": [
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.24385199098161137
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.22055132147214387
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.08604800848834679
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.7229792513860501,
+            "errors": [
+              [
+                "Chair5",
+                "wall_clash",
+                "Wall1",
+                0.2313744231629854
+              ],
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.0903583803287793
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.09035868323468728
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.18056498470826599
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.2522452762377221,
+            "errors": [
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.25238075353215633
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.21202255897642136
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.07751924610232483
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.7477547237622779,
+            "errors": [
+              [
+                "Chair5",
+                "wall_clash",
+                "Wall1",
+                0.23136021158047249
+              ],
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.08182961777823439
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.08182992073896476
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.180579550516772
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.2274698038614943,
+            "errors": [
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.26090951608270124
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.20349379648069887
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.06899048371630287
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.7725301961385057,
+            "errors": [
+              [
+                "Chair5",
+                "wall_clash",
+                "Wall1",
+                0.23134599999795952
+              ],
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.07330085522768945
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.07330115824324226
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.18059411632527844
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.20269433148526644,
+            "errors": [
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.26943827863324615
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.19496503398497642
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.060461721330280965
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.7973056685147335,
+            "errors": [
+              [
+                "Chair5",
+                "wall_clash",
+                "Wall1",
+                0.23133178841544705
+              ],
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.0647720926771446
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.06477239574751979
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.18060868213378356
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.1779188591090387,
+            "errors": [
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.27795900276479896
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.18644430953100116
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.05193295894425906
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.8220811408909613,
+            "errors": [
+              [
+                "Chair5",
+                "wall_clash",
+                "Wall1",
+                0.23141725298562696
+              ],
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.05624333012659972
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.05624363325179734
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.18052357145569742
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.15314338673281092,
+            "errors": [
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.28648776531534376
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.17791554703527873
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.043404196558237046
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.8468566132671891,
+            "errors": [
+              [
+                "Chair5",
+                "wall_clash",
+                "Wall1",
+                0.23140304140311402
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.18053813726420342
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.12836791435658312,
+            "errors": [
+              [
+                "Chair6",
+                "outside_room",
+                null,
+                0.29501652786588883
+              ],
+              [
+                "Chair6",
+                "wall_clash",
+                "Wall4",
+                0.16938678453955622
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.03488347146159915
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          },
+          {
+            "share": 0.8716320856434169,
+            "errors": [
+              [
+                "Chair5",
+                "outside_room",
+                null,
+                0.05464498548901276
+              ],
+              [
+                "Chair5",
+                "wall_clash",
+                "Wall1",
+                0.2313888298206011
+              ],
+              [
+                "Chair4",
+                "object_clash",
+                "Chair5",
+                0.18055270307270943
+              ]
+            ],
+            "fidelity": [],
+            "over_limit": false,
+            "support_unchanged": true
+          }
+        ],
+        "count": 27,
+        "iterations": 31
+      },
+      "stop": "no feasible displacement along the native separating axis",
+      "offline_diagnostic_pass": false,
+      "local_seconds": 0.37960745790041983,
+      "native_report": "ad9a9b26acdeaae1d8c36906e5acd31a61a242075875a408e56ab7566799830a",
+      "native_before": 11,
+      "native_after": 1
+    },
+    "lr-arkit-45663149": {
+      "job": "lr-arkit-45663149",
+      "dispatch": "d126418c1bb07af9aceb819f21aaa03f5c765249ed2343a6a874b36dc85bf735",
+      "training_only": true,
+      "offline_diagnostic_pass": null,
+      "export": "4c13f9c2c10c9c6dd623b44b84ea4a4432c5a76d6bd74a4285a5fe13e320ec65",
+      "evidence": {
+        "inspected_glb_headers": 12,
+        "expected": 13,
+        "trellis_completed": 1,
+        "trellis_expected": 2,
+        "stage": "Sofa1 sparse structure sampling, last observed 3/12",
+        "exit_cause": null,
+        "sofa0": "02b28c143c16d8f2b66a57c9aae27f882fee8a4a87b2c01602ded86d33f7de00",
+        "reference_1024_and_staged_sofa1": "473b7891278e32b077c4c342fbd97268b3caa02ab3d8696d8b5722f1e0314d83",
+        "reconstruct_log": "9e364c4cc71e1487007064f19febfea8b3b69889281e69e31fd85eca8bb99e21",
+        "trellis_log": "efa78ad41097c263817c07587169da52c839f9eb74c963e996df54979b7ea718",
+        "service": "f5a429637b68218f534c04abc6905b321af39853d467086b87d0f8623152367b",
+        "inference": "3a712e22db430a2f309ab752797cc1348606c6412a8fea85dc0d32ac0ad1c88a"
+      },
+      "remote_checks_s": {
+        "job-020": 0.19187688827514648,
+        "job-021": 0.014203071594238281,
+        "job-022": 0.04784989356994629,
+        "job-023": 0.023814678192138672,
+        "job-024": 0.0004863739013671875
+      }
+    }
+  },
+  "charges": {
+    "model_responses": 0,
+    "paid_model_api_usd": 0,
+    "additional_instances": 0,
+    "additional_gpu_jobs": 0,
+    "complete": false,
+    "invoice_increment_usd": null,
+    "note": "Count the full export duration for each recipient and divide its estimated host cost equally. Measured server and local CPU intervals only. Excludes development, queueing and unmetered setup. S3 and transfer invoice pending. No second host charge.",
+    "shared_exports": [
+      {
+        "ssm": "job-025",
+        "seconds": 28.763149738311768,
+        "jobs": [
+          "replica-room1-release",
+          "lr-replica-room2"
+        ]
+      },
+      {
+        "ssm": "job-026",
+        "seconds": 0.4145650863647461,
+        "jobs": [
+          "lr-replica-room2",
+          "lr-mushroom-kokko",
+          "lr-arkit-45663149"
+        ]
+      }
+    ]
+  }
+}

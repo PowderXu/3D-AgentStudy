@@ -1,0 +1,24 @@
+{
+  "job": "mushroom-honka-release",
+  "protocol": "v2",
+  "original_v1_eligible": false,
+  "archive": "8f20ddd37e968e4979ccb6337e2ed28ee81c60358e6bca1fe1ef71690cef1fad",
+  "proof": "73d103134892d63b07fc8835b9ca9cadee1d012ea088ab6b0e531aa35f7567a5",
+  "evidence_ssm": "job-003",
+  "source_index": "85854676ee993c5b7f1e93a4fc6b0bb935ef67e3586dab40c641d744225a9bda",
+  "source_count": 345,
+  "files": {
+    "failed-usage.json": "fb9ca77ab9324fd7430716ec94576f6763679306f98181801714f35280c0dd38",
+    "jobs/room/input.json": "d7ed214c1481379b196f5a44ce81c20d6ef681b7aac89426f44bbe51d0d1cc09",
+    "jobs/room/receipt.json": "0bfe4162dd3e85129d4d473916f76fbd00ccea9efdc6c60d09537719d1ac174c"
+  },
+  "source_window_utc": [
+    "2026-12-20T22:21:24.932466+00:00",
+    "2026-12-20T22:25:47.420373+00:00"
+  ],
+  "fixture_elapsed_estimate_s": 262.487907,
+  "local_check_s": 1.2783084579277784,
+  "metadata_host_s": 0.111,
+  "transfer_meter_complete": false,
+  "note": "The elapsed proxy spans local scratch creation to the first pixel count, including both CPU readbacks, setup and transfer waits. The remote export charge could not be isolated. Host use here covers only the additional SSM metadata check. The earlier checks in observed-2146.json are added separately. No new model calls."
+}

@@ -1,0 +1,1085 @@
+{
+  "scene": "mushroom-honka",
+  "selection": {
+    "candidate": "initial"
+  },
+  "endpoint": "aligned",
+  "sha256": "e9220cfe70da4e1c2381ac7c6ddb22c7d32ae1f78b8c1acee98df2187b47a55e",
+  "split": "565285446c041b4bd5af2dd5a4844545a8e61de498ee6b3e6a632ed2ec240123",
+  "evidence": "763567376e15d77be1707ffeec76997c78600738b4a8fb8bfe0481bff91f265f",
+  "scorer": {
+    "rays.py": "d60a042eacdbadecd1fdaa001af5f24a0074d78f85f56cd2c915fec53ece5419",
+    "score.py": "927984f8b53695e83b990b77e42cc759dc5b4e682150d3c2c589159bf88e0130",
+    "room_render.py": "2be27d1e17ee5008c0dded9a47517299148e5ee8eee19030212866dda8c9a90e",
+    "verify_room.py": "5f264a6c891bb781685914c611317a5f09b698e7ab8f08b9f5c20f1c5a893fae"
+  },
+  "held": {
+    "within_50mm": {
+      "mean": 0.7479138461726218,
+      "scored": 20,
+      "total": 20
+    },
+    "ssim_y": {
+      "mean": 0.5575107570316481,
+      "scored": 20,
+      "total": 20
+    },
+    "psnr": {
+      "mean": 12.560640192117491,
+      "scored": 20,
+      "total": 20
+    }
+  },
+  "frames": {
+    "56": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 42882,
+      "median_hit_mm": 5.0,
+      "within_50mm": 0.8816200657894737,
+      "ssim_y": 0.5788594373704321,
+      "rgb_mse": 7383.104748419746,
+      "psnr": 9.448413308122374
+    },
+    "57": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 30825,
+      "median_hit_mm": 34.0,
+      "within_50mm": 0.6337376644736842,
+      "ssim_y": 0.5230153096038682,
+      "rgb_mse": 4642.607742906475,
+      "psnr": 11.463183694885577
+    },
+    "58": {
+      "held_out": true,
+      "valid": 38899,
+      "hits": 38899,
+      "correct": 24755,
+      "median_hit_mm": 26.0,
+      "within_50mm": 0.6363916810200776,
+      "ssim_y": 0.538639205012035,
+      "rgb_mse": 3174.198834189869,
+      "psnr": 13.114462330657092
+    },
+    "59": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 38206,
+      "median_hit_mm": 19.0,
+      "within_50mm": 0.785485197368421,
+      "ssim_y": 0.680461212987424,
+      "rgb_mse": 2276.8249807550524,
+      "psnr": 14.557507131309706
+    },
+    "60": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 46298,
+      "median_hit_mm": 12.0,
+      "within_50mm": 0.9518503289473684,
+      "ssim_y": 0.7713714939616155,
+      "rgb_mse": 2091.8987637831774,
+      "psnr": 14.925396975914978
+    },
+    "61": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 43749,
+      "median_hit_mm": 14.0,
+      "within_50mm": 0.8994449013157895,
+      "ssim_y": 0.5131090022664692,
+      "rgb_mse": 3772.4881145508066,
+      "psnr": 12.364524806888397
+    },
+    "62": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 44488,
+      "median_hit_mm": 10.0,
+      "within_50mm": 0.9146381578947368,
+      "ssim_y": 0.6675651503775677,
+      "rgb_mse": 3848.7106095227255,
+      "psnr": 12.277651038165356
+    },
+    "63": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 36715,
+      "median_hit_mm": 12.0,
+      "within_50mm": 0.7548314144736842,
+      "ssim_y": 0.6745900957667922,
+      "rgb_mse": 4385.428063199323,
+      "psnr": 11.71068369457316
+    },
+    "64": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 29451,
+      "median_hit_mm": 25.0,
+      "within_50mm": 0.6054893092105263,
+      "ssim_y": 0.5535670312226637,
+      "rgb_mse": 4089.9512438741435,
+      "psnr": 12.013622300348052
+    },
+    "65": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 35604,
+      "median_hit_mm": 22.0,
+      "within_50mm": 0.7319901315789473,
+      "ssim_y": 0.48328504523476423,
+      "rgb_mse": 4590.387623059242,
+      "psnr": 11.512310009411355
+    },
+    "66": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 31166,
+      "median_hit_mm": 26.0,
+      "within_50mm": 0.6407483552631579,
+      "ssim_y": 0.4874700093928334,
+      "rgb_mse": 5268.079610045863,
+      "psnr": 10.914280315670817
+    },
+    "67": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 30303,
+      "median_hit_mm": 33.0,
+      "within_50mm": 0.6230057565789474,
+      "ssim_y": 0.4270266271352712,
+      "rgb_mse": 3467.1790115551003,
+      "psnr": 12.73104095870419
+    },
+    "68": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 35916,
+      "median_hit_mm": 20.0,
+      "within_50mm": 0.7384046052631579,
+      "ssim_y": 0.5218029955834235,
+      "rgb_mse": 2778.3419095324834,
+      "psnr": 13.69294670839187
+    },
+    "69": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 46251,
+      "median_hit_mm": 7.0,
+      "within_50mm": 0.9508840460526315,
+      "ssim_y": 0.49989131229986467,
+      "rgb_mse": 2624.850094395112,
+      "psnr": 13.939758550444111
+    },
+    "70": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 27989,
+      "median_hit_mm": 32.0,
+      "within_50mm": 0.5754317434210526,
+      "ssim_y": 0.5469736735827769,
+      "rgb_mse": 2021.605084867508,
+      "psnr": 15.073840395900435
+    },
+    "71": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 32889,
+      "median_hit_mm": 19.0,
+      "within_50mm": 0.676171875,
+      "ssim_y": 0.5392363092502072,
+      "rgb_mse": 3247.404225214676,
+      "psnr": 13.0154400945976
+    },
+    "72": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 38705,
+      "median_hit_mm": 18.0,
+      "within_50mm": 0.7957442434210527,
+      "ssim_y": 0.5292794603502072,
+      "rgb_mse": 4493.230638837388,
+      "psnr": 11.605216492404775
+    },
+    "73": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 29611,
+      "median_hit_mm": 23.0,
+      "within_50mm": 0.6087787828947369,
+      "ssim_y": 0.42424181973740416,
+      "rgb_mse": 4175.97735364353,
+      "psnr": 11.923222260495471
+    },
+    "74": {
+      "held_out": true,
+      "valid": 47564,
+      "hits": 47564,
+      "correct": 35474,
+      "median_hit_mm": 13.0,
+      "within_50mm": 0.7458161634849887,
+      "ssim_y": 0.6254394379724034,
+      "rgb_mse": 2701.1725865209473,
+      "psnr": 13.8152802733609
+    },
+    "75": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 39292,
+      "median_hit_mm": 12.0,
+      "within_50mm": 0.8078125,
+      "ssim_y": 0.5643905115249404,
+      "rgb_mse": 5031.275636777365,
+      "psnr": 11.11402250210361
+    }
+  },
+  "pixel_coverage": 1.0,
+  "mesh_nodes": 193,
+  "independently_moved": 193,
+  "materials": 48,
+  "surface": {
+    "reference_centroids": 336264,
+    "predicted_centroids": 225906,
+    "precision": 0.8925880676033394,
+    "recall": 0.7963623819380011,
+    "f1": 0.8417340601070535,
+    "chamfer_mm": 49.199747312296424
+  },
+  "lpips": {
+    "model": "e9220cfe70da4e1c2381ac7c6ddb22c7d32ae1f78b8c1acee98df2187b47a55e",
+    "split": "565285446c041b4bd5af2dd5a4844545a8e61de498ee6b3e6a632ed2ec240123",
+    "evidence": "763567376e15d77be1707ffeec76997c78600738b4a8fb8bfe0481bff91f265f",
+    "backbone": "b8a52dc049b60e4b6ab68ad0df457362afab8b6304b2febdc1650a5dab4d7e7b",
+    "head": "4a5350f23600cb79923ce65bb07cbf57dca461329894153e05a1346bd531cf76",
+    "frames": {
+      "56": 0.2767983078956604,
+      "57": 0.3654477298259735,
+      "58": 0.3323749899864197,
+      "59": 0.2487025260925293,
+      "60": 0.17000508308410645,
+      "61": 0.24292083084583282,
+      "62": 0.28384584188461304,
+      "63": 0.32545873522758484,
+      "64": 0.33989739418029785,
+      "65": 0.28095555305480957,
+      "66": 0.36992955207824707,
+      "67": 0.32717153429985046,
+      "68": 0.29412490129470825,
+      "69": 0.2475973218679428,
+      "70": 0.31593814492225647,
+      "71": 0.34948399662971497,
+      "72": 0.27967309951782227,
+      "73": 0.37635406851768494,
+      "74": 0.2648186683654785,
+      "75": 0.349295437335968
+    },
+    "mean": 0.30203968584537505,
+    "seconds": 15.00525188446045
+  },
+  "families": 88,
+  "families_moved": 88,
+  "contacts": [
+    {
+      "row": 5,
+      "root": "I078_Light_wood_conference_table_nearest_display",
+      "support": "I001_Gray_finely_striped_carpet_floor",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 6,
+      "root": "I079_Light_wood_conference_table_nearest_refreshments",
+      "support": "I001_Gray_finely_striped_carpet_floor",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 7,
+      "root": "I108_Woven_armchair_by_blinds",
+      "support": "I001_Gray_finely_striped_carpet_floor",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 8,
+      "root": "I109_Black_woven_wood_chair_first_on_blind_side_by_display",
+      "support": "I001_Gray_finely_striped_carpet_floor",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 9,
+      "root": "I110_Black_woven_wood_chair_second_from_display_on_blind_side",
+      "support": "I001_Gray_finely_striped_carpet_floor",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 10,
+      "root": "I111_Black_woven_wood_chair_third_from_display_on_blind_side",
+      "support": "I001_Gray_finely_striped_carpet_floor",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 11,
+      "root": "I112_Black_woven_wood_chair_fourth_from_display_on_blind_side",
+      "support": "I001_Gray_finely_striped_carpet_floor",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 12,
+      "root": "I113_Black_woven_wood_chair_fifth_from_display_on_blind_side",
+      "support": "I001_Gray_finely_striped_carpet_floor",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 13,
+      "root": "I114_Black_woven_wood_chair_nearest_refreshments_on_blind_side",
+      "support": "I001_Gray_finely_striped_carpet_floor",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 14,
+      "root": "I115_Black_woven_wood_chair_first_on_window_side_by_display",
+      "support": "I001_Gray_finely_striped_carpet_floor",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 15,
+      "root": "I116_Black_woven_wood_chair_second_from_display_on_window_side",
+      "support": "I001_Gray_finely_striped_carpet_floor",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 16,
+      "root": "I117_Black_woven_wood_chair_third_from_display_on_window_side",
+      "support": "I001_Gray_finely_striped_carpet_floor",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 17,
+      "root": "I118_Black_woven_wood_chair_fourth_from_display_on_window_side",
+      "support": "I001_Gray_finely_striped_carpet_floor",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 18,
+      "root": "I119_Black_woven_wood_chair_fifth_from_display_on_window_side",
+      "support": "I001_Gray_finely_striped_carpet_floor",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 19,
+      "root": "I120_Black_woven_wood_chair_nearest_refreshments_on_window_sid",
+      "support": "I001_Gray_finely_striped_carpet_floor",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 20,
+      "root": "I121_Cylindrical_silver_waste_bin_beside_entrance",
+      "support": "I001_Gray_finely_striped_carpet_floor",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 21,
+      "root": "I123_Rectangular_gray_felt_cable_storage_basket",
+      "support": "I001_Gray_finely_striped_carpet_floor",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 22,
+      "root": "I130_Spiky_green_plant_in_black_square_pot_nearest_windows",
+      "support": "I001_Gray_finely_striped_carpet_floor",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 23,
+      "root": "I131_Second_spiky_green_plant_in_black_square_pot",
+      "support": "I001_Gray_finely_striped_carpet_floor",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 24,
+      "root": "I132_Third_spiky_green_plant_in_black_square_pot",
+      "support": "I001_Gray_finely_striped_carpet_floor",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 25,
+      "root": "I133_Spiky_green_plant_in_black_square_pot_nearest_brown_wall",
+      "support": "I001_Gray_finely_striped_carpet_floor",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 26,
+      "root": "I081_Detached_silver_cable_well_cover_at_display_end",
+      "support": "I078_Light_wood_conference_table_nearest_display",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 27,
+      "root": "I089_Slim_black_remote_control_on_conference_table",
+      "support": "I078_Light_wood_conference_table_nearest_display",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 28,
+      "root": "I090_White_and_purple_printed_conference_instruction_sheet",
+      "support": "I078_Light_wood_conference_table_nearest_display",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 29,
+      "root": "I091_Clear_plastic_drink_bottle_with_orange_cap_on_table",
+      "support": "I078_Light_wood_conference_table_nearest_display",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 30,
+      "root": "I092_White_mug_next_to_orange-capped_bottle",
+      "support": "I078_Light_wood_conference_table_nearest_display",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 31,
+      "root": "I094_Flat_red_napkin_under_window-side_seam_mug",
+      "support": "I078_Light_wood_conference_table_nearest_display",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 1.019
+    },
+    {
+      "row": 32,
+      "root": "I093_White_mug_on_red_napkin_near_window-side_table_seam",
+      "support": "I094_Flat_red_napkin_under_window-side_seam_mug",
+      "root_mm": 0.019,
+      "family_mm": 0.019,
+      "nearest_surface_mm": 0.152
+    },
+    {
+      "row": 33,
+      "root": "I097_White_mug_by_clear_glass_near_blind-side_cable_cover",
+      "support": "I079_Light_wood_conference_table_nearest_refreshments",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 34,
+      "root": "I098_Clear_tumbler_beside_blind-side_cable_cover_mug",
+      "support": "I079_Light_wood_conference_table_nearest_refreshments",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 35,
+      "root": "I100_Red_napkin_partly_underneath_square_plate_near_cable_cove",
+      "support": "I079_Light_wood_conference_table_nearest_refreshments",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 36,
+      "root": "I099_White_square_plate_near_blind-side_cable_cover",
+      "support": "I100_Red_napkin_partly_underneath_square_plate_near_cable_cove",
+      "root_mm": 0.019,
+      "family_mm": 0.019,
+      "nearest_surface_mm": null
+    },
+    {
+      "row": 37,
+      "root": "I101_White_mug_beside_crumpled_napkin_toward_brown_end",
+      "support": "I079_Light_wood_conference_table_nearest_refreshments",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 38,
+      "root": "I102_Clear_tumbler_beside_brown-end_mug",
+      "support": "I079_Light_wood_conference_table_nearest_refreshments",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 39,
+      "root": "I103_White_square_plate_carrying_crumpled_red_napkin",
+      "support": "I079_Light_wood_conference_table_nearest_refreshments",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 40,
+      "root": "I104_Crumpled_bright_red_napkin_on_table_plate",
+      "support": "I103_White_square_plate_carrying_crumpled_red_napkin",
+      "root_mm": -7.0,
+      "family_mm": -7.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 41,
+      "root": "I106_White_square_plate_beneath_refreshment-end_mug",
+      "support": "I079_Light_wood_conference_table_nearest_refreshments",
+      "root_mm": 3.0,
+      "family_mm": 3.0,
+      "nearest_surface_mm": 3.0
+    },
+    {
+      "row": 42,
+      "root": "I105_White_mug_on_plate_at_refreshment_end_of_window_side",
+      "support": "I106_White_square_plate_beneath_refreshment-end_mug",
+      "root_mm": -7.0,
+      "family_mm": -7.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 43,
+      "root": "I107_Red_napkin_beside_refreshment-end_mug_plate",
+      "support": "I079_Light_wood_conference_table_nearest_refreshments",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 44,
+      "root": "I134_Tall_cylindrical_clear_vase_with_pale_beige_filling",
+      "support": "I060_Long_floating_maple_refreshment_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 45,
+      "root": "I140_Bottom_folded_gray_textile_on_shelf",
+      "support": "I060_Long_floating_maple_refreshment_shelf",
+      "root_mm": 0.448,
+      "family_mm": 0.448,
+      "nearest_surface_mm": 0.461
+    },
+    {
+      "row": 46,
+      "root": "I139_Second_folded_gray_textile_on_shelf",
+      "support": "I140_Bottom_folded_gray_textile_on_shelf",
+      "root_mm": -2.231,
+      "family_mm": -2.231,
+      "nearest_surface_mm": 0.209
+    },
+    {
+      "row": 47,
+      "root": "I138_Top_folded_gray_textile_with_black_branching_motif",
+      "support": "I139_Second_folded_gray_textile_on_shelf",
+      "root_mm": -2.194,
+      "family_mm": -2.194,
+      "nearest_surface_mm": 0.36
+    },
+    {
+      "row": 48,
+      "root": "I141_Black_rectangular_tray_beneath_pitcher_and_tumblers",
+      "support": "I060_Long_floating_maple_refreshment_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 49,
+      "root": "I142_Clear_handled_water_pitcher_on_glasses_tray",
+      "support": "I141_Black_rectangular_tray_beneath_pitcher_and_tumblers",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 50,
+      "root": "I143_Clear_inverted_tumbler_at_front_left_of_glasses_tray",
+      "support": "I141_Black_rectangular_tray_beneath_pitcher_and_tumblers",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 51,
+      "root": "I144_Clear_inverted_tumbler_at_front_center_of_glasses_tray",
+      "support": "I141_Black_rectangular_tray_beneath_pitcher_and_tumblers",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 52,
+      "root": "I145_Clear_inverted_tumbler_at_front_right_of_glasses_tray",
+      "support": "I141_Black_rectangular_tray_beneath_pitcher_and_tumblers",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 53,
+      "root": "I146_Clear_inverted_tumbler_in_middle_left_of_glasses_tray",
+      "support": "I141_Black_rectangular_tray_beneath_pitcher_and_tumblers",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 54,
+      "root": "I147_Clear_inverted_tumbler_in_middle_of_glasses_tray",
+      "support": "I141_Black_rectangular_tray_beneath_pitcher_and_tumblers",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 55,
+      "root": "I148_Clear_inverted_tumbler_in_middle_right_of_glasses_tray",
+      "support": "I141_Black_rectangular_tray_beneath_pitcher_and_tumblers",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 56,
+      "root": "I149_Clear_inverted_tumbler_at_rear_left_by_pitcher",
+      "support": "I141_Black_rectangular_tray_beneath_pitcher_and_tumblers",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 57,
+      "root": "I150_Clear_inverted_tumbler_at_rear_right_by_pitcher",
+      "support": "I141_Black_rectangular_tray_beneath_pitcher_and_tumblers",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 58,
+      "root": "I151_Black_rectangular_bottled_drinks_tray",
+      "support": "I060_Long_floating_maple_refreshment_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 59,
+      "root": "I152_Green-capped_pale_drink_bottle_at_left_rear",
+      "support": "I151_Black_rectangular_bottled_drinks_tray",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 60,
+      "root": "I153_Red-capped_drink_bottle_at_left_rear",
+      "support": "I151_Black_rectangular_bottled_drinks_tray",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 61,
+      "root": "I154_Red-capped_drink_bottle_at_right_rear",
+      "support": "I151_Black_rectangular_bottled_drinks_tray",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 62,
+      "root": "I155_Green-capped_pale_drink_bottle_on_right",
+      "support": "I151_Black_rectangular_bottled_drinks_tray",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 63,
+      "root": "I156_Blue-capped_orange_soda_bottle_on_left",
+      "support": "I151_Black_rectangular_bottled_drinks_tray",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 64,
+      "root": "I157_Blue-capped_orange_soda_bottle_on_right",
+      "support": "I151_Black_rectangular_bottled_drinks_tray",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 65,
+      "root": "I159_Small_natural_wood_sign_stand",
+      "support": "I060_Long_floating_maple_refreshment_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 66,
+      "root": "I158_Upright_white_printed_refreshment_notice",
+      "support": "I159_Small_natural_wood_sign_stand",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 67,
+      "root": "I161_Small_white_square_saucer_under_shelf_mug",
+      "support": "I060_Long_floating_maple_refreshment_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 68,
+      "root": "I160_White_ceramic_mug_to_left_of_insulated_pots",
+      "support": "I161_Small_white_square_saucer_under_shelf_mug",
+      "root_mm": -7.0,
+      "family_mm": -7.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 69,
+      "root": "I162_Small_transparent_glass_beside_shelf_mug",
+      "support": "I060_Long_floating_maple_refreshment_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 70,
+      "root": "I163_Round_white_handled_insulated_beverage_pot",
+      "support": "I060_Long_floating_maple_refreshment_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 71,
+      "root": "I164_Tall_stainless_steel_insulated_coffee_pot_with_black_lid",
+      "support": "I060_Long_floating_maple_refreshment_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 72,
+      "root": "I165_Black_rectangular_coffee_service_tray",
+      "support": "I060_Long_floating_maple_refreshment_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 73,
+      "root": "I166_White_rectangular_condiment_caddy",
+      "support": "I165_Black_rectangular_coffee_service_tray",
+      "root_mm": -32.0,
+      "family_mm": -32.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 74,
+      "root": "I170_White_handled_cup_on_coffee_service_tray",
+      "support": "I165_Black_rectangular_coffee_service_tray",
+      "root_mm": -32.0,
+      "family_mm": -32.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 75,
+      "root": "I171_Stack_of_white_square_side_plates_left_of_serving_bowl",
+      "support": "I060_Long_floating_maple_refreshment_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 76,
+      "root": "I172_White_square_plate_holding_folded_red_napkins_on_shelf",
+      "support": "I060_Long_floating_maple_refreshment_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 77,
+      "root": "I173_Folded_bright_red_napkins_on_shelf_plate",
+      "support": "I172_White_square_plate_holding_folded_red_napkins_on_shelf",
+      "root_mm": -7.0,
+      "family_mm": -7.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 78,
+      "root": "I174_Large_shallow_black_serving_bowl",
+      "support": "I060_Long_floating_maple_refreshment_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 79,
+      "root": "I176_Black_handwritten_Voisilm\u00e4pulla_food_label",
+      "support": "I060_Long_floating_maple_refreshment_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 80,
+      "root": "I177_White_square_pastry_plate",
+      "support": "I060_Long_floating_maple_refreshment_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 81,
+      "root": "I178_Small_layered_pastry_with_white_cream_topping",
+      "support": "I177_White_square_pastry_plate",
+      "root_mm": -7.0,
+      "family_mm": -7.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 82,
+      "root": "I180_White_square_saucer_beneath_milk_pitcher",
+      "support": "I060_Long_floating_maple_refreshment_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 83,
+      "root": "I179_Small_white_handled_milk_pitcher",
+      "support": "I180_White_square_saucer_beneath_milk_pitcher",
+      "root_mm": -7.0,
+      "family_mm": -7.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 84,
+      "root": "I181_Small_black_handwritten_milk_label",
+      "support": "I060_Long_floating_maple_refreshment_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 85,
+      "root": "I183_Red_white_and_blue_supply_box_beneath_tissues",
+      "support": "I060_Long_floating_maple_refreshment_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 86,
+      "root": "I182_Pale_green_tissue_box_with_protruding_tissues",
+      "support": "I183_Red_white_and_blue_supply_box_beneath_tissues",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 87,
+      "root": "I184_White_LV_pump_bottle_with_blue_label",
+      "support": "I060_Long_floating_maple_refreshment_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    }
+  ],
+  "laser": {
+    "reference": "FARO",
+    "model_sha256": "e9220cfe70da4e1c2381ac7c6ddb22c7d32ae1f78b8c1acee98df2187b47a55e",
+    "split_sha256": "565285446c041b4bd5af2dd5a4844545a8e61de498ee6b3e6a632ed2ec240123",
+    "rays_sha256": "4f9ba2bcb8becdf2f8e2c315fa2ce2c9cf8a4cceb6edab72bb11e22f03ac67ba",
+    "evidence_sha256": "763567376e15d77be1707ffeec76997c78600738b4a8fb8bfe0481bff91f265f",
+    "frames": {
+      "56": {
+        "valid": 48640,
+        "hits": 48640,
+        "within_50mm": 0.8822574013157894
+      },
+      "57": {
+        "valid": 43581,
+        "hits": 43581,
+        "within_50mm": 0.7076937197402537
+      },
+      "58": {
+        "valid": 39450,
+        "hits": 39450,
+        "within_50mm": 0.684233206590621
+      },
+      "59": {
+        "valid": 48430,
+        "hits": 48430,
+        "within_50mm": 0.7735288044600455
+      },
+      "60": {
+        "valid": 48543,
+        "hits": 48543,
+        "within_50mm": 0.9477576581587459
+      },
+      "61": {
+        "valid": 48617,
+        "hits": 48617,
+        "within_50mm": 0.8884752247156344
+      },
+      "62": {
+        "valid": 48509,
+        "hits": 48509,
+        "within_50mm": 0.9011317487476551
+      },
+      "63": {
+        "valid": 48639,
+        "hits": 48639,
+        "within_50mm": 0.8139147597606858
+      },
+      "64": {
+        "valid": 31271,
+        "hits": 31271,
+        "within_50mm": 0.9072623197211473
+      },
+      "65": {
+        "valid": 48523,
+        "hits": 48523,
+        "within_50mm": 0.7888836221997816
+      },
+      "66": {
+        "valid": 46078,
+        "hits": 46078,
+        "within_50mm": 0.677459959199618
+      },
+      "67": {
+        "valid": 45212,
+        "hits": 45212,
+        "within_50mm": 0.6141511103246926
+      },
+      "68": {
+        "valid": 48624,
+        "hits": 48624,
+        "within_50mm": 0.8159139519578809
+      },
+      "69": {
+        "valid": 48614,
+        "hits": 48614,
+        "within_50mm": 0.9526679557329164
+      },
+      "70": {
+        "valid": 44363,
+        "hits": 44363,
+        "within_50mm": 0.7028154092374276
+      },
+      "71": {
+        "valid": 48552,
+        "hits": 48552,
+        "within_50mm": 0.7371066073488218
+      },
+      "72": {
+        "valid": 48640,
+        "hits": 48640,
+        "within_50mm": 0.8130756578947368
+      },
+      "73": {
+        "valid": 48370,
+        "hits": 48370,
+        "within_50mm": 0.6327268968368823
+      },
+      "74": {
+        "valid": 47662,
+        "hits": 47662,
+        "within_50mm": 0.8037430237925391
+      },
+      "75": {
+        "valid": 48518,
+        "hits": 48518,
+        "within_50mm": 0.8396883630817429
+      }
+    },
+    "reference_archive": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951",
+    "visible_surface": {
+      "reference_centroids": 216474,
+      "predicted_centroids": 215443,
+      "precision": 0.8852828822472766,
+      "recall": 0.9058963201123461,
+      "f1": 0.8954709883073367,
+      "chamfer_mm": 23.15104634232227
+    }
+  },
+  "diagnostic_seconds": 22.31505537033081
+}

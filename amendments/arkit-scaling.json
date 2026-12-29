@@ -1,0 +1,821 @@
+{
+  "registration": "f6524ee080836c6ce9b10896b8b5a2bcc7307427fd997d54588ace710089644c",
+  "cohort": "46765bc1f2b1d91a0ec0efc26518d90f6c1a35bfbcc7ecbd5f61b62858c17140",
+  "cutoff_utc": "2026-12-21 01:05:00",
+  "support_ssm": "job-001",
+  "support": {
+    "arkit-41069021": {
+      "evidence": "bf9ea0b50181e833a25c7a63253bce577677b4e5b65cba359f9a34d464e7ac31",
+      "views_64px_and_peak_pixels": [
+        [
+          3,
+          3001
+        ],
+        [
+          4,
+          718
+        ],
+        [
+          4,
+          1259
+        ],
+        [
+          5,
+          1260
+        ],
+        [
+          5,
+          1656
+        ],
+        [
+          6,
+          676
+        ],
+        [
+          6,
+          867
+        ],
+        [
+          6,
+          1546
+        ],
+        [
+          7,
+          5290
+        ],
+        [
+          8,
+          1225
+        ],
+        [
+          8,
+          1973
+        ],
+        [
+          8,
+          3010
+        ],
+        [
+          9,
+          1868
+        ],
+        [
+          9,
+          6964
+        ],
+        [
+          10,
+          13439
+        ],
+        [
+          11,
+          5287
+        ],
+        [
+          15,
+          15074
+        ],
+        [
+          22,
+          27648
+        ]
+      ]
+    },
+    "arkit-42444953": {
+      "evidence": "b67468855138081618e563336341eb35557aa61413aa4f2f0403c3f847d14ec3",
+      "views_64px_and_peak_pixels": [
+        [
+          2,
+          1682
+        ],
+        [
+          4,
+          12893
+        ],
+        [
+          11,
+          33003
+        ]
+      ]
+    },
+    "arkit-42897521": {
+      "evidence": "32dfe0b28932a51a9b2eeda4eded57350fe4728d70c7a008900963cfb157af8e",
+      "views_64px_and_peak_pixels": [
+        [
+          3,
+          1839
+        ],
+        [
+          3,
+          17369
+        ],
+        [
+          8,
+          1615
+        ],
+        [
+          13,
+          5938
+        ],
+        [
+          14,
+          8997
+        ],
+        [
+          15,
+          3475
+        ],
+        [
+          15,
+          4366
+        ],
+        [
+          16,
+          11707
+        ],
+        [
+          17,
+          5196
+        ],
+        [
+          17,
+          6151
+        ],
+        [
+          19,
+          11488
+        ],
+        [
+          19,
+          12147
+        ],
+        [
+          20,
+          9409
+        ],
+        [
+          21,
+          10131
+        ],
+        [
+          23,
+          12771
+        ]
+      ]
+    },
+    "arkit-45260854": {
+      "evidence": "9d14a5c27ad993f5b5c506dcc399f4c5d4b95b37f70384458ee6cb6f4bb8bea4",
+      "views_64px_and_peak_pixels": [
+        [
+          2,
+          1785
+        ],
+        [
+          6,
+          449
+        ],
+        [
+          6,
+          4062
+        ],
+        [
+          10,
+          4896
+        ],
+        [
+          11,
+          21393
+        ],
+        [
+          12,
+          4407
+        ],
+        [
+          16,
+          4449
+        ],
+        [
+          22,
+          1689
+        ],
+        [
+          24,
+          7034
+        ],
+        [
+          27,
+          13965
+        ]
+      ]
+    },
+    "arkit-45663149": {
+      "evidence": "672905594663a5229768d692b875b7e3081cad3ede06237d9860e5360655743b",
+      "views_64px_and_peak_pixels": [
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          535
+        ],
+        [
+          6,
+          2457
+        ],
+        [
+          9,
+          4800
+        ],
+        [
+          10,
+          4504
+        ],
+        [
+          13,
+          1817
+        ],
+        [
+          17,
+          23907
+        ],
+        [
+          18,
+          6478
+        ],
+        [
+          19,
+          6385
+        ],
+        [
+          23,
+          10387
+        ]
+      ]
+    },
+    "arkit-47331651": {
+      "evidence": "376415a963e3cab9699d91eb638d2da068b3b4a311e4d41ce5779ff0eda566f5",
+      "views_64px_and_peak_pixels": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          40
+        ],
+        [
+          1,
+          833
+        ],
+        [
+          1,
+          2434
+        ],
+        [
+          2,
+          650
+        ],
+        [
+          2,
+          1999
+        ],
+        [
+          2,
+          8037
+        ],
+        [
+          3,
+          9089
+        ],
+        [
+          3,
+          10062
+        ],
+        [
+          4,
+          2453
+        ],
+        [
+          4,
+          2764
+        ],
+        [
+          4,
+          15889
+        ],
+        [
+          5,
+          2860
+        ],
+        [
+          5,
+          8904
+        ],
+        [
+          5,
+          13112
+        ],
+        [
+          6,
+          6149
+        ],
+        [
+          6,
+          9642
+        ],
+        [
+          7,
+          6703
+        ],
+        [
+          7,
+          10136
+        ],
+        [
+          8,
+          12096
+        ],
+        [
+          8,
+          21435
+        ],
+        [
+          10,
+          23352
+        ],
+        [
+          11,
+          10715
+        ],
+        [
+          11,
+          22794
+        ],
+        [
+          12,
+          6364
+        ],
+        [
+          13,
+          29860
+        ],
+        [
+          16,
+          33841
+        ]
+      ]
+    },
+    "arkit-47430023": {
+      "evidence": "0ad99d6dcead361c7333e1cb5152500225a97ac86ba5b2c867d75669c001e5ac",
+      "views_64px_and_peak_pixels": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          17516
+        ],
+        [
+          2,
+          316
+        ],
+        [
+          2,
+          348
+        ],
+        [
+          2,
+          598
+        ],
+        [
+          2,
+          1277
+        ],
+        [
+          3,
+          2981
+        ],
+        [
+          4,
+          2326
+        ],
+        [
+          4,
+          22767
+        ],
+        [
+          7,
+          36270
+        ],
+        [
+          8,
+          6163
+        ],
+        [
+          8,
+          18955
+        ],
+        [
+          8,
+          31092
+        ],
+        [
+          10,
+          9033
+        ],
+        [
+          10,
+          25518
+        ],
+        [
+          10,
+          34288
+        ],
+        [
+          11,
+          34853
+        ]
+      ]
+    },
+    "arkit-47895771": {
+      "evidence": "f2591b5a59d6439e1c9f10ac11953ce430dbf669a3d8db156bbdf7df1bb98ef4",
+      "views_64px_and_peak_pixels": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          519
+        ],
+        [
+          1,
+          1017
+        ],
+        [
+          2,
+          1277
+        ],
+        [
+          2,
+          5060
+        ],
+        [
+          3,
+          3658
+        ],
+        [
+          4,
+          3563
+        ],
+        [
+          4,
+          5346
+        ],
+        [
+          4,
+          6662
+        ],
+        [
+          5,
+          18982
+        ],
+        [
+          5,
+          25088
+        ],
+        [
+          6,
+          6340
+        ],
+        [
+          6,
+          7202
+        ],
+        [
+          6,
+          8701
+        ],
+        [
+          6,
+          20348
+        ]
+      ]
+    },
+    "arkit-48018367": {
+      "evidence": "de2943bfe6f4018dd21dc382bb79a6b61d87ee417ff4084df5e23479357e11bf",
+      "views_64px_and_peak_pixels": [
+        [
+          1,
+          413
+        ],
+        [
+          1,
+          637
+        ],
+        [
+          2,
+          1367
+        ],
+        [
+          3,
+          1287
+        ],
+        [
+          4,
+          2459
+        ],
+        [
+          5,
+          28430
+        ],
+        [
+          6,
+          2534
+        ],
+        [
+          7,
+          2745
+        ],
+        [
+          8,
+          1096
+        ],
+        [
+          8,
+          5412
+        ],
+        [
+          8,
+          10555
+        ],
+        [
+          10,
+          9208
+        ],
+        [
+          12,
+          21735
+        ],
+        [
+          15,
+          17328
+        ],
+        [
+          16,
+          31572
+        ],
+        [
+          17,
+          18515
+        ]
+      ]
+    },
+    "arkit-48018375": {
+      "evidence": "ee0d1ae1451d1da142c3c4be69a95290e6b4676eaf0504e5b3f7b12e5356028b",
+      "views_64px_and_peak_pixels": [
+        [
+          1,
+          278
+        ],
+        [
+          1,
+          583
+        ],
+        [
+          1,
+          1007
+        ],
+        [
+          2,
+          257
+        ],
+        [
+          2,
+          442
+        ],
+        [
+          2,
+          508
+        ],
+        [
+          4,
+          1030
+        ],
+        [
+          7,
+          5643
+        ],
+        [
+          9,
+          7457
+        ],
+        [
+          13,
+          7636
+        ],
+        [
+          14,
+          3452
+        ],
+        [
+          14,
+          11684
+        ],
+        [
+          14,
+          14348
+        ],
+        [
+          15,
+          18379
+        ],
+        [
+          17,
+          8282
+        ],
+        [
+          19,
+          22723
+        ],
+        [
+          20,
+          15945
+        ]
+      ]
+    }
+  },
+  "delivery_ssm": "job-002",
+  "additional_deliveries": [
+    {
+      "room": "arkit-48018367-release",
+      "glb": "3905eb9a4005ade77ecc956e49d698a9738a767ad269552b56ec859286a577a8",
+      "charges": {
+        "roles": {
+          "survey": {
+            "responses": 1,
+            "fresh_input": 39774,
+            "cached_input": 0,
+            "output": 13231,
+            "model_equivalent_usd": 0.847432
+          },
+          "room": {
+            "responses": 48,
+            "fresh_input": 92730,
+            "cached_input": 3135381,
+            "output": 30608,
+            "model_equivalent_usd": 3.220312400000001
+          }
+        },
+        "meter_complete": true,
+        "seconds": 1351.9135267734528,
+        "model_equivalent_usd": 4.0677444000000005,
+        "instance_estimate_usd": 0.8419717444745064,
+        "cost": 4.9097161444745065,
+        "aws_billed_usd": null,
+        "gpu_peak_mib": 5351,
+        "queue_seconds": 33731.52463674545,
+        "process_seconds": 1352.0751368999481,
+        "dispatch": "94b043953710c99bf66e2eb4ddf8f2a69a1643a43de44c7e8c77679fd7d1656d"
+      },
+      "held": {
+        "within_50mm": {
+          "mean": 0.8553548177083334,
+          "scored": 20,
+          "total": 20
+        },
+        "ssim_y": {
+          "mean": 0.622150118175502,
+          "scored": 20,
+          "total": 20
+        },
+        "psnr": {
+          "mean": 10.204913534177575,
+          "scored": 20,
+          "total": 20
+        }
+      },
+      "verified_object_count": 157,
+      "independent_audit_link": false,
+      "terminal_sha256": "72ef875e63f7383cceb66b3f7f055ab71210770440686e6bfc9f5e987f2129ad"
+    },
+    {
+      "room": "arkit-42897521-release",
+      "glb": "172a2135dbb7b29d71eb5b04ac61a7788d1df3691d249ae2eadf0e8005d44568",
+      "charges": {
+        "roles": {
+          "survey": {
+            "responses": 1,
+            "fresh_input": 39774,
+            "cached_input": 0,
+            "output": 10849,
+            "model_equivalent_usd": 0.752152
+          },
+          "room": {
+            "responses": 52,
+            "fresh_input": 85187,
+            "cached_input": 2862272,
+            "output": 29108,
+            "model_equivalent_usd": 2.9907248000000015
+          }
+        },
+        "meter_complete": true,
+        "seconds": 1308.05389046669,
+        "model_equivalent_usd": 3.7428768,
+        "instance_estimate_usd": 0.8146559629826545,
+        "cost": 4.557532762982654,
+        "aws_billed_usd": null,
+        "gpu_peak_mib": 5693,
+        "queue_seconds": 35083.936682224274,
+        "process_seconds": 1308.2270786762238,
+        "dispatch": "138c7eed003e0c3f4a5fefbcbffde15b6a5700241b3e8b6e23c3de4bd862c2bc"
+      },
+      "held": {
+        "within_50mm": {
+          "mean": 0.8379123263888889,
+          "scored": 20,
+          "total": 20
+        },
+        "ssim_y": {
+          "mean": 0.7092690786620117,
+          "scored": 20,
+          "total": 20
+        },
+        "psnr": {
+          "mean": 12.514756959453628,
+          "scored": 20,
+          "total": 20
+        }
+      },
+      "verified_object_count": 117,
+      "independent_audit_link": false,
+      "terminal_sha256": "57e6b6148ccca45cd51de44b497c77bdce221b903cfa6cafa5b0a6592137667d"
+    },
+    {
+      "room": "arkit-47331651-release",
+      "glb": "499c52dec8c5a746dbdaf395496fe482746c1a6fa6ad0f0afa01829f43e938a6",
+      "charges": {
+        "roles": {
+          "survey": {
+            "responses": 1,
+            "fresh_input": 39775,
+            "cached_input": 0,
+            "output": 16506,
+            "model_equivalent_usd": 0.97844
+          },
+          "room": {
+            "responses": 45,
+            "fresh_input": 85969,
+            "cached_input": 2443434,
+            "output": 32912,
+            "model_equivalent_usd": 2.9816056000000004
+          }
+        },
+        "meter_complete": true,
+        "seconds": 1521.8852560520172,
+        "model_equivalent_usd": 3.9600456,
+        "instance_estimate_usd": 0.9478301374691964,
+        "cost": 4.907875737469197,
+        "aws_billed_usd": null,
+        "gpu_peak_mib": 5469,
+        "queue_seconds": 36393.36837935448,
+        "process_seconds": 1522.0279343128204,
+        "dispatch": "0fa3322f60508e4628bda9b257683fd87451916b39677924da3c2c189cafe671"
+      },
+      "held": {
+        "within_50mm": {
+          "mean": 0.4842814127604166,
+          "scored": 20,
+          "total": 20
+        },
+        "ssim_y": {
+          "mean": 0.6686243470975335,
+          "scored": 20,
+          "total": 20
+        },
+        "psnr": {
+          "mean": 11.76740998999371,
+          "scored": 20,
+          "total": 20
+        }
+      },
+      "verified_object_count": 300,
+      "independent_audit_link": false,
+      "terminal_sha256": "2bc5ffdbc3fe75f3f82b125d4f01d639ee56846003a2e6d9c14be5e04d76297e"
+    }
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "as_of_utc": "2026-12-20T21:46:45Z",
+  "primary_base_sha256": "a3ffd2807860cfe15d2dd4ae75b3868b218df5266f85dc04210cbacec10a502b",
+  "held_summary_ssm": "job-014",
+  "other_attempt_ssm": "job-015",
+  "other_check_ssm": "job-016",
+  "other_attempt": {
+    "name": "replica-office3-release",
+    "dispatch": "3c91da829e42115732c95564a39c13cc7ad6717cc34feb44626a208a534a0988",
+    "complete": true,
+    "model": 4.1390148,
+    "depth": 0.8170581535937081,
+    "ssim": 0.6354016951735535,
+    "cov": 0.999970379073803,
+    "nodes": 82,
+    "moved": 82,
+    "held": 20,
+    "renders": 20,
+    "measurement": "6ab8b6230602874d09757beda19eedaf47d31be6ae777e8f37ee5f2dd7124f43",
+    "candidate": "initial",
+    "seconds": 1353.065636396408,
+    "instance": 0.8426892783476829,
+    "responses": 40,
+    "fresh": 201155,
+    "cached": 2730937,
+    "output": 35935
+  },
+  "other_check": {
+    "name": "replica-office3-release",
+    "dispatch": "3c91da829e42115732c95564a39c13cc7ad6717cc34feb44626a208a534a0988",
+    "model": 4.1390148,
+    "instance": 0.8426892783476829,
+    "seconds": 1353.065636396408,
+    "complete": true,
+    "peak_mib": 5841,
+    "roles": {
+      "survey": 1,
+      "room": 39
+    },
+    "measurement": "6ab8b6230602874d09757beda19eedaf47d31be6ae777e8f37ee5f2dd7124f43",
+    "candidate": "initial",
+    "published": true,
+    "checks": {
+      "reference": true,
+      "renders": true,
+      "coverage": true,
+      "depth": true,
+      "appearance": true,
+      "motion": true
+    },
+    "qualified": true,
+    "families": 41,
+    "families_moved": 41,
+    "depth_fraction": 0.8170581535937081,
+    "ssim_y": 0.6354016951735535,
+    "pixel_coverage": 0.999970379073803,
+    "visible_surface_f1": 0.9186063818468517,
+    "lpips_increase": 0.20092653706669808,
+    "observable_arkit_iou25_recall": null
+  },
+  "in_progress": [
+    "lr-mushroom-honka"
+  ],
+  "measured": {
+    "mushroom-kokko-release": {
+      "measurement": "10304b003c37a3a04763f292542f91911e52207d693fb1568c571f8786f2775b",
+      "valid": 919673,
+      "hits": 919673,
+      "depth_views": 20,
+      "lpips_views": 20,
+      "psnr": {
+        "mean": 10.758751875518925,
+        "scored": 20,
+        "total": 20
+      },
+      "surface": {
+        "reference_centroids": 399130,
+        "predicted_centroids": 253098,
+        "precision": 0.8995211341061565,
+        "recall": 0.7630346002555558,
+        "f1": 0.8256754763744804,
+        "chamfer_mm": 39.0217901665909
+      },
+      "diagnostic_s": 36.9064040184021,
+      "laser": {
+        "reference_centroids": 254487,
+        "predicted_centroids": 238746,
+        "precision": 0.9309852311661766,
+        "recall": 0.9177168185408292,
+        "f1": 0.9243034101571205,
+        "chamfer_mm": 23.12090585332316
+      }
+    },
+    "arkit-42444953-release": {
+      "measurement": "69f76a4d0d2acb8c283d99d075c6a94a3c73fb53701ef177618324871094f8d1",
+      "valid": 983040,
+      "hits": 982797,
+      "depth_views": 20,
+      "lpips_views": 20,
+      "psnr": {
+        "mean": 10.760567013914372,
+        "scored": 20,
+        "total": 20
+      },
+      "surface": {
+        "reference_centroids": 82273,
+        "predicted_centroids": 43211,
+        "precision": 0.5362292008979195,
+        "recall": 0.4745542279970343,
+        "f1": 0.5035101035239166,
+        "chamfer_mm": 79.61604875712935
+      },
+      "diagnostic_s": 42.816078662872314,
+      "boxes": {
+        "0.25": {
+          "all": {
+            "matched": 2,
+            "total": 3,
+            "excess_overlaps": 0
+          },
+          "observed": {
+            "matched": 2,
+            "total": 3,
+            "excess_overlaps": 0
+          }
+        },
+        "0.5": {
+          "all": {
+            "matched": 2,
+            "total": 3,
+            "excess_overlaps": 0
+          },
+          "observed": {
+            "matched": 2,
+            "total": 3,
+            "excess_overlaps": 0
+          }
+        }
+      }
+    },
+    "lr-arkit-42444953": {
+      "measurement": "8c39c912ffc0fa55ff77c0d1fd466c1670fafbcbc466ed14ddde3698f38de539",
+      "valid": 983040,
+      "hits": 983040,
+      "depth_views": 20,
+      "lpips_views": 20,
+      "psnr": {
+        "mean": 11.385070550045173,
+        "scored": 20,
+        "total": 20
+      },
+      "surface": {
+        "reference_centroids": 82273,
+        "predicted_centroids": 38438,
+        "precision": 0.7967115874915448,
+        "recall": 0.621722800918892,
+        "f1": 0.6984232245735019,
+        "chamfer_mm": 44.783544868289695
+      },
+      "diagnostic_s": 42.72950577735901,
+      "boxes": {
+        "0.25": {
+          "all": {
+            "matched": 1,
+            "total": 3,
+            "excess_overlaps": 0
+          },
+          "observed": {
+            "matched": 1,
+            "total": 3,
+            "excess_overlaps": 0
+          }
+        },
+        "0.5": {
+          "all": {
+            "matched": 1,
+            "total": 3,
+            "excess_overlaps": 0
+          },
+          "observed": {
+            "matched": 1,
+            "total": 3,
+            "excess_overlaps": 0
+          }
+        }
+      }
+    },
+    "arkit-45663149-release": {
+      "measurement": "c6542e9b73cc7a6d997e59ac39937a0ecb980ffe31b564aabf91051309c375f4",
+      "valid": 552960,
+      "hits": 552960,
+      "depth_views": 20,
+      "lpips_views": 20,
+      "psnr": {
+        "mean": 8.896577083357098,
+        "scored": 20,
+        "total": 20
+      },
+      "surface": {
+        "reference_centroids": 162009,
+        "predicted_centroids": 85300,
+        "precision": 0.8254630715123095,
+        "recall": 0.6982513317161392,
+        "f1": 0.7565468801039464,
+        "chamfer_mm": 38.34454728897765
+      },
+      "diagnostic_s": 27.980665922164917,
+      "boxes": {
+        "0.25": {
+          "all": {
+            "matched": 7,
+            "total": 10,
+            "excess_overlaps": 0
+          },
+          "observed": {
+            "matched": 7,
+            "total": 9,
+            "excess_overlaps": 0
+          }
+        },
+        "0.5": {
+          "all": {
+            "matched": 6,
+            "total": 10,
+            "excess_overlaps": 0
+          },
+          "observed": {
+            "matched": 6,
+            "total": 9,
+            "excess_overlaps": 0
+          }
+        }
+      }
+    },
+    "lr-replica-room1": {
+      "measurement": "817dca2ca82c21b247c9398a4e8a7ab43c013a93764882f9d8ceab06951a32bd",
+      "valid": 418199,
+      "hits": 418195,
+      "depth_views": 20,
+      "lpips_views": 20,
+      "psnr": {
+        "mean": 15.53178880856964,
+        "scored": 20,
+        "total": 20
+      },
+      "surface": {
+        "reference_centroids": 109459,
+        "predicted_centroids": 107818,
+        "precision": 0.9592368621194977,
+        "recall": 0.9628719429192666,
+        "f1": 0.9610509651977315,
+        "chamfer_mm": 14.526669392810602
+      },
+      "diagnostic_s": 15.643294095993042
+    },
+    "replica-room2-release": {
+      "measurement": "d4fade22c1186147106636635354bbe64e00eb7de6897e53e8c8d7c005610948",
+      "valid": 418551,
+      "hits": 418551,
+      "depth_views": 20,
+      "lpips_views": 20,
+      "psnr": {
+        "mean": 13.21118312232079,
+        "scored": 20,
+        "total": 20
+      },
+      "surface": {
+        "reference_centroids": 113454,
+        "predicted_centroids": 114083,
+        "precision": 0.9762453652165528,
+        "recall": 0.9784758580570099,
+        "f1": 0.9773593390516546,
+        "chamfer_mm": 10.703163707535628
+      },
+      "diagnostic_s": 14.964437246322632
+    },
+    "replica-office3-release": {
+      "measurement": "6ab8b6230602874d09757beda19eedaf47d31be6ae777e8f37ee5f2dd7124f43",
+      "valid": 405119,
+      "hits": 405107,
+      "depth_views": 20,
+      "lpips_views": 20,
+      "psnr": {
+        "mean": 13.633391884562197,
+        "scored": 20,
+        "total": 20
+      },
+      "surface": {
+        "reference_centroids": 115196,
+        "predicted_centroids": 113391,
+        "precision": 0.9127003024931432,
+        "recall": 0.9245893954651203,
+        "f1": 0.9186063818468517,
+        "chamfer_mm": 17.85565446646997
+      },
+      "diagnostic_s": 15.093262434005737
+    }
+  },
+  "honka": {
+    "ssm": "job-017",
+    "dispatch": "94edafd94af30d42d5329307e1adcd2a64f0763afb8980bdbf0d579089d2bd46",
+    "role_totals": {
+      "survey": {
+        "responses": 1,
+        "fresh_input": 39773,
+        "cached_input": 0,
+        "output": 13075,
+        "model_equivalent_usd": 0.841184
+      },
+      "room": {
+        "responses": 48,
+        "fresh_input": 81428,
+        "cached_input": 2792268,
+        "output": 31357,
+        "model_equivalent_usd": 3.0226112000000005
+      }
+    },
+    "charged": {
+      "roles": {
+        "survey": {
+          "responses": 1,
+          "fresh_input": 39773,
+          "cached_input": 0,
+          "output": 13075,
+          "model_equivalent_usd": 0.841184
+        },
+        "room": {
+          "responses": 48,
+          "fresh_input": 81428,
+          "cached_input": 2792268,
+          "output": 31357,
+          "model_equivalent_usd": 3.0226112000000005
+        }
+      },
+      "meter_complete": false,
+      "seconds": 1236.6938881874084,
+      "model_equivalent_usd": 3.863795200000001,
+      "instance_estimate_usd": 0.770212953563118,
+      "cost": 4.634008153563119,
+      "aws_billed_usd": null,
+      "gpu_peak_mib": 5115,
+      "queue_seconds": 26064.884931087494,
+      "process_seconds": 1236.6938881874084,
+      "dispatch": "94edafd94af30d42d5329307e1adcd2a64f0763afb8980bdbf0d579089d2bd46"
+    },
+    "lr_dispatch": "cd7589f302d9204de1818edeb8c5ee7904ca8a7ab43dfb6225ebb0639fad6a0d",
+    "replay": {
+      "ssm": "job-018",
+      "closure_ssm": "job-019",
+      "failure": "52973f3b58707afc18b6270041e5229a0c281f7460036fa085291da6b172242a",
+      "receipt": "2278ed7398bc19f5d0b3c7b780ed143822d23508313e57f9a89d3d47cc844e39",
+      "source": "19cd5d042223906a142503a9ad7a805eb9b286ca0ebd4e4372490a6d37a6394c",
+      "rebuild": "ab92fc55c63cc3cf0b8c7515e476d25087068afc3e99db86de1cadd67faa5ca4",
+      "header_equal": true,
+      "same_groups": true,
+      "texcoord0_count": 37,
+      "texture_references": 23,
+      "changed_bytes": 20789,
+      "max_abs": 2.384185791015625e-07,
+      "recovery_eligible": false
+    }
+  },
+  "posthoc_checks": {
+    "as_of_utc": "2026-12-20T21:53:00Z",
+    "local_room1_v1_seconds": 0.6820760420523584,
+    "shared_checks_seconds": {
+      "job-018": 1.106,
+      "job-017": 0.269
+    },
+    "honka_close_seconds": {
+      "job-019": 5.375
+    },
+    "note": "Two read-only checks on room1 and Honka. Allocate half of shared host time to each. Include the whole Honka exit verification interval conservatively, including the controller handoff. SSM elapsed times are estimates of occupied time. Development and queueing are separate. No model or GPU jobs in the checks."
+  }
+}

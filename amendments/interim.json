@@ -1,0 +1,487 @@
+{
+  "registration": "f6524ee080836c6ce9b10896b8b5a2bcc7307427fd997d54588ace710089644c",
+  "source_ssm": "job-004",
+  "cutoff_utc": "2026-12-20 20:59:00",
+  "scope": "Ten terminal attempts across five rooms. One jointly scorable pair, zero jointly qualified. Only the 3DHome release on Replica room2 passed the common screen. No held-view visual ratings. Incomplete metering covers observed usage only. This subset is included in the full study.",
+  "previous_readback": {
+    "sha256": "71c1af6d0b6d9e799f50064b33a87b40cf29c035143860b86884c07ab5fb428f",
+    "source_ssm": "job-005",
+    "cutoff_utc": "2026-12-20 20:21:21",
+    "unchanged_attempts": 8
+  },
+  "attempts": [
+    {
+      "name": "arkit-42444953-release",
+      "dispatch": "741f07d623e2e534a2b507d5f1cd9289622192deee28a8ee605b8c615aed8874",
+      "complete": true,
+      "model": 3.8744052000000004,
+      "depth": 0.293096923828125,
+      "ssim": 0.7851957539153509,
+      "cov": 0.9997528076171875,
+      "nodes": 88,
+      "moved": 88,
+      "held": 20,
+      "renders": 20,
+      "measurement": "69f76a4d0d2acb8c283d99d075c6a94a3c73fb53701ef177618324871094f8d1",
+      "candidate": "initial",
+      "seconds": 1355.4295675754547,
+      "instance": 0.8441615346859932,
+      "responses": 56,
+      "fresh": 130058,
+      "cached": 3223553,
+      "output": 38613
+    },
+    {
+      "name": "arkit-45663149-release",
+      "dispatch": "46b4d93779ebe577b5ae2e6a8eee10f450f2426aae46147be86f19cc6cba9b2f",
+      "complete": true,
+      "model": 3.6606636,
+      "depth": 0.6169831452546297,
+      "ssim": 0.4720464689033898,
+      "cov": 1,
+      "nodes": 178,
+      "moved": 178,
+      "held": 20,
+      "renders": 20,
+      "measurement": "c6542e9b73cc7a6d997e59ac39937a0ecb980ffe31b564aabf91051309c375f4",
+      "candidate": "initial",
+      "seconds": 1460.9855980873108,
+      "instance": 0.9099018304887773,
+      "responses": 43,
+      "fresh": 126003,
+      "cached": 2319399,
+      "output": 43122
+    },
+    {
+      "name": "lr-arkit-42444953",
+      "dispatch": "07ce4b75068d21e37e0e6c3d254b612db8d701b57014cad26faad1052eb56bd7",
+      "complete": true,
+      "model": 49.68591520000001,
+      "published": false,
+      "depth": 0.3990264892578125,
+      "ssim": 0.7547083333272488,
+      "cov": 1,
+      "nodes": 379,
+      "moved": 360,
+      "held": 20,
+      "renders": 20,
+      "measurement": "8c39c912ffc0fa55ff77c0d1fd466c1670fafbcbc466ed14ddde3698f38de539",
+      "candidate": "unpublished_rebuild",
+      "seconds": 4683.799778223038,
+      "instance": 2.917070501877308,
+      "responses": 774,
+      "fresh": 1541197,
+      "cached": 68612348,
+      "output": 247785
+    },
+    {
+      "name": "lr-arkit-45663149",
+      "dispatch": "d126418c1bb07af9aceb819f21aaa03f5c765249ed2343a6a874b36dc85bf735",
+      "failed": "71567bd7f267d55a06b40885eb931e20abc8b707ef5bcce88f10566f8f87ac74",
+      "complete": false,
+      "model": 84.24860319999995,
+      "seconds": 3985.9874930381775,
+      "instance": 2.482473010664177,
+      "responses": 1444,
+      "fresh": 2128441,
+      "cached": 129841288,
+      "output": 382114
+    },
+    {
+      "name": "lr-mushroom-kokko",
+      "dispatch": "2a3c6fefa3e3c91a168c945ee79ba389e466a481743d86b4296e91f9a073d3c9",
+      "failed": "23dcd5ac0adf18aadad2b31729405271767a41d8a1bf4ec7ca72d15c5ca99c70",
+      "complete": true,
+      "model": 14.1897444,
+      "seconds": 994.0379862785339,
+      "instance": 0.619086857854271,
+      "responses": 60,
+      "fresh": 1465380,
+      "cached": 3583861,
+      "output": 25829
+    },
+    {
+      "name": "mushroom-kokko-release",
+      "dispatch": "cc189e0c8662f21089bef73a3de371a302c9862b98bd97e76fe3619dae4d8072",
+      "complete": true,
+      "model": 3.8347692,
+      "depth": 0.6765855301540518,
+      "ssim": 0.530997153468029,
+      "cov": 1,
+      "nodes": 191,
+      "moved": 191,
+      "held": 20,
+      "renders": 20,
+      "measurement": "10304b003c37a3a04763f292542f91911e52207d693fb1568c571f8786f2775b",
+      "candidate": "initial",
+      "seconds": 1538.1371023654938,
+      "instance": 0.9579517873532296,
+      "responses": 43,
+      "fresh": 134117,
+      "cached": 2501383,
+      "output": 44032
+    },
+    {
+      "name": "lr-replica-room1",
+      "dispatch": "3b28201b717044068f7dbbca807a4fecfb3552ea9e8e7685da11f89c2233ae87",
+      "complete": true,
+      "model": 84.51921439999998,
+      "published": false,
+      "depth": 0.8949260951290242,
+      "ssim": 0.7186792816613331,
+      "cov": 0.9999904351755983,
+      "nodes": 608,
+      "moved": 588,
+      "held": 20,
+      "renders": 20,
+      "measurement": "817dca2ca82c21b247c9398a4e8a7ab43c013a93764882f9d8ceab06951a32bd",
+      "candidate": "unpublished_rebuild",
+      "seconds": 6688.934488534927,
+      "instance": 4.165868399459553,
+      "responses": 1299,
+      "fresh": 2183913,
+      "cached": 130996076,
+      "output": 366237
+    },
+    {
+      "name": "replica-room1-release",
+      "dispatch": "1982ef89a18df20a54712c1fd8de2b4f2df39cc5bdfb56ee4cd0dbcfd7ab5d9b",
+      "failed": "3ce2ed4b03da2166c4355e54ae73e2a10f5986944f56d104d7ab0b1ae4ca8f10",
+      "complete": false,
+      "model": 3.988459999999999,
+      "seconds": 996.601236820221,
+      "instance": 0.6206832502916336,
+      "responses": 41,
+      "fresh": 195525,
+      "cached": 2530950,
+      "output": 35297
+    },
+    {
+      "name": "lr-replica-room2",
+      "dispatch": "abf411e758810fbdcc99705f00a74c104583567ddf7d5a55cd9f385e60a61585",
+      "failed": "f418fd809dac730793de58bc6bfebe3974b211aa81900e115d156994424e162b",
+      "complete": false,
+      "model": 15.671362400000005,
+      "seconds": 798.6972239017487,
+      "instance": 0.4974286310460091,
+      "responses": 62,
+      "fresh": 1491226,
+      "cached": 6900586,
+      "output": 24533
+    },
+    {
+      "name": "replica-room2-release",
+      "dispatch": "edcf216e71148b759573d3b7f08d02f032180db1bc56a0fbef84f3070f217174",
+      "complete": true,
+      "model": 3.9178312,
+      "depth": 0.9238733376894508,
+      "ssim": 0.6510414359829576,
+      "cov": 1,
+      "nodes": 75,
+      "moved": 75,
+      "held": 20,
+      "renders": 20,
+      "measurement": "d4fade22c1186147106636635354bbe64e00eb7de6897e53e8c8d7c005610948",
+      "candidate": "initial",
+      "seconds": 1292.3923108577728,
+      "instance": 0.8049019312022209,
+      "responses": 36,
+      "fresh": 190447,
+      "cached": 2205138,
+      "output": 37805
+    }
+  ],
+  "failure_evidence": {
+    "lr-replica-room2": {
+      "audit_ssm": "job-006",
+      "review_ssm": "job-007",
+      "native_exit": 1,
+      "stage": "ingest",
+      "layout_log": "0ac92d284b2932e9ac172b3d29bc28addfcc74c2805a83b7f3749346afb3456a",
+      "outcome": "c9f956b7c6d37fd869a55a07f577dada97d1e285701b9111d212dfb9f3eb1a54",
+      "meter": "6774283fc2be06894814b63faf508e4b4aef4824ebee33dd83cb1c84a6b8bf51",
+      "remaining_height_m": {
+        "Table0": 0.39,
+        "Chair0": 0.58,
+        "Chair1": 0.30,
+        "Chair2": 0.38,
+        "Chair3": 0.47,
+        "Chair4": 0.20,
+        "Chair5": 0.47,
+        "Chair6": 0.39,
+        "Chair7": 0.31
+      },
+      "native_session_starts": 18,
+      "native_sessions_reconciled": 18,
+      "native_effort_high": 18,
+      "layout_responses": 44,
+      "native_responses": 18,
+      "note": "Native layout validation stopped ingest after repair. No GLB. Independent reconciliation preserves the original partial meter."
+    },
+    "replica-room1-release": {
+      "stage": "source replay before fitting",
+      "ssm": "job-008",
+      "binary_check_ssm": "job-009",
+      "material_check_ssm": "job-010",
+      "replay_sha256": "dbe965eb5a2ae3a530852ea1db295c17a605bcd0d2e53484b2e4f7584597687e",
+      "meter_sha256": "2326a3b0fec77ad39b8b6a86d6db3cfede4d86a9d994984fcc4ff4a8e72b37b2",
+      "source_glb": "b16d0d42174c52b01a8f39404cd78b794b69175d6c02c4339720ac1183da9db6",
+      "rebuilt_glb": "ca6f6bac908a81bb8def6023058b32e8e9afd7806fd79861efe8faafa98f70b0",
+      "bytes_each": 15573556,
+      "same_groups": true,
+      "same_json": true,
+      "changed_bytes": 48,
+      "mesh_index": 48,
+      "attribute": "TEXCOORD_0",
+      "accessors": [
+        {
+          "index": 315,
+          "changed_components": 17,
+          "max_abs": 3.725290298461914e-9,
+          "material": 28,
+          "texture_references": 0
+        },
+        {
+          "index": 319,
+          "changed_components": 31,
+          "max_abs": 7.450580596923828e-9,
+          "material": 14,
+          "texture_references": 0
+        }
+      ],
+      "observed_responses_matched_to_roles": 41,
+      "published": false,
+      "scored": false
+    },
+    "lr-arkit-45663149": {
+      "ssm": "job-011",
+      "evidence": "lr-arkit-45663149-memory.txt",
+      "sha256": "d9ab2f3e2ca3f3e1ebff47f941f179d93a2a9b02122d4713440bfff2ac0d876a",
+      "condition": "48 GiB host memory limit per native job",
+      "oom_kills_utc": {
+        "17:17:32": 3,
+        "17:43:43": 1,
+        "17:52:22": 1
+      },
+      "expected_glbs": 13,
+      "produced_glbs": 12,
+      "missing": "Sofa1",
+      "stage": "reconstruct",
+      "published": false,
+      "scored": false,
+      "meter_sha256": "640478cff16e1138b91b63b2366f17ff0f8a09e432478671a32fdea3770fe55a"
+    }
+  },
+  "motion_example": {
+    "source_ssm": "job-012",
+    "job": "lr-replica-room1",
+    "measurement": "817dca2ca82c21b247c9398a4e8a7ab43c013a93764882f9d8ceab06951a32bd",
+    "glb": "05f49bde4525ecc2e1c29fc6d364a5fe71c678cb7e0a547ef53e8f8925c13edb",
+    "evidence": "314ce32c868b90b6e06fe7d1454202da7e55f26d3a2722c40dc02b93bba60f96",
+    "verified": "445a9f689443d5bb3e2cd2c924901bf81606980f2a230a7aa88a04c51aa0fcc2",
+    "mesh_nodes": 608,
+    "carried_histogram": {
+      "0": 588,
+      "2": 4,
+      "3": 3,
+      "6": 1,
+      "7": 1,
+      "11": 1,
+      "13": 1,
+      "14": 1,
+      "17": 3,
+      "23": 1,
+      "47": 1,
+      "127": 1,
+      "248": 1,
+      "368": 1
+    },
+    "tested_node": 1,
+    "tested_label": "Floor0",
+    "example_node": 2,
+    "example_label": "Bed0 | Platform",
+    "carried_ids_inclusive": [
+      2,
+      369
+    ]
+  },
+  "independent_check": {
+    "source_ssm": "job-013",
+    "attempts": {
+      "arkit-42444953-release": {
+        "published": true,
+        "checks": {
+          "reference": true,
+          "renders": true,
+          "coverage": true,
+          "depth": false,
+          "appearance": true,
+          "motion": true
+        },
+        "qualified": false,
+        "roles": {
+          "survey": 1,
+          "room": 55
+        },
+        "peak_mib": 6345,
+        "families": 17,
+        "families_moved": 17,
+        "visible_surface_f1": 0.5035101035239166,
+        "lpips_increase": 0.5072375938296318,
+        "observable_arkit_iou25_recall": 0.6666666666666666
+      },
+      "arkit-45663149-release": {
+        "published": true,
+        "checks": {
+          "reference": true,
+          "renders": true,
+          "coverage": true,
+          "depth": false,
+          "appearance": true,
+          "motion": true
+        },
+        "qualified": false,
+        "roles": {
+          "survey": 1,
+          "room": 42
+        },
+        "peak_mib": 5665,
+        "families": 68,
+        "families_moved": 68,
+        "visible_surface_f1": 0.7565468801039464,
+        "lpips_increase": 0.4361007854342461,
+        "observable_arkit_iou25_recall": 0.7777777777777778
+      },
+      "lr-arkit-42444953": {
+        "published": false,
+        "checks": {
+          "reference": true,
+          "renders": true,
+          "coverage": true,
+          "depth": false,
+          "appearance": true,
+          "motion": false
+        },
+        "qualified": false,
+        "roles": {
+          "image": 24,
+          "auxiliary": 15,
+          "worker": 538,
+          "author": 155,
+          "layout": 42
+        },
+        "peak_mib": 5147,
+        "families": null,
+        "families_moved": null,
+        "visible_surface_f1": 0.6984232245735019,
+        "lpips_increase": 0.3144742429256439,
+        "observable_arkit_iou25_recall": 0.3333333333333333
+      },
+      "lr-arkit-45663149": {
+        "published": false,
+        "qualified": false,
+        "roles": {
+          "layout": 52,
+          "native": 1392
+        },
+        "peak_mib": 12835
+      },
+      "lr-mushroom-kokko": {
+        "published": false,
+        "qualified": false,
+        "roles": {
+          "layout": 42,
+          "native": 18
+        },
+        "peak_mib": 3
+      },
+      "lr-replica-room1": {
+        "published": false,
+        "checks": {
+          "reference": true,
+          "renders": true,
+          "coverage": true,
+          "depth": true,
+          "appearance": true,
+          "motion": false
+        },
+        "qualified": false,
+        "roles": {
+          "image": 16,
+          "auxiliary": 34,
+          "worker": 982,
+          "author": 226,
+          "layout": 41
+        },
+        "peak_mib": 3243,
+        "families": null,
+        "families_moved": null,
+        "visible_surface_f1": 0.9610509651977315,
+        "lpips_increase": 0.19461656585335732,
+        "observable_arkit_iou25_recall": null
+      },
+      "lr-replica-room2": {
+        "published": false,
+        "qualified": false,
+        "roles": {
+          "layout": 44,
+          "native": 18
+        },
+        "peak_mib": 3
+      },
+      "mushroom-kokko-release": {
+        "published": true,
+        "checks": {
+          "reference": true,
+          "renders": true,
+          "coverage": true,
+          "depth": false,
+          "appearance": true,
+          "motion": true
+        },
+        "qualified": false,
+        "roles": {
+          "survey": 1,
+          "room": 42
+        },
+        "peak_mib": 6733,
+        "families": 62,
+        "families_moved": 62,
+        "visible_surface_f1": 0.8256754763744804,
+        "lpips_increase": 0.3237245470285416,
+        "observable_arkit_iou25_recall": null
+      },
+      "replica-room1-release": {
+        "published": false,
+        "qualified": false,
+        "roles": {
+          "survey": 1,
+          "room": 40
+        },
+        "peak_mib": 6433
+      },
+      "replica-room2-release": {
+        "published": true,
+        "checks": {
+          "reference": true,
+          "renders": true,
+          "coverage": true,
+          "depth": true,
+          "appearance": true,
+          "motion": true
+        },
+        "qualified": true,
+        "roles": {
+          "survey": 1,
+          "room": 35
+        },
+        "peak_mib": 5613,
+        "families": 39,
+        "families_moved": 39,
+        "visible_surface_f1": 0.9773593390516546,
+        "lpips_increase": 0.18894806876778603,
+        "observable_arkit_iou25_recall": null
+      }
+    }
+  }
+}

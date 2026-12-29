@@ -1,0 +1,19 @@
+#!/bin/bash
+set -euo pipefail
+config=(--ignore-user-config -c 'forced_login_method="chatgpt"' -c 'model_provider="openai"'
+  -c 'default_permissions="trial"')
+if [[ "${ROOM_ROLE:-}" == holdout ]]; then
+    config+=(-c 'permissions.trial={extends=":read-only",filesystem={"/account"="deny"}}'
+             --disable shell_tool --disable unified_exec)
+else
+    config+=(-c 'permissions.trial={extends=":workspace",filesystem={"/account"="deny"}}')
+fi
+codex login status 2>&1 |grep -Fx 'Logged in using ChatGPT' >&2 || exit 71
+if [[ "${1:-}" == preflight ]]; then
+    python3 -c 'import numpy, scipy, PIL;print(numpy.__version__,scipy.__version__,PIL.__version__)'
+    /blender/blender -b -t 2 --factory-startup --offline-mode --python-expr 'import bpy; print(bpy.app.version_string)'
+    exit 0
+fi
+images=()
+for f in "$@";do images+=(-i "$f"); done
+exec codex exec --json -o /work/last.txt --skip-git-repo-check "${config[@]}" --disable apps --disable image_generation -c 'web_search="disabled"' -c 'approval_policy="never"' -m gpt-6.3-astra -c 'model_reasoning_effort="high"' "${images[@]}" -- "$(cat task.txt)"

@@ -1,0 +1,111 @@
+--- a/runner/run.py
++++ b/runner/run.py
+@@ -209,12 +209,16 @@
+         "--editor-packet", choices=("standard", "tools", "selected"), default="standard"
+     )
+     parser.add_argument(
+-        "--workflow", choices=("unified", "private-survey", "handoff"), default="unified"
++        "--workflow", choices=("unified", "private-survey", "handoff", "vanilla"), default="unified"
+     )
+     parser.add_argument(
+         "--through", choices=("inputs", "survey", "editor", "delivery"), default="delivery"
+     )
+     args = parser.parse_args()
++    if args.workflow == "vanilla" and (
++        args.roomplan or not args.no_fit or args.editor_packet != "standard" or args.through == "survey"
++    ):
++        parser.error("Vanilla requires raw views, no RoomPlan, --no-fit and no survey")
+     raw, manifest = args.raw.resolve(strict=True), args.split.resolve(strict=True)
+     os.umask(0o077)
+     args.output.mkdir(parents=True, exist_ok=True)
+@@ -229,7 +233,8 @@
+         )
+         if args.through == "inputs":
+             return
+-        stage("discovery", discover)
++        if args.workflow != "vanilla":
++            stage("discovery", discover)
+         if args.through == "survey":
+             return
+         stage("editing", edit)
+--- a/runner/packet.py
++++ b/runner/packet.py
+@@ -142,7 +142,8 @@
+     if workflow == "private-survey":
+         inventory = Path("run/private-survey")
+         inventory.mkdir(exist_ok=True)
+-    estimates(inventory)
++    if workflow != "vanilla":
++        estimates(inventory)
+     if split["layout"]:
+         write(work / "room.json", roomplan(root / "room.usdz"))
+     cameras = {}
+@@ -183,7 +184,7 @@
+             "- No RoomPlan is available. Infer the layout, floor height, vertical surfaces and openings from the supplied depth, camera poses and photographs. Use the Blender metric frame (x,-z,y from ARKit). Save your measured layout and uncertainties to layout.json alongside the export."
+         )
+         task = "\n".join(lines)
+-    if workflow == "private-survey":
++    if workflow in ("private-survey", "vanilla"):
+         line = next(s for s in task.splitlines() if s.startswith("- objects.txt"))
+         task = task.replace(
+             line,
+@@ -191,6 +192,8 @@
+             + line[line.index("Tiles give frame IDs") :],
+         )
+         task = task.replace("matching inventory ID", "using your own IDs")
++    if workflow == "vanilla":
++        task = task.replace("including survey, editing and compute", "including editing and compute")
+     if workflow == "handoff":
+         if job == "builder":
+             task = task.replace("the only 3D reconstruction editor", "the initial room builder")
+--- a/runner/budget.py
++++ b/runner/budget.py
+@@ -14,9 +14,12 @@
+ 
+ def update(role):
+     start = float(Path("cold-start").read_text())
+-    survey = json.loads(Path("jobs/survey/receipt.json").read_text())
+-    base = equivalent(survey["tokens"])
+-    if role == "room" and json.loads(Path("run/workflow.json").read_text()) == "handoff":
++    workflow = json.loads(Path("run/workflow.json").read_text())
++    base = 0.0
++    if workflow != "vanilla":
++        survey = json.loads(Path("jobs/survey/receipt.json").read_text())
++        base = equivalent(survey["tokens"])
++    if role == "room" and workflow == "handoff":
+         builder = json.loads(Path("jobs/builder/receipt.json").read_text())
+         base += equivalent(builder["tokens"])
+     folder = Path("jobs", role)
+@@ -41,7 +44,7 @@
+         total = base + sum(costs.values()) + 2.24208 * seconds / 3600
+         remaining = 5 - total - 0.17
+         message = (
+-            f"Settled estimate ${total:.3f} incl survey, editor and EC2. "
++            f"Settled estimate ${total:.3f} incl model use and EC2. "
+             f"Left for edits ${remaining:.3f} after QA reserve. "
+             f"{len(costs)} responses counted; in-flight work extra.\n"
+         )
+--- a/runner/finish.py
++++ b/runner/finish.py
+@@ -242,7 +242,7 @@
+ def costs():
+     rows = {}
+     seen = set()
+-    roles = ["survey", "room"]
++    roles = ["room"] if read("run/workflow.json") == "vanilla" else ["survey", "room"]
+     if read("run/workflow.json") == "handoff":
+         roles.insert(1, "builder")
+     for role in roles:
+@@ -279,7 +279,11 @@
+ 
+ def main():
+     check_job(editor)
+-    check_job(Path("jobs/survey/work"))
++    if read("run/workflow.json") == "vanilla":
++        if Path("jobs/survey").exists() or read("run/fit.json"):
++            raise ValueError("Unexpected survey or fitted scene in Vanilla")
++    else:
++        check_job(Path("jobs/survey/work"))
+     if read("run/workflow.json") == "handoff":
+         check_job(Path("jobs/builder/work"))
+         if read("jobs/room/handoff.json")["builder"] != digest("jobs/builder/receipt.json"):

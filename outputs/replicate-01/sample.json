@@ -1,0 +1,1161 @@
+{
+  "seed": 20261226,
+  "sources": {
+    "paired.csv": "13bd225b30d25ebf8435190c700b6b84a85d7f099b63bf932d38bc8ef0a46dfd",
+    "views.csv": "76f72a6c8cf1a148715f5fc886a5e283e0e813caf021bd577b8259b8a756fc55"
+  },
+  "cases": [
+    {
+      "room": "arkit-41069021",
+      "item": 127,
+      "kind": "fixed",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        5854,
+        6032,
+        5943
+      ]
+    },
+    {
+      "room": "arkit-48018375",
+      "item": 151,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        3062,
+        2916,
+        2965
+      ]
+    },
+    {
+      "room": "arkit-48018375",
+      "item": 158,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        3062,
+        2868,
+        3159
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 106,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        68,
+        74,
+        67
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 108,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        65,
+        56,
+        73
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 109,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        56,
+        66,
+        57
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 112,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        67,
+        71,
+        58
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 113,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        68,
+        67,
+        59
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 114,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        68,
+        59,
+        58
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 116,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        73,
+        57,
+        72
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 117,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        73,
+        72,
+        70
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 118,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        71,
+        74,
+        67
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 119,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        71,
+        74,
+        67
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 120,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        70,
+        69,
+        68
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 130,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        69,
+        61,
+        68
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 131,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        61,
+        69,
+        68
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 132,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        61,
+        68,
+        67
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 133,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        61,
+        68,
+        67
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 136,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        62,
+        59,
+        74
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 137,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        62,
+        61,
+        59
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 138,
+      "kind": "fabric",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        62,
+        61,
+        74
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 16,
+      "kind": "fixed",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        56,
+        65,
+        66
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 27,
+      "kind": "fixed",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        66,
+        57,
+        70
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 78,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        75,
+        57,
+        73
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 83,
+      "kind": "fixed",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        71,
+        67,
+        58
+      ]
+    },
+    {
+      "room": "replica-room0",
+      "item": 10,
+      "kind": "fixed",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        881,
+        1149,
+        1070
+      ]
+    },
+    {
+      "room": "replica-room0",
+      "item": 21,
+      "kind": "fixed",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        881,
+        944,
+        928
+      ]
+    },
+    {
+      "room": "replica-room0",
+      "item": 25,
+      "kind": "fixed",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        1149,
+        1133,
+        1038
+      ]
+    },
+    {
+      "room": "replica-room0",
+      "item": 26,
+      "kind": "fixed",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        1149,
+        1038,
+        1086
+      ]
+    },
+    {
+      "room": "replica-room0",
+      "item": 57,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        1038,
+        1023,
+        960
+      ]
+    },
+    {
+      "room": "replica-room0",
+      "item": 58,
+      "kind": "fabric",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        1149,
+        1133,
+        1117
+      ]
+    },
+    {
+      "room": "replica-room0",
+      "item": 59,
+      "kind": "fabric",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        1149,
+        1117,
+        1133
+      ]
+    },
+    {
+      "room": "replica-room0",
+      "item": 67,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        1133,
+        1149,
+        1117
+      ]
+    },
+    {
+      "room": "replica-room0",
+      "item": 69,
+      "kind": "fabric",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        1038,
+        1023,
+        850
+      ]
+    },
+    {
+      "room": "replica-room0",
+      "item": 70,
+      "kind": "fabric",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        1149,
+        1133,
+        1117
+      ]
+    },
+    {
+      "room": "replica-room0",
+      "item": 73,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        1149,
+        881,
+        897
+      ]
+    },
+    {
+      "room": "replica-room0",
+      "item": 74,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        1149,
+        1133,
+        897
+      ]
+    },
+    {
+      "room": "replica-room0",
+      "item": 76,
+      "kind": "fabric",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        1133,
+        912,
+        897
+      ]
+    },
+    {
+      "room": "replica-room0",
+      "item": 88,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        1149,
+        1133,
+        1117
+      ]
+    },
+    {
+      "room": "replica-room1",
+      "item": 53,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        1149,
+        1133,
+        1117
+      ]
+    },
+    {
+      "room": "replica-room1",
+      "item": 55,
+      "kind": "fabric",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        1149,
+        1133,
+        1117
+      ]
+    },
+    {
+      "room": "replica-room1",
+      "item": 56,
+      "kind": "fabric",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        850,
+        1117,
+        865
+      ]
+    },
+    {
+      "room": "replica-room1",
+      "item": 58,
+      "kind": "fabric",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        1117,
+        1149,
+        1133
+      ]
+    },
+    {
+      "room": "replica-room1",
+      "item": 59,
+      "kind": "fabric",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        1086,
+        1101,
+        1007
+      ]
+    },
+    {
+      "room": "replica-room1",
+      "item": 60,
+      "kind": "fabric",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        1149,
+        1133,
+        1117
+      ]
+    },
+    {
+      "room": "replica-room1",
+      "item": 61,
+      "kind": "fabric",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        1086,
+        1101,
+        1149
+      ]
+    },
+    {
+      "room": "replica-room1",
+      "item": 62,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        1117,
+        1149,
+        1133
+      ]
+    },
+    {
+      "room": "replica-room1",
+      "item": 63,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        1038,
+        1054,
+        1070
+      ]
+    },
+    {
+      "room": "replica-room1",
+      "item": 64,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        1086,
+        1070,
+        1054
+      ]
+    },
+    {
+      "room": "replica-room1",
+      "item": 68,
+      "kind": "movable",
+      "draft": "P",
+      "group": "joint",
+      "frames": [
+        1023,
+        1054,
+        1070
+      ]
+    },
+    {
+      "room": "arkit-48018375",
+      "item": 150,
+      "kind": "movable",
+      "draft": "P",
+      "group": "contrast",
+      "frames": [
+        3062,
+        3111,
+        3159
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 111,
+      "kind": "movable",
+      "draft": "P",
+      "group": "contrast",
+      "frames": [
+        58,
+        66,
+        73
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 115,
+      "kind": "movable",
+      "draft": "P",
+      "group": "contrast",
+      "frames": [
+        57,
+        72,
+        66
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 135,
+      "kind": "movable",
+      "draft": "P",
+      "group": "contrast",
+      "frames": [
+        61,
+        74,
+        62
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 151,
+      "kind": "movable",
+      "draft": "P",
+      "group": "contrast",
+      "frames": [
+        63,
+        59,
+        74
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 32,
+      "kind": "fixed",
+      "draft": "P",
+      "group": "contrast",
+      "frames": [
+        72,
+        57,
+        66
+      ]
+    },
+    {
+      "room": "replica-room0",
+      "item": 68,
+      "kind": "fabric",
+      "draft": "P",
+      "group": "contrast",
+      "frames": [
+        991,
+        975,
+        1007
+      ]
+    },
+    {
+      "room": "replica-room1",
+      "item": 57,
+      "kind": "fabric",
+      "draft": "P",
+      "group": "contrast",
+      "frames": [
+        1117,
+        1101,
+        1133
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 26,
+      "kind": "fixed",
+      "draft": "P",
+      "group": "control",
+      "frames": [
+        67,
+        70,
+        69
+      ]
+    },
+    {
+      "room": "mushroom-olohuone",
+      "item": 140,
+      "kind": "movable",
+      "draft": "P",
+      "group": "control",
+      "frames": [
+        62,
+        74,
+        75
+      ]
+    },
+    {
+      "room": "mushroom-coffee_room",
+      "item": 35,
+      "kind": "fabric",
+      "draft": "P",
+      "group": "control",
+      "frames": [
+        59,
+        63,
+        68
+      ]
+    },
+    {
+      "room": "replica-room1",
+      "item": 40,
+      "kind": "fixed",
+      "draft": "P",
+      "group": "control",
+      "frames": [
+        1101,
+        991,
+        1007
+      ]
+    },
+    {
+      "room": "arkit-48018375",
+      "item": 109,
+      "kind": "movable",
+      "draft": "P",
+      "group": "control",
+      "frames": [
+        3403,
+        3354,
+        3451
+      ]
+    },
+    {
+      "room": "arkit-41069021",
+      "item": 76,
+      "kind": "movable",
+      "draft": "P",
+      "group": "control",
+      "frames": [
+        5676,
+        5321,
+        5588
+      ]
+    },
+    {
+      "room": "arkit-47430023",
+      "item": 127,
+      "kind": "movable",
+      "draft": "P",
+      "group": "control",
+      "frames": [
+        2089,
+        2120,
+        2058
+      ]
+    },
+    {
+      "room": "mushroom-coffee_room",
+      "item": 34,
+      "kind": "fabric",
+      "draft": "P",
+      "group": "control",
+      "frames": [
+        62,
+        61,
+        68
+      ]
+    },
+    {
+      "room": "mushroom-olohuone",
+      "item": 339,
+      "kind": "fabric",
+      "draft": "P",
+      "group": "control",
+      "frames": [
+        57,
+        58,
+        70
+      ]
+    },
+    {
+      "room": "arkit-48018375",
+      "item": 127,
+      "kind": "movable",
+      "draft": "P",
+      "group": "control",
+      "frames": [
+        2673,
+        2625,
+        2965
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 174,
+      "kind": "movable",
+      "draft": "P",
+      "group": "control",
+      "frames": [
+        60,
+        59,
+        74
+      ]
+    },
+    {
+      "room": "mushroom-coffee_room",
+      "item": 29,
+      "kind": "fixed",
+      "draft": "P",
+      "group": "control",
+      "frames": [
+        70,
+        69,
+        56
+      ]
+    },
+    {
+      "room": "mushroom-olohuone",
+      "item": 266,
+      "kind": "movable",
+      "draft": "P",
+      "group": "control",
+      "frames": [
+        68,
+        72,
+        73
+      ]
+    },
+    {
+      "room": "mushroom-coffee_room",
+      "item": 19,
+      "kind": "fixed",
+      "draft": "P",
+      "group": "control",
+      "frames": [
+        66,
+        74,
+        56
+      ]
+    },
+    {
+      "room": "mushroom-coffee_room",
+      "item": 103,
+      "kind": "movable",
+      "draft": "N",
+      "group": "crossing",
+      "frames": [
+        70,
+        57,
+        69
+      ]
+    },
+    {
+      "room": "mushroom-coffee_room",
+      "item": 105,
+      "kind": "movable",
+      "draft": "N",
+      "group": "crossing",
+      "frames": [
+        63,
+        65,
+        72
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 120,
+      "kind": "movable",
+      "draft": "N",
+      "group": "crossing",
+      "frames": [
+        70,
+        69,
+        68
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 132,
+      "kind": "movable",
+      "draft": "N",
+      "group": "crossing",
+      "frames": [
+        61,
+        68,
+        67
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 136,
+      "kind": "movable",
+      "draft": "N",
+      "group": "crossing",
+      "frames": [
+        62,
+        59,
+        74
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 151,
+      "kind": "movable",
+      "draft": "N",
+      "group": "crossing",
+      "frames": [
+        63,
+        59,
+        74
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 98,
+      "kind": "movable",
+      "draft": "N",
+      "group": "crossing",
+      "frames": [
+        67,
+        71,
+        58
+      ]
+    },
+    {
+      "room": "replica-room0",
+      "item": 58,
+      "kind": "fabric",
+      "draft": "N",
+      "group": "crossing",
+      "frames": [
+        1149,
+        1133,
+        1117
+      ]
+    },
+    {
+      "room": "replica-room0",
+      "item": 59,
+      "kind": "fabric",
+      "draft": "N",
+      "group": "crossing",
+      "frames": [
+        1149,
+        1117,
+        1133
+      ]
+    },
+    {
+      "room": "replica-room0",
+      "item": 70,
+      "kind": "fabric",
+      "draft": "N",
+      "group": "crossing",
+      "frames": [
+        1149,
+        1133,
+        1117
+      ]
+    },
+    {
+      "room": "replica-room0",
+      "item": 71,
+      "kind": "fabric",
+      "draft": "N",
+      "group": "crossing",
+      "frames": [
+        1149,
+        1133,
+        1070
+      ]
+    },
+    {
+      "room": "replica-room1",
+      "item": 54,
+      "kind": "fabric",
+      "draft": "N",
+      "group": "crossing",
+      "frames": [
+        1133,
+        1149,
+        1117
+      ]
+    },
+    {
+      "room": "replica-room1",
+      "item": 58,
+      "kind": "fabric",
+      "draft": "N",
+      "group": "crossing",
+      "frames": [
+        1117,
+        1149,
+        1133
+      ]
+    },
+    {
+      "room": "replica-room1",
+      "item": 59,
+      "kind": "fabric",
+      "draft": "N",
+      "group": "crossing",
+      "frames": [
+        1086,
+        1101,
+        1007
+      ]
+    },
+    {
+      "room": "replica-room1",
+      "item": 61,
+      "kind": "fabric",
+      "draft": "N",
+      "group": "crossing",
+      "frames": [
+        1086,
+        1101,
+        1149
+      ]
+    },
+    {
+      "room": "mushroom-honka",
+      "item": 88,
+      "kind": "movable",
+      "draft": "N",
+      "group": "control",
+      "frames": [
+        75,
+        58,
+        66
+      ]
+    },
+    {
+      "room": "arkit-41069021",
+      "item": 55,
+      "kind": "fixed",
+      "draft": "N",
+      "group": "control",
+      "frames": [
+        4965,
+        4788,
+        4876
+      ]
+    },
+    {
+      "room": "replica-room1",
+      "item": 55,
+      "kind": "fabric",
+      "draft": "N",
+      "group": "control",
+      "frames": [
+        1149,
+        1133,
+        1117
+      ]
+    },
+    {
+      "room": "replica-room0",
+      "item": 72,
+      "kind": "movable",
+      "draft": "N",
+      "group": "control",
+      "frames": [
+        944,
+        960,
+        975
+      ]
+    },
+    {
+      "room": "mushroom-coffee_room",
+      "item": 29,
+      "kind": "fixed",
+      "draft": "N",
+      "group": "control",
+      "frames": [
+        70,
+        69,
+        56
+      ]
+    },
+    {
+      "room": "arkit-47430023",
+      "item": 128,
+      "kind": "fabric",
+      "draft": "N",
+      "group": "control",
+      "frames": [
+        2214,
+        2183,
+        2152
+      ]
+    },
+    {
+      "room": "arkit-48018375",
+      "item": 127,
+      "kind": "movable",
+      "draft": "N",
+      "group": "control",
+      "frames": [
+        2673,
+        2625,
+        2965
+      ]
+    },
+    {
+      "room": "arkit-42444953",
+      "item": 33,
+      "kind": "fixed",
+      "draft": "N",
+      "group": "control",
+      "frames": [
+        2264,
+        2298,
+        2230
+      ]
+    },
+    {
+      "room": "mushroom-olohuone",
+      "item": 339,
+      "kind": "fabric",
+      "draft": "N",
+      "group": "control",
+      "frames": [
+        57,
+        58,
+        70
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1157 @@
+{
+  "scene": "mushroom-honka",
+  "endpoint": "aligned",
+  "sha256": "61ad0e5bcca3e478d75117b796d828be6bfe4c171c34d99ae509bcdd2eb39781",
+  "split": "565285446c041b4bd5af2dd5a4844545a8e61de498ee6b3e6a632ed2ec240123",
+  "evidence": "f96a6c98641ea8ba6dc20e4c9901959719e4b076f9109a372f1b5770ea464ef0",
+  "protocol": "v3",
+  "held": {
+    "within_50mm": {
+      "mean": 0.7094214441972582,
+      "scored": 20,
+      "total": 20
+    },
+    "ssim_y": {
+      "mean": 0.4992836684617525,
+      "scored": 20,
+      "total": 20
+    },
+    "psnr": {
+      "mean": 10.683853589581556,
+      "scored": 20,
+      "total": 20
+    }
+  },
+  "frames": {
+    "56": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 43265,
+      "median_hit_mm": 15.0,
+      "within_50mm": 0.8894942434210527,
+      "ssim_y": 0.42787197900378565,
+      "rgb_mse": 10204.591957644852,
+      "psnr": 8.042847172333772
+    },
+    "57": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48627,
+      "correct": 28064,
+      "median_hit_mm": 42.0,
+      "within_50mm": 0.5769736842105263,
+      "ssim_y": 0.4382084162895089,
+      "rgb_mse": 8384.347832774958,
+      "psnr": 8.89611073728107
+    },
+    "58": {
+      "held_out": true,
+      "valid": 38899,
+      "hits": 38899,
+      "correct": 25428,
+      "median_hit_mm": 26.0,
+      "within_50mm": 0.6536928969896398,
+      "ssim_y": 0.56352415293644,
+      "rgb_mse": 3610.157571057225,
+      "psnr": 12.555542030765954
+    },
+    "59": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 36645,
+      "median_hit_mm": 26.0,
+      "within_50mm": 0.7533922697368421,
+      "ssim_y": 0.6164009994795666,
+      "rgb_mse": 4204.639274465479,
+      "psnr": 11.893516182438695
+    },
+    "60": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 42902,
+      "median_hit_mm": 11.0,
+      "within_50mm": 0.88203125,
+      "ssim_y": 0.6814196062495642,
+      "rgb_mse": 3936.746287554753,
+      "psnr": 12.179429342578876
+    },
+    "61": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 40843,
+      "median_hit_mm": 20.0,
+      "within_50mm": 0.8396998355263158,
+      "ssim_y": 0.45443896328918343,
+      "rgb_mse": 6020.534772706327,
+      "psnr": 10.33445291782777
+    },
+    "62": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 33999,
+      "median_hit_mm": 23.0,
+      "within_50mm": 0.6989925986842105,
+      "ssim_y": 0.5782551464766997,
+      "rgb_mse": 5283.557293021945,
+      "psnr": 10.901539397475922
+    },
+    "63": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 28641,
+      "median_hit_mm": 20.0,
+      "within_50mm": 0.5888363486842105,
+      "ssim_y": 0.6107570097282602,
+      "rgb_mse": 5585.783782336933,
+      "psnr": 10.659962400928533
+    },
+    "64": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 21358,
+      "median_hit_mm": 56.0,
+      "within_50mm": 0.4391036184210526,
+      "ssim_y": 0.5427439736301002,
+      "rgb_mse": 4740.997019066051,
+      "psnr": 11.372106786144613
+    },
+    "65": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48548,
+      "correct": 32326,
+      "median_hit_mm": 33.0,
+      "within_50mm": 0.6645970394736842,
+      "ssim_y": 0.40579029647396453,
+      "rgb_mse": 8124.388604619329,
+      "psnr": 9.03289672525406
+    },
+    "66": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 32931,
+      "median_hit_mm": 24.0,
+      "within_50mm": 0.6770353618421052,
+      "ssim_y": 0.4010395494327726,
+      "rgb_mse": 8576.255863949063,
+      "psnr": 8.797826315878257
+    },
+    "67": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 28454,
+      "median_hit_mm": 35.0,
+      "within_50mm": 0.5849917763157895,
+      "ssim_y": 0.4355359787879733,
+      "rgb_mse": 4674.274365526607,
+      "psnr": 11.433661603133856
+    },
+    "68": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 36554,
+      "median_hit_mm": 22.0,
+      "within_50mm": 0.7515213815789473,
+      "ssim_y": 0.4902737199454227,
+      "rgb_mse": 4482.227094785432,
+      "psnr": 11.615865043150823
+    },
+    "69": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 46581,
+      "median_hit_mm": 7.0,
+      "within_50mm": 0.9576685855263158,
+      "ssim_y": 0.49444751746153065,
+      "rgb_mse": 4266.312553533481,
+      "psnr": 11.830276918214139
+    },
+    "70": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48626,
+      "correct": 30122,
+      "median_hit_mm": 30.0,
+      "within_50mm": 0.6192845394736842,
+      "ssim_y": 0.5290129055208683,
+      "rgb_mse": 3054.9338651444186,
+      "psnr": 13.280785480286934
+    },
+    "71": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48636,
+      "correct": 34077,
+      "median_hit_mm": 25.0,
+      "within_50mm": 0.7005962171052632,
+      "ssim_y": 0.4712423722593774,
+      "rgb_mse": 5254.315500246661,
+      "psnr": 10.92564214020003
+    },
+    "72": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 39617,
+      "median_hit_mm": 18.0,
+      "within_50mm": 0.8144942434210526,
+      "ssim_y": 0.43532030817557105,
+      "rgb_mse": 7187.068460173801,
+      "psnr": 9.565285791342866
+    },
+    "73": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 29738,
+      "median_hit_mm": 28.0,
+      "within_50mm": 0.6113898026315789,
+      "ssim_y": 0.3629744200847987,
+      "rgb_mse": 6778.979756212594,
+      "psnr": 9.819160238722148
+    },
+    "74": {
+      "held_out": true,
+      "valid": 47564,
+      "hits": 47564,
+      "correct": 36847,
+      "median_hit_mm": 17.0,
+      "within_50mm": 0.7746825330081575,
+      "ssim_y": 0.5997059709800279,
+      "rgb_mse": 3790.366950326351,
+      "psnr": 12.343991042540658
+    },
+    "75": {
+      "held_out": true,
+      "valid": 48640,
+      "hits": 48640,
+      "correct": 34532,
+      "median_hit_mm": 17.0,
+      "within_50mm": 0.7099506578947369,
+      "ssim_y": 0.4467100830296349,
+      "rgb_mse": 9850.607352925232,
+      "psnr": 8.19617352513215
+    }
+  },
+  "mesh_nodes": 158,
+  "independently_moved": 158,
+  "node_tests": {
+    "total": 158,
+    "tested": 158,
+    "moved": 158,
+    "resets": 158,
+    "restored": 158
+  },
+  "materials": 67,
+  "missing_images": [],
+  "pixel_coverage": 0.9998721391126455,
+  "missing": {},
+  "families": 111,
+  "families_moved": 111,
+  "group_tests": {
+    "total": 111,
+    "tested": 111,
+    "moved": 111,
+    "resets": 111,
+    "restored": 111
+  },
+  "contacts": [
+    {
+      "row": 17,
+      "root": "I052_Lined_perforated_wastebasket",
+      "support": "I001_Ribbed_carpet",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 20,
+      "root": "I061_AV_lead_basket",
+      "support": "I001_Ribbed_carpet",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 21,
+      "root": "I062_Bent_birch_web_armchair_01",
+      "support": "I001_Ribbed_carpet",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 22,
+      "root": "I063_Bent_birch_web_armchair_02",
+      "support": "I001_Ribbed_carpet",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 23,
+      "root": "I064_Bent_birch_web_armchair_03",
+      "support": "I001_Ribbed_carpet",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 24,
+      "root": "I065_Bent_birch_web_armchair_04",
+      "support": "I001_Ribbed_carpet",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 25,
+      "root": "I066_Bent_birch_web_armchair_05",
+      "support": "I001_Ribbed_carpet",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 26,
+      "root": "I067_Bent_birch_web_armchair_06",
+      "support": "I001_Ribbed_carpet",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 27,
+      "root": "I068_Bent_birch_web_armchair_07",
+      "support": "I001_Ribbed_carpet",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 28,
+      "root": "I069_Bent_birch_web_armchair_08",
+      "support": "I001_Ribbed_carpet",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 29,
+      "root": "I070_Bent_birch_web_armchair_09",
+      "support": "I001_Ribbed_carpet",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 30,
+      "root": "I071_Bent_birch_web_armchair_10",
+      "support": "I001_Ribbed_carpet",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 31,
+      "root": "I072_Bent_birch_web_armchair_11",
+      "support": "I001_Ribbed_carpet",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 32,
+      "root": "I073_Bent_birch_web_armchair_12",
+      "support": "I001_Ribbed_carpet",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 33,
+      "root": "I074_Bent_birch_web_armchair_13",
+      "support": "I001_Ribbed_carpet",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 34,
+      "root": "I075_Meeting_table_1",
+      "support": "I001_Ribbed_carpet",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 35,
+      "root": "I077_Meeting_table_2",
+      "support": "I001_Ribbed_carpet",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 36,
+      "root": "I079_Removed_hatch_lid",
+      "support": "I077_Meeting_table_2",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 37,
+      "root": "I080_AV_instructions",
+      "support": "I077_Meeting_table_2",
+      "root_mm": 1.0,
+      "family_mm": 1.0,
+      "nearest_surface_mm": 1.0
+    },
+    {
+      "row": 38,
+      "root": "I081_Keypad_remote",
+      "support": "I077_Meeting_table_2",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 39,
+      "root": "I086_PET_drink_glass",
+      "support": "I077_Meeting_table_2",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 40,
+      "root": "I087_Ribbed_tumbler",
+      "support": "I075_Meeting_table_1",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 41,
+      "root": "I088_Ribbed_tumbler",
+      "support": "I075_Meeting_table_1",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 42,
+      "root": "I089_Ribbed_tumbler",
+      "support": "I077_Meeting_table_2",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 43,
+      "root": "I090_Porcelain_coffee_cup",
+      "support": "I075_Meeting_table_1",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 44,
+      "root": "I091_Porcelain_coffee_cup",
+      "support": "I075_Meeting_table_1",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 45,
+      "root": "I092_Porcelain_coffee_cup",
+      "support": "I077_Meeting_table_2",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 46,
+      "root": "I093_Crimson_napkin",
+      "support": "I075_Meeting_table_1",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 47,
+      "root": "I094_Square_saucer",
+      "support": "I093_Crimson_napkin",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 48,
+      "root": "I095_Porcelain_coffee_cup",
+      "support": "I094_Square_saucer",
+      "root_mm": -7.0,
+      "family_mm": -7.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 49,
+      "root": "I096_Crimson_napkin",
+      "support": "I075_Meeting_table_1",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 50,
+      "root": "I097_Square_saucer",
+      "support": "I096_Crimson_napkin",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 51,
+      "root": "I098_Crimson_napkin",
+      "support": "I075_Meeting_table_1",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 52,
+      "root": "I099_Square_saucer",
+      "support": "I098_Crimson_napkin",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 53,
+      "root": "I100_Used_napkin",
+      "support": "I099_Square_saucer",
+      "root_mm": -3.704,
+      "family_mm": -3.704,
+      "nearest_surface_mm": 3.296
+    },
+    {
+      "row": 54,
+      "root": "I101_Crimson_napkin",
+      "support": "I077_Meeting_table_2",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 55,
+      "root": "I102_Porcelain_coffee_cup",
+      "support": "I101_Crimson_napkin",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 57,
+      "root": "I104_Folded_wool_throw",
+      "support": "I103_Floating_beech_serving_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 58,
+      "root": "I105_Folded_wool_throw",
+      "support": "I104_Folded_wool_throw",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": null
+    },
+    {
+      "row": 59,
+      "root": "I106_Folded_wool_throw",
+      "support": "I105_Folded_wool_throw",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": null
+    },
+    {
+      "row": 60,
+      "root": "I107_Folded_wool_throw",
+      "support": "I106_Folded_wool_throw",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": null
+    },
+    {
+      "row": 61,
+      "root": "I108_Papyrus_planter_1",
+      "support": "I001_Ribbed_carpet",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 62,
+      "root": "I109_Papyrus_planter_2",
+      "support": "I001_Ribbed_carpet",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 63,
+      "root": "I110_Papyrus_planter_3",
+      "support": "I001_Ribbed_carpet",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 64,
+      "root": "I111_Papyrus_planter_4",
+      "support": "I001_Ribbed_carpet",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 65,
+      "root": "I113_Orchid_arrangement",
+      "support": "I103_Floating_beech_serving_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 66,
+      "root": "I114_Lacquer_service_tray",
+      "support": "I103_Floating_beech_serving_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 67,
+      "root": "I115_Ribbed_tumbler",
+      "support": "I114_Lacquer_service_tray",
+      "root_mm": -36.3,
+      "family_mm": -36.3,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 68,
+      "root": "I116_Ribbed_tumbler",
+      "support": "I114_Lacquer_service_tray",
+      "root_mm": -36.3,
+      "family_mm": -36.3,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 69,
+      "root": "I117_Ribbed_tumbler",
+      "support": "I114_Lacquer_service_tray",
+      "root_mm": -36.3,
+      "family_mm": -36.3,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 70,
+      "root": "I118_Ribbed_tumbler",
+      "support": "I114_Lacquer_service_tray",
+      "root_mm": -36.3,
+      "family_mm": -36.3,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 71,
+      "root": "I119_Ribbed_tumbler",
+      "support": "I114_Lacquer_service_tray",
+      "root_mm": -36.3,
+      "family_mm": -36.3,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 72,
+      "root": "I120_Ribbed_tumbler",
+      "support": "I114_Lacquer_service_tray",
+      "root_mm": -36.3,
+      "family_mm": -36.3,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 73,
+      "root": "I121_Ribbed_tumbler",
+      "support": "I114_Lacquer_service_tray",
+      "root_mm": -36.3,
+      "family_mm": -36.3,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 74,
+      "root": "I122_Water_pitcher",
+      "support": "I114_Lacquer_service_tray",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 75,
+      "root": "I123_Lacquer_service_tray",
+      "support": "I103_Floating_beech_serving_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 76,
+      "root": "I124_PET_drink_orange",
+      "support": "I123_Lacquer_service_tray",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 77,
+      "root": "I125_PET_drink_orange",
+      "support": "I123_Lacquer_service_tray",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 78,
+      "root": "I126_PET_drink_green",
+      "support": "I123_Lacquer_service_tray",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 79,
+      "root": "I127_PET_drink_orange",
+      "support": "I123_Lacquer_service_tray",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 80,
+      "root": "I128_PET_drink_orange",
+      "support": "I123_Lacquer_service_tray",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 81,
+      "root": "I129_PET_drink_green",
+      "support": "I123_Lacquer_service_tray",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 82,
+      "root": "I130_Buffet_notice",
+      "support": "I103_Floating_beech_serving_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 83,
+      "root": "I131_Square_saucer",
+      "support": "I103_Floating_beech_serving_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 84,
+      "root": "I132_Porcelain_coffee_cup",
+      "support": "I131_Square_saucer",
+      "root_mm": -7.0,
+      "family_mm": -7.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 85,
+      "root": "I133_Milk_jug",
+      "support": "I103_Floating_beech_serving_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 86,
+      "root": "I134_Vacuum_coffee_flask",
+      "support": "I103_Floating_beech_serving_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 87,
+      "root": "I135_Lacquer_service_tray",
+      "support": "I103_Floating_beech_serving_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 88,
+      "root": "I136_Condiment_dividers",
+      "support": "I135_Lacquer_service_tray",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 89,
+      "root": "I137_Tea_and_sugar_sachet",
+      "support": "I136_Condiment_dividers",
+      "root_mm": -36.564,
+      "family_mm": -36.564,
+      "nearest_surface_mm": -0.564
+    },
+    {
+      "row": 90,
+      "root": "I138_Tea_and_sugar_sachet",
+      "support": "I136_Condiment_dividers",
+      "root_mm": -36.813,
+      "family_mm": -36.813,
+      "nearest_surface_mm": -0.256
+    },
+    {
+      "row": 91,
+      "root": "I139_Tea_and_sugar_sachet",
+      "support": "I136_Condiment_dividers",
+      "root_mm": -37.004,
+      "family_mm": -37.004,
+      "nearest_surface_mm": 0.109
+    },
+    {
+      "row": 92,
+      "root": "I140_Tea_and_sugar_sachet",
+      "support": "I136_Condiment_dividers",
+      "root_mm": -37.137,
+      "family_mm": -37.137,
+      "nearest_surface_mm": 0.531
+    },
+    {
+      "row": 93,
+      "root": "I141_Tea_and_sugar_sachet",
+      "support": "I136_Condiment_dividers",
+      "root_mm": -37.21,
+      "family_mm": -37.21,
+      "nearest_surface_mm": -1.21
+    },
+    {
+      "row": 94,
+      "root": "I142_Tea_and_sugar_sachet",
+      "support": "I136_Condiment_dividers",
+      "root_mm": -37.224,
+      "family_mm": -37.224,
+      "nearest_surface_mm": -1.224
+    },
+    {
+      "row": 95,
+      "root": "I143_Tea_and_sugar_sachet",
+      "support": "I136_Condiment_dividers",
+      "root_mm": -37.179,
+      "family_mm": -37.179,
+      "nearest_surface_mm": -1.179
+    },
+    {
+      "row": 96,
+      "root": "I144_Tea_and_sugar_sachet",
+      "support": "I136_Condiment_dividers",
+      "root_mm": -37.074,
+      "family_mm": -37.074,
+      "nearest_surface_mm": -1.074
+    },
+    {
+      "row": 97,
+      "root": "I145_Porcelain_coffee_cup",
+      "support": "I135_Lacquer_service_tray",
+      "root_mm": -36.0,
+      "family_mm": -36.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 98,
+      "root": "I146_Square_saucer",
+      "support": "I103_Floating_beech_serving_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 99,
+      "root": "I147_Folded_buffet_napkins",
+      "support": "I146_Square_saucer",
+      "root_mm": -7.0,
+      "family_mm": -7.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 100,
+      "root": "I148_Black_serving_bowl",
+      "support": "I103_Floating_beech_serving_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 101,
+      "root": "I149_Serving_tongs",
+      "support": "I148_Black_serving_bowl",
+      "root_mm": -55.757,
+      "family_mm": -55.757,
+      "nearest_surface_mm": 5.57
+    },
+    {
+      "row": 102,
+      "root": "I150_Square_saucer",
+      "support": "I103_Floating_beech_serving_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 103,
+      "root": "I151_Small_layer_cake",
+      "support": "I150_Square_saucer",
+      "root_mm": -7.0,
+      "family_mm": -7.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 104,
+      "root": "I152_Square_saucer",
+      "support": "I103_Floating_beech_serving_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 105,
+      "root": "I153_Small_cream_pitcher",
+      "support": "I152_Square_saucer",
+      "root_mm": -7.0,
+      "family_mm": -7.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 106,
+      "root": "I154_Napkin_carton",
+      "support": "I103_Floating_beech_serving_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 107,
+      "root": "I155_Tissue_packet",
+      "support": "I154_Napkin_carton",
+      "root_mm": -0.0,
+      "family_mm": -0.0,
+      "nearest_surface_mm": -0.0
+    },
+    {
+      "row": 108,
+      "root": "I156_Sanitizer_pump",
+      "support": "I103_Floating_beech_serving_shelf",
+      "root_mm": 0.0,
+      "family_mm": 0.0,
+      "nearest_surface_mm": 0.0
+    },
+    {
+      "row": 109,
+      "root": "I157_Cake_label",
+      "support": "I103_Floating_beech_serving_shelf",
+      "root_mm": 1.0,
+      "family_mm": 1.0,
+      "nearest_surface_mm": 1.0
+    },
+    {
+      "row": 110,
+      "root": "I158_Small_food_label",
+      "support": "I103_Floating_beech_serving_shelf",
+      "root_mm": 1.0,
+      "family_mm": 1.0,
+      "nearest_surface_mm": 1.0
+    }
+  ],
+  "surface": {
+    "reference_centroids": 336264,
+    "predicted_centroids": 232224,
+    "precision": 0.8799176657020807,
+    "recall": 0.8090309994528109,
+    "f1": 0.8429867446016814,
+    "chamfer_mm": 49.40520337789341
+  },
+  "lpips": {
+    "model": "61ad0e5bcca3e478d75117b796d828be6bfe4c171c34d99ae509bcdd2eb39781",
+    "split": "565285446c041b4bd5af2dd5a4844545a8e61de498ee6b3e6a632ed2ec240123",
+    "evidence": "f96a6c98641ea8ba6dc20e4c9901959719e4b076f9109a372f1b5770ea464ef0",
+    "backbone": "b8a52dc049b60e4b6ab68ad0df457362afab8b6304b2febdc1650a5dab4d7e7b",
+    "head": "4a5350f23600cb79923ce65bb07cbf57dca461329894153e05a1346bd531cf76",
+    "frames": {
+      "56": 0.315386563539505,
+      "57": 0.3573087453842163,
+      "58": 0.32499462366104126,
+      "59": 0.2859518826007843,
+      "60": 0.2116747945547104,
+      "61": 0.300517737865448,
+      "62": 0.4239743947982788,
+      "63": 0.32402828335762024,
+      "64": 0.4002627432346344,
+      "65": 0.29664331674575806,
+      "66": 0.3686984181404114,
+      "67": 0.31815245747566223,
+      "68": 0.3214109241962433,
+      "69": 0.2785463035106659,
+      "70": 0.33607232570648193,
+      "71": 0.373656690120697,
+      "72": 0.321119487285614,
+      "73": 0.41147202253341675,
+      "74": 0.2727068364620209,
+      "75": 0.4032902419567108
+    },
+    "mean": 0.33229343965649605,
+    "seconds": 11.743975639343262
+  },
+  "laser": {
+    "reference": "FARO",
+    "model_sha256": "61ad0e5bcca3e478d75117b796d828be6bfe4c171c34d99ae509bcdd2eb39781",
+    "split_sha256": "565285446c041b4bd5af2dd5a4844545a8e61de498ee6b3e6a632ed2ec240123",
+    "rays_sha256": "fe026ccebbcfda771cc2a68223faa92403aac052165c1ffbcb7a36a7fa248f5e",
+    "evidence_sha256": "f96a6c98641ea8ba6dc20e4c9901959719e4b076f9109a372f1b5770ea464ef0",
+    "frames": {
+      "56": {
+        "valid": 48640,
+        "hits": 48640,
+        "within_50mm": 0.8893708881578948
+      },
+      "57": {
+        "valid": 43581,
+        "hits": 43568,
+        "within_50mm": 0.6384663041233565
+      },
+      "58": {
+        "valid": 39450,
+        "hits": 39450,
+        "within_50mm": 0.7037769328263624
+      },
+      "59": {
+        "valid": 48430,
+        "hits": 48430,
+        "within_50mm": 0.7622341523848855
+      },
+      "60": {
+        "valid": 48543,
+        "hits": 48543,
+        "within_50mm": 0.8459922130894258
+      },
+      "61": {
+        "valid": 48617,
+        "hits": 48617,
+        "within_50mm": 0.846679145154987
+      },
+      "62": {
+        "valid": 48509,
+        "hits": 48509,
+        "within_50mm": 0.702756189573069
+      },
+      "63": {
+        "valid": 48639,
+        "hits": 48639,
+        "within_50mm": 0.6243960607742758
+      },
+      "64": {
+        "valid": 31271,
+        "hits": 31271,
+        "within_50mm": 0.6925905791308241
+      },
+      "65": {
+        "valid": 48523,
+        "hits": 48431,
+        "within_50mm": 0.7169795766955877
+      },
+      "66": {
+        "valid": 46078,
+        "hits": 46078,
+        "within_50mm": 0.6526107903988888
+      },
+      "67": {
+        "valid": 45212,
+        "hits": 45212,
+        "within_50mm": 0.6577236132000354
+      },
+      "68": {
+        "valid": 48624,
+        "hits": 48624,
+        "within_50mm": 0.8199037512339585
+      },
+      "69": {
+        "valid": 48614,
+        "hits": 48614,
+        "within_50mm": 0.9647220965154071
+      },
+      "70": {
+        "valid": 44363,
+        "hits": 44349,
+        "within_50mm": 0.7708450735973672
+      },
+      "71": {
+        "valid": 48552,
+        "hits": 48548,
+        "within_50mm": 0.7615134289009722
+      },
+      "72": {
+        "valid": 48640,
+        "hits": 48640,
+        "within_50mm": 0.8437294407894737
+      },
+      "73": {
+        "valid": 48370,
+        "hits": 48370,
+        "within_50mm": 0.6534835641926814
+      },
+      "74": {
+        "valid": 47662,
+        "hits": 47662,
+        "within_50mm": 0.8114640594184046
+      },
+      "75": {
+        "valid": 48518,
+        "hits": 48518,
+        "within_50mm": 0.8393379776577765
+      }
+    },
+    "reference_archive": "5e277b564ed80c5f94b9af2f0a2ef6e8e8c59e3112d71d5b9063c509b72fb951",
+    "visible_surface": {
+      "reference_centroids": 216474,
+      "predicted_centroids": 222487,
+      "precision": 0.8861506514987393,
+      "recall": 0.922036826593494,
+      "f1": 0.903737631734642,
+      "chamfer_mm": 24.56229811538585
+    }
+  },
+  "diagnostic_seconds": 669.0531157120131
+}

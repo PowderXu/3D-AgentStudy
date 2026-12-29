@@ -1,0 +1,20 @@
+#!/bin/bash
+set -euo pipefail
+base=$PWD
+job=$1;shift
+[[ "$job" =~ ^[a-z][a-z0-9-]+$ ]]
+work="$base/jobs/$job/work"
+test -d "$work"
+
+opts=(--quiet --wait --pipe --collect --service-type=exec --unit="office-ablation-$job-$$"
+ -p User=ubuntu -p Group=ubuntu -p WorkingDirectory=/work -p UMask=0077
+ -p PrivateTmp=yes -p PrivateMounts=yes -p PrivateIPC=yes -p ProtectSystem=strict
+ -p ProtectHome=tmpfs -p 'TemporaryFileSystem=/opt/dlami/nvme:ro /var/lib:ro /var/log:ro /run:ro'
+ -p ProtectProc=invisible -p NoNewPrivileges=yes -p 'CapabilityBoundingSet='
+ -p ProtectKernelTunables=yes -p ProtectKernelModules=yes -p ProtectControlGroups=yes
+ -p 'InaccessiblePaths=-/usr/local/lib/3dhome-run-ops -/usr/local/lib/3dhome-product-search'
+ -p PrivateNetwork=yes -p "BindPaths=$work:/work" -p 'ReadWritePaths=/work'
+ -p "BindReadOnlyPaths=${ROOM_LIBS:?}:/libs"
+ -p "BindReadOnlyPaths=${ROOM_PYLIBS:?}:/pylibs ${BLENDER_DIR:?}:/blender"
+ -p MemoryMax=13G -p RuntimeMaxSec=1200)
+exec sudo -n /usr/bin/systemd-run "${opts[@]}" /usr/bin/env -i HOME=/tmp USER=ubuntu LANG=C.UTF-8 OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 PYTHONPATH=/pylibs PATH=/blender:/usr/bin:/bin LD_LIBRARY_PATH=/libs "$@"

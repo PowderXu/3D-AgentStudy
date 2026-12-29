@@ -1,0 +1,3004 @@
+{
+  "name": "mushroom-coffee_room",
+  "acceptance": "669565a72ed92972ab1b3abeb02a5fe5d38395a308251e6b12d30adf270ff673",
+  "proof": {
+    "room": "mushroom-coffee_room",
+    "stages": {
+      "guided-old": {
+        "targeted": {
+          "credits": 91.45171,
+          "count": 57,
+          "seconds": 599.6816163063049,
+          "tokens": {
+            "input_tokens": 4923582,
+            "cached_input_tokens": 4813651,
+            "output_tokens": 21329,
+            "reasoning_output_tokens": 2654
+          },
+          "receipt": "6283ac6c60008cf348bde157f9d4e50c6748f6d130aed75931c1d505cb0f2b46"
+        },
+        "targeted-review": {
+          "credits": 8.62524,
+          "count": 1,
+          "seconds": 114.45213723182678,
+          "tokens": {
+            "input_tokens": 23775,
+            "cached_input_tokens": 8704,
+            "output_tokens": 5524,
+            "reasoning_output_tokens": 188
+          },
+          "receipt": "d091e71770b2054bda555bddb24e6db01a7e5a6bef602406f14f01140bbe525b"
+        }
+      }
+    },
+    "scores": {
+      "guided-old": {
+        "sha": "f9e33d3c01149e233a00500d2e6744d71e0cf889a338d4419da47a5e9fcc5e1c",
+        "receipt": "a17e88feda2bae8366c28597c4414055b04c485a129c120fef2b625fe4bd400b",
+        "LPIPS": 0.2709036774933338,
+        "CD": 32.20222270575157,
+        "D": 74.2651349098508,
+        "nodes": 149,
+        "groups": 36
+      }
+    },
+    "gates": {
+      "guided-old": {
+        "draft": "ce06f099b3ec8bc8f2ecc0947e5f16209cf5fe1e0cfe1dd8ad8d2838b1fb1745",
+        "candidate": "f9e33d3c01149e233a00500d2e6744d71e0cf889a338d4419da47a5e9fcc5e1c",
+        "before": 6.5,
+        "after": 7.2,
+        "keep": true,
+        "errors": []
+      }
+    }
+  },
+  "timing": {
+    "prior_edit": {
+      "B": 966.5387029647827
+    }
+  },
+  "endpoints": {
+    "N": {
+      "sha": "ce06f099b3ec8bc8f2ecc0947e5f16209cf5fe1e0cfe1dd8ad8d2838b1fb1745",
+      "boxes": {},
+      "LPIPS": 0.2864016368985176,
+      "CD": 34.820193416536405,
+      "D": 68.30558985124544,
+      "views": {
+        "56": [
+          0.16746334731578827,
+          80.0390625
+        ],
+        "57": [
+          0.2031613439321518,
+          81.21916118421053
+        ],
+        "58": [
+          0.2252255231142044,
+          79.52713815789474
+        ],
+        "59": [
+          0.28450798988342285,
+          35.757958621934435
+        ],
+        "60": [
+          0.3359091579914093,
+          38.75411184210527
+        ],
+        "61": [
+          0.2388707995414734,
+          86.4185855263158
+        ],
+        "62": [
+          0.4861489534378052,
+          56.24177631578947
+        ],
+        "63": [
+          0.41854044795036316,
+          54.60526315789473
+        ],
+        "64": [
+          0.27562981843948364,
+          64.38075516588096
+        ],
+        "65": [
+          0.3710990250110626,
+          66.90378289473684
+        ],
+        "66": [
+          0.2850635051727295,
+          73.28536184210527
+        ],
+        "67": [
+          0.25606125593185425,
+          75.49342105263158
+        ],
+        "68": [
+          0.2889275550842285,
+          71.01680515551503
+        ],
+        "69": [
+          0.20815333724021912,
+          82.22450657894737
+        ],
+        "70": [
+          0.23097136616706848,
+          66.64679276315789
+        ],
+        "71": [
+          0.3723944425582886,
+          94.765625
+        ],
+        "72": [
+          0.28202053904533386,
+          52.6474787394732
+        ],
+        "73": [
+          0.3093598186969757,
+          72.84745065789474
+        ],
+        "74": [
+          0.2636852562427521,
+          70.25493421052632
+        ],
+        "75": [
+          0.2248392552137375,
+          63.08182565789474
+        ]
+      }
+    },
+    "B": {
+      "sha": "f9e33d3c01149e233a00500d2e6744d71e0cf889a338d4419da47a5e9fcc5e1c",
+      "boxes": {},
+      "LPIPS": 0.2709036774933338,
+      "CD": 32.20222270575157,
+      "D": 74.2651349098508,
+      "views": {
+        "56": [
+          0.16294316947460175,
+          84.11595394736841
+        ],
+        "57": [
+          0.21407096087932587,
+          87.11759868421053
+        ],
+        "58": [
+          0.2228754758834839,
+          79.66694078947368
+        ],
+        "59": [
+          0.28803950548171997,
+          53.78020440854635
+        ],
+        "60": [
+          0.3175685405731201,
+          41.20065789473684
+        ],
+        "61": [
+          0.23042048513889313,
+          86.58100328947368
+        ],
+        "62": [
+          0.49643364548683167,
+          60.2282072368421
+        ],
+        "63": [
+          0.4111417233943939,
+          59.671052631578945
+        ],
+        "64": [
+          0.21737176179885864,
+          76.98153941049478
+        ],
+        "65": [
+          0.35592982172966003,
+          71.24177631578948
+        ],
+        "66": [
+          0.2608810365200043,
+          76.25205592105263
+        ],
+        "67": [
+          0.21362420916557312,
+          80.64555921052632
+        ],
+        "68": [
+          0.2718317210674286,
+          71.85602685509438
+        ],
+        "69": [
+          0.21705622971057892,
+          83.51973684210526
+        ],
+        "70": [
+          0.229820117354393,
+          90.71340460526316
+        ],
+        "71": [
+          0.312460720539093,
+          93.85279605263158
+        ],
+        "72": [
+          0.26904696226119995,
+          58.82596370709098
+        ],
+        "73": [
+          0.27064961194992065,
+          78.8157894736842
+        ],
+        "74": [
+          0.2579355835914612,
+          75.03495065789474
+        ],
+        "75": [
+          0.19797226786613464,
+          75.20148026315789
+        ]
+      }
+    }
+  },
+  "proposals": {
+    "B": {
+      "seconds": 1019.1026372909546,
+      "changed": [
+        "I8_Dark_brown_entrance_wall_and_door_surround",
+        "I22_Illuminated_green_emergency_exit_sign",
+        "I31_Narrow_corner_Venetian_blind_beside_sofa",
+        "I30_Wide_Venetian_blind_toward_display_end_of_sofa",
+        "I29_Middle_Venetian_blind_with_open_horizontal_gap",
+        "I28_Venetian_blind_nearest_entrance_door",
+        "I32_Narrow_return_Venetian_blind_behind_left_of_display",
+        "I33_Wide_return_Venetian_blind_behind_right_of_display",
+        "I14_White_accordion_folding_partition",
+        "I15_Upper_track_of_folding_partition",
+        "I16_Narrow_white_partition_end_stile",
+        "I17_Small_recessed_partition_latch",
+        "I18_Round_metal_partition_lock",
+        "I34_Left_full-length_orange_gold_and_cream_curtain_panel",
+        "I35_Middle_full-length_orange_gold_and_cream_curtain_panel",
+        "I36_Right_full-length_orange_gold_and_cream_curtain_panel",
+        "Eastern_curtain_return",
+        "I44_Recessed_strip_light_above_entrance_and_partition_aisle",
+        "I45_Recessed_strip_light_above_blind-side_sofa",
+        "I46_Recessed_strip_light_near_display_corner",
+        "I47_Suspended_strip_light_near_whiteboard_and_curtains",
+        "I48_Suspended_strip_light_near_whiteboard_and_entrance_end",
+        "I49_Middle_suspended_strip_light_toward_curtains",
+        "I50_Middle_suspended_strip_light_toward_entrance",
+        "I51_Suspended_strip_light_above_curtain-side_chair_stack",
+        "I52_Suspended_strip_light_above_partition-side_chairs",
+        "I103_Three-seat_burnt-orange_sofa_against_blinds",
+        "I104_Freestanding_three-seat_rust-orange_sofa",
+        "I105_Teal_three-seat_sofa_against_patterned_curtains",
+        "I106_Low_red_upholstered_bench_under_whiteboard",
+        "I107_Large_pale_wood_oval_table_between_orange_sofas",
+        "I108_Pale_wood_oval_two-pedestal_table_in_front_of_teal_sofa",
+        "I109_Small_pale_wood_single-pedestal_flower_table",
+        "I102_Narrow_exposed_floor_channel_beside_service_hatch",
+        "I126_Bottom_maple_armchair_in_cable-side_stack",
+        "I125_Sixth_maple_armchair_in_cable-side_stack",
+        "I124_Fifth_maple_armchair_in_cable-side_stack",
+        "I123_Fourth_maple_armchair_in_cable-side_stack",
+        "I122_Third_maple_armchair_in_cable-side_stack",
+        "I121_Second_maple_armchair_in_cable-side_stack",
+        "I120_Top_red-seat_maple_armchair_in_cable-side_stack",
+        "I133_Bottom_maple_armchair_in_partition-side_stack",
+        "I132_Sixth_maple_armchair_in_partition-side_stack",
+        "I131_Fifth_maple_armchair_in_partition-side_stack",
+        "I130_Fourth_maple_armchair_in_partition-side_stack",
+        "I129_Third_maple_armchair_in_partition-side_stack",
+        "I128_Second_maple_armchair_in_partition-side_stack",
+        "I127_Top_red-seat_maple_armchair_in_partition-side_stack",
+        "I112_Black_remote_with_broad_light_gray_button_strip",
+        "I113_Middle_black_remote_with_white_button_grid",
+        "I114_Third_narrow_black_remote_beside_papers",
+        "I117_Small_translucent_blue_and_green_packet",
+        "I118_Dark_blue_booklet_on_teal-sofa_table",
+        "I59_Long_white_pull_cord_on_right_projection_screen",
+        "I79_Small_black_item_hanging_over_raceway_edge",
+        "I87_Lower_gray_raceway_behind_stacked_chairs",
+        "I90_Black_ceiling-mounted_projector",
+        "I91_Metal_projector_suspension_post_and_ceiling_plate",
+        "I92_Short_looped_black_projector_connection_lead",
+        "I93_Long_black_projector_lead_descending_toward_chairs",
+        "I94_Second_thin_hanging_projector_cable",
+        "I111_Tall_white_orchids_with_red_flowers_and_trailing_foliage"
+      ],
+      "added": [],
+      "flagged": [
+        "Diffuse_sky_beyond_windows",
+        "Eastern_curtain_return",
+        "I101_Rectangular_recessed_floor_service_hatch",
+        "I102_Narrow_exposed_floor_channel_beside_service_hatch",
+        "I103_Three-seat_burnt-orange_sofa_against_blinds",
+        "I104_Freestanding_three-seat_rust-orange_sofa",
+        "I105_Teal_three-seat_sofa_against_patterned_curtains",
+        "I106_Low_red_upholstered_bench_under_whiteboard",
+        "I107_Large_pale_wood_oval_table_between_orange_sofas",
+        "I108_Pale_wood_oval_two-pedestal_table_in_front_of_teal_sofa",
+        "I109_Small_pale_wood_single-pedestal_flower_table",
+        "I10_Dark_framed_return_glazing_behind_display",
+        "I110_White_tapered_flower_vase",
+        "I111_Tall_white_orchids_with_red_flowers_and_trailing_foliage",
+        "I112_Black_remote_with_broad_light_gray_button_strip",
+        "I113_Middle_black_remote_with_white_button_grid",
+        "I114_Third_narrow_black_remote_beside_papers",
+        "I115_Black_printed_information_sheet_with_white_border_and_QR_",
+        "I116_White_paper_stack_beneath_black_information_sheet",
+        "I117_Small_translucent_blue_and_green_packet",
+        "I118_Dark_blue_booklet_on_teal-sofa_table",
+        "I119_Small_blue_and_white_pen_beside_booklet",
+        "I120_Top_red-seat_maple_armchair_in_cable-side_stack",
+        "I121_Second_maple_armchair_in_cable-side_stack",
+        "I122_Third_maple_armchair_in_cable-side_stack",
+        "I123_Fourth_maple_armchair_in_cable-side_stack",
+        "I124_Fifth_maple_armchair_in_cable-side_stack",
+        "I125_Sixth_maple_armchair_in_cable-side_stack",
+        "I126_Bottom_maple_armchair_in_cable-side_stack",
+        "I127_Top_red-seat_maple_armchair_in_partition-side_stack",
+        "I128_Second_maple_armchair_in_partition-side_stack",
+        "I129_Third_maple_armchair_in_partition-side_stack",
+        "I130_Fourth_maple_armchair_in_partition-side_stack",
+        "I131_Fifth_maple_armchair_in_partition-side_stack",
+        "I132_Sixth_maple_armchair_in_partition-side_stack",
+        "I133_Bottom_maple_armchair_in_partition-side_stack",
+        "I14_White_accordion_folding_partition",
+        "I15_Upper_track_of_folding_partition",
+        "I16_Narrow_white_partition_end_stile",
+        "I17_Small_recessed_partition_latch",
+        "I18_Round_metal_partition_lock",
+        "I19_Dark_brown_entrance_door",
+        "I1_Orange_mottled_resilient_floor",
+        "I20_Silver_entrance_door_lever",
+        "I21_Silver_thumbturn_above_door_lever",
+        "I22_Illuminated_green_emergency_exit_sign",
+        "I23_White_rectangular_room_notice_beside_door",
+        "I24_Small_white_label_on_door",
+        "I25_Square_white_wall_control_beside_door",
+        "I26_Small_label_above_entrance_switch_bank",
+        "I27_White_vertical_three-knob_control_and_outlet_panel",
+        "I28_Venetian_blind_nearest_entrance_door",
+        "I29_Middle_Venetian_blind_with_open_horizontal_gap",
+        "I2_High_white_paneled_ceiling",
+        "I30_Wide_Venetian_blind_toward_display_end_of_sofa",
+        "I31_Narrow_corner_Venetian_blind_beside_sofa",
+        "I32_Narrow_return_Venetian_blind_behind_left_of_display",
+        "I33_Wide_return_Venetian_blind_behind_right_of_display",
+        "I34_Left_full-length_orange_gold_and_cream_curtain_panel",
+        "I35_Middle_full-length_orange_gold_and_cream_curtain_panel",
+        "I36_Right_full-length_orange_gold_and_cream_curtain_panel",
+        "I37_Ceiling-mounted_curtain_track",
+        "I3_Lower_cream_ceiling_over_entrance_and_display",
+        "I44_Recessed_strip_light_above_entrance_and_partition_aisle",
+        "I45_Recessed_strip_light_above_blind-side_sofa",
+        "I46_Recessed_strip_light_near_display_corner",
+        "I47_Suspended_strip_light_near_whiteboard_and_curtains",
+        "I48_Suspended_strip_light_near_whiteboard_and_entrance_end",
+        "I49_Middle_suspended_strip_light_toward_curtains",
+        "I4_Deep_transverse_white_ceiling_beam_and_soffit",
+        "I50_Middle_suspended_strip_light_toward_entrance",
+        "I51_Suspended_strip_light_above_curtain-side_chair_stack",
+        "I52_Suspended_strip_light_above_partition-side_chairs",
+        "I53_Large_white_magnetic_writing_board_with_metal_frame",
+        "I54_Long_upper_whiteboard_wall_rail",
+        "I55_Left_retractable_projection_screen_housing",
+        "I56_Short_looped_pull_cord_on_left_projection_screen",
+        "I58_Right_retractable_projection_screen_housing",
+        "I59_Long_white_pull_cord_on_right_projection_screen",
+        "I5_Cream_whiteboard_wall",
+        "I67_Gray_horizontal_power_raceway_beneath_whiteboard",
+        "I68_Vertical_gray_raceway_below_left_end_of_board",
+        "I69_Leftmost_white_power_outlet_with_black_plug",
+        "I6_Cream_projector_and_chair_wall",
+        "I74_Black_lead_plugged_into_left_whiteboard_outlet",
+        "I79_Small_black_item_hanging_over_raceway_edge",
+        "I87_Lower_gray_raceway_behind_stacked_chairs",
+        "I88_Tall_dark_gray_projector_cable_raceway",
+        "I89_Vertical_multi-outlet_strip_above_projector",
+        "I8_Dark_brown_entrance_wall_and_door_surround",
+        "I90_Black_ceiling-mounted_projector",
+        "I91_Metal_projector_suspension_post_and_ceiling_plate",
+        "I92_Short_looped_black_projector_connection_lead",
+        "I93_Long_black_projector_lead_descending_toward_chairs",
+        "I94_Second_thin_hanging_projector_cable",
+        "I95_Loose_projector_cable_connector_resting_on_chair",
+        "I9_Dark_framed_glazed_wall_behind_orange_sofa",
+        "Window_cold_daylight_glazing"
+      ],
+      "nodes": 149,
+      "review": "78505190c49985b8a4626ce2504137903c213fda50edd0d4aa1d93440aea8d4c"
+    },
+    "U": {
+      "seconds": 966.5387029647827,
+      "changed": [
+        "Window_cold_daylight_glazing",
+        "Diffuse_sky_beyond_windows",
+        "I22_Illuminated_green_emergency_exit_sign",
+        "I31_Narrow_corner_Venetian_blind_beside_sofa",
+        "I30_Wide_Venetian_blind_toward_display_end_of_sofa",
+        "I29_Middle_Venetian_blind_with_open_horizontal_gap",
+        "I28_Venetian_blind_nearest_entrance_door",
+        "I32_Narrow_return_Venetian_blind_behind_left_of_display",
+        "I33_Wide_return_Venetian_blind_behind_right_of_display",
+        "I14_White_accordion_folding_partition",
+        "I15_Upper_track_of_folding_partition",
+        "I17_Small_recessed_partition_latch",
+        "I34_Left_full-length_orange_gold_and_cream_curtain_panel",
+        "I35_Middle_full-length_orange_gold_and_cream_curtain_panel",
+        "I36_Right_full-length_orange_gold_and_cream_curtain_panel",
+        "Eastern_curtain_return",
+        "I44_Recessed_strip_light_above_entrance_and_partition_aisle",
+        "I45_Recessed_strip_light_above_blind-side_sofa",
+        "I46_Recessed_strip_light_near_display_corner",
+        "I47_Suspended_strip_light_near_whiteboard_and_curtains",
+        "I48_Suspended_strip_light_near_whiteboard_and_entrance_end",
+        "I49_Middle_suspended_strip_light_toward_curtains",
+        "I50_Middle_suspended_strip_light_toward_entrance",
+        "I51_Suspended_strip_light_above_curtain-side_chair_stack",
+        "I52_Suspended_strip_light_above_partition-side_chairs",
+        "I103_Three-seat_burnt-orange_sofa_against_blinds",
+        "I104_Freestanding_three-seat_rust-orange_sofa",
+        "I105_Teal_three-seat_sofa_against_patterned_curtains",
+        "I107_Large_pale_wood_oval_table_between_orange_sofas",
+        "I108_Pale_wood_oval_two-pedestal_table_in_front_of_teal_sofa",
+        "I109_Small_pale_wood_single-pedestal_flower_table",
+        "I126_Bottom_maple_armchair_in_cable-side_stack",
+        "I125_Sixth_maple_armchair_in_cable-side_stack",
+        "I124_Fifth_maple_armchair_in_cable-side_stack",
+        "I123_Fourth_maple_armchair_in_cable-side_stack",
+        "I122_Third_maple_armchair_in_cable-side_stack",
+        "I121_Second_maple_armchair_in_cable-side_stack",
+        "I120_Top_red-seat_maple_armchair_in_cable-side_stack",
+        "I133_Bottom_maple_armchair_in_partition-side_stack",
+        "I132_Sixth_maple_armchair_in_partition-side_stack",
+        "I131_Fifth_maple_armchair_in_partition-side_stack",
+        "I130_Fourth_maple_armchair_in_partition-side_stack",
+        "I129_Third_maple_armchair_in_partition-side_stack",
+        "I128_Second_maple_armchair_in_partition-side_stack",
+        "I127_Top_red-seat_maple_armchair_in_partition-side_stack",
+        "I55_Left_retractable_projection_screen_housing",
+        "I58_Right_retractable_projection_screen_housing",
+        "I59_Long_white_pull_cord_on_right_projection_screen",
+        "I87_Lower_gray_raceway_behind_stacked_chairs",
+        "I88_Tall_dark_gray_projector_cable_raceway",
+        "I89_Vertical_multi-outlet_strip_above_projector",
+        "I90_Black_ceiling-mounted_projector",
+        "I91_Metal_projector_suspension_post_and_ceiling_plate",
+        "I92_Short_looped_black_projector_connection_lead",
+        "I93_Long_black_projector_lead_descending_toward_chairs",
+        "I94_Second_thin_hanging_projector_cable",
+        "I95_Loose_projector_cable_connector_resting_on_chair"
+      ],
+      "added": [],
+      "flagged": [
+        "Diffuse_sky_beyond_windows",
+        "Eastern_curtain_return",
+        "I101_Rectangular_recessed_floor_service_hatch",
+        "I102_Narrow_exposed_floor_channel_beside_service_hatch",
+        "I103_Three-seat_burnt-orange_sofa_against_blinds",
+        "I104_Freestanding_three-seat_rust-orange_sofa",
+        "I105_Teal_three-seat_sofa_against_patterned_curtains",
+        "I106_Low_red_upholstered_bench_under_whiteboard",
+        "I107_Large_pale_wood_oval_table_between_orange_sofas",
+        "I108_Pale_wood_oval_two-pedestal_table_in_front_of_teal_sofa",
+        "I109_Small_pale_wood_single-pedestal_flower_table",
+        "I10_Dark_framed_return_glazing_behind_display",
+        "I110_White_tapered_flower_vase",
+        "I111_Tall_white_orchids_with_red_flowers_and_trailing_foliage",
+        "I112_Black_remote_with_broad_light_gray_button_strip",
+        "I113_Middle_black_remote_with_white_button_grid",
+        "I114_Third_narrow_black_remote_beside_papers",
+        "I115_Black_printed_information_sheet_with_white_border_and_QR_",
+        "I116_White_paper_stack_beneath_black_information_sheet",
+        "I117_Small_translucent_blue_and_green_packet",
+        "I118_Dark_blue_booklet_on_teal-sofa_table",
+        "I119_Small_blue_and_white_pen_beside_booklet",
+        "I120_Top_red-seat_maple_armchair_in_cable-side_stack",
+        "I121_Second_maple_armchair_in_cable-side_stack",
+        "I122_Third_maple_armchair_in_cable-side_stack",
+        "I123_Fourth_maple_armchair_in_cable-side_stack",
+        "I124_Fifth_maple_armchair_in_cable-side_stack",
+        "I125_Sixth_maple_armchair_in_cable-side_stack",
+        "I126_Bottom_maple_armchair_in_cable-side_stack",
+        "I127_Top_red-seat_maple_armchair_in_partition-side_stack",
+        "I128_Second_maple_armchair_in_partition-side_stack",
+        "I129_Third_maple_armchair_in_partition-side_stack",
+        "I130_Fourth_maple_armchair_in_partition-side_stack",
+        "I131_Fifth_maple_armchair_in_partition-side_stack",
+        "I132_Sixth_maple_armchair_in_partition-side_stack",
+        "I133_Bottom_maple_armchair_in_partition-side_stack",
+        "I14_White_accordion_folding_partition",
+        "I15_Upper_track_of_folding_partition",
+        "I16_Narrow_white_partition_end_stile",
+        "I17_Small_recessed_partition_latch",
+        "I18_Round_metal_partition_lock",
+        "I19_Dark_brown_entrance_door",
+        "I1_Orange_mottled_resilient_floor",
+        "I20_Silver_entrance_door_lever",
+        "I21_Silver_thumbturn_above_door_lever",
+        "I22_Illuminated_green_emergency_exit_sign",
+        "I23_White_rectangular_room_notice_beside_door",
+        "I24_Small_white_label_on_door",
+        "I25_Square_white_wall_control_beside_door",
+        "I26_Small_label_above_entrance_switch_bank",
+        "I27_White_vertical_three-knob_control_and_outlet_panel",
+        "I28_Venetian_blind_nearest_entrance_door",
+        "I29_Middle_Venetian_blind_with_open_horizontal_gap",
+        "I2_High_white_paneled_ceiling",
+        "I30_Wide_Venetian_blind_toward_display_end_of_sofa",
+        "I31_Narrow_corner_Venetian_blind_beside_sofa",
+        "I32_Narrow_return_Venetian_blind_behind_left_of_display",
+        "I33_Wide_return_Venetian_blind_behind_right_of_display",
+        "I34_Left_full-length_orange_gold_and_cream_curtain_panel",
+        "I35_Middle_full-length_orange_gold_and_cream_curtain_panel",
+        "I36_Right_full-length_orange_gold_and_cream_curtain_panel",
+        "I37_Ceiling-mounted_curtain_track",
+        "I3_Lower_cream_ceiling_over_entrance_and_display",
+        "I44_Recessed_strip_light_above_entrance_and_partition_aisle",
+        "I45_Recessed_strip_light_above_blind-side_sofa",
+        "I46_Recessed_strip_light_near_display_corner",
+        "I47_Suspended_strip_light_near_whiteboard_and_curtains",
+        "I48_Suspended_strip_light_near_whiteboard_and_entrance_end",
+        "I49_Middle_suspended_strip_light_toward_curtains",
+        "I4_Deep_transverse_white_ceiling_beam_and_soffit",
+        "I50_Middle_suspended_strip_light_toward_entrance",
+        "I51_Suspended_strip_light_above_curtain-side_chair_stack",
+        "I52_Suspended_strip_light_above_partition-side_chairs",
+        "I53_Large_white_magnetic_writing_board_with_metal_frame",
+        "I54_Long_upper_whiteboard_wall_rail",
+        "I55_Left_retractable_projection_screen_housing",
+        "I56_Short_looped_pull_cord_on_left_projection_screen",
+        "I58_Right_retractable_projection_screen_housing",
+        "I59_Long_white_pull_cord_on_right_projection_screen",
+        "I5_Cream_whiteboard_wall",
+        "I67_Gray_horizontal_power_raceway_beneath_whiteboard",
+        "I68_Vertical_gray_raceway_below_left_end_of_board",
+        "I69_Leftmost_white_power_outlet_with_black_plug",
+        "I6_Cream_projector_and_chair_wall",
+        "I74_Black_lead_plugged_into_left_whiteboard_outlet",
+        "I79_Small_black_item_hanging_over_raceway_edge",
+        "I87_Lower_gray_raceway_behind_stacked_chairs",
+        "I88_Tall_dark_gray_projector_cable_raceway",
+        "I89_Vertical_multi-outlet_strip_above_projector",
+        "I8_Dark_brown_entrance_wall_and_door_surround",
+        "I90_Black_ceiling-mounted_projector",
+        "I91_Metal_projector_suspension_post_and_ceiling_plate",
+        "I92_Short_looped_black_projector_connection_lead",
+        "I93_Long_black_projector_lead_descending_toward_chairs",
+        "I94_Second_thin_hanging_projector_cable",
+        "I95_Loose_projector_cable_connector_resting_on_chair",
+        "I9_Dark_framed_glazed_wall_behind_orange_sofa",
+        "Window_cold_daylight_glazing"
+      ],
+      "nodes": 149,
+      "review": "78505190c49985b8a4626ce2504137903c213fda50edd0d4aa1d93440aea8d4c"
+    }
+  },
+  "regions": {
+    "BU": [
+      [
+        56,
+        0.9840517661982826,
+        -459.6239211987164,
+        -1.0182481405585917,
+        -0.0012335526315789473,
+        0.0
+      ],
+      [
+        57,
+        0.957887108053604,
+        -23.60684130778904,
+        -3.1215640314641333,
+        -0.005653782894736842,
+        0.005448190789473684
+      ],
+      [
+        58,
+        0.9110730955633619,
+        -461.13936730202107,
+        -6.5986435700190835,
+        0.0001439144736842105,
+        0.0015213815789473684
+      ],
+      [
+        59,
+        0.9971579820452772,
+        -69.87092061323618,
+        -0.5820576779208951,
+        -0.013807729621189901,
+        0.0005189179432800126
+      ],
+      [
+        60,
+        0.9885180848295603,
+        -609.711404393269,
+        1.7199988886720432,
+        0.005550986842105263,
+        -2.055921052631579e-05
+      ],
+      [
+        61,
+        0.9889429644808743,
+        -421.51105127558765,
+        1.7702925774134806,
+        -0.0034745065789473684,
+        8.223684210526316e-05
+      ],
+      [
+        62,
+        0.9912635392271663,
+        -376.3298993977145,
+        32.14001749663891,
+        0.0009046052631578947,
+        -0.0020148026315789476
+      ],
+      [
+        63,
+        1.0,
+        666.4823336125207,
+        0.0,
+        -0.178515625,
+        0.0
+      ],
+      [
+        64,
+        0.9990892531876139,
+        -11.93343010018215,
+        0.33207732945181745,
+        0.06192448341190466,
+        0.0
+      ],
+      [
+        65,
+        0.9996310255659641,
+        500.7139784050004,
+        0.2328218514181628,
+        -0.10472861842105263,
+        0.0
+      ],
+      [
+        66,
+        0.9977048367161072,
+        -651.7960472639647,
+        3.610938313166797,
+        -0.015296052631578948,
+        -0.00041118421052631577
+      ],
+      [
+        67,
+        0.9463157445355191,
+        453.4875903970422,
+        -0.7658360845476627,
+        -0.011842105263157895,
+        6.167763157894737e-05
+      ],
+      [
+        68,
+        0.9951199827608639,
+        -412.2746260788013,
+        0.34562265536906883,
+        -0.008019229573758262,
+        -2.072152344640378e-05
+      ],
+      [
+        69,
+        0.8803475881472808,
+        -191.23845167620797,
+        -18.612775731308012,
+        -0.023828125,
+        0.011143092105263158
+      ],
+      [
+        70,
+        1.0,
+        826.8251698163327,
+        0.0,
+        -0.039391447368421054,
+        0.0
+      ],
+      [
+        71,
+        0.9496690411137132,
+        871.7827042132883,
+        13.526995782374875,
+        -0.008943256578947368,
+        -0.0002467105263157895
+      ],
+      [
+        72,
+        0.9990587594327348,
+        467.8165512647454,
+        0.09029810694769708,
+        -0.04339009704318318,
+        6.207453082000456e-05
+      ],
+      [
+        73,
+        0.9967158225995316,
+        -766.4693503881517,
+        1.2860903753577937,
+        -0.015830592105263157,
+        -6.167763157894737e-05
+      ],
+      [
+        74,
+        0.9980128236403851,
+        -347.3711425400078,
+        2.7142460724043724,
+        -0.01147203947368421,
+        -0.000287828947368421
+      ],
+      [
+        75,
+        0.9970512539032006,
+        585.1863449643291,
+        -0.10242547326307554,
+        -0.011677631578947368,
+        0.0
+      ]
+    ]
+  },
+  "rows": [
+    [
+      56,
+      {
+        "19": [
+          51,
+          1028,
+          {
+            "N": [
+              51,
+              73974.0
+            ],
+            "B": [
+              51,
+              98561.33
+            ],
+            "U": [
+              51,
+              63613.67
+            ]
+          }
+        ],
+        "28": [
+          3794,
+          76823,
+          {
+            "N": [
+              3736,
+              315132958.0
+            ],
+            "B": [
+              3769,
+              110836725.67
+            ],
+            "U": [
+              3767,
+              162634002.67
+            ]
+          }
+        ],
+        "29": [
+          962,
+          19379,
+          {
+            "N": [
+              909,
+              123712928.33
+            ],
+            "B": [
+              893,
+              126743767.33
+            ],
+            "U": [
+              909,
+              81529035.0
+            ]
+          }
+        ],
+        "45": [
+          1260,
+          25404,
+          {
+            "N": [
+              194,
+              99675623.0
+            ],
+            "B": [
+              132,
+              99600523.0
+            ],
+            "U": [
+              125,
+              89838791.33
+            ]
+          }
+        ],
+        "103": [
+          2203,
+          44551,
+          {
+            "N": [
+              601,
+              33287043.0
+            ],
+            "B": [
+              1576,
+              64838291.67
+            ],
+            "U": [
+              1610,
+              44700648.67
+            ]
+          }
+        ],
+        "107": [
+          1900,
+          38793,
+          {
+            "N": [
+              1047,
+              167654905.33
+            ],
+            "B": [
+              1046,
+              191348447.33
+            ],
+            "U": [
+              1047,
+              243650030.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      57,
+      {
+        "28": [
+          6790,
+          137560,
+          {
+            "N": [
+              6611,
+              762519484.0
+            ],
+            "B": [
+              6749,
+              384464828.0
+            ],
+            "U": [
+              6670,
+              406521301.33
+            ]
+          }
+        ],
+        "29": [
+          549,
+          11184,
+          {
+            "N": [
+              539,
+              77326845.67
+            ],
+            "B": [
+              532,
+              98714455.0
+            ],
+            "U": [
+              540,
+              54422632.67
+            ]
+          }
+        ],
+        "30": [
+          2809,
+          56912,
+          {
+            "N": [
+              2562,
+              198527490.67
+            ],
+            "B": [
+              2514,
+              140517845.0
+            ],
+            "U": [
+              2577,
+              103517781.0
+            ]
+          }
+        ],
+        "31": [
+          216,
+          3788,
+          {
+            "N": [
+              126,
+              7275902.33
+            ],
+            "B": [
+              96,
+              29404459.67
+            ],
+            "U": [
+              132,
+              9083789.67
+            ]
+          }
+        ],
+        "45": [
+          177,
+          3454,
+          {
+            "N": [
+              156,
+              8393873.33
+            ],
+            "B": [
+              149,
+              8083700.67
+            ],
+            "U": [
+              141,
+              13593130.33
+            ]
+          }
+        ],
+        "103": [
+          4372,
+          88589,
+          {
+            "N": [
+              2440,
+              105611524.0
+            ],
+            "B": [
+              3595,
+              207190866.0
+            ],
+            "U": [
+              3620,
+              146231250.0
+            ]
+          }
+        ],
+        "107": [
+          3454,
+          69381,
+          {
+            "N": [
+              3436,
+              509626309.67
+            ],
+            "B": [
+              3436,
+              568176370.0
+            ],
+            "U": [
+              3436,
+              743402647.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      58,
+      {
+        "53": [
+          699,
+          14090,
+          {
+            "N": [
+              644,
+              43240757.33
+            ],
+            "B": [
+              644,
+              25290337.67
+            ],
+            "U": [
+              644,
+              46422631.33
+            ]
+          }
+        ],
+        "54": [
+          363,
+          7315,
+          {
+            "N": [
+              337,
+              30610619.0
+            ],
+            "B": [
+              337,
+              25800875.33
+            ],
+            "U": [
+              337,
+              37988779.0
+            ]
+          }
+        ],
+        "67": [
+          226,
+          4616,
+          {
+            "N": [
+              161,
+              3182317.0
+            ],
+            "B": [
+              161,
+              3168912.0
+            ],
+            "U": [
+              161,
+              3107140.33
+            ]
+          }
+        ],
+        "68": [
+          109,
+          2209,
+          {
+            "N": [
+              75,
+              4482941.67
+            ],
+            "B": [
+              75,
+              3206030.67
+            ],
+            "U": [
+              75,
+              3690279.33
+            ]
+          }
+        ],
+        "97": [
+          1312,
+          26518,
+          {
+            "N": [
+              1095,
+              9119722.0
+            ],
+            "B": [
+              1095,
+              14144299.33
+            ],
+            "U": [
+              1095,
+              10833898.67
+            ]
+          }
+        ],
+        "98": [
+          189,
+          3854,
+          {
+            "N": [
+              120,
+              5514112.0
+            ],
+            "B": [
+              120,
+              5765503.0
+            ],
+            "U": [
+              120,
+              5842685.33
+            ]
+          }
+        ],
+        "104": [
+          264,
+          4870,
+          {
+            "N": [
+              253,
+              1364897.0
+            ],
+            "B": [
+              254,
+              4502528.67
+            ],
+            "U": [
+              253,
+              1751584.67
+            ]
+          }
+        ],
+        "106": [
+          895,
+          17851,
+          {
+            "N": [
+              550,
+              20196283.0
+            ],
+            "B": [
+              534,
+              26781011.0
+            ],
+            "U": [
+              550,
+              21105285.33
+            ]
+          }
+        ],
+        "107": [
+          4442,
+          90945,
+          {
+            "N": [
+              4410,
+              117851255.33
+            ],
+            "B": [
+              4419,
+              105949903.0
+            ],
+            "U": [
+              4414,
+              205357308.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      59,
+      {
+        "34": [
+          79,
+          1586,
+          {
+            "N": [
+              49,
+              7887302.33
+            ],
+            "B": [
+              39,
+              9896365.33
+            ],
+            "U": [
+              47,
+              7522074.67
+            ]
+          }
+        ],
+        "35": [
+          2453,
+          49625,
+          {
+            "N": [
+              1404,
+              263114685.33
+            ],
+            "B": [
+              1521,
+              273246277.67
+            ],
+            "U": [
+              1548,
+              244247396.67
+            ]
+          }
+        ],
+        "36": [
+          4545,
+          90703,
+          {
+            "N": [
+              2679,
+              503567483.67
+            ],
+            "B": [
+              3105,
+              474819783.0
+            ],
+            "U": [
+              2847,
+              494043731.33
+            ]
+          }
+        ],
+        "104": [
+          12936,
+          262492,
+          {
+            "N": [
+              3604,
+              192939801.67
+            ],
+            "B": [
+              10820,
+              184296669.67
+            ],
+            "U": [
+              10783,
+              142248625.67
+            ]
+          }
+        ],
+        "105": [
+          1421,
+          28819,
+          {
+            "N": [
+              7,
+              77048914.0
+            ],
+            "B": [
+              23,
+              50631652.33
+            ],
+            "U": [
+              901,
+              55277478.67
+            ]
+          }
+        ],
+        "108": [
+          602,
+          12157,
+          {
+            "N": [
+              260,
+              40524123.0
+            ],
+            "B": [
+              260,
+              34205928.33
+            ],
+            "U": [
+              260,
+              32926270.33
+            ]
+          }
+        ],
+        "109": [
+          183,
+          3693,
+          {
+            "N": [
+              82,
+              8292438.67
+            ],
+            "B": [
+              83,
+              9218660.33
+            ],
+            "U": [
+              81,
+              10162548.67
+            ]
+          }
+        ],
+        "111": [
+          189,
+          3800,
+          {
+            "N": [
+              20,
+              17493461.0
+            ],
+            "B": [
+              19,
+              12571071.0
+            ],
+            "U": [
+              20,
+              15337645.33
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      60,
+      {
+        "36": [
+          10603,
+          214144,
+          {
+            "N": [
+              5491,
+              1124190121.67
+            ],
+            "B": [
+              6165,
+              992670063.0
+            ],
+            "U": [
+              6124,
+              1186087483.33
+            ]
+          }
+        ],
+        "105": [
+          1400,
+          28267,
+          {
+            "N": [
+              30,
+              113960066.67
+            ],
+            "B": [
+              51,
+              70492545.33
+            ],
+            "U": [
+              867,
+              58923872.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      61,
+      {
+        "11": [
+          236,
+          4789,
+          {
+            "N": [
+              232,
+              5286495.67
+            ],
+            "B": [
+              232,
+              4789011.0
+            ],
+            "U": [
+              232,
+              5320129.67
+            ]
+          }
+        ],
+        "34": [
+          2390,
+          48009,
+          {
+            "N": [
+              1715,
+              156196415.0
+            ],
+            "B": [
+              1752,
+              199472942.0
+            ],
+            "U": [
+              1736,
+              148449928.67
+            ]
+          }
+        ],
+        "53": [
+          98,
+          1997,
+          {
+            "N": [
+              98,
+              3511093.67
+            ],
+            "B": [
+              98,
+              1439752.0
+            ],
+            "U": [
+              98,
+              3554783.33
+            ]
+          }
+        ],
+        "54": [
+          274,
+          5527,
+          {
+            "N": [
+              274,
+              31824315.67
+            ],
+            "B": [
+              274,
+              26568348.67
+            ],
+            "U": [
+              274,
+              32662625.67
+            ]
+          }
+        ],
+        "67": [
+          569,
+          11529,
+          {
+            "N": [
+              315,
+              12769486.0
+            ],
+            "B": [
+              315,
+              13171029.0
+            ],
+            "U": [
+              315,
+              12941803.67
+            ]
+          }
+        ],
+        "106": [
+          1825,
+          36897,
+          {
+            "N": [
+              1463,
+              37305397.33
+            ],
+            "B": [
+              1445,
+              33416327.67
+            ],
+            "U": [
+              1463,
+              35927686.0
+            ]
+          }
+        ],
+        "108": [
+          3867,
+          78023,
+          {
+            "N": [
+              3819,
+              42632469.0
+            ],
+            "B": [
+              3829,
+              35925489.33
+            ],
+            "U": [
+              3823,
+              33547379.67
+            ]
+          }
+        ],
+        "109": [
+          870,
+          17630,
+          {
+            "N": [
+              624,
+              32952730.33
+            ],
+            "B": [
+              622,
+              40750254.67
+            ],
+            "U": [
+              621,
+              43399224.0
+            ]
+          }
+        ],
+        "111": [
+          457,
+          9261,
+          {
+            "N": [
+              159,
+              23286541.0
+            ],
+            "B": [
+              134,
+              25643228.67
+            ],
+            "U": [
+              159,
+              21911253.0
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      62,
+      {
+        "34": [
+          16168,
+          326502,
+          {
+            "N": [
+              9129,
+              2097612259.33
+            ],
+            "B": [
+              9189,
+              2032276836.67
+            ],
+            "U": [
+              9603,
+              1809533681.67
+            ]
+          }
+        ],
+        "35": [
+          1022,
+          19816,
+          {
+            "N": [
+              378,
+              242550510.0
+            ],
+            "B": [
+              149,
+              229797769.67
+            ],
+            "U": [
+              552,
+              179270702.67
+            ]
+          }
+        ],
+        "109": [
+          2794,
+          56670,
+          {
+            "N": [
+              2603,
+              250766334.33
+            ],
+            "B": [
+              2510,
+              301897410.67
+            ],
+            "U": [
+              2545,
+              341197302.0
+            ]
+          }
+        ],
+        "111": [
+          2729,
+          55248,
+          {
+            "N": [
+              933,
+              204196936.67
+            ],
+            "B": [
+              811,
+              186724386.0
+            ],
+            "U": [
+              990,
+              183013904.0
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      63,
+      {
+        "35": [
+          2234,
+          45061,
+          {
+            "N": [
+              1537,
+              327012820.0
+            ],
+            "B": [
+              1990,
+              312059485.0
+            ],
+            "U": [
+              1679,
+              193210251.67
+            ]
+          }
+        ],
+        "36": [
+          4028,
+          81163,
+          {
+            "N": [
+              2119,
+              427926927.0
+            ],
+            "B": [
+              1946,
+              587952169.33
+            ],
+            "U": [
+              2317,
+              523093150.33
+            ]
+          }
+        ],
+        "105": [
+          12109,
+          244822,
+          {
+            "N": [
+              2354,
+              505264409.33
+            ],
+            "B": [
+              2700,
+              638355955.0
+            ],
+            "U": [
+              8976,
+              509111258.0
+            ]
+          }
+        ],
+        "108": [
+          6826,
+          136985,
+          {
+            "N": [
+              6718,
+              229197127.67
+            ],
+            "B": [
+              6765,
+              251441299.33
+            ],
+            "U": [
+              6788,
+              401250805.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      64,
+      {
+        "14": [
+          982,
+          19599,
+          {
+            "N": [
+              533,
+              43352779.33
+            ],
+            "B": [
+              595,
+              18011624.33
+            ],
+            "U": [
+              595,
+              30335864.33
+            ]
+          }
+        ],
+        "28": [
+          36,
+          728,
+          {
+            "N": [
+              19,
+              2349189.67
+            ],
+            "B": [
+              15,
+              2687614.67
+            ],
+            "U": [
+              19,
+              3462692.0
+            ]
+          }
+        ],
+        "103": [
+          1008,
+          20327,
+          {
+            "N": [
+              372,
+              15821888.0
+            ],
+            "B": [
+              749,
+              21906003.33
+            ],
+            "U": [
+              754,
+              18702731.0
+            ]
+          }
+        ],
+        "104": [
+          4382,
+          88667,
+          {
+            "N": [
+              3434,
+              347782244.0
+            ],
+            "B": [
+              3968,
+              120056047.0
+            ],
+            "U": [
+              3707,
+              233735518.0
+            ]
+          }
+        ],
+        "107": [
+          913,
+          18457,
+          {
+            "N": [
+              224,
+              105181593.33
+            ],
+            "B": [
+              224,
+              100051250.67
+            ],
+            "U": [
+              224,
+              116734725.0
+            ]
+          }
+        ],
+        "117": [
+          29,
+          587,
+          {
+            "N": [
+              2,
+              6075553.33
+            ],
+            "B": [
+              2,
+              6671752.0
+            ],
+            "U": [
+              2,
+              5041271.0
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      65,
+      {
+        "35": [
+          1017,
+          20447,
+          {
+            "N": [
+              896,
+              125611347.33
+            ],
+            "B": [
+              849,
+              109013585.33
+            ],
+            "U": [
+              835,
+              52324774.33
+            ]
+          }
+        ],
+        "36": [
+          3895,
+          77942,
+          {
+            "N": [
+              1754,
+              384706596.67
+            ],
+            "B": [
+              1919,
+              598444875.67
+            ],
+            "U": [
+              1957,
+              515057775.33
+            ]
+          }
+        ],
+        "102": [
+          102,
+          2087,
+          {
+            "N": [
+              99,
+              5034279.33
+            ],
+            "B": [
+              99,
+              3640939.0
+            ],
+            "U": [
+              99,
+              5560638.33
+            ]
+          }
+        ],
+        "105": [
+          7900,
+          159854,
+          {
+            "N": [
+              1168,
+              260906817.0
+            ],
+            "B": [
+              1524,
+              302771810.33
+            ],
+            "U": [
+              6335,
+              234996493.0
+            ]
+          }
+        ],
+        "108": [
+          9849,
+          198876,
+          {
+            "N": [
+              9665,
+              260292895.0
+            ],
+            "B": [
+              9673,
+              202620963.0
+            ],
+            "U": [
+              9672,
+              202677928.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      66,
+      {
+        "14": [
+          13439,
+          271001,
+          {
+            "N": [
+              9288,
+              752876133.0
+            ],
+            "B": [
+              9441,
+              423090931.67
+            ],
+            "U": [
+              9553,
+              718304978.0
+            ]
+          }
+        ],
+        "19": [
+          1122,
+          22440,
+          {
+            "N": [
+              1122,
+              61056017.67
+            ],
+            "B": [
+              1122,
+              55159246.0
+            ],
+            "U": [
+              1122,
+              63274016.67
+            ]
+          }
+        ],
+        "104": [
+          6271,
+          127886,
+          {
+            "N": [
+              4010,
+              538948080.33
+            ],
+            "B": [
+              4262,
+              220520843.67
+            ],
+            "U": [
+              4614,
+              371367602.0
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      67,
+      {
+        "28": [
+          899,
+          18021,
+          {
+            "N": [
+              896,
+              114350373.67
+            ],
+            "B": [
+              884,
+              155243077.33
+            ],
+            "U": [
+              896,
+              71337221.33
+            ]
+          }
+        ],
+        "29": [
+          591,
+          11963,
+          {
+            "N": [
+              588,
+              88406108.67
+            ],
+            "B": [
+              473,
+              76648652.33
+            ],
+            "U": [
+              590,
+              61075197.0
+            ]
+          }
+        ],
+        "30": [
+          1238,
+          24875,
+          {
+            "N": [
+              1204,
+              80586860.33
+            ],
+            "B": [
+              1050,
+              103333039.0
+            ],
+            "U": [
+              1206,
+              33436104.0
+            ]
+          }
+        ],
+        "31": [
+          386,
+          7835,
+          {
+            "N": [
+              351,
+              9091244.67
+            ],
+            "B": [
+              241,
+              71650668.33
+            ],
+            "U": [
+              353,
+              11237138.0
+            ]
+          }
+        ],
+        "97": [
+          1340,
+          26554,
+          {
+            "N": [
+              872,
+              8597409.33
+            ],
+            "B": [
+              872,
+              7298135.0
+            ],
+            "U": [
+              872,
+              8616268.33
+            ]
+          }
+        ],
+        "103": [
+          2585,
+          52234,
+          {
+            "N": [
+              1070,
+              43341457.0
+            ],
+            "B": [
+              2267,
+              54922343.33
+            ],
+            "U": [
+              2278,
+              45928990.67
+            ]
+          }
+        ],
+        "104": [
+          2750,
+          55861,
+          {
+            "N": [
+              2495,
+              15456010.33
+            ],
+            "B": [
+              2512,
+              38103856.67
+            ],
+            "U": [
+              2484,
+              15251332.0
+            ]
+          }
+        ],
+        "107": [
+          4877,
+          98491,
+          {
+            "N": [
+              3600,
+              115221471.0
+            ],
+            "B": [
+              3601,
+              106996188.67
+            ],
+            "U": [
+              3602,
+              228558470.67
+            ]
+          }
+        ],
+        "117": [
+          94,
+          1903,
+          {
+            "N": [
+              22,
+              13010384.33
+            ],
+            "B": [
+              23,
+              14121274.0
+            ],
+            "U": [
+              22,
+              11953747.33
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      68,
+      {
+        "11": [
+          97,
+          1969,
+          {
+            "N": [
+              88,
+              2653864.0
+            ],
+            "B": [
+              88,
+              2437013.0
+            ],
+            "U": [
+              88,
+              2554402.67
+            ]
+          }
+        ],
+        "34": [
+          1133,
+          22788,
+          {
+            "N": [
+              733,
+              187601429.0
+            ],
+            "B": [
+              722,
+              158852240.0
+            ],
+            "U": [
+              583,
+              185883057.67
+            ]
+          }
+        ],
+        "35": [
+          1749,
+          35437,
+          {
+            "N": [
+              1028,
+              252258335.67
+            ],
+            "B": [
+              1071,
+              257152835.0
+            ],
+            "U": [
+              1045,
+              225773485.67
+            ]
+          }
+        ],
+        "53": [
+          32,
+          613,
+          {
+            "N": [
+              32,
+              1726749.67
+            ],
+            "B": [
+              32,
+              955774.33
+            ],
+            "U": [
+              32,
+              1740302.33
+            ]
+          }
+        ],
+        "54": [
+          136,
+          2725,
+          {
+            "N": [
+              136,
+              11730724.67
+            ],
+            "B": [
+              136,
+              8377239.67
+            ],
+            "U": [
+              136,
+              12556139.0
+            ]
+          }
+        ],
+        "67": [
+          167,
+          3400,
+          {
+            "N": [
+              63,
+              3651335.0
+            ],
+            "B": [
+              63,
+              3123236.0
+            ],
+            "U": [
+              63,
+              3371817.33
+            ]
+          }
+        ],
+        "102": [
+          65,
+          1302,
+          {
+            "N": [
+              65,
+              2171967.0
+            ],
+            "B": [
+              65,
+              1910668.33
+            ],
+            "U": [
+              65,
+              2392720.33
+            ]
+          }
+        ],
+        "104": [
+          4130,
+          84248,
+          {
+            "N": [
+              1118,
+              307173218.33
+            ],
+            "B": [
+              1004,
+              58880579.67
+            ],
+            "U": [
+              1118,
+              132196681.33
+            ]
+          }
+        ],
+        "105": [
+          769,
+          15408,
+          {
+            "N": [
+              9,
+              30943121.0
+            ],
+            "B": [
+              15,
+              25743541.67
+            ],
+            "U": [
+              529,
+              21156928.33
+            ]
+          }
+        ],
+        "106": [
+          519,
+          10465,
+          {
+            "N": [
+              369,
+              9904160.33
+            ],
+            "B": [
+              371,
+              10119458.33
+            ],
+            "U": [
+              369,
+              9643960.33
+            ]
+          }
+        ],
+        "108": [
+          3292,
+          66549,
+          {
+            "N": [
+              2738,
+              96600869.33
+            ],
+            "B": [
+              2751,
+              112837021.67
+            ],
+            "U": [
+              2738,
+              85356497.33
+            ]
+          }
+        ],
+        "109": [
+          262,
+          5297,
+          {
+            "N": [
+              67,
+              12135557.33
+            ],
+            "B": [
+              70,
+              14284577.67
+            ],
+            "U": [
+              67,
+              16227470.0
+            ]
+          }
+        ],
+        "111": [
+          269,
+          5410,
+          {
+            "N": [
+              69,
+              15367966.0
+            ],
+            "B": [
+              73,
+              15629112.67
+            ],
+            "U": [
+              69,
+              14310168.33
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      69,
+      {
+        "29": [
+          2609,
+          52647,
+          {
+            "N": [
+              2438,
+              243388471.33
+            ],
+            "B": [
+              2074,
+              324891746.67
+            ],
+            "U": [
+              2461,
+              179945067.33
+            ]
+          }
+        ],
+        "30": [
+          3277,
+          66407,
+          {
+            "N": [
+              3057,
+              188596039.67
+            ],
+            "B": [
+              2647,
+              170794793.0
+            ],
+            "U": [
+              3076,
+              93543567.67
+            ]
+          }
+        ],
+        "31": [
+          448,
+          9073,
+          {
+            "N": [
+              295,
+              11161023.0
+            ],
+            "B": [
+              315,
+              36534469.67
+            ],
+            "U": [
+              300,
+              17810457.67
+            ]
+          }
+        ],
+        "45": [
+          509,
+          9918,
+          {
+            "N": [
+              481,
+              34574746.33
+            ],
+            "B": [
+              468,
+              39249216.0
+            ],
+            "U": [
+              427,
+              64462812.67
+            ]
+          }
+        ],
+        "97": [
+          2660,
+          53956,
+          {
+            "N": [
+              1851,
+              26695596.33
+            ],
+            "B": [
+              1851,
+              25319279.33
+            ],
+            "U": [
+              1851,
+              32411227.67
+            ]
+          }
+        ],
+        "98": [
+          124,
+          2474,
+          {
+            "N": [
+              42,
+              2447312.67
+            ],
+            "B": [
+              38,
+              4395898.33
+            ],
+            "U": [
+              42,
+              2590883.0
+            ]
+          }
+        ],
+        "103": [
+          3077,
+          62279,
+          {
+            "N": [
+              1874,
+              84526675.0
+            ],
+            "B": [
+              2387,
+              191069259.0
+            ],
+            "U": [
+              2417,
+              127478726.67
+            ]
+          }
+        ],
+        "107": [
+          6052,
+          123298,
+          {
+            "N": [
+              6051,
+              201291571.0
+            ],
+            "B": [
+              6048,
+              195051485.67
+            ],
+            "U": [
+              6046,
+              365877782.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      70,
+      {
+        "28": [
+          772,
+          15422,
+          {
+            "N": [
+              768,
+              76376083.0
+            ],
+            "B": [
+              623,
+              152632671.33
+            ],
+            "U": [
+              768,
+              48197694.0
+            ]
+          }
+        ],
+        "29": [
+          3092,
+          62468,
+          {
+            "N": [
+              3064,
+              735076981.33
+            ],
+            "B": [
+              1883,
+              377410548.0
+            ],
+            "U": [
+              3068,
+              478683907.0
+            ]
+          }
+        ],
+        "30": [
+          375,
+          7192,
+          {
+            "N": [
+              353,
+              19675113.67
+            ],
+            "B": [
+              276,
+              26935394.33
+            ],
+            "U": [
+              353,
+              9763408.33
+            ]
+          }
+        ],
+        "103": [
+          16343,
+          330067,
+          {
+            "N": [
+              10010,
+              380053428.33
+            ],
+            "B": [
+              15710,
+              856402461.67
+            ],
+            "U": [
+              15703,
+              571467663.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      71,
+      {
+        "67": [
+          65,
+          1324,
+          {
+            "N": [
+              65,
+              2882630.33
+            ],
+            "B": [
+              65,
+              2815948.67
+            ],
+            "U": [
+              65,
+              2669262.0
+            ]
+          }
+        ],
+        "68": [
+          285,
+          5770,
+          {
+            "N": [
+              284,
+              32450778.0
+            ],
+            "B": [
+              284,
+              27477103.0
+            ],
+            "U": [
+              284,
+              28581321.67
+            ]
+          }
+        ],
+        "98": [
+          756,
+          15266,
+          {
+            "N": [
+              627,
+              41886860.67
+            ],
+            "B": [
+              627,
+              45234896.33
+            ],
+            "U": [
+              627,
+              40862926.0
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      72,
+      {
+        "35": [
+          623,
+          12438,
+          {
+            "N": [
+              532,
+              109893864.67
+            ],
+            "B": [
+              555,
+              99464435.0
+            ],
+            "U": [
+              526,
+              59081218.67
+            ]
+          }
+        ],
+        "36": [
+          3217,
+          64584,
+          {
+            "N": [
+              1586,
+              325638683.67
+            ],
+            "B": [
+              1706,
+              445424340.67
+            ],
+            "U": [
+              1853,
+              393329850.67
+            ]
+          }
+        ],
+        "102": [
+          31,
+          610,
+          {
+            "N": [
+              31,
+              1082060.33
+            ],
+            "B": [
+              31,
+              742156.67
+            ],
+            "U": [
+              31,
+              1202368.0
+            ]
+          }
+        ],
+        "104": [
+          9214,
+          185289,
+          {
+            "N": [
+              2709,
+              205695273.0
+            ],
+            "B": [
+              5352,
+              312525345.33
+            ],
+            "U": [
+              5287,
+              220998828.67
+            ]
+          }
+        ],
+        "105": [
+          2925,
+          59114,
+          {
+            "N": [
+              121,
+              77328079.33
+            ],
+            "B": [
+              209,
+              82539901.67
+            ],
+            "U": [
+              2101,
+              72609615.0
+            ]
+          }
+        ],
+        "108": [
+          1544,
+          31249,
+          {
+            "N": [
+              1151,
+              42682275.0
+            ],
+            "B": [
+              1160,
+              45638185.33
+            ],
+            "U": [
+              1151,
+              52282638.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      73,
+      {
+        "14": [
+          11013,
+          221171,
+          {
+            "N": [
+              8256,
+              586958560.67
+            ],
+            "B": [
+              8607,
+              345240261.33
+            ],
+            "U": [
+              9212,
+              555526142.67
+            ]
+          }
+        ],
+        "104": [
+          9907,
+          199943,
+          {
+            "N": [
+              7058,
+              571601436.0
+            ],
+            "B": [
+              7753,
+              203204954.33
+            ],
+            "U": [
+              8071,
+              362406662.0
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      74,
+      {
+        "14": [
+          8316,
+          167622,
+          {
+            "N": [
+              5751,
+              342156713.67
+            ],
+            "B": [
+              6320,
+              216188176.67
+            ],
+            "U": [
+              6358,
+              331564188.33
+            ]
+          }
+        ],
+        "19": [
+          131,
+          2608,
+          {
+            "N": [
+              131,
+              2373261.67
+            ],
+            "B": [
+              131,
+              2068682.0
+            ],
+            "U": [
+              131,
+              2522215.33
+            ]
+          }
+        ],
+        "103": [
+          104,
+          2065,
+          {
+            "N": [
+              42,
+              3151649.33
+            ],
+            "B": [
+              43,
+              3250457.0
+            ],
+            "U": [
+              43,
+              4453761.33
+            ]
+          }
+        ],
+        "104": [
+          12377,
+          251892,
+          {
+            "N": [
+              10000,
+              783217816.33
+            ],
+            "B": [
+              10021,
+              336170747.0
+            ],
+            "U": [
+              10836,
+              515177787.67
+            ]
+          }
+        ],
+        "107": [
+          534,
+          10521,
+          {
+            "N": [
+              285,
+              3238634.67
+            ],
+            "B": [
+              285,
+              1991179.0
+            ],
+            "U": [
+              285,
+              4956256.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      75,
+      {
+        "28": [
+          1079,
+          21204,
+          {
+            "N": [
+              1032,
+              94813466.0
+            ],
+            "B": [
+              1016,
+              151144497.33
+            ],
+            "U": [
+              1058,
+              65109380.33
+            ]
+          }
+        ],
+        "29": [
+          390,
+          7483,
+          {
+            "N": [
+              390,
+              47466717.33
+            ],
+            "B": [
+              381,
+              75055800.0
+            ],
+            "U": [
+              390,
+              38665828.67
+            ]
+          }
+        ],
+        "30": [
+          2249,
+          44565,
+          {
+            "N": [
+              2155,
+              189144567.67
+            ],
+            "B": [
+              1976,
+              329545760.0
+            ],
+            "U": [
+              2156,
+              106960594.33
+            ]
+          }
+        ],
+        "103": [
+          2773,
+          56137,
+          {
+            "N": [
+              898,
+              82105835.0
+            ],
+            "B": [
+              2007,
+              80659034.33
+            ],
+            "U": [
+              2041,
+              75435024.0
+            ]
+          }
+        ],
+        "104": [
+          11058,
+          224514,
+          {
+            "N": [
+              5364,
+              380462860.0
+            ],
+            "B": [
+              7979,
+              257845342.0
+            ],
+            "U": [
+              7985,
+              202519783.67
+            ]
+          }
+        ],
+        "107": [
+          4117,
+          83221,
+          {
+            "N": [
+              2578,
+              133629539.67
+            ],
+            "B": [
+              2579,
+              132652367.33
+            ],
+            "U": [
+              2579,
+              228818019.33
+            ]
+          }
+        ],
+        "117": [
+          86,
+          1759,
+          {
+            "N": [
+              21,
+              13893480.67
+            ],
+            "B": [
+              22,
+              15123501.67
+            ],
+            "U": [
+              21,
+              12785609.67
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

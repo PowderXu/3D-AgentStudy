@@ -1,0 +1,54 @@
+#!/usr/bin/python3
+"""Keep upstream prompts, use only the ChatGPT CLI and retain metering records."""
+import os, sys
+from pathlib import Path
+
+binary = "/home/ubuntu/3dhome-native-tools/bin/codex"
+args = sys.argv[1:]
+os.environ.update(CODEX_HOME="/account", HOME="/work/home")
+if args[:1] == ["exec"]:
+    args = [v for v in args if v != "--ephemeral"]
+    model = (
+        args[args.index("--model") + 1]
+        if "--model" in args
+        else args[args.index("-m") + 1]
+    )
+    if model != "gpt-6.3-astra" or "--dangerously-bypass-approvals-and-sandbox" in args:
+        raise ValueError("Unknown model or execution mode")
+    options = ["-c", 'forced_login_method="chatgpt"', "-c", 'model_provider="openai"']
+    if "--ignore-user-config" not in args:
+        options += ["--ignore-user-config"]
+    if "image_generation" not in args:
+        options += ["--disable", "image_generation"]
+    if "apps" not in args:
+        options += ["--disable", "apps"]
+    if 'web_search="disabled"' not in args:
+        options += ["-c", 'web_search="disabled"']
+    # Deny command tools access to all CLI state, including subscription credentials.
+    index = args.index("--sandbox")
+    mode = args[index + 1]
+    if mode not in ("workspace-write", "read-only"):
+        raise ValueError("Unsupported permissions")
+    if mode == "workspace-write":
+        del args[index : index + 2]
+        options += [
+            "-c",
+            'default_permissions="trial"',
+            "-c",
+            'permissions.trial={extends=":workspace",filesystem={"/account"="deny"}}',
+        ]
+    elif "shell_tool" not in args:
+        del args[index : index + 2]
+        options += [
+            "-c",
+            'default_permissions="trial"',
+            "-c",
+            'permissions.trial={extends=":read-only",filesystem={"/account"="deny"}}',
+        ]
+    args[1:1] = options
+    # Independent denominator. Keep prompts, paths and credentials out of this record.
+    with Path("/account/starts").open("ab", buffering=0) as stream:
+        stream.write(b"exec\n")
+elif args not in (["login", "status"], ["--version"]):
+    raise ValueError("Unsupported operation")
+os.execv(binary, [binary, *args])

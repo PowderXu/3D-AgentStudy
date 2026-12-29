@@ -1,0 +1,1623 @@
+{
+  "name": "arkit-47430023",
+  "acceptance": "e802fbc3769f6f3444fbe0e9f06783530d6520ff010a33ca1326a916bed333de",
+  "proof": {
+    "room": "arkit-47430023",
+    "stages": {
+      "guided-old": {
+        "targeted": {
+          "credits": 79.39982,
+          "count": 47,
+          "seconds": 593.6617069244385,
+          "tokens": {
+            "input_tokens": 3746285,
+            "cached_input_tokens": 3641722,
+            "output_tokens": 22070,
+            "reasoning_output_tokens": 1514
+          },
+          "receipt": "ee45a054f2621a04234621947d1f56076b5043eef2592d87140c8ba424200d77"
+        },
+        "targeted-review": {
+          "credits": 8.3236,
+          "count": 1,
+          "seconds": 75.53296875953674,
+          "tokens": {
+            "input_tokens": 24613,
+            "cached_input_tokens": 0,
+            "output_tokens": 3401,
+            "reasoning_output_tokens": 171
+          },
+          "receipt": "a512f3f45b80162777dea6dcecedc7a9d94de165bc70bd1a96998070f3d1245f"
+        }
+      }
+    },
+    "scores": {
+      "guided-old": {
+        "sha": "7c618d822f2c9ad651cea7535a572ee7dd5683690456d72b6b7983cc7a9fa3a0",
+        "receipt": "88e421c9fd84e77693acca7c2aca3ce25fa4cc896dccb028ee2cdaaae6bc2031",
+        "LPIPS": 0.5264166876673698,
+        "CD": 101.20540765214145,
+        "D": 51.966756184895836,
+        "nodes": 184,
+        "groups": 99
+      }
+    },
+    "gates": {
+      "guided-old": {
+        "draft": "19236173019938a82f7733dd5947880971b7a84d894b16424fa5da5797f799b1",
+        "candidate": "7c618d822f2c9ad651cea7535a572ee7dd5683690456d72b6b7983cc7a9fa3a0",
+        "before": 5.4,
+        "after": 6.4,
+        "keep": true,
+        "errors": []
+      }
+    }
+  },
+  "timing": {
+    "prior_edit": {
+      "B": 949.4324381351471
+    }
+  },
+  "endpoints": {
+    "N": {
+      "sha": "19236173019938a82f7733dd5947880971b7a84d894b16424fa5da5797f799b1",
+      "boxes": {
+        "4yW7zn3p4EYfTBqW": [
+          "chair",
+          false,
+          false
+        ],
+        "83Rn1zbyobLnAmV3": [
+          "tv_monitor",
+          true,
+          false
+        ],
+        "B5QKPLydzXRkBNdl": [
+          "chair",
+          false,
+          false
+        ],
+        "CgeZDZzLBML8Ls5H": [
+          "chair",
+          false,
+          false
+        ],
+        "EaUQfD20gymJIN3Y": [
+          "chair",
+          true,
+          true
+        ],
+        "Gcr94hVwZafajkWO": [
+          "chair",
+          true,
+          true
+        ],
+        "IERSxloRNFZ6wz3H": [
+          "cabinet",
+          false,
+          false
+        ],
+        "N1lIAPCFbi1k0vUH": [
+          "sofa",
+          true,
+          true
+        ],
+        "cf16OSPORw4z1cUE": [
+          "cabinet",
+          true,
+          true
+        ],
+        "iY31Ebeq1gY8xQDk": [
+          "tv_monitor",
+          false,
+          false
+        ],
+        "ilc0gyHdfzErH0e7": [
+          "table",
+          true,
+          true
+        ],
+        "mlnxg1S7L0C0yeo4": [
+          "chair",
+          true,
+          true
+        ],
+        "p3y8ZxJ2G5kejJu4": [
+          "cabinet",
+          true,
+          true
+        ],
+        "wlbGKxE91qhD8pW1": [
+          "cabinet",
+          true,
+          true
+        ],
+        "ybzJPmPKWwneVTHo": [
+          "cabinet",
+          true,
+          false
+        ]
+      },
+      "LPIPS": 0.5201994463801384,
+      "CD": 101.2599798628016,
+      "D": 51.93074544270833,
+      "views": {
+        "1684": [
+          0.5729874968528748,
+          33.58357747395833
+        ],
+        "1715": [
+          0.7849969863891602,
+          28.444417317708332
+        ],
+        "1746": [
+          0.621169924736023,
+          70.71329752604166
+        ],
+        "1777": [
+          0.5169482827186584,
+          86.74723307291666
+        ],
+        "1808": [
+          0.6383330821990967,
+          17.885335286458336
+        ],
+        "1840": [
+          0.6369558572769165,
+          10.209147135416668
+        ],
+        "1871": [
+          0.5543310642242432,
+          27.370198567708332
+        ],
+        "1902": [
+          0.4541706442832947,
+          73.785400390625
+        ],
+        "1933": [
+          0.4191453456878662,
+          93.83544921875
+        ],
+        "1964": [
+          0.49211975932121277,
+          18.68896484375
+        ],
+        "1996": [
+          0.5333998799324036,
+          13.138834635416666
+        ],
+        "2027": [
+          0.5627579689025879,
+          28.739420572916668
+        ],
+        "2058": [
+          0.537700891494751,
+          55.246988932291664
+        ],
+        "2089": [
+          0.4774916172027588,
+          80.999755859375
+        ],
+        "2120": [
+          0.4726870059967041,
+          60.992431640625
+        ],
+        "2152": [
+          0.45850712060928345,
+          53.603108723958336
+        ],
+        "2183": [
+          0.48061203956604004,
+          66.607666015625
+        ],
+        "2214": [
+          0.393796443939209,
+          74.5361328125
+        ],
+        "2245": [
+          0.41903939843177795,
+          70.51188151041666
+        ],
+        "2277": [
+          0.3768381178379059,
+          72.97566731770834
+        ]
+      }
+    },
+    "B": {
+      "sha": "7c618d822f2c9ad651cea7535a572ee7dd5683690456d72b6b7983cc7a9fa3a0",
+      "boxes": {
+        "4yW7zn3p4EYfTBqW": [
+          "chair",
+          false,
+          false
+        ],
+        "83Rn1zbyobLnAmV3": [
+          "tv_monitor",
+          true,
+          false
+        ],
+        "B5QKPLydzXRkBNdl": [
+          "chair",
+          false,
+          false
+        ],
+        "CgeZDZzLBML8Ls5H": [
+          "chair",
+          false,
+          false
+        ],
+        "EaUQfD20gymJIN3Y": [
+          "chair",
+          true,
+          true
+        ],
+        "Gcr94hVwZafajkWO": [
+          "chair",
+          true,
+          true
+        ],
+        "IERSxloRNFZ6wz3H": [
+          "cabinet",
+          false,
+          false
+        ],
+        "N1lIAPCFbi1k0vUH": [
+          "sofa",
+          true,
+          true
+        ],
+        "cf16OSPORw4z1cUE": [
+          "cabinet",
+          true,
+          true
+        ],
+        "iY31Ebeq1gY8xQDk": [
+          "tv_monitor",
+          false,
+          false
+        ],
+        "ilc0gyHdfzErH0e7": [
+          "table",
+          true,
+          true
+        ],
+        "mlnxg1S7L0C0yeo4": [
+          "chair",
+          true,
+          true
+        ],
+        "p3y8ZxJ2G5kejJu4": [
+          "cabinet",
+          true,
+          true
+        ],
+        "wlbGKxE91qhD8pW1": [
+          "cabinet",
+          true,
+          true
+        ],
+        "ybzJPmPKWwneVTHo": [
+          "cabinet",
+          true,
+          false
+        ]
+      },
+      "LPIPS": 0.5264166876673698,
+      "CD": 101.20540765214145,
+      "D": 51.966756184895836,
+      "views": {
+        "1684": [
+          0.5949470400810242,
+          33.58357747395833
+        ],
+        "1715": [
+          0.7931267023086548,
+          28.444417317708332
+        ],
+        "1746": [
+          0.6182283163070679,
+          70.745849609375
+        ],
+        "1777": [
+          0.5207847952842712,
+          85.748291015625
+        ],
+        "1808": [
+          0.6542330980300903,
+          17.885335286458336
+        ],
+        "1840": [
+          0.6555531024932861,
+          10.209147135416668
+        ],
+        "1871": [
+          0.6089813113212585,
+          27.370198567708332
+        ],
+        "1902": [
+          0.5480965971946716,
+          73.785400390625
+        ],
+        "1933": [
+          0.5769104957580566,
+          93.83544921875
+        ],
+        "1964": [
+          0.5217725038528442,
+          18.68896484375
+        ],
+        "1996": [
+          0.541983962059021,
+          13.138834635416666
+        ],
+        "2027": [
+          0.5613864064216614,
+          28.586832682291668
+        ],
+        "2058": [
+          0.5277782678604126,
+          55.246988932291664
+        ],
+        "2089": [
+          0.4396003484725952,
+          80.999755859375
+        ],
+        "2120": [
+          0.4255083203315735,
+          60.992431640625
+        ],
+        "2152": [
+          0.4279636740684509,
+          53.8330078125
+        ],
+        "2183": [
+          0.44929566979408264,
+          67.46622721354166
+        ],
+        "2214": [
+          0.3636097013950348,
+          74.92879231770834
+        ],
+        "2245": [
+          0.39754223823547363,
+          70.60343424479166
+        ],
+        "2277": [
+          0.3010312020778656,
+          73.2421875
+        ]
+      }
+    }
+  },
+  "proposals": {
+    "B": {
+      "seconds": 948.5575938224792,
+      "changed": [
+        "I95_Large_cream_conch_shell_with_glossy_peach_opening",
+        "I1_Honey_brown_wood_plank_floor",
+        "I12_Wood_skirting_beneath_window",
+        "I35_Round_white_hanging_lampshade_in_yellow_room",
+        "I36_Dark_rectangular_screen_in_yellow_room",
+        "I38_Dark_chair_at_desk_in_yellow_room",
+        "I39_Pale_rectangular_wall_hanging_in_yellow_room",
+        "I40_Small_multicolored_wall_hanging_below_pale_one",
+        "I44_White_bordered_CHICAGO_WORLD_S_FAIR_poster_with_gol",
+        "I45_Long_light_oak_and_dark_walnut_low_television_conso",
+        "I60_Amber_liquor_bottle_with_blue_cap_and_blue_GLEN_lab",
+        "I61_White_framed_bicycle_photograph_on_upper_shelf",
+        "I62_Pale_yellow_square_note_covering_bicycle_photograph",
+        "I63_Wooden_three_masted_model_sailing_ship_with_white_s",
+        "I69_Cream_cherub_figurine_resting_chin_on_hands",
+        "I70_Small_clear_candle_jar_with_orange_label",
+        "I71_Square_dark_JACK_DANIEL_S_bottle",
+        "I72_Black_digital_clock_or_weather_display",
+        "I73_Small_orange_framed_landscape_with_autumn_tree",
+        "I77_Horizontal_dark_book_with_red_spine_lettering_behin",
+        "I78_Horizontal_black_book_with_gold_spine_lettering_beh",
+        "I79_Horizontal_charcoal_book_with_pale_spine_details_be",
+        "I80_Thin_horizontal_white_book_beneath_dark_books",
+        "I81_Leaning_cream_spine_book_in_upper_glass_cabinet",
+        "I82_Upright_brown_spine_book_at_left_of_glass_cabinet",
+        "I83_Upright_black_spine_book_beside_brown_book",
+        "I84_Upright_pale_spine_book_in_center_of_glass_cabinet",
+        "I85_Upright_purple_spine_book_in_glass_cabinet",
+        "I86_Upright_tan_spine_book_near_right_of_glass_cabinet",
+        "I87_Narrow_dark_spine_book_at_right_of_glass_cabinet",
+        "I88_Cream_shaded_table_lamp_with_dark_turned_stem_and_s",
+        "I89_Green_leafy_plant_in_low_round_white_ceramic_plante",
+        "I90_Large_tan_cylindrical_lidded_decorative_box_with_br",
+        "I91_Small_tan_cylindrical_lidded_decorative_box_with_br",
+        "I92_Round_cream_woven_mat_under_lamp_and_planter",
+        "I93_Blue_rectangular_box_with_gold_script_in_right_cubb",
+        "I96_Brown_and_cream_striped_spiny_shell_beside_conch",
+        "I97_Shallow_woven_basket_of_small_shells",
+        "I98_Bright_red_coral_shaped_decoration_in_shell_basket",
+        "I99_Small_pink_shell_in_basket",
+        "I100_Small_cream_spiral_shell_in_basket",
+        "I101_Small_white_edged_picture_frame_facing_backward_beh",
+        "I102_Round_white_woven_lidded_box_on_television_shelf",
+        "I103_Black_rectangular_media_device_with_orange_badge",
+        "I104_Thin_silver_and_black_media_device_below_black_one",
+        "I105_Gray_rectangular_fabric_covered_object_beneath_tele",
+        "I106_Long_turquoise_cylindrical_object_beneath_televisio",
+        "I107_Round_dark_glass_lantern_in_cream_crisscross_rope_n",
+        "I108_Black_television_remote_with_colored_buttons_at_lef",
+        "I109_Long_black_remote_control_angled_toward_lantern",
+        "I110_Small_white_edged_picture_frame_lying_face_down",
+        "I111_Black_rectangular_picture_frame_behind_remotes",
+        "I112_Yellow_flowering_orchid_in_white_pot",
+        "I115_Shallow_brown_woven_basket_in_left_console_cubby",
+        "I123_White_sectional_radiator_below_window",
+        "I124_Cream_radiator_supply_pipe_with_elbow_and_valve",
+        "I125_Thin_pale_cable_descending_below_windowsill",
+        "I133_Leafy_green_dining_table_plant_in_white_tapered_pot",
+        "I134_White_fluted_bowl_filled_with_brown_pieces",
+        "I135_White_flat_rectangular_binder_or_box_with_purple_ma",
+        "I136_Small_clear_glass_vase_at_back_of_table",
+        "I137_Tall_pink_and_red_flowering_arrangement_with_loopin",
+        "I139_Upper_left_square_light_wood_wall_shelf",
+        "I140_Lower_left_square_light_wood_wall_shelf",
+        "I141_Right_square_light_wood_wall_shelf",
+        "I142_White_square_planter_with_spiky_green_plant_above_u",
+        "I145_Left_stemmed_wine_glass_inside_upper_left_wall_shel",
+        "I146_Right_stemmed_wine_glass_inside_upper_left_wall_she",
+        "I147_Dark_blue_upright_book_with_red_spine_ends_in_upper",
+        "I148_Stack_of_small_multicolored_rectangular_cases_insid",
+        "I149_White_curled_swan_shaped_ornament_atop_lower_cube",
+        "I150_Left_tall_clear_drinking_glass_atop_lower_cube",
+        "I151_Right_tall_clear_drinking_glass_atop_lower_cube",
+        "I152_White_spine_upright_book_inside_lower_cube",
+        "I153_Black_book_with_white_lettering_and_gold_graphic_in",
+        "I154_Faceted_clear_glass_ornament_inside_lower_cube",
+        "I155_Tiny_green_succulent_in_white_pot_inside_lower_cube",
+        "I156_Large_green_succulent_in_rounded_white_pot_inside_r",
+        "I157_Black_upright_book_with_green_spine_mark_in_right_c",
+        "I158_Left_oversized_clear_stemmed_glass_atop_right_cube",
+        "I159_Right_oversized_clear_stemmed_glass_atop_right_cube",
+        "I160_Tiny_spiky_plant_in_pale_pot_atop_right_cube",
+        "I161_Small_silver_bird_shaped_ornament_atop_right_cube",
+        "I170_Gray_upholstered_sofa_with_dark_sides",
+        "I172_Left_large_monochrome_city_print_sofa_cushion",
+        "I173_Middle_monochrome_city_print_sofa_cushion",
+        "I174_Right_large_monochrome_city_print_sofa_cushion",
+        "I176_Pale_folded_cloth_over_right_sofa_back"
+      ],
+      "added": [],
+      "flagged": [
+        "I100_Small_cream_spiral_shell_in_basket",
+        "I101_Small_white_edged_picture_frame_facing_backward_beh",
+        "I102_Round_white_woven_lidded_box_on_television_shelf",
+        "I103_Black_rectangular_media_device_with_orange_badge",
+        "I104_Thin_silver_and_black_media_device_below_black_one",
+        "I105_Gray_rectangular_fabric_covered_object_beneath_tele",
+        "I106_Long_turquoise_cylindrical_object_beneath_televisio",
+        "I107_Round_dark_glass_lantern_in_cream_crisscross_rope_n",
+        "I108_Black_television_remote_with_colored_buttons_at_lef",
+        "I109_Long_black_remote_control_angled_toward_lantern",
+        "I110_Small_white_edged_picture_frame_lying_face_down",
+        "I111_Black_rectangular_picture_frame_behind_remotes",
+        "I112_Yellow_flowering_orchid_in_white_pot",
+        "I115_Shallow_brown_woven_basket_in_left_console_cubby",
+        "I117_Dark_gray_rectangular_storage_box_beneath_left_cubb",
+        "I123_White_sectional_radiator_below_window",
+        "I124_Cream_radiator_supply_pipe_with_elbow_and_valve",
+        "I125_Thin_pale_cable_descending_below_windowsill",
+        "I126_Tall_translucent_blue_green_glass_bottle_vase_in_gr",
+        "I127_Light_oak_rectangular_dining_table_with_thick_squar",
+        "I12_Wood_skirting_beneath_window",
+        "I135_White_flat_rectangular_binder_or_box_with_purple_ma",
+        "I136_Small_clear_glass_vase_at_back_of_table",
+        "I137_Tall_pink_and_red_flowering_arrangement_with_loopin",
+        "I139_Upper_left_square_light_wood_wall_shelf",
+        "I13_Wood_skirting_beneath_gray_sofa_wall",
+        "I140_Lower_left_square_light_wood_wall_shelf",
+        "I141_Right_square_light_wood_wall_shelf",
+        "I145_Left_stemmed_wine_glass_inside_upper_left_wall_shel",
+        "I146_Right_stemmed_wine_glass_inside_upper_left_wall_she",
+        "I148_Stack_of_small_multicolored_rectangular_cases_insid",
+        "I149_White_curled_swan_shaped_ornament_atop_lower_cube",
+        "I150_Left_tall_clear_drinking_glass_atop_lower_cube",
+        "I151_Right_tall_clear_drinking_glass_atop_lower_cube",
+        "I153_Black_book_with_white_lettering_and_gold_graphic_in",
+        "I154_Faceted_clear_glass_ornament_inside_lower_cube",
+        "I156_Large_green_succulent_in_rounded_white_pot_inside_r",
+        "I157_Black_upright_book_with_green_spine_mark_in_right_c",
+        "I158_Left_oversized_clear_stemmed_glass_atop_right_cube",
+        "I159_Right_oversized_clear_stemmed_glass_atop_right_cube",
+        "I160_Tiny_spiky_plant_in_pale_pot_atop_right_cube",
+        "I161_Small_silver_bird_shaped_ornament_atop_right_cube",
+        "I170_Gray_upholstered_sofa_with_dark_sides",
+        "I171_Light_gray_fabric_cover_draped_over_sofa_seat",
+        "I174_Right_large_monochrome_city_print_sofa_cushion",
+        "I176_Pale_folded_cloth_over_right_sofa_back",
+        "I1_Honey_brown_wood_plank_floor",
+        "I25_Light_wood_doorway_casing_to_yellow_room",
+        "I29_Yellow_wall_in_adjoining_room",
+        "I31_Bright_white_framed_window_in_yellow_room",
+        "I32_White_hanging_curtain_in_yellow_room",
+        "I33_White_sectional_radiator_in_yellow_room",
+        "I34_Dark_wood_windowsill_in_yellow_room",
+        "I35_Round_white_hanging_lampshade_in_yellow_room",
+        "I36_Dark_rectangular_screen_in_yellow_room",
+        "I37_Wood_topped_cabinet_or_desk_in_yellow_room",
+        "I38_Dark_chair_at_desk_in_yellow_room",
+        "I39_Pale_rectangular_wall_hanging_in_yellow_room",
+        "I3_Turquoise_wall_behind_television_cabinets",
+        "I40_Small_multicolored_wall_hanging_below_pale_one",
+        "I41_Round_dark_edged_wall_object_in_yellow_room",
+        "I44_White_bordered_CHICAGO_WORLD_S_FAIR_poster_with_gol",
+        "I45_Long_light_oak_and_dark_walnut_low_television_conso",
+        "I46_Raised_light_oak_television_shelf_with_open_cubbies",
+        "I47_Upper_right_wall_cabinet_with_glass_and_dark_brown_",
+        "I49_Upper_light_oak_display_shelf_above_television",
+        "I50_Lower_light_oak_display_shelf_above_television",
+        "I51_Dark_brown_backing_panel_between_display_shelves",
+        "I52_Black_flat_screen_television_with_silver_lower_beze",
+        "I59_Tall_carved_brown_elephant_with_raised_trunk",
+        "I5_Gray_wall_behind_dining_table_and_sofa",
+        "I60_Amber_liquor_bottle_with_blue_cap_and_blue_GLEN_lab",
+        "I61_White_framed_bicycle_photograph_on_upper_shelf",
+        "I62_Pale_yellow_square_note_covering_bicycle_photograph",
+        "I63_Wooden_three_masted_model_sailing_ship_with_white_s",
+        "I68_Burgundy_rectangular_presentation_box_with_gold_wri",
+        "I69_Cream_cherub_figurine_resting_chin_on_hands",
+        "I6_Turquoise_doorway_and_portrait_wall",
+        "I70_Small_clear_candle_jar_with_orange_label",
+        "I71_Square_dark_JACK_DANIEL_S_bottle",
+        "I72_Black_digital_clock_or_weather_display",
+        "I73_Small_orange_framed_landscape_with_autumn_tree",
+        "I77_Horizontal_dark_book_with_red_spine_lettering_behin",
+        "I78_Horizontal_black_book_with_gold_spine_lettering_beh",
+        "I79_Horizontal_charcoal_book_with_pale_spine_details_be",
+        "I80_Thin_horizontal_white_book_beneath_dark_books",
+        "I81_Leaning_cream_spine_book_in_upper_glass_cabinet",
+        "I82_Upright_brown_spine_book_at_left_of_glass_cabinet",
+        "I83_Upright_black_spine_book_beside_brown_book",
+        "I84_Upright_pale_spine_book_in_center_of_glass_cabinet",
+        "I85_Upright_purple_spine_book_in_glass_cabinet",
+        "I86_Upright_tan_spine_book_near_right_of_glass_cabinet",
+        "I87_Narrow_dark_spine_book_at_right_of_glass_cabinet",
+        "I88_Cream_shaded_table_lamp_with_dark_turned_stem_and_s",
+        "I89_Green_leafy_plant_in_low_round_white_ceramic_plante",
+        "I90_Large_tan_cylindrical_lidded_decorative_box_with_br",
+        "I91_Small_tan_cylindrical_lidded_decorative_box_with_br",
+        "I92_Round_cream_woven_mat_under_lamp_and_planter",
+        "I93_Blue_rectangular_box_with_gold_script_in_right_cubb",
+        "I94_Dark_oval_mat_beneath_seashell_display",
+        "I95_Large_cream_conch_shell_with_glossy_peach_opening",
+        "I96_Brown_and_cream_striped_spiny_shell_beside_conch",
+        "I97_Shallow_woven_basket_of_small_shells",
+        "I98_Bright_red_coral_shaped_decoration_in_shell_basket",
+        "I99_Small_pink_shell_in_basket"
+      ],
+      "nodes": 184,
+      "review": "e8a7b13a679e86bec7547eb8d3f0e69551b2c838fbd421aae0a568b0f143eb53"
+    },
+    "U": {
+      "seconds": 949.4324381351471,
+      "changed": [
+        "I33_White_sectional_radiator_in_yellow_room",
+        "I44_White_bordered_CHICAGO_WORLD_S_FAIR_poster_with_gol",
+        "I47_Upper_right_wall_cabinet_with_glass_and_dark_brown_",
+        "I60_Amber_liquor_bottle_with_blue_cap_and_blue_GLEN_lab",
+        "I61_White_framed_bicycle_photograph_on_upper_shelf",
+        "I62_Pale_yellow_square_note_covering_bicycle_photograph",
+        "I63_Wooden_three_masted_model_sailing_ship_with_white_s",
+        "I70_Small_clear_candle_jar_with_orange_label",
+        "I71_Square_dark_JACK_DANIEL_S_bottle",
+        "I72_Black_digital_clock_or_weather_display",
+        "I77_Horizontal_dark_book_with_red_spine_lettering_behin",
+        "I78_Horizontal_black_book_with_gold_spine_lettering_beh",
+        "I79_Horizontal_charcoal_book_with_pale_spine_details_be",
+        "I80_Thin_horizontal_white_book_beneath_dark_books",
+        "I81_Leaning_cream_spine_book_in_upper_glass_cabinet",
+        "I84_Upright_pale_spine_book_in_center_of_glass_cabinet",
+        "I85_Upright_purple_spine_book_in_glass_cabinet",
+        "I86_Upright_tan_spine_book_near_right_of_glass_cabinet",
+        "I87_Narrow_dark_spine_book_at_right_of_glass_cabinet",
+        "I88_Cream_shaded_table_lamp_with_dark_turned_stem_and_s",
+        "I89_Green_leafy_plant_in_low_round_white_ceramic_plante",
+        "I90_Large_tan_cylindrical_lidded_decorative_box_with_br",
+        "I91_Small_tan_cylindrical_lidded_decorative_box_with_br",
+        "I96_Brown_and_cream_striped_spiny_shell_beside_conch",
+        "I97_Shallow_woven_basket_of_small_shells",
+        "I101_Small_white_edged_picture_frame_facing_backward_beh",
+        "I102_Round_white_woven_lidded_box_on_television_shelf",
+        "I105_Gray_rectangular_fabric_covered_object_beneath_tele",
+        "I106_Long_turquoise_cylindrical_object_beneath_televisio",
+        "I107_Round_dark_glass_lantern_in_cream_crisscross_rope_n",
+        "I108_Black_television_remote_with_colored_buttons_at_lef",
+        "I109_Long_black_remote_control_angled_toward_lantern",
+        "I110_Small_white_edged_picture_frame_lying_face_down",
+        "I111_Black_rectangular_picture_frame_behind_remotes",
+        "I112_Yellow_flowering_orchid_in_white_pot",
+        "I115_Shallow_brown_woven_basket_in_left_console_cubby",
+        "I123_White_sectional_radiator_below_window",
+        "I127_Light_oak_rectangular_dining_table_with_thick_squar",
+        "I129_Dark_gray_dining_chair_nearest_rug_and_outer_table_",
+        "I130_Dark_gray_dining_chair_nearest_sofa_and_wall",
+        "I131_Dark_gray_dining_chair_on_far_side_near_flower_vase",
+        "I132_Dark_gray_dining_chair_under_opposite_side_of_table",
+        "I137_Tall_pink_and_red_flowering_arrangement_with_loopin",
+        "I145_Left_stemmed_wine_glass_inside_upper_left_wall_shel",
+        "I146_Right_stemmed_wine_glass_inside_upper_left_wall_she",
+        "I149_White_curled_swan_shaped_ornament_atop_lower_cube",
+        "I150_Left_tall_clear_drinking_glass_atop_lower_cube",
+        "I151_Right_tall_clear_drinking_glass_atop_lower_cube",
+        "I153_Black_book_with_white_lettering_and_gold_graphic_in",
+        "I154_Faceted_clear_glass_ornament_inside_lower_cube",
+        "I155_Tiny_green_succulent_in_white_pot_inside_lower_cube",
+        "I156_Large_green_succulent_in_rounded_white_pot_inside_r",
+        "I157_Black_upright_book_with_green_spine_mark_in_right_c",
+        "I158_Left_oversized_clear_stemmed_glass_atop_right_cube",
+        "I159_Right_oversized_clear_stemmed_glass_atop_right_cube",
+        "I160_Tiny_spiky_plant_in_pale_pot_atop_right_cube",
+        "I172_Left_large_monochrome_city_print_sofa_cushion",
+        "I173_Middle_monochrome_city_print_sofa_cushion",
+        "I174_Right_large_monochrome_city_print_sofa_cushion",
+        "I175_Small_plain_gray_square_sofa_cushion",
+        "I176_Pale_folded_cloth_over_right_sofa_back"
+      ],
+      "added": [],
+      "flagged": [
+        "I100_Small_cream_spiral_shell_in_basket",
+        "I101_Small_white_edged_picture_frame_facing_backward_beh",
+        "I102_Round_white_woven_lidded_box_on_television_shelf",
+        "I103_Black_rectangular_media_device_with_orange_badge",
+        "I104_Thin_silver_and_black_media_device_below_black_one",
+        "I105_Gray_rectangular_fabric_covered_object_beneath_tele",
+        "I106_Long_turquoise_cylindrical_object_beneath_televisio",
+        "I107_Round_dark_glass_lantern_in_cream_crisscross_rope_n",
+        "I108_Black_television_remote_with_colored_buttons_at_lef",
+        "I109_Long_black_remote_control_angled_toward_lantern",
+        "I110_Small_white_edged_picture_frame_lying_face_down",
+        "I111_Black_rectangular_picture_frame_behind_remotes",
+        "I112_Yellow_flowering_orchid_in_white_pot",
+        "I115_Shallow_brown_woven_basket_in_left_console_cubby",
+        "I117_Dark_gray_rectangular_storage_box_beneath_left_cubb",
+        "I123_White_sectional_radiator_below_window",
+        "I124_Cream_radiator_supply_pipe_with_elbow_and_valve",
+        "I125_Thin_pale_cable_descending_below_windowsill",
+        "I126_Tall_translucent_blue_green_glass_bottle_vase_in_gr",
+        "I127_Light_oak_rectangular_dining_table_with_thick_squar",
+        "I12_Wood_skirting_beneath_window",
+        "I135_White_flat_rectangular_binder_or_box_with_purple_ma",
+        "I136_Small_clear_glass_vase_at_back_of_table",
+        "I137_Tall_pink_and_red_flowering_arrangement_with_loopin",
+        "I139_Upper_left_square_light_wood_wall_shelf",
+        "I13_Wood_skirting_beneath_gray_sofa_wall",
+        "I140_Lower_left_square_light_wood_wall_shelf",
+        "I141_Right_square_light_wood_wall_shelf",
+        "I145_Left_stemmed_wine_glass_inside_upper_left_wall_shel",
+        "I146_Right_stemmed_wine_glass_inside_upper_left_wall_she",
+        "I148_Stack_of_small_multicolored_rectangular_cases_insid",
+        "I149_White_curled_swan_shaped_ornament_atop_lower_cube",
+        "I150_Left_tall_clear_drinking_glass_atop_lower_cube",
+        "I151_Right_tall_clear_drinking_glass_atop_lower_cube",
+        "I153_Black_book_with_white_lettering_and_gold_graphic_in",
+        "I154_Faceted_clear_glass_ornament_inside_lower_cube",
+        "I156_Large_green_succulent_in_rounded_white_pot_inside_r",
+        "I157_Black_upright_book_with_green_spine_mark_in_right_c",
+        "I158_Left_oversized_clear_stemmed_glass_atop_right_cube",
+        "I159_Right_oversized_clear_stemmed_glass_atop_right_cube",
+        "I160_Tiny_spiky_plant_in_pale_pot_atop_right_cube",
+        "I161_Small_silver_bird_shaped_ornament_atop_right_cube",
+        "I170_Gray_upholstered_sofa_with_dark_sides",
+        "I171_Light_gray_fabric_cover_draped_over_sofa_seat",
+        "I174_Right_large_monochrome_city_print_sofa_cushion",
+        "I176_Pale_folded_cloth_over_right_sofa_back",
+        "I1_Honey_brown_wood_plank_floor",
+        "I25_Light_wood_doorway_casing_to_yellow_room",
+        "I29_Yellow_wall_in_adjoining_room",
+        "I31_Bright_white_framed_window_in_yellow_room",
+        "I32_White_hanging_curtain_in_yellow_room",
+        "I33_White_sectional_radiator_in_yellow_room",
+        "I34_Dark_wood_windowsill_in_yellow_room",
+        "I35_Round_white_hanging_lampshade_in_yellow_room",
+        "I36_Dark_rectangular_screen_in_yellow_room",
+        "I37_Wood_topped_cabinet_or_desk_in_yellow_room",
+        "I38_Dark_chair_at_desk_in_yellow_room",
+        "I39_Pale_rectangular_wall_hanging_in_yellow_room",
+        "I3_Turquoise_wall_behind_television_cabinets",
+        "I40_Small_multicolored_wall_hanging_below_pale_one",
+        "I41_Round_dark_edged_wall_object_in_yellow_room",
+        "I44_White_bordered_CHICAGO_WORLD_S_FAIR_poster_with_gol",
+        "I45_Long_light_oak_and_dark_walnut_low_television_conso",
+        "I46_Raised_light_oak_television_shelf_with_open_cubbies",
+        "I47_Upper_right_wall_cabinet_with_glass_and_dark_brown_",
+        "I49_Upper_light_oak_display_shelf_above_television",
+        "I50_Lower_light_oak_display_shelf_above_television",
+        "I51_Dark_brown_backing_panel_between_display_shelves",
+        "I52_Black_flat_screen_television_with_silver_lower_beze",
+        "I59_Tall_carved_brown_elephant_with_raised_trunk",
+        "I5_Gray_wall_behind_dining_table_and_sofa",
+        "I60_Amber_liquor_bottle_with_blue_cap_and_blue_GLEN_lab",
+        "I61_White_framed_bicycle_photograph_on_upper_shelf",
+        "I62_Pale_yellow_square_note_covering_bicycle_photograph",
+        "I63_Wooden_three_masted_model_sailing_ship_with_white_s",
+        "I68_Burgundy_rectangular_presentation_box_with_gold_wri",
+        "I69_Cream_cherub_figurine_resting_chin_on_hands",
+        "I6_Turquoise_doorway_and_portrait_wall",
+        "I70_Small_clear_candle_jar_with_orange_label",
+        "I71_Square_dark_JACK_DANIEL_S_bottle",
+        "I72_Black_digital_clock_or_weather_display",
+        "I73_Small_orange_framed_landscape_with_autumn_tree",
+        "I77_Horizontal_dark_book_with_red_spine_lettering_behin",
+        "I78_Horizontal_black_book_with_gold_spine_lettering_beh",
+        "I79_Horizontal_charcoal_book_with_pale_spine_details_be",
+        "I80_Thin_horizontal_white_book_beneath_dark_books",
+        "I81_Leaning_cream_spine_book_in_upper_glass_cabinet",
+        "I82_Upright_brown_spine_book_at_left_of_glass_cabinet",
+        "I83_Upright_black_spine_book_beside_brown_book",
+        "I84_Upright_pale_spine_book_in_center_of_glass_cabinet",
+        "I85_Upright_purple_spine_book_in_glass_cabinet",
+        "I86_Upright_tan_spine_book_near_right_of_glass_cabinet",
+        "I87_Narrow_dark_spine_book_at_right_of_glass_cabinet",
+        "I88_Cream_shaded_table_lamp_with_dark_turned_stem_and_s",
+        "I89_Green_leafy_plant_in_low_round_white_ceramic_plante",
+        "I90_Large_tan_cylindrical_lidded_decorative_box_with_br",
+        "I91_Small_tan_cylindrical_lidded_decorative_box_with_br",
+        "I92_Round_cream_woven_mat_under_lamp_and_planter",
+        "I93_Blue_rectangular_box_with_gold_script_in_right_cubb",
+        "I94_Dark_oval_mat_beneath_seashell_display",
+        "I95_Large_cream_conch_shell_with_glossy_peach_opening",
+        "I96_Brown_and_cream_striped_spiny_shell_beside_conch",
+        "I97_Shallow_woven_basket_of_small_shells",
+        "I98_Bright_red_coral_shaped_decoration_in_shell_basket",
+        "I99_Small_pink_shell_in_basket"
+      ],
+      "nodes": 184,
+      "review": "e8a7b13a679e86bec7547eb8d3f0e69551b2c838fbd421aae0a568b0f143eb53"
+    }
+  },
+  "regions": {
+    "BU": [
+      [
+        1684,
+        0.0,
+        0.0,
+        6.625881451474625,
+        0.0,
+        0.0
+      ],
+      [
+        1715,
+        0.0,
+        0.0,
+        98.88386140046296,
+        0.0,
+        0.0
+      ],
+      [
+        1746,
+        0.6258720743312757,
+        -898.2304808063271,
+        208.3804561578361,
+        -0.009480794270833334,
+        0.004414876302083333
+      ],
+      [
+        1777,
+        0.9759777681327161,
+        1178.245188855667,
+        148.108254766268,
+        -0.018839518229166668,
+        0.012105305989583334
+      ],
+      [
+        1808,
+        0.0102880658436214,
+        -1.954807862332819,
+        18.147363482188794,
+        0.0,
+        0.0
+      ],
+      [
+        1840,
+        0.0,
+        0.0,
+        52.40721919474449,
+        0.0,
+        0.0
+      ],
+      [
+        1871,
+        0.05337938850308642,
+        -1.2951556337877215,
+        274.6200465240269,
+        0.0,
+        0.0
+      ],
+      [
+        1902,
+        0.01603290573559671,
+        -0.5318122937028464,
+        310.7633188925325,
+        0.0,
+        0.0
+      ],
+      [
+        1933,
+        0.0,
+        0.0,
+        304.23238068254886,
+        0.0,
+        0.0
+      ],
+      [
+        1964,
+        0.2501436712319959,
+        11.838175288280176,
+        60.348070518797144,
+        0.0,
+        0.0
+      ],
+      [
+        1996,
+        0.3360480163323045,
+        89.42872198913324,
+        -25.753009728116417,
+        0.0,
+        0.0
+      ],
+      [
+        2027,
+        0.6055350597993827,
+        953.5401582861797,
+        -100.8459804205247,
+        -0.0018310546875,
+        0.0006917317708333334
+      ],
+      [
+        2058,
+        0.8039168997556584,
+        2185.8872154036994,
+        -55.63796925904492,
+        0.0,
+        -0.006327311197916667
+      ],
+      [
+        2089,
+        0.9378526475694444,
+        1908.3049353245026,
+        45.321104868612814,
+        -6.103515625e-05,
+        -0.00604248046875
+      ],
+      [
+        2120,
+        0.8223731272505144,
+        584.7974125112526,
+        121.02671380690586,
+        -0.001953125,
+        -0.007670084635416667
+      ],
+      [
+        2152,
+        0.6448658130787037,
+        89.23367506322874,
+        91.13502751521776,
+        0.00372314453125,
+        -0.011149088541666666
+      ],
+      [
+        2183,
+        0.6248764226466049,
+        307.03150050368646,
+        153.02146495091733,
+        0.010111490885416666,
+        -0.007364908854166667
+      ],
+      [
+        2214,
+        0.7016199684927984,
+        196.58263942472564,
+        183.515538596322,
+        0.006368001302083333,
+        -0.038798014322916664
+      ],
+      [
+        2245,
+        0.6811081372170782,
+        506.62629404578195,
+        220.90327074759946,
+        0.0010782877604166667,
+        -0.033060709635416664
+      ],
+      [
+        2277,
+        0.6791600356867284,
+        180.03513146754975,
+        141.28223828392922,
+        0.0018513997395833333,
+        -0.014241536458333334
+      ]
+    ]
+  },
+  "rows": [
+    [
+      1684,
+      {}
+    ],
+    [
+      1715,
+      {}
+    ],
+    [
+      1746,
+      {}
+    ],
+    [
+      1777,
+      {}
+    ],
+    [
+      1808,
+      {}
+    ],
+    [
+      1840,
+      {}
+    ],
+    [
+      1871,
+      {}
+    ],
+    [
+      1902,
+      {}
+    ],
+    [
+      1933,
+      {}
+    ],
+    [
+      1964,
+      {}
+    ],
+    [
+      1996,
+      {}
+    ],
+    [
+      2027,
+      {
+        "131": [
+          162,
+          3304,
+          {
+            "N": [
+              162,
+              483702.67
+            ],
+            "B": [
+              162,
+              5470556.67
+            ],
+            "U": [
+              162,
+              6883627.0
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      2058,
+      {
+        "127": [
+          1756,
+          36060,
+          {
+            "N": [
+              1534,
+              104468756.0
+            ],
+            "B": [
+              1534,
+              120267515.67
+            ],
+            "U": [
+              1534,
+              93303698.0
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      2089,
+      {
+        "127": [
+          5241,
+          106090,
+          {
+            "N": [
+              4695,
+              684625791.33
+            ],
+            "B": [
+              4695,
+              519352182.0
+            ],
+            "U": [
+              4791,
+              452942183.0
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      2120,
+      {
+        "127": [
+          4919,
+          100049,
+          {
+            "N": [
+              3475,
+              593878488.67
+            ],
+            "B": [
+              3475,
+              542759218.33
+            ],
+            "U": [
+              3810,
+              304396738.33
+            ]
+          }
+        ],
+        "128": [
+          621,
+          12244,
+          {
+            "N": [
+              63,
+              43796757.67
+            ],
+            "B": [
+              63,
+              113691596.67
+            ],
+            "U": [
+              63,
+              114402358.0
+            ]
+          }
+        ],
+        "131": [
+          203,
+          4057,
+          {
+            "N": [
+              195,
+              10206912.33
+            ],
+            "B": [
+              195,
+              35540353.0
+            ],
+            "U": [
+              195,
+              39926529.0
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      2152,
+      {
+        "128": [
+          2330,
+          47704,
+          {
+            "N": [
+              2253,
+              35006937.0
+            ],
+            "B": [
+              2253,
+              164968533.33
+            ],
+            "U": [
+              2253,
+              181790679.67
+            ]
+          }
+        ],
+        "131": [
+          645,
+          13031,
+          {
+            "N": [
+              169,
+              9282022.67
+            ],
+            "B": [
+              169,
+              41203484.67
+            ],
+            "U": [
+              316,
+              43887615.0
+            ]
+          }
+        ],
+        "133": [
+          49,
+          992,
+          {
+            "N": [
+              47,
+              100621.67
+            ],
+            "B": [
+              47,
+              3731569.67
+            ],
+            "U": [
+              47,
+              3616867.33
+            ]
+          }
+        ],
+        "136": [
+          38,
+          770,
+          {
+            "N": [
+              37,
+              197962.67
+            ],
+            "B": [
+              34,
+              2700488.33
+            ],
+            "U": [
+              37,
+              2813507.67
+            ]
+          }
+        ],
+        "137": [
+          1236,
+          25601,
+          {
+            "N": [
+              1013,
+              42949443.0
+            ],
+            "B": [
+              1052,
+              284454457.67
+            ],
+            "U": [
+              953,
+              214403181.0
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      2183,
+      {
+        "128": [
+          3470,
+          70881,
+          {
+            "N": [
+              3314,
+              310862357.0
+            ],
+            "B": [
+              3314,
+              89641267.33
+            ],
+            "U": [
+              3314,
+              57233218.33
+            ]
+          }
+        ],
+        "131": [
+          441,
+          9032,
+          {
+            "N": [
+              88,
+              25023170.33
+            ],
+            "B": [
+              88,
+              17587351.67
+            ],
+            "U": [
+              92,
+              27037369.0
+            ]
+          }
+        ],
+        "132": [
+          47,
+          938,
+          {
+            "N": [
+              0,
+              1696546.33
+            ],
+            "B": [
+              0,
+              4652601.67
+            ],
+            "U": [
+              0,
+              2356250.33
+            ]
+          }
+        ],
+        "133": [
+          94,
+          1911,
+          {
+            "N": [
+              94,
+              12686963.67
+            ],
+            "B": [
+              94,
+              1293706.0
+            ],
+            "U": [
+              94,
+              1275094.0
+            ]
+          }
+        ],
+        "136": [
+          66,
+          1337,
+          {
+            "N": [
+              14,
+              2977876.0
+            ],
+            "B": [
+              14,
+              3416869.0
+            ],
+            "U": [
+              14,
+              2377936.33
+            ]
+          }
+        ],
+        "137": [
+          2158,
+          44101,
+          {
+            "N": [
+              1595,
+              217437987.33
+            ],
+            "B": [
+              1754,
+              215417129.33
+            ],
+            "U": [
+              1446,
+              168235329.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      2214,
+      {
+        "128": [
+          3999,
+          81785,
+          {
+            "N": [
+              1474,
+              736316641.67
+            ],
+            "B": [
+              1474,
+              517378341.33
+            ],
+            "U": [
+              2301,
+              368405418.67
+            ]
+          }
+        ],
+        "131": [
+          1657,
+          33537,
+          {
+            "N": [
+              806,
+              101373280.33
+            ],
+            "B": [
+              806,
+              78532598.0
+            ],
+            "U": [
+              933,
+              61837531.33
+            ]
+          }
+        ],
+        "132": [
+          116,
+          2464,
+          {
+            "N": [
+              96,
+              3153440.33
+            ],
+            "B": [
+              96,
+              1014587.0
+            ],
+            "U": [
+              96,
+              2888309.33
+            ]
+          }
+        ],
+        "133": [
+          139,
+          2842,
+          {
+            "N": [
+              114,
+              17754564.67
+            ],
+            "B": [
+              114,
+              3010736.67
+            ],
+            "U": [
+              139,
+              1157794.33
+            ]
+          }
+        ],
+        "136": [
+          50,
+          1007,
+          {
+            "N": [
+              23,
+              3420065.67
+            ],
+            "B": [
+              29,
+              1028386.33
+            ],
+            "U": [
+              23,
+              2068824.33
+            ]
+          }
+        ],
+        "137": [
+          2423,
+          48643,
+          {
+            "N": [
+              1603,
+              168297302.67
+            ],
+            "B": [
+              1822,
+              285388241.67
+            ],
+            "U": [
+              1376,
+              227843466.0
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      2245,
+      {
+        "128": [
+          1481,
+          30830,
+          {
+            "N": [
+              1185,
+              245187086.0
+            ],
+            "B": [
+              1185,
+              117272040.33
+            ],
+            "U": [
+              1470,
+              29529085.33
+            ]
+          }
+        ],
+        "131": [
+          2149,
+          43492,
+          {
+            "N": [
+              1687,
+              123965957.33
+            ],
+            "B": [
+              1687,
+              51451963.0
+            ],
+            "U": [
+              1485,
+              29181482.0
+            ]
+          }
+        ],
+        "132": [
+          275,
+          5567,
+          {
+            "N": [
+              244,
+              1653317.67
+            ],
+            "B": [
+              244,
+              7118332.0
+            ],
+            "U": [
+              244,
+              4019002.0
+            ]
+          }
+        ],
+        "133": [
+          176,
+          3577,
+          {
+            "N": [
+              61,
+              37916629.33
+            ],
+            "B": [
+              61,
+              17290362.33
+            ],
+            "U": [
+              141,
+              7668378.67
+            ]
+          }
+        ],
+        "136": [
+          56,
+          1121,
+          {
+            "N": [
+              3,
+              4815963.0
+            ],
+            "B": [
+              7,
+              4036248.67
+            ],
+            "U": [
+              3,
+              4686283.33
+            ]
+          }
+        ],
+        "137": [
+          733,
+          14486,
+          {
+            "N": [
+              412,
+              63137757.33
+            ],
+            "B": [
+              400,
+              69558628.33
+            ],
+            "U": [
+              437,
+              53589490.0
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      2277,
+      {
+        "128": [
+          256,
+          5537,
+          {
+            "N": [
+              91,
+              68700247.67
+            ],
+            "B": [
+              91,
+              46298688.33
+            ],
+            "U": [
+              251,
+              13401102.33
+            ]
+          }
+        ],
+        "131": [
+          1476,
+          30059,
+          {
+            "N": [
+              818,
+              97452774.33
+            ],
+            "B": [
+              818,
+              49329387.0
+            ],
+            "U": [
+              607,
+              32912032.0
+            ]
+          }
+        ],
+        "133": [
+          106,
+          2246,
+          {
+            "N": [
+              31,
+              28771509.33
+            ],
+            "B": [
+              31,
+              14029452.0
+            ],
+            "U": [
+              63,
+              9041019.67
+            ]
+          }
+        ],
+        "137": [
+          1299,
+          26981,
+          {
+            "N": [
+              1049,
+              189338003.0
+            ],
+            "B": [
+              1061,
+              58567904.0
+            ],
+            "U": [
+              960,
+              76338346.67
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

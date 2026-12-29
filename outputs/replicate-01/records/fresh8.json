@@ -1,0 +1,4166 @@
+{
+  "name": "mushroom-olohuone",
+  "acceptance": "6e8bbaf6c2d76d071c888c1e853b74e1baeacbd99fccc3b1a34afe64d5a97732",
+  "proof": {
+    "room": "mushroom-olohuone",
+    "stages": {
+      "planned": {
+        "survey": {
+          "credits": 26.283,
+          "count": 1,
+          "seconds": 571.5727746486664,
+          "tokens": {
+            "input_tokens": 39775,
+            "cached_input_tokens": 0,
+            "output_tokens": 18328,
+            "reasoning_output_tokens": 2516
+          },
+          "receipt": "e9be92ddcc2f7e98ce70deaa0ef998f3a1b3e997b8b9018a596a3457380d3eaa"
+        },
+        "planner": {
+          "credits": 9.1012,
+          "count": 1,
+          "seconds": 51.29150390625,
+          "tokens": {
+            "input_tokens": 33776,
+            "cached_input_tokens": 0,
+            "output_tokens": 2346,
+            "reasoning_output_tokens": 774
+          },
+          "receipt": "821634710ca4711237047545a932d40be6d7ab1a9093b9e2b1dce87988bc99e5"
+        },
+        "room": {
+          "credits": 58.06965,
+          "count": 31,
+          "seconds": 616.0056564807892,
+          "tokens": {
+            "input_tokens": 1680827,
+            "cached_input_tokens": 1600225,
+            "output_tokens": 25947,
+            "reasoning_output_tokens": 1311
+          },
+          "receipt": "efce52067480619fd7d7bd47b7dae97820c2eb91efb0ce360aa1402763b2cd98"
+        }
+      },
+      "draft": {
+        "room": {
+          "credits": 72.10369,
+          "count": 42,
+          "seconds": 729.9530031681061,
+          "tokens": {
+            "input_tokens": 2516614,
+            "cached_input_tokens": 2428869,
+            "output_tokens": 30266,
+            "reasoning_output_tokens": 1661
+          },
+          "receipt": "ad6ef31036a5155089b1442fc762164315db8312627d595dfe2643b0bfef8539"
+        }
+      },
+      "review": {
+        "review": {
+          "credits": 10.33808,
+          "count": 1,
+          "seconds": 112.27731680870056,
+          "tokens": {
+            "input_tokens": 28455,
+            "cached_input_tokens": 3968,
+            "output_tokens": 5401,
+            "reasoning_output_tokens": 54
+          },
+          "receipt": "bb3b83c06c93e44ce5f6db6b0de6e99b15dc51a297c2ae37abc6c7ddddbb3729"
+        }
+      },
+      "guided": {
+        "targeted": {
+          "credits": 90.29598,
+          "count": 54,
+          "seconds": 589.4496748447418,
+          "tokens": {
+            "input_tokens": 4613967,
+            "cached_input_tokens": 4501018,
+            "output_tokens": 22696,
+            "reasoning_output_tokens": 1605
+          },
+          "receipt": "c4d3c58ee607f61393bc193c54d740a3e94d26972f80f8f6bdbc952ce765252b"
+        },
+        "targeted-review": {
+          "credits": 11.5682,
+          "count": 1,
+          "seconds": 122.74108695983887,
+          "tokens": {
+            "input_tokens": 28461,
+            "cached_input_tokens": 0,
+            "output_tokens": 5876,
+            "reasoning_output_tokens": 40
+          },
+          "receipt": "6eb75c86944a59c54bc496ef8e31586ebcb5c55f67f4bf8cf42cbe95363c56df"
+        }
+      },
+      "repair": {
+        "targeted": {
+          "credits": 109.90568,
+          "count": 58,
+          "seconds": 589.8682639598846,
+          "tokens": {
+            "input_tokens": 5957313,
+            "cached_input_tokens": 5811368,
+            "output_tokens": 22603,
+            "reasoning_output_tokens": 2245
+          },
+          "receipt": "570064c026882c5b140244855c8eb1a873c783e2858a46872d3db40d175a4cef"
+        },
+        "targeted-review": {
+          "credits": 9.08324,
+          "count": 1,
+          "seconds": 105.70747637748718,
+          "tokens": {
+            "input_tokens": 28455,
+            "cached_input_tokens": 8704,
+            "output_tokens": 5046,
+            "reasoning_output_tokens": 90
+          },
+          "receipt": "12bf0286d902c26644ce24d2f897be96c6a2b7d1652135a08612ba1b3653e7f6"
+        }
+      },
+      "autonomous": {
+        "review": {
+          "credits": 10.87268,
+          "count": 1,
+          "seconds": 126.7893853187561,
+          "tokens": {
+            "input_tokens": 27603,
+            "cached_input_tokens": 3968,
+            "output_tokens": 6106,
+            "reasoning_output_tokens": 248
+          },
+          "receipt": "1c520cdc60a6f66242e07e51e67a6e925ff4c92c63dfc0563aeb145e67ac7a43"
+        },
+        "targeted": {
+          "credits": 102.40164,
+          "count": 63,
+          "seconds": 595.513528585434,
+          "tokens": {
+            "input_tokens": 5607141,
+            "cached_input_tokens": 5481224,
+            "output_tokens": 22406,
+            "reasoning_output_tokens": 2503
+          },
+          "receipt": "6fd435b980416ca1a79962e04fd9f6e823828879db8c5e5ae74dc064bf9361b1"
+        },
+        "targeted-review": {
+          "credits": 10.8644,
+          "count": 1,
+          "seconds": 109.17187452316284,
+          "tokens": {
+            "input_tokens": 28042,
+            "cached_input_tokens": 0,
+            "output_tokens": 5256,
+            "reasoning_output_tokens": 62
+          },
+          "receipt": "15f2c64e70ddb3e64737f7943bde238bbb6cc9da31b515c8fe854cb3c4cb1899"
+        }
+      },
+      "guided-new": {
+        "targeted": {
+          "credits": 91.50232,
+          "count": 53,
+          "seconds": 597.7125909328461,
+          "tokens": {
+            "input_tokens": 4434496,
+            "cached_input_tokens": 4309452,
+            "output_tokens": 23399,
+            "reasoning_output_tokens": 1788
+          },
+          "receipt": "5ce1e894475b5b63f6ced4f779c5406f8dd233ce5d31dca70f08feccfceddc46"
+        },
+        "targeted-review": {
+          "credits": 11.1204,
+          "count": 1,
+          "seconds": 114.42324733734131,
+          "tokens": {
+            "input_tokens": 28052,
+            "cached_input_tokens": 0,
+            "output_tokens": 5510,
+            "reasoning_output_tokens": 137
+          },
+          "receipt": "9fb3445eaaa0e32bdd1df369ec5bc0484252f0ea082d9be3ecf44299543f4743"
+        }
+      }
+    },
+    "scores": {
+      "planned": {
+        "sha": "b4f114a860a0875bc22b8d62dbcb584b6ba9ac8b684ef93d47f070d8b11d5a0f",
+        "receipt": "0efb953641887e13dfdc9e881ceb3bfeb01f6b42beaac42c4835b102ec917b4e",
+        "LPIPS": 0.3647235855460167,
+        "CD": 101.7101468967894,
+        "D": 45.27608184868612,
+        "nodes": 579,
+        "groups": 387
+      },
+      "draft": {
+        "sha": "4ad7fe793ecab35099b9cbd5d2515514b50ae36b31605872d1b07b8ba56deeeb",
+        "receipt": "c061f6802bc1d0fe9b75c8acc47e89c7e523e4bf1fce67454e9e0831a71864bf",
+        "LPIPS": 0.3947096675634384,
+        "CD": 100.91245304265819,
+        "D": 41.71582857968342,
+        "nodes": 432,
+        "groups": 156
+      },
+      "guided": {
+        "sha": "cf8540385e1234eb44df87acacd891ecc62ad9df1f37ddc307a109975e5b0ea1",
+        "receipt": "fccdf8b6b7dfa15bc82d919942beba91521a9bfc8f04ab0541beed95ff0af2c1",
+        "LPIPS": 0.3575282655656338,
+        "CD": 100.39764493414762,
+        "D": 45.482694665728374,
+        "nodes": 580,
+        "groups": 387
+      },
+      "repair": {
+        "sha": "26260099822340675167ab6e66d4df5821d8478ca6e0d3b2ccac33123fbf9654",
+        "receipt": "f288c2b7dbc405c8c4e3f9cb0769880fad7423afd0cfe8c4e6991af4cfc92977",
+        "LPIPS": 0.350831401348114,
+        "CD": 99.39989942853173,
+        "D": 47.14611345351932,
+        "nodes": 579,
+        "groups": 387
+      },
+      "autonomous": {
+        "sha": "8cb8c48a5d3449d18773c1f9c378685a70baf909da747ab86befc053851ba9db",
+        "receipt": "c1785d85eefb86680af95088ebef8fcb13e1931a507bf318bed8df121743a76e",
+        "LPIPS": 0.35679593682289124,
+        "CD": 99.7878174421886,
+        "D": 42.82429880563974,
+        "nodes": 505,
+        "groups": 156
+      },
+      "guided-new": {
+        "sha": "648a7d1be0edce2d2719d593f026babd6d6c3cccaf0c8757032e6ded78e6c289",
+        "receipt": "9cdad31f961e84b9942c4fbc2dd2dbadf56804173290dfeeee7eb6a5bdbc4a47",
+        "LPIPS": 0.3406968340277672,
+        "CD": 100.35059545903309,
+        "D": 41.91928870176616,
+        "nodes": 497,
+        "groups": 156
+      }
+    },
+    "gates": {
+      "guided": {
+        "draft": "b4f114a860a0875bc22b8d62dbcb584b6ba9ac8b684ef93d47f070d8b11d5a0f",
+        "candidate": "cf8540385e1234eb44df87acacd891ecc62ad9df1f37ddc307a109975e5b0ea1",
+        "before": 5.2,
+        "after": 6.2,
+        "keep": true,
+        "errors": []
+      },
+      "repair": {
+        "draft": "b4f114a860a0875bc22b8d62dbcb584b6ba9ac8b684ef93d47f070d8b11d5a0f",
+        "candidate": "26260099822340675167ab6e66d4df5821d8478ca6e0d3b2ccac33123fbf9654",
+        "before": 5.2,
+        "after": 5.6,
+        "keep": true,
+        "errors": []
+      },
+      "autonomous": {
+        "draft": "4ad7fe793ecab35099b9cbd5d2515514b50ae36b31605872d1b07b8ba56deeeb",
+        "candidate": "8cb8c48a5d3449d18773c1f9c378685a70baf909da747ab86befc053851ba9db",
+        "before": 5.1,
+        "after": 6.3,
+        "keep": true,
+        "errors": []
+      },
+      "guided-new": {
+        "draft": "4ad7fe793ecab35099b9cbd5d2515514b50ae36b31605872d1b07b8ba56deeeb",
+        "candidate": "648a7d1be0edce2d2719d593f026babd6d6c3cccaf0c8757032e6ded78e6c289",
+        "before": 5.1,
+        "after": 6.2,
+        "keep": true,
+        "errors": []
+      }
+    }
+  },
+  "timing": {
+    "prior_edit": {},
+    "P": 1916.4100461006165,
+    "N": 1667.537210226059,
+    "P_review": 785.6031634807587,
+    "N_review": 360.53308868408203
+  },
+  "endpoints": {
+    "P": {
+      "sha": "b4f114a860a0875bc22b8d62dbcb584b6ba9ac8b684ef93d47f070d8b11d5a0f",
+      "boxes": {},
+      "LPIPS": 0.3647235855460167,
+      "CD": 101.7101468967894,
+      "D": 45.27608184868612,
+      "views": {
+        "56": [
+          0.354850709438324,
+          59.288852104157385
+        ],
+        "57": [
+          0.3547208607196808,
+          54.9547697368421
+        ],
+        "58": [
+          0.3987795412540436,
+          23.233963815789473
+        ],
+        "59": [
+          0.3148208260536194,
+          57.38160567295015
+        ],
+        "60": [
+          0.3263492286205292,
+          58.26868701515261
+        ],
+        "61": [
+          0.32954710721969604,
+          38.344293528363345
+        ],
+        "62": [
+          0.3354240953922272,
+          72.1861133679145
+        ],
+        "63": [
+          0.2845485806465149,
+          77.52821594453295
+        ],
+        "64": [
+          0.4612259864807129,
+          23.690109567804242
+        ],
+        "65": [
+          0.378353089094162,
+          38.62280411004309
+        ],
+        "66": [
+          0.578394889831543,
+          33.571134868421055
+        ],
+        "67": [
+          0.29873085021972656,
+          31.580609052553026
+        ],
+        "68": [
+          0.37924259901046753,
+          30.282012893763937
+        ],
+        "69": [
+          0.36863434314727783,
+          31.58430088319936
+        ],
+        "70": [
+          0.3336407244205475,
+          53.60678410248945
+        ],
+        "71": [
+          0.33862319588661194,
+          43.5217927631579
+        ],
+        "72": [
+          0.36184364557266235,
+          48.318183425883355
+        ],
+        "73": [
+          0.3855336904525757,
+          33.07801593674717
+        ],
+        "74": [
+          0.34880053997039795,
+          56.02795145273998
+        ],
+        "75": [
+          0.36240720748901367,
+          40.45143673121728
+        ]
+      }
+    },
+    "N": {
+      "sha": "4ad7fe793ecab35099b9cbd5d2515514b50ae36b31605872d1b07b8ba56deeeb",
+      "boxes": {},
+      "LPIPS": 0.3947096675634384,
+      "CD": 100.91245304265819,
+      "D": 41.71582857968342,
+      "views": {
+        "56": [
+          0.38080358505249023,
+          63.98421086139937
+        ],
+        "57": [
+          0.3913553059101105,
+          32.15460526315789
+        ],
+        "58": [
+          0.44440898299217224,
+          8.001644736842104
+        ],
+        "59": [
+          0.33412033319473267,
+          59.006521041941355
+        ],
+        "60": [
+          0.3487849533557892,
+          57.532806496048714
+        ],
+        "61": [
+          0.3538937270641327,
+          45.817712494622334
+        ],
+        "62": [
+          0.36018624901771545,
+          68.46759577526404
+        ],
+        "63": [
+          0.3372749388217926,
+          84.35389413691745
+        ],
+        "64": [
+          0.48889780044555664,
+          32.059581421657974
+        ],
+        "65": [
+          0.40830129384994507,
+          39.749751408684126
+        ],
+        "66": [
+          0.5927510261535645,
+          13.94736842105263
+        ],
+        "67": [
+          0.32184991240501404,
+          33.52659223328837
+        ],
+        "68": [
+          0.40850383043289185,
+          35.32646888080907
+        ],
+        "69": [
+          0.4069182276725769,
+          31.91426019648705
+        ],
+        "70": [
+          0.3689689338207245,
+          60.78031736788469
+        ],
+        "71": [
+          0.4193660616874695,
+          38.17434210526316
+        ],
+        "72": [
+          0.3653784394264221,
+          50.55353163795847
+        ],
+        "73": [
+          0.4134950339794159,
+          28.31758189717298
+        ],
+        "74": [
+          0.38573816418647766,
+          30.981978668628173
+        ],
+        "75": [
+          0.36319655179977417,
+          19.66580654858832
+        ]
+      }
+    },
+    "G": {
+      "sha": "cf8540385e1234eb44df87acacd891ecc62ad9df1f37ddc307a109975e5b0ea1",
+      "boxes": {},
+      "LPIPS": 0.3575282655656338,
+      "CD": 100.39764493414762,
+      "D": 45.482694665728374,
+      "views": {
+        "56": [
+          0.40966251492500305,
+          59.346151397466095
+        ],
+        "57": [
+          0.4025498032569885,
+          54.83963815789473
+        ],
+        "58": [
+          0.4269213080406189,
+          23.238075657894736
+        ],
+        "59": [
+          0.31418830156326294,
+          57.41723978191925
+        ],
+        "60": [
+          0.3350139260292053,
+          58.3484376132821
+        ],
+        "61": [
+          0.3368417024612427,
+          38.22444840513797
+        ],
+        "62": [
+          0.26731565594673157,
+          74.01099931254296
+        ],
+        "63": [
+          0.24496425688266754,
+          75.74438485875199
+        ],
+        "64": [
+          0.4164697229862213,
+          25.544172794502757
+        ],
+        "65": [
+          0.34311988949775696,
+          38.82443928847641
+        ],
+        "66": [
+          0.5637918710708618,
+          33.571134868421055
+        ],
+        "67": [
+          0.30534034967422485,
+          31.503114147125512
+        ],
+        "68": [
+          0.40670904517173767,
+          30.211738824895352
+        ],
+        "69": [
+          0.35793590545654297,
+          32.18467797955741
+        ],
+        "70": [
+          0.33615705370903015,
+          53.624981802300184
+        ],
+        "71": [
+          0.32361504435539246,
+          43.42927631578947
+        ],
+        "72": [
+          0.33903831243515015,
+          48.01046935238567
+        ],
+        "73": [
+          0.3669460117816925,
+          32.60238433504231
+        ],
+        "74": [
+          0.2961136996746063,
+          57.477013607944095
+        ],
+        "75": [
+          0.3578709363937378,
+          41.501114813237464
+        ]
+      }
+    },
+    "S": {
+      "sha": "26260099822340675167ab6e66d4df5821d8478ca6e0d3b2ccac33123fbf9654",
+      "boxes": {},
+      "LPIPS": 0.350831401348114,
+      "CD": 99.39989942853173,
+      "D": 47.14611345351932,
+      "views": {
+        "56": [
+          0.3992866277694702,
+          59.33341822117527
+        ],
+        "57": [
+          0.36195945739746094,
+          54.99383223684211
+        ],
+        "58": [
+          0.4344836473464966,
+          23.233963815789473
+        ],
+        "59": [
+          0.30158206820487976,
+          57.88048319851762
+        ],
+        "60": [
+          0.3354009985923767,
+          58.39918799390995
+        ],
+        "61": [
+          0.3221540153026581,
+          38.19679183823981
+        ],
+        "62": [
+          0.27879202365875244,
+          73.4297856383976
+        ],
+        "63": [
+          0.2322593331336975,
+          77.52821594453295
+        ],
+        "64": [
+          0.40534284710884094,
+          30.6391804412042
+        ],
+        "65": [
+          0.34272411465644836,
+          38.0344713291349
+        ],
+        "66": [
+          0.5641289353370667,
+          33.571134868421055
+        ],
+        "67": [
+          0.3028365671634674,
+          31.66097413966304
+        ],
+        "68": [
+          0.38071534037590027,
+          37.39191542668581
+        ],
+        "69": [
+          0.332190603017807,
+          51.57536965366677
+        ],
+        "70": [
+          0.34497159719467163,
+          53.60314456252729
+        ],
+        "71": [
+          0.3231750726699829,
+          43.540296052631575
+        ],
+        "72": [
+          0.31877726316452026,
+          48.96544406324055
+        ],
+        "73": [
+          0.37642982602119446,
+          32.938003170877344
+        ],
+        "74": [
+          0.3069838583469391,
+          55.43582199337992
+        ],
+        "75": [
+          0.35243383049964905,
+          42.57083448154921
+        ]
+      }
+    },
+    "B": {
+      "sha": "648a7d1be0edce2d2719d593f026babd6d6c3cccaf0c8757032e6ded78e6c289",
+      "boxes": {},
+      "LPIPS": 0.3406968340277672,
+      "CD": 100.35059545903309,
+      "D": 41.91928870176616,
+      "views": {
+        "56": [
+          0.35944926738739014,
+          64.11154262430763
+        ],
+        "57": [
+          0.35514065623283386,
+          32.85567434210526
+        ],
+        "58": [
+          0.461847722530365,
+          8.612253289473685
+        ],
+        "59": [
+          0.27039799094200134,
+          59.3628621316324
+        ],
+        "60": [
+          0.30302494764328003,
+          57.536431523236416
+        ],
+        "61": [
+          0.3273681104183197,
+          45.857660869030795
+        ],
+        "62": [
+          0.2566748857498169,
+          71.70801824885945
+        ],
+        "63": [
+          0.22255682945251465,
+          75.479614961743
+        ],
+        "64": [
+          0.411808043718338,
+          32.315169798671775
+        ],
+        "65": [
+          0.34375572204589844,
+          40.86012595293338
+        ],
+        "66": [
+          0.5451917052268982,
+          14.327713815789473
+        ],
+        "67": [
+          0.2881459593772888,
+          33.641399500588385
+        ],
+        "68": [
+          0.37137773633003235,
+          35.76339026551377
+        ],
+        "69": [
+          0.37431612610816956,
+          32.715589957328575
+        ],
+        "70": [
+          0.31558042764663696,
+          60.54738681030718
+        ],
+        "71": [
+          0.32514140009880066,
+          37.21833881578947
+        ],
+        "72": [
+          0.28907036781311035,
+          50.74452658012946
+        ],
+        "73": [
+          0.37499451637268066,
+          29.342969506043197
+        ],
+        "74": [
+          0.2895036041736603,
+          32.71055535123207
+        ],
+        "75": [
+          0.32859066128730774,
+          22.67454969060801
+        ]
+      }
+    },
+    "U": {
+      "sha": "8cb8c48a5d3449d18773c1f9c378685a70baf909da747ab86befc053851ba9db",
+      "boxes": {},
+      "LPIPS": 0.35679593682289124,
+      "CD": 99.7878174421886,
+      "D": 42.82429880563974,
+      "views": {
+        "56": [
+          0.38386303186416626,
+          64.05424333099891
+        ],
+        "57": [
+          0.3762485980987549,
+          31.99424342105263
+        ],
+        "58": [
+          0.45342501997947693,
+          8.949424342105264
+        ],
+        "59": [
+          0.3133068382740021,
+          59.12055019064248
+        ],
+        "60": [
+          0.32670852541923523,
+          57.54368157761183
+        ],
+        "61": [
+          0.3397100865840912,
+          45.87302562841866
+        ],
+        "62": [
+          0.2719982862472534,
+          71.97362664833447
+        ],
+        "63": [
+          0.2455398142337799,
+          81.96872125114996
+        ],
+        "64": [
+          0.41959431767463684,
+          32.68388745731465
+        ],
+        "65": [
+          0.3523310124874115,
+          42.88476411446249
+        ],
+        "66": [
+          0.5544758439064026,
+          13.94736842105263
+        ],
+        "67": [
+          0.2987762987613678,
+          33.566774776843374
+        ],
+        "68": [
+          0.39477694034576416,
+          35.83060894008372
+        ],
+        "69": [
+          0.39575567841529846,
+          31.78773444477523
+        ],
+        "70": [
+          0.3516443371772766,
+          60.65293346920949
+        ],
+        "71": [
+          0.3550221920013428,
+          37.84745065789474
+        ],
+        "72": [
+          0.33690932393074036,
+          50.24935450783433
+        ],
+        "73": [
+          0.3770349323749542,
+          29.719768567134064
+        ],
+        "74": [
+          0.2846333682537079,
+          40.20963589554983
+        ],
+        "75": [
+          0.3041642904281616,
+          25.628178470325924
+        ]
+      }
+    }
+  },
+  "proposals": {
+    "G": {
+      "seconds": 1077.5362873077393,
+      "changed": [
+        "I346_striped_safety_film_on_meeting_tree_window",
+        "I347_striped_safety_film_on_exercise_ball_window",
+        "I36_lounge_window_with_diagonal_braces_behind_striped",
+        "I37_lounge_interior_window_behind_orchid_cabinet",
+        "I348_striped_safety_film_behind_rear_flipchart",
+        "I350_dark_teal_diagonal_brace_rising_behind_striped_so",
+        "I351_crossing_dark_teal_brace_behind_striped_sofa",
+        "I353_dark_teal_rising_brace_behind_yellow_sofa",
+        "I354_dark_teal_descending_brace_behind_yellow_sofa",
+        "I356_dark_teal_diagonal_structural_brace_beside_bookca",
+        "I357_corridor_frosted_door_visible_through_tree_window",
+        "I364_corridor_research_poster_behind_striped_sofa",
+        "I365_corridor_noticeboard_behind_striped_sofa",
+        "I76_long_ceiling_ventilation_grille_above_exit",
+        "I77_short_ceiling_ventilation_grille_above_exit",
+        "I78_large_near_ventilation_grille_over_lounge_tables",
+        "I79_second_ventilation_grille_above_lounge_sofa",
+        "I80_third_ventilation_grille_above_lounge_cabinet",
+        "I81_fourth_ventilation_grille_toward_screen",
+        "I82_near_ventilation_grille_above_orange_seats",
+        "I83_middle_ventilation_grille_above_orange_seats",
+        "I84_far_ventilation_grille_above_small_purple_sofa",
+        "I85_ceiling_ventilation_grille_by_central_opening",
+        "I86_round_white_ceiling_detector_above_meeting_area",
+        "I18_white_closed_folding_wall_left_bank",
+        "I19_white_closed_folding_wall_right_bank",
+        "I20_closed_partition_left_silver_pull",
+        "I21_closed_partition_right_silver_pull",
+        "I26_silver_pull_on_red_chair_partition_face",
+        "I27_silver_pull_on_reverse_red_chair_partition_face",
+        "I28_silver_pull_on_ball_side_partition",
+        "I29_silver_pull_on_reverse_central_panel",
+        "I43_white_exit_door_with_silver_lever",
+        "I44_illuminated_green_emergency_exit_sign",
+        "I45_silver_horizontal_blind_in_white_frame",
+        "I73_white_wall_switch_next_to_exit_door",
+        "I217_striped_turquoise_yellow_and_pink_pillow_lying_fl",
+        "I218_upright_striped_yellow_pink_and_turquoise_pillow",
+        "I216_tan_fleece_throw_over_purple_lounge_sofa",
+        "I296_purple_folded_throw_on_projection_sofa_arm",
+        "I209_magenta_sled_chair_next_to_stool_stack",
+        "I210_magenta_sled_chair_at_aisle_end_of_cubby_shelf",
+        "I211_magenta_sled_chair_facing_yellow_sofa_near_shelf",
+        "I212_magenta_sled_chair_facing_yellow_sofa_near_screen",
+        "I219_magenta_sled_chair_by_dinosaur_pedestal",
+        "I220_magenta_sled_chair_beside_orchid_cabinet",
+        "I221_magenta_sled_chair_in_front_of_red_tub_chair",
+        "I300_magenta_sled_chair_facing_projection_sofa",
+        "I109_meeting_bay_large_circular_plum_rug",
+        "I297_burgundy_rectangular_rug_beneath_projection_sofa",
+        "I112_black_aisle_chair_nearest_closed_wall",
+        "I113_second_black_aisle_conference_chair",
+        "I114_third_black_aisle_conference_chair",
+        "I115_fourth_black_aisle_conference_chair",
+        "I116_fifth_black_aisle_conference_chair",
+        "I117_black_window_conference_chair",
+        "I119_second_black_window_conference_chair",
+        "I120_third_black_window_conference_chair",
+        "I121_fourth_black_window_conference_chair",
+        "I122_fifth_black_window_conference_chair",
+        "I123_black_window_conference_chair_nearest_lounge",
+        "I127_beige_basket_seat_beside_tree",
+        "I128_cream_shag_cover_on_tree_side_basket",
+        "I154_beige_low_basket_stool_with_dark_inset_top",
+        "I167_beige_basket_seat_beside_blue_exercise_ball",
+        "I168_cream_shag_cover_on_ball_side_basket",
+        "I126_large_dark_brown_tree_planter",
+        "I125_tall_indoor_tree_with_long_drooping_leaves",
+        "I306_long_low_blond_open_shelf_beneath_screen",
+        "I307_low_gray_door_cabinet_with_blond_top_at_white_pri",
+        "I308_low_gray_door_cabinet_with_blond_top_at_dark_prin",
+        "I175_round_plush_toy_inside_tall_display_case",
+        "Volume_173_000",
+        "Volume_173_001",
+        "Volume_173_002",
+        "Volume_173_003",
+        "Volume_173_004",
+        "Volume_173_005",
+        "I185_black_spiral_notebook_in_top_cubby",
+        "I186_burgundy_volume_in_top_cubby",
+        "I187_cream_folder_with_dark_spine_in_top_cubby",
+        "Volume_173_033",
+        "Volume_173_034",
+        "Volume_173_035",
+        "Volume_173_100",
+        "Volume_173_101",
+        "Volume_173_102",
+        "Volume_173_103",
+        "Volume_173_104",
+        "Volume_173_105",
+        "Volume_173_110",
+        "Volume_173_111",
+        "Volume_173_112",
+        "Volume_173_113",
+        "Volume_173_114",
+        "Volume_173_115",
+        "Volume_173_116",
+        "Volume_173_200",
+        "Volume_173_201",
+        "Volume_173_202",
+        "Volume_173_203",
+        "Volume_173_204",
+        "Volume_173_205",
+        "Volume_173_210",
+        "Volume_173_211",
+        "Volume_173_212",
+        "Volume_173_213",
+        "Volume_173_214",
+        "Volume_173_215",
+        "I192_white_and_blue_leaning_magazine_file_in_cubby",
+        "Volume_173_221",
+        "Volume_173_222",
+        "Volume_173_223",
+        "Volume_173_224",
+        "Volume_173_225",
+        "Volume_173_226",
+        "I184_blue_coffee_cup_marked_binder_in_top_cubby",
+        "Volume_173_231",
+        "Volume_173_232",
+        "Volume_173_233",
+        "Volume_173_234",
+        "Volume_173_235",
+        "Volume_173_300",
+        "Volume_173_301",
+        "Volume_173_302",
+        "Volume_173_303",
+        "Volume_173_304",
+        "Volume_173_310",
+        "Volume_173_311",
+        "Volume_173_312",
+        "Volume_173_313",
+        "Volume_173_314",
+        "Volume_173_315",
+        "Volume_173_316",
+        "I194_white_magazine_file_with_yellow_band_in_right_cub",
+        "Volume_173_321",
+        "Volume_173_322",
+        "Volume_173_323",
+        "Volume_173_324",
+        "Volume_173_325",
+        "I193_large_gray_publication_marked_6_in_top_cubby",
+        "Volume_173_331",
+        "Volume_173_332",
+        "Volume_173_333",
+        "Volume_173_334",
+        "Volume_173_335",
+        "Volume_173_336",
+        "Volume_173_337",
+        "Volume_242_000",
+        "Volume_242_001",
+        "Volume_242_002",
+        "Volume_242_003",
+        "Volume_242_004",
+        "Volume_242_005",
+        "Volume_242_010",
+        "Volume_242_011",
+        "Volume_242_012",
+        "Volume_242_013",
+        "Volume_242_014",
+        "Volume_242_015",
+        "Volume_242_016",
+        "I272_red_reference_volume_leftmost_in_lower_cubby",
+        "I273_second_red_reference_volume_in_lower_cubby",
+        "I274_third_red_reference_volume_in_lower_cubby",
+        "I275_fourth_red_reference_volume_in_lower_cubby",
+        "I276_fifth_red_reference_volume_in_lower_cubby",
+        "I277_sixth_red_reference_volume_in_lower_cubby",
+        "I278_teal_hardcover_next_to_red_reference_series",
+        "I267_teal_book_in_upper_left_Java_cubby",
+        "I268_dark_Java_hardcover",
+        "I269_black_programming_book_beside_Java",
+        "I270_cream_programming_volume_beside_black_book",
+        "I271_cream_volume_with_red_footer_in_Java_cubby",
+        "Volume_242_035",
+        "Volume_242_100",
+        "Volume_242_101",
+        "Volume_242_102",
+        "Volume_242_103",
+        "Volume_242_104",
+        "Volume_242_105",
+        "Volume_242_106",
+        "Volume_242_107",
+        "Volume_242_110",
+        "Volume_242_111",
+        "Volume_242_112",
+        "Volume_242_113",
+        "Volume_242_114",
+        "Volume_242_115",
+        "Volume_242_116",
+        "Volume_242_120",
+        "Volume_242_121",
+        "Volume_242_122",
+        "Volume_242_123",
+        "Volume_242_124",
+        "Volume_242_125",
+        "Volume_242_126",
+        "Volume_242_127",
+        "Volume_242_130",
+        "Volume_242_131",
+        "Volume_242_132",
+        "Volume_242_133",
+        "Volume_242_134",
+        "Volume_242_135",
+        "Volume_242_136",
+        "Volume_242_137",
+        "Volume_242_200",
+        "Volume_242_201",
+        "Volume_242_202",
+        "Volume_242_203",
+        "Volume_242_204",
+        "Volume_242_205",
+        "Volume_242_206",
+        "Volume_242_207",
+        "Volume_242_210",
+        "Volume_242_211",
+        "Volume_242_212",
+        "Volume_242_213",
+        "Volume_242_214",
+        "Volume_242_215",
+        "Volume_242_220",
+        "Volume_242_221",
+        "Volume_242_222",
+        "Volume_242_223",
+        "Volume_242_224",
+        "Volume_242_225",
+        "Volume_242_226",
+        "I254_bright_red_slim_volume_in_left_upper_cubby",
+        "I255_white_volume_with_black_vertical_title_in_left_cu",
+        "I256_pale_blue_technical_book_in_left_upper_cubby",
+        "I257_white_spiral_bound_book_in_left_upper_cubby",
+        "I258_navy_volume_in_left_upper_cubby",
+        "Volume_242_235",
+        "Volume_242_300",
+        "Volume_242_301",
+        "Volume_242_302",
+        "Volume_242_303",
+        "Volume_242_304",
+        "Volume_242_305",
+        "Volume_242_306",
+        "Volume_242_310",
+        "Volume_242_311",
+        "Volume_242_312",
+        "Volume_242_313",
+        "Volume_242_314",
+        "Volume_242_315",
+        "Volume_242_316",
+        "Volume_242_317",
+        "I260_green_technical_hardcover_below_binder",
+        "I261_burgundy_database_volume_below_binder",
+        "I262_maroon_Principles_of_Artificial_Intelligence_volu",
+        "I263_dark_blue_Information_Modeling_and_Relational_Dat",
+        "I264_blue_National_Database_volume",
+        "I265_green_artificial_intelligence_book_at_end_of_lowe",
+        "I243_cream_Artificial_Intelligence_hardcover",
+        "I244_dark_green_slim_computing_book",
+        "I245_pink_Case_Based_Reasoning_book",
+        "I246_cream_Artificial_Intelligence_paperback_with_purp",
+        "I247_black_Advanced_Prolog_book",
+        "I248_black_The_Art_of_Prolog_book",
+        "I249_black_Prolog_Programming_for_Artificial_Intellige",
+        "I250_red_and_charcoal_artificial_intelligence_book",
+        "I251_black_Algorithms_in_Intelligence_volume_at_shelf_",
+        "I252_large_worn_black_book_lying_across_computing_book",
+        "I253_dark_blue_book_laid_horizontally_in_left_cubby",
+        "I259_thick_white_horizontal_binder_in_lower_computing_",
+        "I266_purple_horizontal_book_over_Java_volumes",
+        "I191_red_edged_publication_in_horizontal_cubby_stack",
+        "I190_blue_gray_publication_in_horizontal_cubby_stack",
+        "I189_large_white_book_below_yellow_cover",
+        "I188_yellow_covered_book_on_horizontal_cubby_stack",
+        "I176_orange_paper_lantern_on_cubby_shelf",
+        "I180_multicolored_upright_paper_ornament_on_cubby_shel",
+        "I124_small_green_plant_in_textured_silver_conference_p",
+        "I145_small_potted_plant_on_partition_side_cabinet",
+        "I178_green_grass_plant_in_black_pot_on_cubby_shelf",
+        "I206_small_spiky_plant_in_black_pot_on_blond_coffee_ta",
+        "I233_tall_pink_orchid_in_patterned_silver_pot",
+        "I234_second_darker_orchid_in_small_pot",
+        "I291_small_green_plant_in_black_pot_on_round_side_tabl",
+        "I304_small_green_plant_in_white_and_black_pot",
+        "I312_green_plant_in_dark_pot_at_left_of_screen",
+        "I313_second_green_plant_in_pale_pot_below_screen",
+        "I318_gray_rolling_flipchart_with_scribbled_paper",
+        "I319_white_flipchart_paper_with_gray_and_green_sketch",
+        "I158_white_pump_bottle_at_left_of_supply_cabinet",
+        "I159_white_pump_bottle_with_burgundy_label",
+        "I160_right_white_pump_bottle_on_supply_cabinet",
+        "I314_clear_pump_bottle_on_presentation_side_cabinet",
+        "I316_white_printed_booklet_on_presentation_cabinet",
+        "I317_loose_red_and_white_papers_in_low_open_shelf",
+        "I331_black_audiovisual_unit_under_lectern_top",
+        "I332_second_black_audiovisual_unit_below_first",
+        "I310_small_white_vessel_with_black_circular_opening",
+        "I311_small_transparent_dish_on_cabinet",
+        "I326_white_spiky_globe_floor_lamp_behind_flipchart",
+        "I338_black_power_lead_trailing_from_left_floor_lamp",
+        "I342_loose_white_floor_cable_at_presentation_station",
+        "I333_black_headphones_hanging_at_lectern"
+      ],
+      "added": [
+        "Gallery_brace_bay_door"
+      ],
+      "flagged": [
+        "I100_recessed_light_in_projector_ceiling_bay",
+        "I109_meeting_bay_large_circular_plum_rug",
+        "I110_white_rectangular_conference_table_toward_closed_",
+        "I111_white_rectangular_conference_table_toward_lounge",
+        "I112_black_aisle_chair_nearest_closed_wall",
+        "I113_second_black_aisle_conference_chair",
+        "I114_third_black_aisle_conference_chair",
+        "I115_fourth_black_aisle_conference_chair",
+        "I116_fifth_black_aisle_conference_chair",
+        "I11_purple_wall_behind_meeting_room_tree_and_boards",
+        "I124_small_green_plant_in_textured_silver_conference_p",
+        "I125_tall_indoor_tree_with_long_drooping_leaves",
+        "I126_large_dark_brown_tree_planter",
+        "I127_beige_basket_seat_beside_tree",
+        "I128_cream_shag_cover_on_tree_side_basket",
+        "I12_purple_wall_behind_beanbags_and_small_sofa",
+        "I13_purple_lounge_wall_behind_striped_pillows",
+        "I151_purple_two_seat_sofa_at_closed_partition",
+        "I154_beige_low_basket_stool_with_dark_inset_top",
+        "I155_single_blond_stacking_stool_near_small_sofa",
+        "I157_light_wood_double_glass_door_supply_cabinet",
+        "I158_white_pump_bottle_at_left_of_supply_cabinet",
+        "I159_white_pump_bottle_with_burgundy_label",
+        "I15_purple_end_wall_around_exit_and_blind",
+        "I160_right_white_pump_bottle_on_supply_cabinet",
+        "I164_white_loose_sheets_on_supply_cabinet",
+        "I165_red_and_blue_stacked_thin_packs_on_cabinet",
+        "I16_projection_wall_with_dark_book_print_at_left",
+        "I173_freestanding_pale_wood_cubby_shelf_across_lounge",
+        "I174_tall_narrow_wood_glass_display_case_beside_cubby_",
+        "I175_round_plush_toy_inside_tall_display_case",
+        "I176_orange_paper_lantern_on_cubby_shelf",
+        "I178_green_grass_plant_in_black_pot_on_cubby_shelf",
+        "I17_projection_wall_with_white_book_print_at_right",
+        "I180_multicolored_upright_paper_ornament_on_cubby_shel",
+        "I182_upper_red_translucent_storage_bin_in_cubby",
+        "I183_lower_red_translucent_storage_bin_in_cubby",
+        "I184_blue_coffee_cup_marked_binder_in_top_cubby",
+        "I18_white_closed_folding_wall_left_bank",
+        "I192_white_and_blue_leaning_magazine_file_in_cubby",
+        "I194_white_magazine_file_with_yellow_band_in_right_cub",
+        "I195_top_blond_wood_stool_beside_cubby_shelf",
+        "I19_white_closed_folding_wall_right_bank",
+        "I1_cream_square_tiled_floor",
+        "I202_bottom_blond_wood_stool_beside_cubby_shelf",
+        "I204_pale_yellow_two_cushion_sofa",
+        "I205_low_rectangular_blond_lounge_coffee_table_with_sh",
+        "I206_small_spiky_plant_in_black_pot_on_blond_coffee_ta",
+        "I207_dark_taupe_shag_rug_at_yellow_sofa",
+        "I208_gray_cylindrical_ottoman_beside_blond_table",
+        "I209_magenta_sled_chair_next_to_stool_stack",
+        "I20_closed_partition_left_silver_pull",
+        "I210_magenta_sled_chair_at_aisle_end_of_cubby_shelf",
+        "I215_purple_lounge_sofa_with_striped_cushions",
+        "I216_tan_fleece_throw_over_purple_lounge_sofa",
+        "I217_striped_turquoise_yellow_and_pink_pillow_lying_fl",
+        "I218_upright_striped_yellow_pink_and_turquoise_pillow",
+        "I21_closed_partition_right_silver_pull",
+        "I220_magenta_sled_chair_beside_orchid_cabinet",
+        "I222_round_blond_pedestal_table_with_green_marker",
+        "I223_second_round_blond_pedestal_table_at_striped_sofa",
+        "I224_plum_circular_mat_under_marker_table",
+        "I225_plum_circular_mat_under_second_lounge_table",
+        "I22_closed_partition_overhead_rail",
+        "I230_low_gray_and_wood_storage_cabinet_behind_lounge_c",
+        "I231_bright_pink_table_lamp_on_storage_cabinet",
+        "I233_tall_pink_orchid_in_patterned_silver_pot",
+        "I234_second_darker_orchid_in_small_pot",
+        "I237_turquoise_box_armchair_near_exit_door",
+        "I239_round_blond_side_table_beside_blue_ball",
+        "I242_pale_wood_bookcase_behind_charcoal_sofa",
+        "I243_cream_Artificial_Intelligence_hardcover",
+        "I245_pink_Case_Based_Reasoning_book",
+        "I248_black_The_Art_of_Prolog_book",
+        "I252_large_worn_black_book_lying_across_computing_book",
+        "I259_thick_white_horizontal_binder_in_lower_computing_",
+        "I280_charcoal_two_seat_sofa_by_bookcase",
+        "I295_purple_sofa_beneath_projection_screen",
+        "I297_burgundy_rectangular_rug_beneath_projection_sofa",
+        "I2_white_slatted_ceiling_meeting_bay",
+        "I300_magenta_sled_chair_facing_projection_sofa",
+        "I304_small_green_plant_in_white_and_black_pot",
+        "I306_long_low_blond_open_shelf_beneath_screen",
+        "I307_low_gray_door_cabinet_with_blond_top_at_white_pri",
+        "I308_low_gray_door_cabinet_with_blond_top_at_dark_prin",
+        "I309_white_cylindrical_container_with_black_middle_ban",
+        "I30_meeting_room_striped_interior_window_behind_tree",
+        "I310_small_white_vessel_with_black_circular_opening",
+        "I311_small_transparent_dish_on_cabinet",
+        "I312_green_plant_in_dark_pot_at_left_of_screen",
+        "I313_second_green_plant_in_pale_pot_below_screen",
+        "I314_clear_pump_bottle_on_presentation_side_cabinet",
+        "I315_yellow_rectangular_box_on_presentation_cabinet",
+        "I316_white_printed_booklet_on_presentation_cabinet",
+        "I317_loose_red_and_white_papers_in_low_open_shelf",
+        "I318_gray_rolling_flipchart_with_scribbled_paper",
+        "I319_white_flipchart_paper_with_gray_and_green_sketch",
+        "I320_tall_gray_metal_leg_stool_with_dark_seat",
+        "I321_tall_black_branched_coat_rack_on_square_base",
+        "I322_red_hanging_object_on_coat_rack",
+        "I323_small_beige_and_pink_hanging_plush_on_coat_rack",
+        "I324_silver_floor_lamp_left_of_coat_rack",
+        "I325_silver_flexible_neck_floor_lamp_right_of_coat_rac",
+        "I326_white_spiky_globe_floor_lamp_behind_flipchart",
+        "I327_orange_floor_beanbag_at_presentation_corner",
+        "I328_high_round_blond_presentation_lectern_on_black_co",
+        "I329_white_rectangular_device_on_lectern",
+        "I330_small_flat_black_device_on_lectern_top",
+        "I331_black_audiovisual_unit_under_lectern_top",
+        "I332_second_black_audiovisual_unit_below_first",
+        "I333_black_headphones_hanging_at_lectern",
+        "I334_separate_slim_black_camera_stand_with_circular_ba",
+        "I335_white_and_black_small_camera_on_stand",
+        "I336_dark_gray_cylindrical_ottoman_by_lectern",
+        "I342_loose_white_floor_cable_at_presentation_station",
+        "I34_meeting_room_window_behind_small_purple_sofa",
+        "I350_dark_teal_diagonal_brace_rising_behind_striped_so",
+        "I351_crossing_dark_teal_brace_behind_striped_sofa",
+        "I357_corridor_frosted_door_visible_through_tree_window",
+        "I364_corridor_research_poster_behind_striped_sofa",
+        "I365_corridor_noticeboard_behind_striped_sofa",
+        "I36_lounge_window_with_diagonal_braces_behind_striped",
+        "I37_lounge_interior_window_behind_orchid_cabinet",
+        "I391_black_door_lever_hardware_at_exit",
+        "I3_white_slatted_ceiling_projection_bay",
+        "I43_white_exit_door_with_silver_lever",
+        "I44_illuminated_green_emergency_exit_sign",
+        "I45_silver_horizontal_blind_in_white_frame",
+        "I46_white_radiator_below_tree_window",
+        "I55_large_white_retractable_projection_screen",
+        "I56_white_roller_housing_above_projection_screen",
+        "I58_high_white_speaker_at_white_print_end_of_screen",
+        "I63_round_wall_clock_over_exit",
+        "I69_white_square_wall_switch_left_of_blind",
+        "I70_white_double_switch_below_blind_side_switch",
+        "I71_low_white_electrical_outlet_beside_blind",
+        "I72_white_square_wall_plate_high_beside_blind",
+        "I73_white_wall_switch_next_to_exit_door",
+        "I74_low_white_outlet_next_to_exit_door",
+        "I76_long_ceiling_ventilation_grille_above_exit",
+        "I77_short_ceiling_ventilation_grille_above_exit",
+        "I78_large_near_ventilation_grille_over_lounge_tables",
+        "I86_round_white_ceiling_detector_above_meeting_area",
+        "I88_white_tiered_ceiling_fixture_in_lounge_aisle",
+        "I99_recessed_light_near_projection_wall",
+        "I9_white_ceiling_bulkhead_over_closed_partition"
+      ],
+      "nodes": 579,
+      "review": "66ae8873f3fff55dbafbb8b9f5ada0866337413684f2602665cca0c86c21670c"
+    },
+    "S": {
+      "seconds": 1022.158793926239,
+      "changed": [
+        "I216_tan_fleece_throw_over_purple_lounge_sofa",
+        "I296_purple_folded_throw_on_projection_sofa_arm",
+        "I209_magenta_sled_chair_next_to_stool_stack",
+        "I210_magenta_sled_chair_at_aisle_end_of_cubby_shelf",
+        "I211_magenta_sled_chair_facing_yellow_sofa_near_shelf",
+        "I212_magenta_sled_chair_facing_yellow_sofa_near_screen",
+        "I219_magenta_sled_chair_by_dinosaur_pedestal",
+        "I220_magenta_sled_chair_beside_orchid_cabinet",
+        "I221_magenta_sled_chair_in_front_of_red_tub_chair",
+        "I300_magenta_sled_chair_facing_projection_sofa",
+        "I229_purple_plush_dinosaur_with_green_belly",
+        "I112_black_aisle_chair_nearest_closed_wall",
+        "I113_second_black_aisle_conference_chair",
+        "I114_third_black_aisle_conference_chair",
+        "I115_fourth_black_aisle_conference_chair",
+        "I116_fifth_black_aisle_conference_chair",
+        "I117_black_window_conference_chair",
+        "I119_second_black_window_conference_chair",
+        "I120_third_black_window_conference_chair",
+        "I121_fourth_black_window_conference_chair",
+        "I122_fifth_black_window_conference_chair",
+        "I123_black_window_conference_chair_nearest_lounge",
+        "I148_black_woven_strap_chair_with_pale_wooden_frame",
+        "I125_tall_indoor_tree_with_long_drooping_leaves",
+        "I149_red_rounded_tub_chair_on_meeting_side_of_divider",
+        "I150_red_rounded_tub_chair_on_lounge_side_of_divider",
+        "Volume_173_000",
+        "Volume_173_001",
+        "Volume_173_002",
+        "Volume_173_003",
+        "Volume_173_004",
+        "Volume_173_005",
+        "I185_black_spiral_notebook_in_top_cubby",
+        "I186_burgundy_volume_in_top_cubby",
+        "I187_cream_folder_with_dark_spine_in_top_cubby",
+        "Volume_173_033",
+        "Volume_173_034",
+        "Volume_173_035",
+        "Volume_173_100",
+        "Volume_173_101",
+        "Volume_173_102",
+        "Volume_173_103",
+        "Volume_173_104",
+        "Volume_173_105",
+        "Volume_173_110",
+        "Volume_173_111",
+        "Volume_173_112",
+        "Volume_173_113",
+        "Volume_173_114",
+        "Volume_173_115",
+        "Volume_173_116",
+        "Volume_173_200",
+        "Volume_173_201",
+        "Volume_173_202",
+        "Volume_173_203",
+        "Volume_173_204",
+        "Volume_173_205",
+        "Volume_173_210",
+        "Volume_173_211",
+        "Volume_173_212",
+        "Volume_173_213",
+        "Volume_173_214",
+        "Volume_173_215",
+        "I192_white_and_blue_leaning_magazine_file_in_cubby",
+        "Volume_173_221",
+        "Volume_173_222",
+        "Volume_173_223",
+        "Volume_173_224",
+        "Volume_173_225",
+        "Volume_173_226",
+        "I184_blue_coffee_cup_marked_binder_in_top_cubby",
+        "Volume_173_231",
+        "Volume_173_232",
+        "Volume_173_233",
+        "Volume_173_234",
+        "Volume_173_235",
+        "Volume_173_300",
+        "Volume_173_301",
+        "Volume_173_302",
+        "Volume_173_303",
+        "Volume_173_304",
+        "Volume_173_310",
+        "Volume_173_311",
+        "Volume_173_312",
+        "Volume_173_313",
+        "Volume_173_314",
+        "Volume_173_315",
+        "Volume_173_316",
+        "I194_white_magazine_file_with_yellow_band_in_right_cub",
+        "Volume_173_321",
+        "Volume_173_322",
+        "Volume_173_323",
+        "Volume_173_324",
+        "Volume_173_325",
+        "I193_large_gray_publication_marked_6_in_top_cubby",
+        "Volume_173_331",
+        "Volume_173_332",
+        "Volume_173_333",
+        "Volume_173_334",
+        "Volume_173_335",
+        "Volume_173_336",
+        "Volume_173_337",
+        "Volume_242_000",
+        "Volume_242_001",
+        "Volume_242_002",
+        "Volume_242_003",
+        "Volume_242_004",
+        "Volume_242_005",
+        "Volume_242_010",
+        "Volume_242_011",
+        "Volume_242_012",
+        "Volume_242_013",
+        "Volume_242_014",
+        "Volume_242_015",
+        "Volume_242_016",
+        "I272_red_reference_volume_leftmost_in_lower_cubby",
+        "I273_second_red_reference_volume_in_lower_cubby",
+        "I274_third_red_reference_volume_in_lower_cubby",
+        "I275_fourth_red_reference_volume_in_lower_cubby",
+        "I276_fifth_red_reference_volume_in_lower_cubby",
+        "I277_sixth_red_reference_volume_in_lower_cubby",
+        "I278_teal_hardcover_next_to_red_reference_series",
+        "I267_teal_book_in_upper_left_Java_cubby",
+        "I268_dark_Java_hardcover",
+        "I269_black_programming_book_beside_Java",
+        "I270_cream_programming_volume_beside_black_book",
+        "I271_cream_volume_with_red_footer_in_Java_cubby",
+        "Volume_242_035",
+        "Volume_242_100",
+        "Volume_242_101",
+        "Volume_242_102",
+        "Volume_242_103",
+        "Volume_242_104",
+        "Volume_242_105",
+        "Volume_242_106",
+        "Volume_242_107",
+        "Volume_242_110",
+        "Volume_242_111",
+        "Volume_242_112",
+        "Volume_242_113",
+        "Volume_242_114",
+        "Volume_242_115",
+        "Volume_242_116",
+        "Volume_242_120",
+        "Volume_242_121",
+        "Volume_242_122",
+        "Volume_242_123",
+        "Volume_242_124",
+        "Volume_242_125",
+        "Volume_242_126",
+        "Volume_242_127",
+        "Volume_242_130",
+        "Volume_242_131",
+        "Volume_242_132",
+        "Volume_242_133",
+        "Volume_242_134",
+        "Volume_242_135",
+        "Volume_242_136",
+        "Volume_242_137",
+        "Volume_242_200",
+        "Volume_242_201",
+        "Volume_242_202",
+        "Volume_242_203",
+        "Volume_242_204",
+        "Volume_242_205",
+        "Volume_242_206",
+        "Volume_242_207",
+        "Volume_242_210",
+        "Volume_242_211",
+        "Volume_242_212",
+        "Volume_242_213",
+        "Volume_242_214",
+        "Volume_242_215",
+        "Volume_242_220",
+        "Volume_242_221",
+        "Volume_242_222",
+        "Volume_242_223",
+        "Volume_242_224",
+        "Volume_242_225",
+        "Volume_242_226",
+        "I254_bright_red_slim_volume_in_left_upper_cubby",
+        "I255_white_volume_with_black_vertical_title_in_left_cu",
+        "I256_pale_blue_technical_book_in_left_upper_cubby",
+        "I257_white_spiral_bound_book_in_left_upper_cubby",
+        "I258_navy_volume_in_left_upper_cubby",
+        "Volume_242_235",
+        "Volume_242_300",
+        "Volume_242_301",
+        "Volume_242_302",
+        "Volume_242_303",
+        "Volume_242_304",
+        "Volume_242_305",
+        "Volume_242_306",
+        "Volume_242_310",
+        "Volume_242_311",
+        "Volume_242_312",
+        "Volume_242_313",
+        "Volume_242_314",
+        "Volume_242_315",
+        "Volume_242_316",
+        "Volume_242_317",
+        "I260_green_technical_hardcover_below_binder",
+        "I261_burgundy_database_volume_below_binder",
+        "I262_maroon_Principles_of_Artificial_Intelligence_volu",
+        "I263_dark_blue_Information_Modeling_and_Relational_Dat",
+        "I264_blue_National_Database_volume",
+        "I265_green_artificial_intelligence_book_at_end_of_lowe",
+        "I243_cream_Artificial_Intelligence_hardcover",
+        "I244_dark_green_slim_computing_book",
+        "I245_pink_Case_Based_Reasoning_book",
+        "I246_cream_Artificial_Intelligence_paperback_with_purp",
+        "I247_black_Advanced_Prolog_book",
+        "I248_black_The_Art_of_Prolog_book",
+        "I249_black_Prolog_Programming_for_Artificial_Intellige",
+        "I250_red_and_charcoal_artificial_intelligence_book",
+        "I251_black_Algorithms_in_Intelligence_volume_at_shelf_",
+        "I124_small_green_plant_in_textured_silver_conference_p",
+        "I145_small_potted_plant_on_partition_side_cabinet",
+        "I178_green_grass_plant_in_black_pot_on_cubby_shelf",
+        "I206_small_spiky_plant_in_black_pot_on_blond_coffee_ta",
+        "I233_tall_pink_orchid_in_patterned_silver_pot",
+        "I234_second_darker_orchid_in_small_pot",
+        "I291_small_green_plant_in_black_pot_on_round_side_tabl",
+        "I304_small_green_plant_in_white_and_black_pot",
+        "I312_green_plant_in_dark_pot_at_left_of_screen",
+        "I313_second_green_plant_in_pale_pot_below_screen",
+        "I310_small_white_vessel_with_black_circular_opening",
+        "I311_small_transparent_dish_on_cabinet"
+      ],
+      "added": [],
+      "flagged": [
+        "I100_recessed_light_in_projector_ceiling_bay",
+        "I109_meeting_bay_large_circular_plum_rug",
+        "I110_white_rectangular_conference_table_toward_closed_",
+        "I111_white_rectangular_conference_table_toward_lounge",
+        "I112_black_aisle_chair_nearest_closed_wall",
+        "I113_second_black_aisle_conference_chair",
+        "I114_third_black_aisle_conference_chair",
+        "I115_fourth_black_aisle_conference_chair",
+        "I116_fifth_black_aisle_conference_chair",
+        "I11_purple_wall_behind_meeting_room_tree_and_boards",
+        "I124_small_green_plant_in_textured_silver_conference_p",
+        "I125_tall_indoor_tree_with_long_drooping_leaves",
+        "I126_large_dark_brown_tree_planter",
+        "I127_beige_basket_seat_beside_tree",
+        "I128_cream_shag_cover_on_tree_side_basket",
+        "I12_purple_wall_behind_beanbags_and_small_sofa",
+        "I13_purple_lounge_wall_behind_striped_pillows",
+        "I151_purple_two_seat_sofa_at_closed_partition",
+        "I154_beige_low_basket_stool_with_dark_inset_top",
+        "I155_single_blond_stacking_stool_near_small_sofa",
+        "I157_light_wood_double_glass_door_supply_cabinet",
+        "I158_white_pump_bottle_at_left_of_supply_cabinet",
+        "I159_white_pump_bottle_with_burgundy_label",
+        "I15_purple_end_wall_around_exit_and_blind",
+        "I160_right_white_pump_bottle_on_supply_cabinet",
+        "I164_white_loose_sheets_on_supply_cabinet",
+        "I165_red_and_blue_stacked_thin_packs_on_cabinet",
+        "I16_projection_wall_with_dark_book_print_at_left",
+        "I173_freestanding_pale_wood_cubby_shelf_across_lounge",
+        "I174_tall_narrow_wood_glass_display_case_beside_cubby_",
+        "I175_round_plush_toy_inside_tall_display_case",
+        "I176_orange_paper_lantern_on_cubby_shelf",
+        "I178_green_grass_plant_in_black_pot_on_cubby_shelf",
+        "I17_projection_wall_with_white_book_print_at_right",
+        "I180_multicolored_upright_paper_ornament_on_cubby_shel",
+        "I182_upper_red_translucent_storage_bin_in_cubby",
+        "I183_lower_red_translucent_storage_bin_in_cubby",
+        "I184_blue_coffee_cup_marked_binder_in_top_cubby",
+        "I18_white_closed_folding_wall_left_bank",
+        "I192_white_and_blue_leaning_magazine_file_in_cubby",
+        "I194_white_magazine_file_with_yellow_band_in_right_cub",
+        "I195_top_blond_wood_stool_beside_cubby_shelf",
+        "I19_white_closed_folding_wall_right_bank",
+        "I1_cream_square_tiled_floor",
+        "I202_bottom_blond_wood_stool_beside_cubby_shelf",
+        "I204_pale_yellow_two_cushion_sofa",
+        "I205_low_rectangular_blond_lounge_coffee_table_with_sh",
+        "I206_small_spiky_plant_in_black_pot_on_blond_coffee_ta",
+        "I207_dark_taupe_shag_rug_at_yellow_sofa",
+        "I208_gray_cylindrical_ottoman_beside_blond_table",
+        "I209_magenta_sled_chair_next_to_stool_stack",
+        "I20_closed_partition_left_silver_pull",
+        "I210_magenta_sled_chair_at_aisle_end_of_cubby_shelf",
+        "I215_purple_lounge_sofa_with_striped_cushions",
+        "I216_tan_fleece_throw_over_purple_lounge_sofa",
+        "I217_striped_turquoise_yellow_and_pink_pillow_lying_fl",
+        "I218_upright_striped_yellow_pink_and_turquoise_pillow",
+        "I21_closed_partition_right_silver_pull",
+        "I220_magenta_sled_chair_beside_orchid_cabinet",
+        "I222_round_blond_pedestal_table_with_green_marker",
+        "I223_second_round_blond_pedestal_table_at_striped_sofa",
+        "I224_plum_circular_mat_under_marker_table",
+        "I225_plum_circular_mat_under_second_lounge_table",
+        "I22_closed_partition_overhead_rail",
+        "I230_low_gray_and_wood_storage_cabinet_behind_lounge_c",
+        "I231_bright_pink_table_lamp_on_storage_cabinet",
+        "I233_tall_pink_orchid_in_patterned_silver_pot",
+        "I234_second_darker_orchid_in_small_pot",
+        "I237_turquoise_box_armchair_near_exit_door",
+        "I239_round_blond_side_table_beside_blue_ball",
+        "I242_pale_wood_bookcase_behind_charcoal_sofa",
+        "I243_cream_Artificial_Intelligence_hardcover",
+        "I245_pink_Case_Based_Reasoning_book",
+        "I248_black_The_Art_of_Prolog_book",
+        "I252_large_worn_black_book_lying_across_computing_book",
+        "I259_thick_white_horizontal_binder_in_lower_computing_",
+        "I280_charcoal_two_seat_sofa_by_bookcase",
+        "I295_purple_sofa_beneath_projection_screen",
+        "I297_burgundy_rectangular_rug_beneath_projection_sofa",
+        "I2_white_slatted_ceiling_meeting_bay",
+        "I300_magenta_sled_chair_facing_projection_sofa",
+        "I304_small_green_plant_in_white_and_black_pot",
+        "I306_long_low_blond_open_shelf_beneath_screen",
+        "I307_low_gray_door_cabinet_with_blond_top_at_white_pri",
+        "I308_low_gray_door_cabinet_with_blond_top_at_dark_prin",
+        "I309_white_cylindrical_container_with_black_middle_ban",
+        "I30_meeting_room_striped_interior_window_behind_tree",
+        "I310_small_white_vessel_with_black_circular_opening",
+        "I311_small_transparent_dish_on_cabinet",
+        "I312_green_plant_in_dark_pot_at_left_of_screen",
+        "I313_second_green_plant_in_pale_pot_below_screen",
+        "I314_clear_pump_bottle_on_presentation_side_cabinet",
+        "I315_yellow_rectangular_box_on_presentation_cabinet",
+        "I316_white_printed_booklet_on_presentation_cabinet",
+        "I317_loose_red_and_white_papers_in_low_open_shelf",
+        "I318_gray_rolling_flipchart_with_scribbled_paper",
+        "I319_white_flipchart_paper_with_gray_and_green_sketch",
+        "I320_tall_gray_metal_leg_stool_with_dark_seat",
+        "I321_tall_black_branched_coat_rack_on_square_base",
+        "I322_red_hanging_object_on_coat_rack",
+        "I323_small_beige_and_pink_hanging_plush_on_coat_rack",
+        "I324_silver_floor_lamp_left_of_coat_rack",
+        "I325_silver_flexible_neck_floor_lamp_right_of_coat_rac",
+        "I326_white_spiky_globe_floor_lamp_behind_flipchart",
+        "I327_orange_floor_beanbag_at_presentation_corner",
+        "I328_high_round_blond_presentation_lectern_on_black_co",
+        "I329_white_rectangular_device_on_lectern",
+        "I330_small_flat_black_device_on_lectern_top",
+        "I331_black_audiovisual_unit_under_lectern_top",
+        "I332_second_black_audiovisual_unit_below_first",
+        "I333_black_headphones_hanging_at_lectern",
+        "I334_separate_slim_black_camera_stand_with_circular_ba",
+        "I335_white_and_black_small_camera_on_stand",
+        "I336_dark_gray_cylindrical_ottoman_by_lectern",
+        "I342_loose_white_floor_cable_at_presentation_station",
+        "I34_meeting_room_window_behind_small_purple_sofa",
+        "I350_dark_teal_diagonal_brace_rising_behind_striped_so",
+        "I351_crossing_dark_teal_brace_behind_striped_sofa",
+        "I357_corridor_frosted_door_visible_through_tree_window",
+        "I364_corridor_research_poster_behind_striped_sofa",
+        "I365_corridor_noticeboard_behind_striped_sofa",
+        "I36_lounge_window_with_diagonal_braces_behind_striped",
+        "I37_lounge_interior_window_behind_orchid_cabinet",
+        "I391_black_door_lever_hardware_at_exit",
+        "I3_white_slatted_ceiling_projection_bay",
+        "I43_white_exit_door_with_silver_lever",
+        "I44_illuminated_green_emergency_exit_sign",
+        "I45_silver_horizontal_blind_in_white_frame",
+        "I46_white_radiator_below_tree_window",
+        "I55_large_white_retractable_projection_screen",
+        "I56_white_roller_housing_above_projection_screen",
+        "I58_high_white_speaker_at_white_print_end_of_screen",
+        "I63_round_wall_clock_over_exit",
+        "I69_white_square_wall_switch_left_of_blind",
+        "I70_white_double_switch_below_blind_side_switch",
+        "I71_low_white_electrical_outlet_beside_blind",
+        "I72_white_square_wall_plate_high_beside_blind",
+        "I73_white_wall_switch_next_to_exit_door",
+        "I74_low_white_outlet_next_to_exit_door",
+        "I76_long_ceiling_ventilation_grille_above_exit",
+        "I77_short_ceiling_ventilation_grille_above_exit",
+        "I78_large_near_ventilation_grille_over_lounge_tables",
+        "I86_round_white_ceiling_detector_above_meeting_area",
+        "I88_white_tiered_ceiling_fixture_in_lounge_aisle",
+        "I99_recessed_light_near_projection_wall",
+        "I9_white_ceiling_bulkhead_over_closed_partition"
+      ],
+      "nodes": 579,
+      "review": "66ae8873f3fff55dbafbb8b9f5ada0866337413684f2602665cca0c86c21670c"
+    },
+    "B": {
+      "seconds": 1053.7455139160156,
+      "changed": [
+        "I1_cream_square_tiled_floor",
+        "I2_white_slatted_ceiling_meeting_bay",
+        "I3_white_slatted_ceiling_projection_bay",
+        "I4_transverse_ceiling_beam_over_central_opening",
+        "I7_projection_bay_soffit_above_purple_sofa",
+        "I8_projection_bay_soffit_above_yellow_sofa",
+        "I9_white_ceiling_bulkhead_over_closed_partition",
+        "I10_projection_end_overhead_beam",
+        "I30_meeting_room_striped_interior_window_behind_tree",
+        "I346_striped_safety_film_on_meeting_tree_window",
+        "I31_meeting_room_broad_interior_window_behind_whiteboard",
+        "I34_meeting_room_window_behind_small_purple_sofa",
+        "I33_meeting_room_window_beside_flat_orange_cushion",
+        "I32_meeting_room_striped_window_beside_blue_ball",
+        "I347_striped_safety_film_on_exercise_ball_window",
+        "I35_lounge_interior_window_behind_plush_dinosaur",
+        "I36_lounge_window_with_diagonal_braces_behind_striped_sofa",
+        "I37_lounge_interior_window_behind_orchid_cabinet",
+        "I39_lounge_window_beside_tall_display_cabinet",
+        "I38_lounge_interior_window_behind_yellow_sofa",
+        "I40_lounge_interior_window_behind_charcoal_sofa",
+        "I42_rear_lounge_window_behind_long_gray_sofa",
+        "I41_striped_lounge_window_behind_rear_flipchart",
+        "I348_striped_safety_film_behind_rear_flipchart",
+        "I350_dark_teal_diagonal_brace_rising_behind_striped_sofa",
+        "I351_crossing_dark_teal_brace_behind_striped_sofa",
+        "I353_dark_teal_rising_brace_behind_yellow_sofa",
+        "I354_dark_teal_descending_brace_behind_yellow_sofa",
+        "I356_dark_teal_diagonal_structural_brace_beside_bookcase",
+        "I357_corridor_frosted_door_visible_through_tree_window",
+        "I358_corridor_frosted_door_behind_orange_cushion",
+        "I359_corridor_frosted_door_behind_small_purple_sofa",
+        "I360_corridor_frosted_door_behind_plush_pedestal",
+        "I361_corridor_glazed_door_behind_yellow_sofa",
+        "I362_corridor_frosted_door_behind_long_gray_sofa",
+        "glazed office",
+        "access door",
+        "I364_corridor_research_poster_behind_striped_sofa",
+        "I365_corridor_noticeboard_behind_striped_sofa",
+        "I43_white_exit_door_with_silver_lever",
+        "I44_illuminated_green_emergency_exit_sign",
+        "I16_projection_wall_with_dark_book_print_at_left",
+        "I17_projection_wall_with_white_book_print_at_right",
+        "I55_large_white_retractable_projection_screen",
+        "I18_white_closed_folding_wall_left_bank",
+        "I19_white_closed_folding_wall_right_bank",
+        "I22_closed_partition_overhead_rail",
+        "I25_central_partition_ceiling_track",
+        "I20_closed_partition_left_silver_pull",
+        "I21_closed_partition_right_silver_pull",
+        "I26_silver_pull_on_red_chair_partition_face",
+        "I27_silver_pull_on_reverse_red_chair_partition_face",
+        "I28_silver_pull_on_ball_side_partition",
+        "I29_silver_pull_on_reverse_central_panel",
+        "I76_long_ceiling_ventilation_grille_above_exit",
+        "I77_short_ceiling_ventilation_grille_above_exit",
+        "I78_large_near_ventilation_grille_over_lounge_tables",
+        "I79_second_ventilation_grille_above_lounge_sofa",
+        "I80_third_ventilation_grille_above_lounge_cabinet",
+        "I81_fourth_ventilation_grille_toward_screen",
+        "I82_near_ventilation_grille_above_orange_seats",
+        "I83_middle_ventilation_grille_above_orange_seats",
+        "I84_far_ventilation_grille_above_small_purple_sofa",
+        "I85_ceiling_ventilation_grille_by_central_opening",
+        "I86_round_white_ceiling_detector_above_meeting_area",
+        "I87_round_ceiling_detector_by_projector",
+        "I88_white_tiered_ceiling_fixture_in_lounge_aisle",
+        "I89_white_tiered_ceiling_fixture_by_central_opening",
+        "I90_second_small_tiered_ceiling_fixture_near_partition",
+        "I91_recessed_ceiling_light_near_closed_partition_center",
+        "I92_recessed_ceiling_light_above_meeting_rug",
+        "I99_recessed_light_near_projection_wall",
+        "I101_second_recessed_light_in_projector_ceiling_bay",
+        "I108_recessed_light_over_central_lounge_aisle",
+        "Downlight 0.4",
+        "Downlight 1.4",
+        "Downlight 1.6",
+        "I109_meeting_bay_large_circular_plum_rug",
+        "I297_burgundy_rectangular_rug_beneath_projection_sofa",
+        "I112_black_aisle_chair_nearest_closed_wall",
+        "I113_second_black_aisle_conference_chair",
+        "I114_third_black_aisle_conference_chair",
+        "I115_fourth_black_aisle_conference_chair",
+        "I116_fifth_black_aisle_conference_chair",
+        "Black chair aisle end",
+        "I117_black_window_chair_with_purple_garment",
+        "I119_second_black_window_conference_chair",
+        "I120_third_black_window_conference_chair",
+        "I121_fourth_black_window_conference_chair",
+        "I122_fifth_black_window_conference_chair",
+        "I123_black_window_conference_chair_nearest_lounge",
+        "I152_red_cushion_on_small_purple_sofa",
+        "I153_small_dark_cushion_with_white_edge_on_purple_sofa",
+        "I214_blue_green_striped_pillow_on_turquoise_armchair",
+        "I217_striped_turquoise_yellow_and_pink_pillow_lying_flat",
+        "I218_upright_striped_yellow_pink_and_turquoise_pillow",
+        "I238_white_gray_patterned_cushion_in_turquoise_armchair",
+        "I281_black_and_white_curved_pattern_pillow_on_charcoal_sofa",
+        "I282_upright_brown_pillow_on_charcoal_sofa",
+        "I283_flat_brown_cushion_on_charcoal_sofa",
+        "I285_white_line_patterned_cushion_in_dark_armchair",
+        "I293_cream_patterned_pillow_on_long_gray_sofa",
+        "I294_black_and_white_swirl_pillow_on_long_gray_sofa",
+        "I203_black_and_white_patterned_cushion_on_floor_by_stools",
+        "I209_magenta_sled_chair_next_to_stool_stack",
+        "I210_magenta_sled_chair_at_aisle_end_of_cubby_shelf",
+        "I211_magenta_sled_chair_facing_yellow_sofa_near_shelf",
+        "I212_magenta_sled_chair_facing_yellow_sofa_near_screen",
+        "I219_magenta_sled_chair_by_dinosaur_pedestal",
+        "I220_magenta_sled_chair_beside_orchid_cabinet",
+        "I221_magenta_sled_chair_in_front_of_red_tub_chair",
+        "I300_magenta_sled_chair_facing_projection_sofa",
+        "I226_white_marker_with_green_cap",
+        "I127_beige_basket_seat_beside_tree",
+        "I128_cream_shag_cover_on_tree_side_basket",
+        "I168_cream_shag_cover_on_ball_side_basket",
+        "I124_small_green_plant_in_textured_silver_conference_pot",
+        "I145_small_potted_plant_on_partition_side_cabinet",
+        "I178_green_grass_plant_in_black_pot_on_cubby_shelf",
+        "I206_small_spiky_plant_in_black_pot_on_blond_coffee_table",
+        "I291_small_green_plant_in_black_pot_on_round_side_table",
+        "I304_small_green_plant_in_white_and_black_pot",
+        "I312_green_plant_in_dark_pot_at_left_of_screen",
+        "I313_second_green_plant_in_pale_pot_below_screen",
+        "I126_large_dark_brown_tree_planter",
+        "I125_tall_indoor_tree_with_long_drooping_leaves",
+        "I243_cream_Artificial_Intelligence_hardcover",
+        "I244_dark_green_slim_computing_book",
+        "I245_pink_Case_Based_Reasoning_book",
+        "I246_cream_Artificial_Intelligence_paperback_with_purple_ban",
+        "I247_black_Advanced_Prolog_book",
+        "I248_black_The_Art_of_Prolog_book",
+        "I249_black_Prolog_Programming_for_Artificial_Intelligence_bo",
+        "I250_red_and_charcoal_artificial_intelligence_book",
+        "I251_black_Algorithms_in_Intelligence_volume_at_shelf_edge",
+        "I254_bright_red_slim_volume_in_left_upper_cubby",
+        "I255_white_volume_with_black_vertical_title_in_left_cubby",
+        "I256_pale_blue_technical_book_in_left_upper_cubby",
+        "I257_white_spiral_bound_book_in_left_upper_cubby",
+        "I258_navy_volume_in_left_upper_cubby",
+        "I260_green_technical_hardcover_below_binder",
+        "I261_burgundy_database_volume_below_binder",
+        "I262_maroon_Principles_of_Artificial_Intelligence_volume",
+        "I263_dark_blue_Information_Modeling_and_Relational_Databases",
+        "I264_blue_National_Database_volume",
+        "I265_green_artificial_intelligence_book_at_end_of_lower_row",
+        "I267_teal_book_in_upper_left_Java_cubby",
+        "I268_dark_Java_hardcover",
+        "I269_black_programming_book_beside_Java",
+        "I270_cream_programming_volume_beside_black_book",
+        "I271_cream_volume_with_red_footer_in_Java_cubby",
+        "I272_red_reference_volume_leftmost_in_lower_cubby",
+        "I273_second_red_reference_volume_in_lower_cubby",
+        "I274_third_red_reference_volume_in_lower_cubby",
+        "I275_fourth_red_reference_volume_in_lower_cubby",
+        "I276_fifth_red_reference_volume_in_lower_cubby",
+        "I277_sixth_red_reference_volume_in_lower_cubby",
+        "I278_teal_hardcover_next_to_red_reference_series",
+        "I252_large_worn_black_book_lying_across_computing_books",
+        "I253_dark_blue_book_laid_horizontally_in_left_cubby",
+        "I259_thick_white_horizontal_binder_in_lower_computing_cubby",
+        "I266_purple_horizontal_book_over_Java_volumes",
+        "I279_loose_dark_books_on_top_of_pale_bookcase",
+        "I182_upper_red_translucent_storage_bin_in_cubby",
+        "I183_lower_red_translucent_storage_bin_in_cubby",
+        "I194_white_magazine_file_with_yellow_band_in_right_cubby",
+        "I193_large_gray_publication_marked_6_in_top_cubby",
+        "I184_blue_coffee_cup_marked_binder_in_top_cubby",
+        "I185_black_spiral_notebook_in_top_cubby",
+        "I186_burgundy_volume_in_top_cubby",
+        "I187_cream_folder_with_dark_spine_in_top_cubby",
+        "I192_white_and_blue_leaning_magazine_file_in_cubby",
+        "I188_yellow_covered_book_on_horizontal_cubby_stack",
+        "I189_large_white_book_below_yellow_cover",
+        "I190_blue_gray_publication_in_horizontal_cubby_stack",
+        "I191_red_edged_publication_in_horizontal_cubby_stack",
+        "I181_small_reddish_brown_ceramic_bowl_in_top_cubby",
+        "Archive 0-0",
+        "Archive 1-0",
+        "Archive 0-1",
+        "Archive 1-1",
+        "Archive 0-2",
+        "Archive 1-2",
+        "Archive 0-3",
+        "I176_orange_paper_lantern_on_cubby_shelf",
+        "I177_small_stack_of_yellow_books_atop_cubby_shelf",
+        "I179_rolled_red_and_black_sheet_on_cubby_shelf",
+        "I180_multicolored_upright_paper_ornament_on_cubby_shelf",
+        "I175_round_plush_toy_inside_tall_display_case",
+        "I326_white_spiky_globe_floor_lamp_behind_flipchart",
+        "I331_black_audiovisual_unit_under_lectern_top",
+        "I332_second_black_audiovisual_unit_below_first",
+        "I320_tall_gray_metal_leg_stool_with_dark_seat",
+        "I233_tall_pink_orchid_in_patterned_silver_pot",
+        "I234_second_darker_orchid_in_small_pot",
+        "I329_white_rectangular_device_on_lectern",
+        "I333_black_headphones_hanging_at_lectern",
+        "I399_brown_floor_threshold_at_frosted_corridor_door",
+        "I400_light_gray_metal_door_handle_seen_through_lounge_window"
+      ],
+      "added": [
+        "AV shelf cable bundle",
+        "Blue headband 00",
+        "Blue headband 01",
+        "Blue headband 02",
+        "Blue headband 03",
+        "Blue headband 04",
+        "Document camera mounting plate",
+        "Filed reports 00",
+        "Filed reports 01",
+        "Filed reports 02",
+        "Filed reports 03",
+        "Filed reports 04",
+        "Filed reports 05",
+        "Filed reports 06",
+        "Filed reports 07",
+        "Filed reports 08",
+        "Filed reports 09",
+        "Filed reports 10",
+        "Leaning files 00",
+        "Leaning files 01",
+        "Leaning files 02",
+        "Leaning files 03",
+        "Leaning files 04",
+        "Leaning files 05",
+        "Leaning files 06",
+        "Leaning files 07",
+        "Leaning files 08",
+        "Lectern lead 1",
+        "Lectern lead 2",
+        "Lectern lead 3",
+        "Lectern lead 4",
+        "Lectern lead 5",
+        "Lectern lead 6",
+        "Lounge corridor glazed leaf",
+        "Open cupboard paper stack 0",
+        "Open cupboard paper stack 1",
+        "Recess trim -0.69 -0.61",
+        "Recess trim -0.69 -2.31",
+        "Recess trim -0.69 1.02",
+        "Recess trim -0.69 11.32",
+        "Recess trim -0.69 4.62",
+        "Recess trim -0.69 9.65",
+        "Recess trim -2.43 -0.61",
+        "Recess trim -2.43 -2.31",
+        "Recess trim -2.43 -3.99",
+        "Recess trim -2.43 -5.65",
+        "Recess trim -2.43 1.02",
+        "Recess trim -2.43 11.32",
+        "Recess trim -2.43 9.65",
+        "Top periodical 00",
+        "Top periodical 01",
+        "Top periodical 02",
+        "Top periodical 03",
+        "Top periodical 04",
+        "Top periodical 05",
+        "Top periodical 06",
+        "Top periodical 07",
+        "Top periodical 08",
+        "Upper documents 00",
+        "Upper documents 01",
+        "Upper documents 02",
+        "Upper documents 03",
+        "Upper documents 04",
+        "Upper documents 05",
+        "Upper documents 06"
+      ],
+      "flagged": [
+        "Black chair aisle end",
+        "I104_recessed_lounge_light_above_striped_sofa",
+        "I105_recessed_lounge_light_above_orchid_cabinet",
+        "I106_recessed_light_above_teal_armchair",
+        "I108_recessed_light_over_central_lounge_aisle",
+        "I109_meeting_bay_large_circular_plum_rug",
+        "I10_projection_end_overhead_beam",
+        "I110_white_rectangular_conference_table_toward_closed_wall",
+        "I111_white_rectangular_conference_table_toward_lounge",
+        "I112_black_aisle_chair_nearest_closed_wall",
+        "I113_second_black_aisle_conference_chair",
+        "I114_third_black_aisle_conference_chair",
+        "I115_fourth_black_aisle_conference_chair",
+        "I116_fifth_black_aisle_conference_chair",
+        "I11_purple_wall_behind_meeting_room_tree_and_boards",
+        "I124_small_green_plant_in_textured_silver_conference_pot",
+        "I125_tall_indoor_tree_with_long_drooping_leaves",
+        "I126_large_dark_brown_tree_planter",
+        "I127_beige_basket_seat_beside_tree",
+        "I128_cream_shag_cover_on_tree_side_basket",
+        "I13_purple_lounge_wall_behind_striped_pillows",
+        "I151_purple_two_seat_sofa_at_closed_partition",
+        "I152_red_cushion_on_small_purple_sofa",
+        "I154_beige_low_basket_stool_with_dark_inset_top",
+        "I157_light_wood_double_glass_door_supply_cabinet",
+        "I158_white_pump_bottle_at_left_of_supply_cabinet",
+        "I159_white_pump_bottle_with_burgundy_label",
+        "I15_purple_end_wall_around_exit_and_blind",
+        "I160_right_white_pump_bottle_on_supply_cabinet",
+        "I16_projection_wall_with_dark_book_print_at_left",
+        "I173_freestanding_pale_wood_cubby_shelf_across_lounge",
+        "I174_tall_narrow_wood_glass_display_case_beside_cubby_shelf",
+        "I175_round_plush_toy_inside_tall_display_case",
+        "I176_orange_paper_lantern_on_cubby_shelf",
+        "I177_small_stack_of_yellow_books_atop_cubby_shelf",
+        "I179_rolled_red_and_black_sheet_on_cubby_shelf",
+        "I17_projection_wall_with_white_book_print_at_right",
+        "I180_multicolored_upright_paper_ornament_on_cubby_shelf",
+        "I181_small_reddish_brown_ceramic_bowl_in_top_cubby",
+        "I182_upper_red_translucent_storage_bin_in_cubby",
+        "I183_lower_red_translucent_storage_bin_in_cubby",
+        "I18_white_closed_folding_wall_left_bank",
+        "I192_white_and_blue_leaning_magazine_file_in_cubby",
+        "I194_white_magazine_file_with_yellow_band_in_right_cubby",
+        "I19_white_closed_folding_wall_right_bank",
+        "I1_cream_square_tiled_floor",
+        "I205_low_rectangular_blond_lounge_coffee_table_with_shelf",
+        "I206_small_spiky_plant_in_black_pot_on_blond_coffee_table",
+        "I207_dark_taupe_shag_rug_at_yellow_sofa",
+        "I208_gray_cylindrical_ottoman_beside_blond_table",
+        "I209_magenta_sled_chair_next_to_stool_stack",
+        "I20_closed_partition_left_silver_pull",
+        "I210_magenta_sled_chair_at_aisle_end_of_cubby_shelf",
+        "I211_magenta_sled_chair_facing_yellow_sofa_near_shelf",
+        "I212_magenta_sled_chair_facing_yellow_sofa_near_screen",
+        "I215_purple_lounge_sofa_with_striped_cushions",
+        "I216_tan_fleece_throw_over_purple_lounge_sofa",
+        "I217_striped_turquoise_yellow_and_pink_pillow_lying_flat",
+        "I218_upright_striped_yellow_pink_and_turquoise_pillow",
+        "I21_closed_partition_right_silver_pull",
+        "I220_magenta_sled_chair_beside_orchid_cabinet",
+        "I222_round_blond_pedestal_table_with_green_marker",
+        "I223_second_round_blond_pedestal_table_at_striped_sofa",
+        "I224_plum_circular_mat_under_marker_table",
+        "I225_plum_circular_mat_under_second_lounge_table",
+        "I226_white_marker_with_green_cap",
+        "I22_closed_partition_overhead_rail",
+        "I230_low_gray_and_wood_storage_cabinet_behind_lounge_chairs",
+        "I231_bright_pink_table_lamp_on_storage_cabinet",
+        "I233_tall_pink_orchid_in_patterned_silver_pot",
+        "I234_second_darker_orchid_in_small_pot",
+        "I236_blue_exercise_ball_between_turquoise_chair_and_cabinet",
+        "I237_turquoise_box_armchair_near_exit_door",
+        "I239_round_blond_side_table_beside_blue_ball",
+        "I23_folded_central_partition_bank_beside_red_chairs",
+        "I242_pale_wood_bookcase_behind_charcoal_sofa",
+        "I243_cream_Artificial_Intelligence_hardcover",
+        "I245_pink_Case_Based_Reasoning_book",
+        "I247_black_Advanced_Prolog_book",
+        "I248_black_The_Art_of_Prolog_book",
+        "I249_black_Prolog_Programming_for_Artificial_Intelligence_bo",
+        "I250_red_and_charcoal_artificial_intelligence_book",
+        "I252_large_worn_black_book_lying_across_computing_books",
+        "I253_dark_blue_book_laid_horizontally_in_left_cubby",
+        "I259_thick_white_horizontal_binder_in_lower_computing_cubby",
+        "I262_maroon_Principles_of_Artificial_Intelligence_volume",
+        "I263_dark_blue_Information_Modeling_and_Relational_Databases",
+        "I264_blue_National_Database_volume",
+        "I284_dark_box_armchair_facing_away_from_projection_screen",
+        "I295_purple_sofa_beneath_projection_screen",
+        "I296_purple_folded_throw_on_projection_sofa_arm",
+        "I297_burgundy_rectangular_rug_beneath_projection_sofa",
+        "I298_black_square_coffee_table_nearest_window_end",
+        "I299_black_square_coffee_table_nearest_aisle_end",
+        "I2_white_slatted_ceiling_meeting_bay",
+        "I300_magenta_sled_chair_facing_projection_sofa",
+        "I303_purple_translucent_cup_shaped_table_lamp",
+        "I306_long_low_blond_open_shelf_beneath_screen",
+        "I307_low_gray_door_cabinet_with_blond_top_at_white_print_end",
+        "I308_low_gray_door_cabinet_with_blond_top_at_dark_print_end",
+        "I30_meeting_room_striped_interior_window_behind_tree",
+        "I311_small_transparent_dish_on_cabinet",
+        "I314_clear_pump_bottle_on_presentation_side_cabinet",
+        "I315_yellow_rectangular_box_on_presentation_cabinet",
+        "I316_white_printed_booklet_on_presentation_cabinet",
+        "I317_loose_red_and_white_papers_in_low_open_shelf",
+        "I318_gray_rolling_flipchart_with_scribbled_paper",
+        "I319_white_flipchart_paper_with_gray_and_green_sketch",
+        "I320_tall_gray_metal_leg_stool_with_dark_seat",
+        "I321_tall_black_branched_coat_rack_on_square_base",
+        "I324_silver_floor_lamp_left_of_coat_rack",
+        "I325_silver_flexible_neck_floor_lamp_right_of_coat_rack",
+        "I326_white_spiky_globe_floor_lamp_behind_flipchart",
+        "I327_orange_floor_beanbag_at_presentation_corner",
+        "I328_high_round_blond_presentation_lectern_on_black_column",
+        "I329_white_rectangular_device_on_lectern",
+        "I330_small_flat_black_device_on_lectern_top",
+        "I331_black_audiovisual_unit_under_lectern_top",
+        "I332_second_black_audiovisual_unit_below_first",
+        "I333_black_headphones_hanging_at_lectern",
+        "I334_separate_slim_black_camera_stand_with_circular_base",
+        "I335_white_and_black_small_camera_on_stand",
+        "I337_white_floor_power_strip_below_lectern",
+        "I338_black_power_lead_trailing_from_left_floor_lamp",
+        "I339_black_cable_loop_on_presentation_ottoman",
+        "I340_white_coiled_cable_bundle_along_projection_wall",
+        "I342_loose_white_floor_cable_at_presentation_station",
+        "I346_striped_safety_film_on_meeting_tree_window",
+        "I34_meeting_room_window_behind_small_purple_sofa",
+        "I350_dark_teal_diagonal_brace_rising_behind_striped_sofa",
+        "I351_crossing_dark_teal_brace_behind_striped_sofa",
+        "I357_corridor_frosted_door_visible_through_tree_window",
+        "I359_corridor_frosted_door_behind_small_purple_sofa",
+        "I364_corridor_research_poster_behind_striped_sofa",
+        "I365_corridor_noticeboard_behind_striped_sofa",
+        "I36_lounge_window_with_diagonal_braces_behind_striped_sofa",
+        "I37_lounge_interior_window_behind_orchid_cabinet",
+        "I391_black_door_lever_hardware_at_exit",
+        "I3_white_slatted_ceiling_projection_bay",
+        "I400_light_gray_metal_door_handle_seen_through_lounge_window",
+        "I43_white_exit_door_with_silver_lever",
+        "I44_illuminated_green_emergency_exit_sign",
+        "I45_silver_horizontal_blind_in_white_frame",
+        "I46_white_radiator_below_tree_window",
+        "I55_large_white_retractable_projection_screen",
+        "I56_white_roller_housing_above_projection_screen",
+        "I63_round_wall_clock_over_exit",
+        "I69_white_square_wall_switch_left_of_blind",
+        "I70_white_double_switch_below_blind_side_switch",
+        "I71_low_white_electrical_outlet_beside_blind",
+        "I72_white_square_wall_plate_high_beside_blind",
+        "I76_long_ceiling_ventilation_grille_above_exit",
+        "I77_short_ceiling_ventilation_grille_above_exit",
+        "I78_large_near_ventilation_grille_over_lounge_tables",
+        "I79_second_ventilation_grille_above_lounge_sofa",
+        "I80_third_ventilation_grille_above_lounge_cabinet",
+        "I81_fourth_ventilation_grille_toward_screen",
+        "I86_round_white_ceiling_detector_above_meeting_area",
+        "I88_white_tiered_ceiling_fixture_in_lounge_aisle",
+        "I91_recessed_ceiling_light_near_closed_partition_center",
+        "I92_recessed_ceiling_light_above_meeting_rug",
+        "I93_recessed_ceiling_light_over_small_sofa",
+        "I94_recessed_ceiling_light_on_beanbag_soffit",
+        "I95_recessed_light_over_tree",
+        "I9_white_ceiling_bulkhead_over_closed_partition"
+      ],
+      "nodes": 432,
+      "review": "69a9bcd0dddf94505e52384dbee2091d0a8502f078d849e76a3b6a61adb1431b"
+    },
+    "U": {
+      "seconds": 1094.6065244674683,
+      "changed": [
+        "I9_white_ceiling_bulkhead_over_closed_partition",
+        "I16_projection_wall_with_dark_book_print_at_left",
+        "I17_projection_wall_with_white_book_print_at_right",
+        "I18_white_closed_folding_wall_left_bank",
+        "I19_white_closed_folding_wall_right_bank",
+        "I20_closed_partition_left_silver_pull",
+        "I21_closed_partition_right_silver_pull",
+        "I92_recessed_ceiling_light_above_meeting_rug",
+        "I101_second_recessed_light_in_projector_ceiling_bay",
+        "I108_recessed_light_over_central_lounge_aisle",
+        "I110_white_rectangular_conference_table_toward_closed_wall",
+        "I111_white_rectangular_conference_table_toward_lounge",
+        "I112_black_aisle_chair_nearest_closed_wall",
+        "I113_second_black_aisle_conference_chair",
+        "I114_third_black_aisle_conference_chair",
+        "I115_fourth_black_aisle_conference_chair",
+        "I116_fifth_black_aisle_conference_chair",
+        "Black chair aisle end",
+        "I117_black_window_chair_with_purple_garment",
+        "I119_second_black_window_conference_chair",
+        "I120_third_black_window_conference_chair",
+        "I121_fourth_black_window_conference_chair",
+        "I122_fifth_black_window_conference_chair",
+        "I123_black_window_conference_chair_nearest_lounge",
+        "I152_red_cushion_on_small_purple_sofa",
+        "I153_small_dark_cushion_with_white_edge_on_purple_sofa",
+        "I214_blue_green_striped_pillow_on_turquoise_armchair",
+        "I217_striped_turquoise_yellow_and_pink_pillow_lying_flat",
+        "I218_upright_striped_yellow_pink_and_turquoise_pillow",
+        "I238_white_gray_patterned_cushion_in_turquoise_armchair",
+        "I281_black_and_white_curved_pattern_pillow_on_charcoal_sofa",
+        "I282_upright_brown_pillow_on_charcoal_sofa",
+        "I283_flat_brown_cushion_on_charcoal_sofa",
+        "I285_white_line_patterned_cushion_in_dark_armchair",
+        "I293_cream_patterned_pillow_on_long_gray_sofa",
+        "I294_black_and_white_swirl_pillow_on_long_gray_sofa",
+        "I203_black_and_white_patterned_cushion_on_floor_by_stools",
+        "I296_purple_folded_throw_on_projection_sofa_arm",
+        "I209_magenta_sled_chair_next_to_stool_stack",
+        "I210_magenta_sled_chair_at_aisle_end_of_cubby_shelf",
+        "I211_magenta_sled_chair_facing_yellow_sofa_near_shelf",
+        "I212_magenta_sled_chair_facing_yellow_sofa_near_screen",
+        "I219_magenta_sled_chair_by_dinosaur_pedestal",
+        "I220_magenta_sled_chair_beside_orchid_cabinet",
+        "I221_magenta_sled_chair_in_front_of_red_tub_chair",
+        "I300_magenta_sled_chair_facing_projection_sofa",
+        "I124_small_green_plant_in_textured_silver_conference_pot",
+        "I145_small_potted_plant_on_partition_side_cabinet",
+        "I178_green_grass_plant_in_black_pot_on_cubby_shelf",
+        "I206_small_spiky_plant_in_black_pot_on_blond_coffee_table",
+        "I291_small_green_plant_in_black_pot_on_round_side_table",
+        "I304_small_green_plant_in_white_and_black_pot",
+        "I312_green_plant_in_dark_pot_at_left_of_screen",
+        "I313_second_green_plant_in_pale_pot_below_screen",
+        "I126_large_dark_brown_tree_planter",
+        "I125_tall_indoor_tree_with_long_drooping_leaves",
+        "I242_pale_wood_bookcase_behind_charcoal_sofa",
+        "I243_cream_Artificial_Intelligence_hardcover",
+        "I244_dark_green_slim_computing_book",
+        "I245_pink_Case_Based_Reasoning_book",
+        "I246_cream_Artificial_Intelligence_paperback_with_purple_ban",
+        "I247_black_Advanced_Prolog_book",
+        "I248_black_The_Art_of_Prolog_book",
+        "I249_black_Prolog_Programming_for_Artificial_Intelligence_bo",
+        "I250_red_and_charcoal_artificial_intelligence_book",
+        "I251_black_Algorithms_in_Intelligence_volume_at_shelf_edge",
+        "I254_bright_red_slim_volume_in_left_upper_cubby",
+        "I255_white_volume_with_black_vertical_title_in_left_cubby",
+        "I256_pale_blue_technical_book_in_left_upper_cubby",
+        "I257_white_spiral_bound_book_in_left_upper_cubby",
+        "I258_navy_volume_in_left_upper_cubby",
+        "I260_green_technical_hardcover_below_binder",
+        "I261_burgundy_database_volume_below_binder",
+        "I262_maroon_Principles_of_Artificial_Intelligence_volume",
+        "I263_dark_blue_Information_Modeling_and_Relational_Databases",
+        "I264_blue_National_Database_volume",
+        "I265_green_artificial_intelligence_book_at_end_of_lower_row",
+        "I267_teal_book_in_upper_left_Java_cubby",
+        "I268_dark_Java_hardcover",
+        "I269_black_programming_book_beside_Java",
+        "I270_cream_programming_volume_beside_black_book",
+        "I271_cream_volume_with_red_footer_in_Java_cubby",
+        "I272_red_reference_volume_leftmost_in_lower_cubby",
+        "I273_second_red_reference_volume_in_lower_cubby",
+        "I274_third_red_reference_volume_in_lower_cubby",
+        "I275_fourth_red_reference_volume_in_lower_cubby",
+        "I276_fifth_red_reference_volume_in_lower_cubby",
+        "I277_sixth_red_reference_volume_in_lower_cubby",
+        "I278_teal_hardcover_next_to_red_reference_series",
+        "I252_large_worn_black_book_lying_across_computing_books",
+        "I253_dark_blue_book_laid_horizontally_in_left_cubby",
+        "I259_thick_white_horizontal_binder_in_lower_computing_cubby",
+        "I266_purple_horizontal_book_over_Java_volumes",
+        "I279_loose_dark_books_on_top_of_pale_bookcase",
+        "Collected volumes 0 0",
+        "Collected volumes 0 1",
+        "Collected volumes 1 0",
+        "Collected volumes 1 1",
+        "Collected volumes 1 2",
+        "Collected volumes 2 0",
+        "Collected volumes 2 1",
+        "Collected volumes 3 1",
+        "Collected volumes 3 2",
+        "I182_upper_red_translucent_storage_bin_in_cubby",
+        "I183_lower_red_translucent_storage_bin_in_cubby",
+        "I194_white_magazine_file_with_yellow_band_in_right_cubby",
+        "I193_large_gray_publication_marked_6_in_top_cubby",
+        "I184_blue_coffee_cup_marked_binder_in_top_cubby",
+        "I185_black_spiral_notebook_in_top_cubby",
+        "I186_burgundy_volume_in_top_cubby",
+        "I187_cream_folder_with_dark_spine_in_top_cubby",
+        "I192_white_and_blue_leaning_magazine_file_in_cubby",
+        "I188_yellow_covered_book_on_horizontal_cubby_stack",
+        "I189_large_white_book_below_yellow_cover",
+        "I190_blue_gray_publication_in_horizontal_cubby_stack",
+        "I191_red_edged_publication_in_horizontal_cubby_stack",
+        "I181_small_reddish_brown_ceramic_bowl_in_top_cubby",
+        "Archive 0-0",
+        "Archive 1-0",
+        "Archive 0-1",
+        "Archive 1-1",
+        "Archive 0-2",
+        "Archive 1-2",
+        "Archive 0-3",
+        "I176_orange_paper_lantern_on_cubby_shelf",
+        "I303_purple_translucent_cup_shaped_table_lamp",
+        "I311_small_transparent_dish_on_cabinet"
+      ],
+      "added": [
+        "Behind bowl 00",
+        "Behind bowl 01",
+        "Behind bowl 02",
+        "Behind bowl 03",
+        "Behind bowl 04",
+        "Behind bowl 05",
+        "Behind bowl 06",
+        "Behind bowl 07",
+        "Behind bowl 08",
+        "Behind bowl 09",
+        "Behind bowl 10",
+        "Blue band series 00",
+        "Blue band series 01",
+        "Blue band series 02",
+        "Blue band series 03",
+        "Blue band series 04",
+        "Blue band series 05",
+        "Bookcase Java supplement",
+        "Bookcase gray handbook",
+        "Bookcase leaning folio",
+        "Bookcase series appendix",
+        "Bookcase white handbook",
+        "Computing shelf adjacent stack 0",
+        "Computing shelf adjacent stack 1",
+        "Computing shelf adjacent volume 00",
+        "Computing shelf adjacent volume 01",
+        "Computing shelf adjacent volume 02",
+        "Computing shelf adjacent volume 03",
+        "Computing shelf adjacent volume 04",
+        "Computing shelf adjacent volume 05",
+        "Computing shelf adjacent volume 06",
+        "Computing shelf adjacent volume 07",
+        "Cream annuals 00",
+        "Cream annuals 01",
+        "Cream annuals 02",
+        "Cream annuals 03",
+        "Cream annuals 04",
+        "Cream annuals 05",
+        "Cream annuals 06",
+        "Cream annuals 07",
+        "Cream annuals 08",
+        "Cream annuals 09",
+        "Cream annuals 10",
+        "Cream annuals 11",
+        "Leaning folios 00",
+        "Leaning folios 01",
+        "Leaning folios 02",
+        "Leaning folios 03",
+        "Leaning folios 04",
+        "Recessed light crossbeam",
+        "Recessed light lounge east",
+        "Recessed light meeting east",
+        "Recessed light partition west",
+        "Recessed light presentation aisle",
+        "Recessed light projection screen",
+        "Spiral books 00",
+        "Spiral books 01",
+        "Spiral books 02",
+        "Upper journals 00",
+        "Upper journals 01",
+        "Upper journals 02",
+        "Upper journals 03",
+        "Upper journals 04",
+        "Upper journals 05",
+        "Upper journals 06",
+        "Upper journals 07",
+        "Upper journals 08",
+        "Upper journals 09",
+        "Upper journals 10",
+        "Upper journals 11",
+        "Upper journals 12",
+        "Upper journals 13",
+        "Upper journals 14"
+      ],
+      "flagged": [
+        "Black chair aisle end",
+        "I104_recessed_lounge_light_above_striped_sofa",
+        "I105_recessed_lounge_light_above_orchid_cabinet",
+        "I106_recessed_light_above_teal_armchair",
+        "I108_recessed_light_over_central_lounge_aisle",
+        "I109_meeting_bay_large_circular_plum_rug",
+        "I10_projection_end_overhead_beam",
+        "I110_white_rectangular_conference_table_toward_closed_wall",
+        "I111_white_rectangular_conference_table_toward_lounge",
+        "I112_black_aisle_chair_nearest_closed_wall",
+        "I113_second_black_aisle_conference_chair",
+        "I114_third_black_aisle_conference_chair",
+        "I115_fourth_black_aisle_conference_chair",
+        "I116_fifth_black_aisle_conference_chair",
+        "I11_purple_wall_behind_meeting_room_tree_and_boards",
+        "I124_small_green_plant_in_textured_silver_conference_pot",
+        "I125_tall_indoor_tree_with_long_drooping_leaves",
+        "I126_large_dark_brown_tree_planter",
+        "I127_beige_basket_seat_beside_tree",
+        "I128_cream_shag_cover_on_tree_side_basket",
+        "I13_purple_lounge_wall_behind_striped_pillows",
+        "I151_purple_two_seat_sofa_at_closed_partition",
+        "I152_red_cushion_on_small_purple_sofa",
+        "I154_beige_low_basket_stool_with_dark_inset_top",
+        "I157_light_wood_double_glass_door_supply_cabinet",
+        "I158_white_pump_bottle_at_left_of_supply_cabinet",
+        "I159_white_pump_bottle_with_burgundy_label",
+        "I15_purple_end_wall_around_exit_and_blind",
+        "I160_right_white_pump_bottle_on_supply_cabinet",
+        "I16_projection_wall_with_dark_book_print_at_left",
+        "I173_freestanding_pale_wood_cubby_shelf_across_lounge",
+        "I174_tall_narrow_wood_glass_display_case_beside_cubby_shelf",
+        "I175_round_plush_toy_inside_tall_display_case",
+        "I176_orange_paper_lantern_on_cubby_shelf",
+        "I177_small_stack_of_yellow_books_atop_cubby_shelf",
+        "I179_rolled_red_and_black_sheet_on_cubby_shelf",
+        "I17_projection_wall_with_white_book_print_at_right",
+        "I180_multicolored_upright_paper_ornament_on_cubby_shelf",
+        "I181_small_reddish_brown_ceramic_bowl_in_top_cubby",
+        "I182_upper_red_translucent_storage_bin_in_cubby",
+        "I183_lower_red_translucent_storage_bin_in_cubby",
+        "I18_white_closed_folding_wall_left_bank",
+        "I192_white_and_blue_leaning_magazine_file_in_cubby",
+        "I194_white_magazine_file_with_yellow_band_in_right_cubby",
+        "I19_white_closed_folding_wall_right_bank",
+        "I1_cream_square_tiled_floor",
+        "I205_low_rectangular_blond_lounge_coffee_table_with_shelf",
+        "I206_small_spiky_plant_in_black_pot_on_blond_coffee_table",
+        "I207_dark_taupe_shag_rug_at_yellow_sofa",
+        "I208_gray_cylindrical_ottoman_beside_blond_table",
+        "I209_magenta_sled_chair_next_to_stool_stack",
+        "I20_closed_partition_left_silver_pull",
+        "I210_magenta_sled_chair_at_aisle_end_of_cubby_shelf",
+        "I211_magenta_sled_chair_facing_yellow_sofa_near_shelf",
+        "I212_magenta_sled_chair_facing_yellow_sofa_near_screen",
+        "I215_purple_lounge_sofa_with_striped_cushions",
+        "I216_tan_fleece_throw_over_purple_lounge_sofa",
+        "I217_striped_turquoise_yellow_and_pink_pillow_lying_flat",
+        "I218_upright_striped_yellow_pink_and_turquoise_pillow",
+        "I21_closed_partition_right_silver_pull",
+        "I220_magenta_sled_chair_beside_orchid_cabinet",
+        "I222_round_blond_pedestal_table_with_green_marker",
+        "I223_second_round_blond_pedestal_table_at_striped_sofa",
+        "I224_plum_circular_mat_under_marker_table",
+        "I225_plum_circular_mat_under_second_lounge_table",
+        "I226_white_marker_with_green_cap",
+        "I22_closed_partition_overhead_rail",
+        "I230_low_gray_and_wood_storage_cabinet_behind_lounge_chairs",
+        "I231_bright_pink_table_lamp_on_storage_cabinet",
+        "I233_tall_pink_orchid_in_patterned_silver_pot",
+        "I234_second_darker_orchid_in_small_pot",
+        "I236_blue_exercise_ball_between_turquoise_chair_and_cabinet",
+        "I237_turquoise_box_armchair_near_exit_door",
+        "I239_round_blond_side_table_beside_blue_ball",
+        "I23_folded_central_partition_bank_beside_red_chairs",
+        "I242_pale_wood_bookcase_behind_charcoal_sofa",
+        "I243_cream_Artificial_Intelligence_hardcover",
+        "I245_pink_Case_Based_Reasoning_book",
+        "I247_black_Advanced_Prolog_book",
+        "I248_black_The_Art_of_Prolog_book",
+        "I249_black_Prolog_Programming_for_Artificial_Intelligence_bo",
+        "I250_red_and_charcoal_artificial_intelligence_book",
+        "I252_large_worn_black_book_lying_across_computing_books",
+        "I253_dark_blue_book_laid_horizontally_in_left_cubby",
+        "I259_thick_white_horizontal_binder_in_lower_computing_cubby",
+        "I262_maroon_Principles_of_Artificial_Intelligence_volume",
+        "I263_dark_blue_Information_Modeling_and_Relational_Databases",
+        "I264_blue_National_Database_volume",
+        "I284_dark_box_armchair_facing_away_from_projection_screen",
+        "I295_purple_sofa_beneath_projection_screen",
+        "I296_purple_folded_throw_on_projection_sofa_arm",
+        "I297_burgundy_rectangular_rug_beneath_projection_sofa",
+        "I298_black_square_coffee_table_nearest_window_end",
+        "I299_black_square_coffee_table_nearest_aisle_end",
+        "I2_white_slatted_ceiling_meeting_bay",
+        "I300_magenta_sled_chair_facing_projection_sofa",
+        "I303_purple_translucent_cup_shaped_table_lamp",
+        "I306_long_low_blond_open_shelf_beneath_screen",
+        "I307_low_gray_door_cabinet_with_blond_top_at_white_print_end",
+        "I308_low_gray_door_cabinet_with_blond_top_at_dark_print_end",
+        "I30_meeting_room_striped_interior_window_behind_tree",
+        "I311_small_transparent_dish_on_cabinet",
+        "I314_clear_pump_bottle_on_presentation_side_cabinet",
+        "I315_yellow_rectangular_box_on_presentation_cabinet",
+        "I316_white_printed_booklet_on_presentation_cabinet",
+        "I317_loose_red_and_white_papers_in_low_open_shelf",
+        "I318_gray_rolling_flipchart_with_scribbled_paper",
+        "I319_white_flipchart_paper_with_gray_and_green_sketch",
+        "I320_tall_gray_metal_leg_stool_with_dark_seat",
+        "I321_tall_black_branched_coat_rack_on_square_base",
+        "I324_silver_floor_lamp_left_of_coat_rack",
+        "I325_silver_flexible_neck_floor_lamp_right_of_coat_rack",
+        "I326_white_spiky_globe_floor_lamp_behind_flipchart",
+        "I327_orange_floor_beanbag_at_presentation_corner",
+        "I328_high_round_blond_presentation_lectern_on_black_column",
+        "I329_white_rectangular_device_on_lectern",
+        "I330_small_flat_black_device_on_lectern_top",
+        "I331_black_audiovisual_unit_under_lectern_top",
+        "I332_second_black_audiovisual_unit_below_first",
+        "I333_black_headphones_hanging_at_lectern",
+        "I334_separate_slim_black_camera_stand_with_circular_base",
+        "I335_white_and_black_small_camera_on_stand",
+        "I337_white_floor_power_strip_below_lectern",
+        "I338_black_power_lead_trailing_from_left_floor_lamp",
+        "I339_black_cable_loop_on_presentation_ottoman",
+        "I340_white_coiled_cable_bundle_along_projection_wall",
+        "I342_loose_white_floor_cable_at_presentation_station",
+        "I346_striped_safety_film_on_meeting_tree_window",
+        "I34_meeting_room_window_behind_small_purple_sofa",
+        "I350_dark_teal_diagonal_brace_rising_behind_striped_sofa",
+        "I351_crossing_dark_teal_brace_behind_striped_sofa",
+        "I357_corridor_frosted_door_visible_through_tree_window",
+        "I359_corridor_frosted_door_behind_small_purple_sofa",
+        "I364_corridor_research_poster_behind_striped_sofa",
+        "I365_corridor_noticeboard_behind_striped_sofa",
+        "I36_lounge_window_with_diagonal_braces_behind_striped_sofa",
+        "I37_lounge_interior_window_behind_orchid_cabinet",
+        "I391_black_door_lever_hardware_at_exit",
+        "I3_white_slatted_ceiling_projection_bay",
+        "I400_light_gray_metal_door_handle_seen_through_lounge_window",
+        "I43_white_exit_door_with_silver_lever",
+        "I44_illuminated_green_emergency_exit_sign",
+        "I45_silver_horizontal_blind_in_white_frame",
+        "I46_white_radiator_below_tree_window",
+        "I55_large_white_retractable_projection_screen",
+        "I56_white_roller_housing_above_projection_screen",
+        "I63_round_wall_clock_over_exit",
+        "I69_white_square_wall_switch_left_of_blind",
+        "I70_white_double_switch_below_blind_side_switch",
+        "I71_low_white_electrical_outlet_beside_blind",
+        "I72_white_square_wall_plate_high_beside_blind",
+        "I76_long_ceiling_ventilation_grille_above_exit",
+        "I77_short_ceiling_ventilation_grille_above_exit",
+        "I78_large_near_ventilation_grille_over_lounge_tables",
+        "I79_second_ventilation_grille_above_lounge_sofa",
+        "I80_third_ventilation_grille_above_lounge_cabinet",
+        "I81_fourth_ventilation_grille_toward_screen",
+        "I86_round_white_ceiling_detector_above_meeting_area",
+        "I88_white_tiered_ceiling_fixture_in_lounge_aisle",
+        "I91_recessed_ceiling_light_near_closed_partition_center",
+        "I92_recessed_ceiling_light_above_meeting_rug",
+        "I93_recessed_ceiling_light_over_small_sofa",
+        "I94_recessed_ceiling_light_on_beanbag_soffit",
+        "I95_recessed_light_over_tree",
+        "I9_white_ceiling_bulkhead_over_closed_partition"
+      ],
+      "nodes": 432,
+      "review": "69a9bcd0dddf94505e52384dbee2091d0a8502f078d849e76a3b6a61adb1431b"
+    }
+  },
+  "regions": {
+    "GS": [
+      [
+        56,
+        0.4672913820582878,
+        160.14107732403068,
+        -342.0523364314988,
+        0.000350162347997708,
+        -0.00022283058508945055
+      ],
+      [
+        57,
+        0.2564026720660942,
+        -0.16338384454420302,
+        265.063774638954,
+        -0.0003083881578947368,
+        -0.0012335526315789473
+      ],
+      [
+        58,
+        0.005144296448087431,
+        10.878120188763118,
+        -1765.5806861365904,
+        0.0,
+        4.111842105263158e-05
+      ],
+      [
+        59,
+        0.6764663430262815,
+        162.10848322707952,
+        -31.51751967863648,
+        0.0003919751986601575,
+        -0.005024409364643837
+      ],
+      [
+        60,
+        0.8919789227166276,
+        253.4564139208735,
+        -10.220402083875431,
+        3.625027187703908e-05,
+        -0.0005437540781555862
+      ],
+      [
+        61,
+        0.6566830113192819,
+        377.3781428896695,
+        -572.6950482207909,
+        0.001014074119599287,
+        -0.0007375084506176633
+      ],
+      [
+        62,
+        0.993834162763466,
+        -120.60152150284067,
+        -8.681009573683754,
+        0.006030873070433098,
+        -0.0002187363289794388
+      ],
+      [
+        63,
+        0.9776684068436118,
+        -29.51247126810651,
+        -29.488219923670748,
+        -0.017950501492135437,
+        0.00011219063432584648
+      ],
+      [
+        64,
+        0.7782727930653136,
+        -163.03035382242604,
+        112.25595238095237,
+        -0.03701841493306517,
+        -0.01393166153394926
+      ],
+      [
+        65,
+        0.43048135408535,
+        -130.7548681585567,
+        -227.02331450852202,
+        0.006021434095680035,
+        0.001878245497735057
+      ],
+      [
+        66,
+        0.08168463765287536,
+        -9.610137682691473,
+        -44.170879548312946,
+        0.0,
+        0.0
+      ],
+      [
+        67,
+        0.5274952023158991,
+        208.48151942926532,
+        -233.52542433754013,
+        0.001234178123475216,
+        -0.0028127780488504924
+      ],
+      [
+        68,
+        0.5289711000520426,
+        649.9566615979269,
+        72.31684976472374,
+        -0.02572641999450029,
+        -0.04607534602340432
+      ],
+      [
+        69,
+        0.5441386937288577,
+        457.2799550318761,
+        23.92377679384596,
+        -0.030663888061923193,
+        -0.1632430286791704
+      ],
+      [
+        70,
+        0.7848746909966172,
+        112.13128611815856,
+        -91.88727000932433,
+        0.0005459309943223177,
+        -0.0003275585965933906
+      ],
+      [
+        71,
+        0.8054071526151444,
+        -191.9907275267803,
+        -13.384991448195855,
+        -0.000986842105263158,
+        -0.00012335526315789474
+      ],
+      [
+        72,
+        0.6091229182930002,
+        171.4895565665929,
+        -147.34402274969642,
+        -0.006437236939836593,
+        -0.003112510168712199
+      ],
+      [
+        73,
+        0.6032264425578975,
+        110.29474484181195,
+        -63.83388493147714,
+        -0.0015236683344657894,
+        -0.0018325200238845307
+      ],
+      [
+        74,
+        0.8030794626593807,
+        50.454044217299845,
+        -455.72572934285284,
+        0.010261125413755057,
+        0.010150790731886723
+      ],
+      [
+        75,
+        0.6175554579755399,
+        163.74877381223433,
+        -327.05022389192476,
+        -0.010697196683117468,
+        0.0
+      ]
+    ],
+    "BU": [
+      [
+        56,
+        0.4850895703226646,
+        -143.124991190693,
+        -149.83021653276518,
+        0.0007639905774495448,
+        -0.0001909976443623862
+      ],
+      [
+        57,
+        0.3489095433255269,
+        28.100182149362467,
+        -128.0733083420071,
+        0.006414473684210526,
+        0.0021998355263157894
+      ],
+      [
+        58,
+        0.000922944314337757,
+        -0.3763749295255443,
+        1430.8790377119653,
+        0.0,
+        -0.0033717105263157895
+      ],
+      [
+        59,
+        0.7561536397345824,
+        -252.84263494502989,
+        48.257141976212154,
+        -0.00042760930762926274,
+        0.002850728717528418
+      ],
+      [
+        60,
+        0.903291089318241,
+        -352.34279520665274,
+        -21.416122861371324,
+        0.0011962589719422896,
+        -0.0012687595156963677
+      ],
+      [
+        61,
+        0.6068074258391881,
+        472.1226929780336,
+        265.7446110758739,
+        -0.00012291807510294387,
+        -3.072951877573597e-05
+      ],
+      [
+        62,
+        0.9967270036429873,
+        245.74519418423114,
+        4.971092936833204,
+        -0.0025935879007562028,
+        -6.249609399412537e-05
+      ],
+      [
+        63,
+        0.9881968839448347,
+        -112.32884058678115,
+        -0.6687415972764333,
+        -0.06489106289406961,
+        0.0
+      ],
+      [
+        64,
+        0.9262661007025761,
+        374.5198019667795,
+        -17.213968579234972,
+        -0.003980474723985503,
+        0.0002932981375568265
+      ],
+      [
+        65,
+        0.48908933450429354,
+        44.880925614211996,
+        70.99134722764335,
+        -0.002651640702684786,
+        -0.017594740912606342
+      ],
+      [
+        66,
+        0.03684153818631278,
+        9.311720037514094,
+        60.57523520849598,
+        0.0,
+        0.003803453947368421
+      ],
+      [
+        67,
+        0.4783850100832683,
+        191.56759686171824,
+        -141.97380823629538,
+        0.0018369162768003214,
+        -0.001090669039350191
+      ],
+      [
+        68,
+        0.7054028834894613,
+        -389.6421273256571,
+        -108.3476067823532,
+        0.0008249564606312445,
+        -0.001497143206330777
+      ],
+      [
+        69,
+        0.6519757920244601,
+        -203.19368616640645,
+        -110.40172201621999,
+        0.011312890741292051,
+        -0.0020343356157586584
+      ],
+      [
+        70,
+        0.8238182653525892,
+        -213.53448708149014,
+        -83.03577154620956,
+        -0.0010554665890231474,
+        0.0
+      ],
+      [
+        71,
+        0.8032146516393442,
+        -157.30978131234284,
+        76.62656602372279,
+        -0.006044407894736842,
+        -0.0002467105263157895
+      ],
+      [
+        72,
+        0.6370633294301327,
+        -177.5314556634357,
+        -24.57999765536908,
+        0.0026880769638878083,
+        0.0022636437590634172
+      ],
+      [
+        73,
+        0.7402511465651834,
+        13.083814457021427,
+        -128.84334816007458,
+        -0.003006156443675747,
+        -0.0007618341672328947
+      ],
+      [
+        74,
+        0.7919441598360656,
+        321.5607703264594,
+        1012.9900705557726,
+        0.008348657594703936,
+        -0.08333946303788158
+      ],
+      [
+        75,
+        0.6334508359354671,
+        1265.5153695300978,
+        47.608768174277905,
+        -0.03016258736879024,
+        0.0006262995716110931
+      ]
+    ]
+  },
+  "rows": [
+    [
+      56,
+      {
+        "325": [
+          248,
+          4964,
+          {
+            "P": [
+              41,
+              30023621.67
+            ],
+            "N": [
+              127,
+              8392829.0
+            ],
+            "G": [
+              41,
+              35356881.33
+            ],
+            "S": [
+              41,
+              37302760.67
+            ],
+            "B": [
+              128,
+              17798176.67
+            ],
+            "U": [
+              130,
+              18944526.0
+            ]
+          }
+        ],
+        "329": [
+          55,
+          1141,
+          {
+            "P": [
+              0,
+              2080183.33
+            ],
+            "N": [
+              34,
+              1886967.0
+            ],
+            "G": [
+              0,
+              7867696.67
+            ],
+            "S": [
+              0,
+              8390385.0
+            ],
+            "B": [
+              34,
+              3137285.67
+            ],
+            "U": [
+              34,
+              3469211.67
+            ]
+          }
+        ],
+        "335": [
+          40,
+          810,
+          {
+            "P": [
+              0,
+              2989088.67
+            ],
+            "N": [
+              4,
+              1891365.33
+            ],
+            "G": [
+              0,
+              3026931.67
+            ],
+            "S": [
+              0,
+              3338479.33
+            ],
+            "B": [
+              4,
+              4192188.33
+            ],
+            "U": [
+              4,
+              4587533.33
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      57,
+      {
+        "331": [
+          37,
+          744,
+          {
+            "P": [
+              7,
+              676375.0
+            ],
+            "N": [
+              7,
+              659866.33
+            ],
+            "G": [
+              7,
+              173621.33
+            ],
+            "S": [
+              7,
+              287743.33
+            ],
+            "B": [
+              7,
+              497447.67
+            ],
+            "U": [
+              7,
+              437522.67
+            ]
+          }
+        ],
+        "339": [
+          74,
+          1503,
+          {
+            "P": [
+              6,
+              9184111.33
+            ],
+            "N": [
+              16,
+              12525454.0
+            ],
+            "G": [
+              6,
+              4690016.33
+            ],
+            "S": [
+              6,
+              4053738.67
+            ],
+            "B": [
+              15,
+              4403430.67
+            ],
+            "U": [
+              15,
+              4778871.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      58,
+      {
+        "339": [
+          31,
+          463,
+          {
+            "P": [
+              0,
+              3088739.0
+            ],
+            "N": [
+              31,
+              100946.67
+            ],
+            "G": [
+              0,
+              6572342.0
+            ],
+            "S": [
+              0,
+              5421409.67
+            ],
+            "B": [
+              31,
+              2324124.0
+            ],
+            "U": [
+              31,
+              2109065.33
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      59,
+      {
+        "265": [
+          415,
+          8444,
+          {
+            "P": [
+              84,
+              22182478.33
+            ],
+            "N": [
+              76,
+              13100553.33
+            ],
+            "G": [
+              85,
+              39403338.33
+            ],
+            "S": [
+              87,
+              43809593.0
+            ],
+            "B": [
+              64,
+              72500142.67
+            ],
+            "U": [
+              66,
+              56604400.0
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      60,
+      {
+        "336": [
+          83,
+          1834,
+          {
+            "P": [
+              0,
+              80648890.33
+            ],
+            "N": [
+              0,
+              65809572.33
+            ],
+            "G": [
+              0,
+              86824827.0
+            ],
+            "S": [
+              0,
+              86793903.33
+            ],
+            "B": [
+              0,
+              86830964.0
+            ],
+            "U": [
+              0,
+              86830964.0
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      61,
+      {}
+    ],
+    [
+      62,
+      {
+        "140": [
+          1370,
+          27645,
+          {
+            "P": [
+              1118,
+              97135630.0
+            ],
+            "N": [
+              308,
+              598376943.0
+            ],
+            "G": [
+              1112,
+              10727171.33
+            ],
+            "S": [
+              1118,
+              12443347.67
+            ],
+            "B": [
+              309,
+              21551675.67
+            ],
+            "U": [
+              307,
+              22361755.67
+            ]
+          }
+        ],
+        "141": [
+          313,
+          6160,
+          {
+            "P": [
+              274,
+              13394637.33
+            ],
+            "N": [
+              300,
+              74046182.0
+            ],
+            "G": [
+              274,
+              4562017.33
+            ],
+            "S": [
+              274,
+              2960441.0
+            ],
+            "B": [
+              300,
+              9979113.67
+            ],
+            "U": [
+              295,
+              3826585.33
+            ]
+          }
+        ],
+        "150": [
+          33,
+          664,
+          {
+            "P": [
+              0,
+              4516203.0
+            ],
+            "N": [
+              0,
+              255469.67
+            ],
+            "G": [
+              1,
+              8018878.33
+            ],
+            "S": [
+              0,
+              509325.0
+            ],
+            "B": [
+              0,
+              4976647.67
+            ],
+            "U": [
+              0,
+              666205.0
+            ]
+          }
+        ],
+        "152": [
+          240,
+          4801,
+          {
+            "P": [
+              56,
+              26439932.67
+            ],
+            "N": [
+              165,
+              17527571.33
+            ],
+            "G": [
+              124,
+              19850358.67
+            ],
+            "S": [
+              136,
+              16456212.67
+            ],
+            "B": [
+              192,
+              12768912.0
+            ],
+            "U": [
+              119,
+              23523870.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      63,
+      {}
+    ],
+    [
+      64,
+      {
+        "165": [
+          227,
+          4605,
+          {
+            "P": [
+              8,
+              16356834.33
+            ],
+            "N": [
+              2,
+              78116420.33
+            ],
+            "G": [
+              3,
+              13588189.0
+            ],
+            "S": [
+              9,
+              6888017.67
+            ],
+            "B": [
+              3,
+              17900137.67
+            ],
+            "U": [
+              3,
+              15566690.33
+            ]
+          }
+        ],
+        "169": [
+          173,
+          3497,
+          {
+            "P": [
+              0,
+              38280780.0
+            ],
+            "N": [
+              0,
+              111520626.0
+            ],
+            "G": [
+              0,
+              29139525.33
+            ],
+            "S": [
+              0,
+              28956322.67
+            ],
+            "B": [
+              0,
+              40197318.67
+            ],
+            "U": [
+              0,
+              29730046.33
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      65,
+      {
+        "169": [
+          1469,
+          29760,
+          {
+            "P": [
+              425,
+              175575795.67
+            ],
+            "N": [
+              86,
+              339174215.67
+            ],
+            "G": [
+              425,
+              130495087.67
+            ],
+            "S": [
+              425,
+              135621902.0
+            ],
+            "B": [
+              86,
+              29626811.0
+            ],
+            "U": [
+              86,
+              32820402.33
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      66,
+      {
+        "165": [
+          2085,
+          42475,
+          {
+            "P": [
+              227,
+              111298605.0
+            ],
+            "N": [
+              456,
+              146726840.0
+            ],
+            "G": [
+              227,
+              120553929.67
+            ],
+            "S": [
+              227,
+              117351480.33
+            ],
+            "B": [
+              456,
+              77043143.33
+            ],
+            "U": [
+              456,
+              54485513.0
+            ]
+          }
+        ],
+        "169": [
+          26592,
+          535865,
+          {
+            "P": [
+              10779,
+              3338272605.33
+            ],
+            "N": [
+              3186,
+              6529145971.33
+            ],
+            "G": [
+              10779,
+              2667544287.33
+            ],
+            "S": [
+              10779,
+              2667605282.67
+            ],
+            "B": [
+              3186,
+              431005117.33
+            ],
+            "U": [
+              3186,
+              537687564.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      67,
+      {
+        "141": [
+          896,
+          18184,
+          {
+            "P": [
+              863,
+              2417180.67
+            ],
+            "N": [
+              293,
+              32425786.67
+            ],
+            "G": [
+              863,
+              57573272.33
+            ],
+            "S": [
+              863,
+              33826933.0
+            ],
+            "B": [
+              293,
+              61034171.67
+            ],
+            "U": [
+              293,
+              34821858.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      68,
+      {
+        "264": [
+          324,
+          6526,
+          {
+            "P": [
+              23,
+              55589628.33
+            ],
+            "N": [
+              25,
+              15027721.0
+            ],
+            "G": [
+              23,
+              120038671.33
+            ],
+            "S": [
+              287,
+              5735154.0
+            ],
+            "B": [
+              24,
+              24711970.33
+            ],
+            "U": [
+              24,
+              34351999.33
+            ]
+          }
+        ],
+        "265": [
+          2244,
+          45628,
+          {
+            "P": [
+              601,
+              109141312.0
+            ],
+            "N": [
+              373,
+              189189059.67
+            ],
+            "G": [
+              635,
+              126903013.33
+            ],
+            "S": [
+              660,
+              105567206.0
+            ],
+            "B": [
+              473,
+              240709648.67
+            ],
+            "U": [
+              431,
+              276253821.0
+            ]
+          }
+        ],
+        "266": [
+          322,
+          6310,
+          {
+            "P": [
+              6,
+              15112552.0
+            ],
+            "N": [
+              69,
+              45594206.33
+            ],
+            "G": [
+              6,
+              6816276.67
+            ],
+            "S": [
+              34,
+              35378474.67
+            ],
+            "B": [
+              74,
+              11255083.33
+            ],
+            "U": [
+              69,
+              16165594.0
+            ]
+          }
+        ],
+        "329": [
+          50,
+          1021,
+          {
+            "P": [
+              0,
+              5328148.33
+            ],
+            "N": [
+              0,
+              1392630.0
+            ],
+            "G": [
+              0,
+              5846472.33
+            ],
+            "S": [
+              0,
+              6142136.0
+            ],
+            "B": [
+              0,
+              1820807.33
+            ],
+            "U": [
+              0,
+              2385109.0
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      69,
+      {}
+    ],
+    [
+      70,
+      {
+        "329": [
+          99,
+          1987,
+          {
+            "P": [
+              0,
+              1735870.33
+            ],
+            "N": [
+              0,
+              9460203.33
+            ],
+            "G": [
+              0,
+              1141447.33
+            ],
+            "S": [
+              0,
+              3031275.33
+            ],
+            "B": [
+              0,
+              24821972.0
+            ],
+            "U": [
+              0,
+              24821182.67
+            ]
+          }
+        ],
+        "331": [
+          53,
+          1091,
+          {
+            "P": [
+              2,
+              243422.67
+            ],
+            "N": [
+              4,
+              651889.33
+            ],
+            "G": [
+              2,
+              1478774.0
+            ],
+            "S": [
+              2,
+              2989278.0
+            ],
+            "B": [
+              4,
+              2159166.67
+            ],
+            "U": [
+              4,
+              2429467.33
+            ]
+          }
+        ],
+        "335": [
+          93,
+          1890,
+          {
+            "P": [
+              0,
+              29997479.67
+            ],
+            "N": [
+              0,
+              4923002.67
+            ],
+            "G": [
+              0,
+              18661529.67
+            ],
+            "S": [
+              0,
+              15374202.0
+            ],
+            "B": [
+              0,
+              13142692.33
+            ],
+            "U": [
+              0,
+              14388540.67
+            ]
+          }
+        ],
+        "336": [
+          38,
+          756,
+          {
+            "P": [
+              0,
+              942654.67
+            ],
+            "N": [
+              0,
+              9589488.0
+            ],
+            "G": [
+              0,
+              3576735.67
+            ],
+            "S": [
+              0,
+              5068158.33
+            ],
+            "B": [
+              0,
+              20181417.67
+            ],
+            "U": [
+              0,
+              21682700.33
+            ]
+          }
+        ],
+        "339": [
+          25,
+          542,
+          {
+            "P": [
+              5,
+              3095700.0
+            ],
+            "N": [
+              4,
+              4936023.67
+            ],
+            "G": [
+              5,
+              2144131.33
+            ],
+            "S": [
+              5,
+              2102384.33
+            ],
+            "B": [
+              4,
+              3913091.67
+            ],
+            "U": [
+              4,
+              4363828.0
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      71,
+      {}
+    ],
+    [
+      72,
+      {
+        "264": [
+          109,
+          2189,
+          {
+            "P": [
+              0,
+              1299360.67
+            ],
+            "N": [
+              0,
+              1911480.0
+            ],
+            "G": [
+              0,
+              5729615.33
+            ],
+            "S": [
+              2,
+              6774047.33
+            ],
+            "B": [
+              0,
+              4361202.33
+            ],
+            "U": [
+              0,
+              5634831.0
+            ]
+          }
+        ],
+        "265": [
+          179,
+          3667,
+          {
+            "P": [
+              33,
+              8848633.0
+            ],
+            "N": [
+              39,
+              15778225.67
+            ],
+            "G": [
+              28,
+              11319057.67
+            ],
+            "S": [
+              34,
+              12077883.33
+            ],
+            "B": [
+              36,
+              33609581.67
+            ],
+            "U": [
+              36,
+              32173790.67
+            ]
+          }
+        ],
+        "266": [
+          224,
+          4531,
+          {
+            "P": [
+              41,
+              33566470.67
+            ],
+            "N": [
+              114,
+              42327172.33
+            ],
+            "G": [
+              41,
+              16948514.0
+            ],
+            "S": [
+              46,
+              17360266.0
+            ],
+            "B": [
+              109,
+              9640584.0
+            ],
+            "U": [
+              109,
+              14521354.33
+            ]
+          }
+        ],
+        "335": [
+          279,
+          5768,
+          {
+            "P": [
+              0,
+              14617574.67
+            ],
+            "N": [
+              0,
+              17464646.0
+            ],
+            "G": [
+              0,
+              37153112.0
+            ],
+            "S": [
+              0,
+              31241444.0
+            ],
+            "B": [
+              0,
+              33536608.0
+            ],
+            "U": [
+              0,
+              37102813.0
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      73,
+      {
+        "265": [
+          6297,
+          128789,
+          {
+            "P": [
+              1962,
+              349102719.0
+            ],
+            "N": [
+              1131,
+              612739054.33
+            ],
+            "G": [
+              1944,
+              160960934.67
+            ],
+            "S": [
+              1962,
+              156591088.33
+            ],
+            "B": [
+              997,
+              119519592.67
+            ],
+            "U": [
+              1027,
+              125221187.67
+            ]
+          }
+        ],
+        "266": [
+          128,
+          2570,
+          {
+            "P": [
+              12,
+              58681171.0
+            ],
+            "N": [
+              106,
+              24682582.0
+            ],
+            "G": [
+              12,
+              36184030.0
+            ],
+            "S": [
+              12,
+              33033021.33
+            ],
+            "B": [
+              106,
+              3140084.67
+            ],
+            "U": [
+              106,
+              3563111.0
+            ]
+          }
+        ],
+        "268": [
+          1004,
+          20281,
+          {
+            "P": [
+              840,
+              51723155.0
+            ],
+            "N": [
+              596,
+              49529923.67
+            ],
+            "G": [
+              840,
+              18142200.33
+            ],
+            "S": [
+              840,
+              18721181.33
+            ],
+            "B": [
+              645,
+              30561649.67
+            ],
+            "U": [
+              627,
+              38691954.33
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      74,
+      {
+        "140": [
+          500,
+          10116,
+          {
+            "P": [
+              288,
+              38977395.0
+            ],
+            "N": [
+              88,
+              203296540.33
+            ],
+            "G": [
+              269,
+              16171604.0
+            ],
+            "S": [
+              285,
+              14477442.67
+            ],
+            "B": [
+              87,
+              11953469.33
+            ],
+            "U": [
+              87,
+              8767051.33
+            ]
+          }
+        ],
+        "141": [
+          4746,
+          95995,
+          {
+            "P": [
+              4728,
+              145015309.0
+            ],
+            "N": [
+              1101,
+              966560363.0
+            ],
+            "G": [
+              4728,
+              92360431.0
+            ],
+            "S": [
+              4728,
+              42274514.33
+            ],
+            "B": [
+              1101,
+              161397882.67
+            ],
+            "U": [
+              1101,
+              46617857.0
+            ]
+          }
+        ],
+        "148": [
+          227,
+          4625,
+          {
+            "P": [
+              220,
+              19525627.67
+            ],
+            "N": [
+              227,
+              43621327.67
+            ],
+            "G": [
+              220,
+              32560042.67
+            ],
+            "S": [
+              220,
+              25870087.33
+            ],
+            "B": [
+              227,
+              41809130.0
+            ],
+            "U": [
+              227,
+              32341281.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      75,
+      {
+        "140": [
+          28,
+          554,
+          {
+            "P": [
+              24,
+              951257.33
+            ],
+            "N": [
+              4,
+              7870850.33
+            ],
+            "G": [
+              23,
+              286552.67
+            ],
+            "S": [
+              24,
+              128759.0
+            ],
+            "B": [
+              4,
+              924359.67
+            ],
+            "U": [
+              4,
+              407657.33
+            ]
+          }
+        ],
+        "141": [
+          4442,
+          89733,
+          {
+            "P": [
+              4394,
+              71467995.0
+            ],
+            "N": [
+              449,
+              661618216.33
+            ],
+            "G": [
+              4394,
+              141489031.67
+            ],
+            "S": [
+              4394,
+              70064775.67
+            ],
+            "B": [
+              449,
+              155051498.67
+            ],
+            "U": [
+              450,
+              54778420.67
+            ]
+          }
+        ],
+        "148": [
+          48,
+          954,
+          {
+            "P": [
+              43,
+              887871.67
+            ],
+            "N": [
+              16,
+              9541756.67
+            ],
+            "G": [
+              43,
+              1795373.67
+            ],
+            "S": [
+              43,
+              867107.33
+            ],
+            "B": [
+              16,
+              3541122.33
+            ],
+            "U": [
+              16,
+              3050385.67
+            ]
+          }
+        ],
+        "152": [
+          59,
+          1180,
+          {
+            "P": [
+              43,
+              1159511.67
+            ],
+            "N": [
+              7,
+              5577236.33
+            ],
+            "G": [
+              32,
+              2956484.0
+            ],
+            "S": [
+              33,
+              2742585.0
+            ],
+            "B": [
+              21,
+              2367711.0
+            ],
+            "U": [
+              29,
+              3561291.0
+            ]
+          }
+        ],
+        "169": [
+          3279,
+          66476,
+          {
+            "P": [
+              159,
+              389288651.67
+            ],
+            "N": [
+              44,
+              861223801.67
+            ],
+            "G": [
+              159,
+              284985044.33
+            ],
+            "S": [
+              159,
+              314820750.0
+            ],
+            "B": [
+              44,
+              56582912.67
+            ],
+            "U": [
+              44,
+              78769277.0
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

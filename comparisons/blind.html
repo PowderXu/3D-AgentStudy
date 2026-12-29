@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline';">
+<title>3DHome · 物体还原度盲评</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f6;color:#172b34;font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+button,input{font:inherit}button{border:1px solid #d7dfe3;border-radius:8px;background:white;color:inherit;padding:8px 14px;cursor:pointer}button:hover{border-color:#137575;background:#eef9f8}button:disabled{opacity:.45;cursor:default}
+button:focus-visible{outline:3px solid #e49f16}header,footer{display:flex;gap:16px;align-items:center;background:white;padding:14px max(3vw,24px)}
+header{border-bottom:1px solid #dfe6e9}header strong{font-size:19px;letter-spacing:-.5px}.logo{display:flex;gap:9px;align-items:center;font-weight:700;font-size:18px}svg{width:26px}
+#mode{background:#f9edcf;color:#895515;padding:3px 10px;border-radius:12px;font-size:12px}#count{margin-left:auto;font-variant-numeric:tabular-nums;font-size:15px}
+#bar{height:4px;background:#dee6e7}#bar div{height:100%;background:#12827d;transition:width .2s}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(314px,26vw,390px);gap:26px;max-width:1710px;padding:20px 3vw 14px;margin:auto}
+h1,h2,p{margin:0}h1{font-size:21px}h2{font-size:18px}p,.sub,small{color:#546973;font-size:13px}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}label{cursor:pointer;white-space:nowrap;font-size:13px}input{accent-color:#137575;vertical-align:middle}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.head{text-align:center;font-weight:650;padding:6px 0;background:#e5eaed;border-radius:7px}.ref{background:#d3efec;color:#075b58}
+.tile{display:block;position:relative;width:100%;padding:0;border:none;background:#253339;border-radius:7px;overflow:hidden;aspect-ratio:4/3;cursor:zoom-in}
+.tile img{display:block;width:100%;height:100%;object-fit:contain}.tile i{position:absolute;border:1.5px solid #fed75a;box-shadow:0 0 0 1px #1c273388;border-radius:3px;pointer-events:none}
+.tile em{position:absolute;left:6px;top:6px;color:white;font:11px/1.65 system-ui;background:#0e1d26bd;padding:0 5px;border-radius:4px}
+.hide i{display:none}aside,dialog{background:white;border-radius:14px;border:1px solid #e1e6e9;padding:18px;box-shadow:0 3px 10px #24344805}
+aside>p{margin-top:5px}.dim{margin-top:13px;border-top:1px solid #e3e9eb;padding-top:10px}.dim strong{font-size:14px}.dim small{margin-left:8px;font-size:12px}
+.row{display:grid;grid-template-columns:20px repeat(5,1fr) 1.35fr;gap:5px;align-items:center;margin-top:5px}.row button{font-size:13px;line-height:1;padding:7px 0;border-radius:6px;font-variant-numeric:tabular-nums}.row b{color:#61747d;font-size:13px}
+.row button[aria-pressed=true],.primary{background:#086b68;color:white;border-color:#086b68}.primary:hover{background:#095956}.row button:last-child{font-size:12px}
+#note{margin:12px 0 8px}.guide{margin-top:16px;padding:13px 16px;border-radius:10px;border:1px solid #d8e2e5;line-height:1.8}.guide span{color:#47616d}
+footer{position:sticky;bottom:0;z-index:2;border-top:1px solid #dae2e5}#saved{margin-right:auto;color:#3f5a60}#saved.warn{color:#ac3f15}dialog{width:min(96vw,1500px);color:inherit}dialog::backdrop{background:#061018bb}dialog .tile{cursor:zoom-out}#zoom .grid{grid-template-columns:repeat(2,1fr);max-width:min(100%,103vh);margin:auto}#zoom .tile em{font-size:14px}#zoom .toolbar{margin:0 0 8px}
+@media(max-width:1040px){main{display:block}.grid{gap:6px}aside{margin-top:14px}.dim{display:inline-block;width:48%;margin-right:2%;vertical-align:top}header,footer{flex-wrap:wrap;gap:7px;padding:9px}#saved{font-size:12px}}
+@media(max-width:660px){.dim{width:100%}.toolbar{flex-wrap:wrap}header strong{display:none}.grid{font-size:11px;gap:3px}.tile em{font-size:9px;top:2px;left:2px}footer button{padding:7px}.logo{font-size:15px}#saved{width:100%}}
+</style>
+<header><div class="logo"><svg viewBox="0 0 30 32" fill="none" stroke="#086b68" stroke-width="2.2" stroke-linejoin="round"><path d="M2 8 15 1 28 8V24L15 31 2 24ZM2 8 15 15 28 8M15 15V31M8.5 11.5 21.5 4.5M8.5 11.5V20"/></svg>3DHome</div>
+<strong>物体还原度盲评</strong><span id="mode" hidden>试用 · 不计入研究</span><div id="count"></div></header>
+<div id="bar"><div></div></div>
+<main><section>
+<div class="toolbar"><div><h1></h1><p>评价黄框标示的物体，忽略周围物品。每行是一个机位，每列是同一个候选。</p></div><label><input type="checkbox" id="mark" checked> 显示范围</label></div>
+<div id="gallery" class="grid"></div>
+<div class="guide"><b>评分说明</b>　<span>1 严重不符　 2 较差　 3 部分相符　 4 接近　 5 高度一致</span><br>
+<span>可给相同分数。参考中清晰可见、候选中完全缺失的物体，完整度与整体给 1 分。没有足够证据时选「难判」。点击任意图片可放大同机位对比。</span></div>
+</section>
+<aside><div style="display:flex;justify-content:space-between"><h2>逐项评分</h2><small id="done"></small></div>
+<p>请综合三个机位，独立评价 A、B、C。</p>
+<div id="scores"></div><p id="note">整体分请根据直观判断独立给出。</p></aside></main>
+<footer><span id="saved" role="status"></span><button id="download">导出进度</button><button id="prev">上一题</button><button class="primary" id="next">下一题　→</button></footer>
+<dialog id="zoom"><div class="toolbar"><h2></h2><div><button id="other">切换机位</button> <button id="close">关闭　×</button></div></div><div class="grid"></div></dialog>
+<script>
+const assignment=__TRIALS__;
+const $=s=>document.querySelector(s), labels=['真实参考','候选 A','候选 B','候选 C'];
+const dims=[['完整度','缺失、重复、错误合并'],['几何','形状、尺寸、位置、朝向'],['外观','颜色、材质、纹理'],['整体','与参考物体的相似度']];
+const {demo,id,trials}=assignment, n=trials.length, key='blind-v1-'+id;
+let state={id,demo,index:0,answers:Array.from({length:n},()=>Array(12).fill(null))}, shown=0;
+try{const raw=localStorage.getItem(key);if(raw)state=JSON.parse(raw)}catch{}
+$('#mode').hidden=!demo;
+function status(text,warn=false){$('#saved').textContent=text;$('#saved').className=warn?'warn':''}
+function save(){
+ try{localStorage.setItem(key,JSON.stringify(state));status(demo?'试用数据仅保存在本机':'进度已保存至本机，请使用同一浏览器继续')}
+ catch{status('本机存储不可用。关闭前请先导出进度。',true)}
+}
+function tile(v,col,large){
+ const view=trials[state.index][v], b=view.region, tag=large?labels[col]:('0'+(v+1));
+ const el=document.createElement('button');el.className='tile';el.setAttribute('aria-label',labels[col]+' 机位 '+(v+1));
+ el.innerHTML='<img alt="" src="data:image/webp;base64,'+view.tiles[col]+'"><i></i>'+((large||col===0)?'<em>'+tag+'</em>':'');
+ el.querySelector('i').style.inset=[b[1],1-b[2],1-b[3],b[0]].map(x=>(100*x)+'%').join(' ');
+ el.onclick=()=>large?$('#zoom').close():zoom(v);return el
+}
+function zoom(v){
+ shown=v;const content=$('#zoom .grid');content.replaceChildren();
+ $('#zoom h2').textContent='机位 0'+(v+1)+' / 03';
+ for(let c=0;c<4;c++)content.append(tile(v,c,true));
+ if(!$('#zoom').open)$('#zoom').showModal()
+}
+$('#close').onclick=()=>$('#zoom').close();$('#other').onclick=()=>zoom((shown+1)%3);
+$('#mark').onchange=e=>document.body.classList.toggle('hide',!e.target.checked);
+function update(){
+ const a=state.answers[state.index], count=a.filter(x=>x!==null).length;
+ $('#done').textContent=count+' / 12 项';
+ $('#bar div').style.width=(100*state.answers.filter(r=>!r.includes(null)).length/n)+'%';
+ document.querySelectorAll('.row button').forEach(b=>b.setAttribute('aria-pressed',a[b.dataset.pos]===Number(b.value)));
+ for(const row of document.querySelectorAll('.row'))row.querySelector('b').style.color='';
+}
+function render(){
+ const i=state.index;$('#count').textContent='第 '+(i+1)+' 题 / '+n;
+ $('h1').textContent='请评价「'+assignment.targets[i]+'」的还原度';
+ $('#prev').disabled=i===0;$('#next').textContent=i+1===n?'完成并导出':'下一题　→';
+ $('#gallery').innerHTML=labels.map((s,j)=>'<div class="head '+(j?'':'ref')+'">'+s+'</div>').join('');
+ for(let v=0;v<3;v++)for(let c=0;c<4;c++)$('#gallery').append(tile(v,c,false));
+ $('#scores').replaceChildren();
+ dims.forEach(([name,tips],d)=>{
+  const box=document.createElement('section');box.className='dim';box.innerHTML='<strong>'+name+'</strong><small>'+tips+'</small>';
+  for(let c=0;c<3;c++){
+   const pos=3*d+c, row=document.createElement('div');row.className='row';row.innerHTML='<b>'+'ABC'[c]+'</b>';
+   for(const val of [1,2,3,4,5,0]){
+    const b=document.createElement('button');b.value=val;b.dataset.pos=pos;b.textContent=val||'难判';
+    b.setAttribute('aria-label',name+' '+labels[c+1]+' '+b.textContent);
+    b.onclick=()=>{state.answers[i][pos]=val;update();save()};row.append(b)
+   }
+   box.append(row)
+  }
+  $('#scores').append(box)
+ });update();save()
+}
+function download(){
+ const complete=state.answers.every(a=>!a.includes(null));
+ const file=new Blob([JSON.stringify({...state,complete})],{type:'application/json'});
+ const link=document.createElement('a');link.href=URL.createObjectURL(file);link.download=(demo?'demo-':'ratings-')+id+(complete?'':'-partial')+'.json';link.click();
+ setTimeout(()=>URL.revokeObjectURL(link.href),1500);status(complete?'已导出完整评分，请保留下载文件。':'已导出未完成的进度。')
+}
+$('#prev').onclick=()=>{if(state.index>0){state.index--;render();window.scrollTo(0,0)}};
+$('#download').onclick=download;
+$('#next').onclick=()=>{
+ const empty=state.answers[state.index].indexOf(null);
+ if(empty>=0){status('请补全评分。证据不足时选「难判」。',true);const b=$('.row button[data-pos="'+empty+'"]');b.parentElement.querySelector('b').style.color='#ac3f15';b.focus();return}
+ if(state.index===n-1)download();else{state.index++;render();window.scrollTo(0,0)}
+};
+render()
+</script>
+</html>

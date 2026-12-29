@@ -1,0 +1,1364 @@
+﻿房间,清单ID,建模观测名称,清单类别,观测最长边m,原始观测点数,有可用掩膜的建模机位数,遮挡检查有效投影数,遮挡代理比例_10cm,遮挡代理比例_20cm,仅近邻3cm_入选视角数,第二视角6cm_主分析_入选视角数,第二视角3cm_入选视角数
+arkit-42444953,1,White paper print reading Charlie CHAPLIN MODERN TIMES,movable,0.2980000,53395,4,4569,0.0584373,0.0584373,0.0000000,0.0000000,0.0000000
+arkit-42444953,4,Silver metal bathroom threshold strip,fixed,0.3200000,7465,4,3027,0.2550380,0.2381896,0.0000000,0.0000000,0.0000000
+arkit-42444953,5,Dark threshold screw beside chipped floor tile,fixed,1.4070000,43,3,137,0.0729927,0.0729927,0.0000000,0.0000000,0.0000000
+arkit-42444953,6,Middle threshold screw beside grout line,fixed,1.4510000,54,3,194,0.1030928,0.1030928,0.0000000,0.0000000,0.0000000
+arkit-42444953,7,Threshold screw towards right end when entering bathroom,fixed,0.0490000,52,3,185,0.1081081,0.1081081,0.0000000,0.0000000,0.0000000
+arkit-42444953,9,White recessed panel door opening towards hallway,fixed,0.7230000,58012,4,1819,0.0973062,0.0780649,9.0000000,0.0000000,0.0000000
+arkit-42444953,10,Silver curved lever and keyhole plate on outer door,fixed,0.1610000,1255,3,1602,0.0187266,0.0074906,0.0000000,0.0000000,0.0000000
+arkit-42444953,11,Small white projecting fitting low on outer door edge,fixed,1.6440000,103,2,298,0.3859060,0.3859060,0.0000000,0.0000000,0.0000000
+arkit-42444953,12,White bathroom door opening inward beside radiator,fixed,1.5900000,74712,4,2068,0.2572534,0.2238878,0.0000000,0.0000000,0.0000000
+arkit-42444953,13,Silver lever on rectangular plate on inward opening door,fixed,0.1470000,1323,3,1085,0.0036866,0.0036866,0.0000000,0.0000000,0.0000000
+arkit-42444953,14,Frosted ribbed glass transom in white frame above bathroom doors,fixed,1.1680000,33744,3,1519,0.1454905,0.1303489,0.0000000,0.0000000,0.0000000
+arkit-42444953,17,Glowing white globe ceiling light,fixed,0.1260000,538,2,1615,0.0346749,0.0018576,0.0000000,0.0000000,0.0000000
+arkit-42444953,18,Narrow surface mounted ceiling conduit with right angle bend,fixed,0.4310000,2381,3,1412,0.0269122,0.0269122,0.0000000,0.0000000,0.0000000
+arkit-42444953,19,Moulded white ceiling cornice along bath wall,fixed,0.5360000,7404,3,1657,0.4701267,0.4224502,0.0000000,0.0000000,0.0000000
+arkit-42444953,23,White skirting along basin side return wall,fixed,0.4360000,1417,2,1174,0.2827939,0.2827939,0.0000000,0.0000000,0.0000000
+arkit-42444953,25,White overhead boxed cupboard across rear of bathroom,fixed,1.1980000,37840,4,1922,0.1987513,0.1378772,10.0000000,8.0000000,7.0000000
+arkit-42444953,26,Large inset white access door on overhead cupboard,fixed,2.2820000,19411,3,1753,0.1831147,0.1557330,0.0000000,0.0000000,0.0000000
+arkit-42444953,27,Square white ventilation grille with dark circular center,fixed,1.3180000,776,3,1725,0.4185507,0.3182609,0.0000000,0.0000000,0.0000000
+arkit-42444953,28,Pale rectangular wall panel beside shower rail,fixed,1.9050000,2583,3,2481,0.4115276,0.3107618,0.0000000,0.0000000,0.0000000
+arkit-42444953,29,Small dark clip at top of pale wall panel,fixed,1.6900000,73,3,281,0.4377224,0.3451957,0.0000000,0.0000000,0.0000000
+arkit-42444953,30,Vertical chrome shower riser rail with sliding fitting,fixed,0.6330000,1248,4,2389,0.4591879,0.3691921,5.0000000,3.0000000,0.0000000
+arkit-42444953,31,White rectangular bathtub with rounded interior,fixed,1.3890000,69485,4,3512,0.2534169,0.2175399,7.0000000,7.0000000,7.0000000
+arkit-42444953,32,Cream inset bathtub end panel facing doorway,fixed,0.5620000,8606,3,2863,0.3733846,0.3402026,0.0000000,0.0000000,0.0000000
+arkit-42444953,33,Long cream bathtub side cladding facing toilet,fixed,2.9240000,5980,3,2767,0.3082761,0.2573184,7.0000000,3.0000000,0.0000000
+arkit-42444953,34,Chrome bath mixer tap and spout,fixed,0.2760000,1385,4,2486,0.2530169,0.1773934,0.0000000,0.0000000,0.0000000
+arkit-42444953,35,Looped flexible silver bath shower hose,fixed,0.4730000,2162,4,3100,0.4138710,0.3319355,0.0000000,0.0000000,0.0000000
+arkit-42444953,36,Dark circular bathtub waste fitting,fixed,0.0730000,90,3,265,0.1735849,0.1698113,0.0000000,0.0000000,0.0000000
+arkit-42444953,37,Small dark bath plug hanging below mixer,movable,0.0440000,48,3,155,0.2580645,0.2580645,0.0000000,0.0000000,0.0000000
+arkit-42444953,38,Clear glass bath screen with narrow upright metal frame,fixed,0.6690000,3839,4,2277,0.4967062,0.4501537,3.0000000,0.0000000,0.0000000
+arkit-42444953,39,White toilet with rectangular cistern and closed seat,fixed,2.6530000,6730,4,1753,0.4529378,0.4084427,17.0000000,7.0000000,0.0000000
+arkit-42444953,40,Chrome toilet cistern flush lever,fixed,1.6860000,82,3,226,0.4159292,0.3761062,0.0000000,0.0000000,0.0000000
+arkit-42444953,41,Dark curved pipe beside toilet cistern,fixed,0.1020000,143,3,416,0.3293269,0.2980769,0.0000000,0.0000000,0.0000000
+arkit-42444953,42,White ceramic pedestal washbasin,fixed,0.6620000,35917,4,2716,0.4668630,0.4576583,0.0000000,0.0000000,0.0000000
+arkit-42444953,43,Left chrome basin pillar tap,fixed,0.0800000,703,3,1067,0.2305530,0.2305530,0.0000000,0.0000000,0.0000000
+arkit-42444953,44,Right chrome basin pillar tap,fixed,0.0940000,735,3,1146,0.2469459,0.2469459,0.0000000,0.0000000,0.0000000
+arkit-42444953,45,Small white curved scrub brush between basin taps,movable,0.1430000,1746,3,1742,0.3157290,0.3157290,0.0000000,0.0000000,0.0000000
+arkit-42444953,46,Round metal basin drain strainer,fixed,0.0610000,412,3,749,0.2857143,0.2857143,0.0000000,0.0000000,0.0000000
+arkit-42444953,47,Short dangling metal fitting below right basin tap,fixed,0.0430000,87,3,273,0.2893773,0.2893773,0.0000000,0.0000000,0.0000000
+arkit-42444953,48,Upper exposed dark horizontal plumbing pipe behind basin,fixed,0.2210000,734,2,1574,0.5559085,0.5457433,0.0000000,0.0000000,0.0000000
+arkit-42444953,49,Lower exposed horizontal plumbing pipe behind basin,fixed,0.2100000,709,2,1575,0.5587302,0.4749206,0.0000000,0.0000000,0.0000000
+arkit-42444953,50,Rectangular frameless mirror with deteriorated dark edges,fixed,1.3890000,31563,4,2083,0.4056649,0.3715795,0.0000000,0.0000000,0.0000000
+arkit-42444953,53,White low skirting along radiator wall,fixed,0.4670000,2398,3,2880,0.4350694,0.3715278,0.0000000,0.0000000,0.0000000
+arkit-42444953,54,White ribbed panel radiator with slotted top grille,fixed,0.6480000,29570,4,2124,0.3540490,0.2966102,7.0000000,5.0000000,5.0000000
+arkit-42444953,55,Radiator end valve and short floor pipe,fixed,0.1950000,869,4,2072,0.3373552,0.2693050,0.0000000,0.0000000,0.0000000
+arkit-42444953,56,Horizontal chrome towel rail with round wall mounts,fixed,0.3500000,2958,3,1250,0.0544000,0.0544000,0.0000000,0.0000000,0.0000000
+arkit-42444953,58,Dark reddish brown entrance door at end of hallway,fixed,1.8570000,18572,4,1795,0.0016713,0.0016713,0.0000000,0.0000000,0.0000000
+arkit-42444953,59,White entrance door casing,fixed,1.8520000,15308,3,1773,0.0011280,0.0005640,0.0000000,0.0000000,0.0000000
+arkit-42444953,60,Dark projecting rim lock on entrance door,fixed,0.1360000,172,4,239,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-42444953,61,Small bright lock cylinder below entrance door rim lock,fixed,0.0680000,36,3,79,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-42444953,62,Small brass colored fitting above entrance door lock,fixed,0.0980000,52,3,79,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-42444953,63,Cream wall mounted intercom handset with hanging cord,fixed,0.3380000,274,3,372,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-42444953,64,White skirting on entrance door wall,fixed,0.3300000,500,3,649,0.0277350,0.0261941,0.0000000,0.0000000,0.0000000
+arkit-42444953,66,White skirting around right hallway partition,fixed,0.3060000,1920,4,1752,0.0998858,0.0827626,0.0000000,0.0000000,0.0000000
+arkit-42444953,68,Glazed upper panel of hallway side doorway,fixed,0.6460000,2037,3,1593,0.2755807,0.1456372,0.0000000,0.0000000,0.0000000
+arkit-42444953,69,White door leaf at left hallway side opening,fixed,1.2590000,5279,3,1921,0.1801145,0.1400312,0.0000000,0.0000000,0.0000000
+arkit-42444953,70,Narrow silver threshold of left hallway side room,fixed,0.5130000,901,3,1792,0.2109375,0.2014509,0.0000000,0.0000000,0.0000000
+arkit-42444953,71,Small dark shallow pan with gray projecting handle on hallway floor,movable,0.3110000,395,3,883,0.3793884,0.3499434,0.0000000,0.0000000,0.0000000
+arkit-42444953,72,Black portrait oriented tablet reflected in mirror,movable,0.1360000,971,1,1660,0.1475904,0.1475904,0.0000000,0.0000000,0.0000000
+arkit-42444953,73,Turquoise glove on left side of reflected tablet,fabric,0.7610000,549,4,1678,0.2955900,0.2794994,0.0000000,0.0000000,0.0000000
+arkit-42444953,74,Turquoise glove on right side of reflected tablet,fabric,0.0540000,122,1,363,0.0909091,0.0909091,0.0000000,0.0000000,0.0000000
+arkit-42444953,75,Mustard yellow jacket with dark front reflected in mirror,fabric,1.1270000,3143,4,1929,0.3447382,0.3312597,0.0000000,0.0000000,0.0000000
+arkit-42444953,76,Left blue disposable shoe cover,fabric,0.9730000,2130,3,2801,0.3470189,0.3470189,0.0000000,0.0000000,0.0000000
+arkit-42444953,77,Right blue disposable shoe cover,fabric,1.3010000,3327,4,1891,0.1771549,0.1771549,0.0000000,0.0000000,0.0000000
+mushroom-honka,12,Pale wood baseboard on brown wall,fixed,3.0900000,2205,4,2967,0.1513313,0.1327941,8.0000000,8.0000000,6.0000000
+mushroom-honka,13,Pale wood baseboard along picture wall,fixed,1.2190000,1080,4,3349,0.6643774,0.6154076,0.0000000,0.0000000,0.0000000
+mushroom-honka,14,Pale wood baseboard around plant corner column,fixed,0.4870000,696,4,1713,0.3823701,0.3572680,0.0000000,0.0000000,0.0000000
+mushroom-honka,15,Pale wood baseboard on display wall right side,fixed,0.8210000,3239,4,5750,0.6088696,0.5914783,0.0000000,0.0000000,0.0000000
+mushroom-honka,16,White surface cable trunking along display wall,fixed,1.2240000,4867,4,3425,0.5074453,0.4630657,3.0000000,3.0000000,3.0000000
+mushroom-honka,17,Pale wood lower rail of blind partition,fixed,2.6850000,7932,4,2478,0.3983051,0.3644068,0.0000000,0.0000000,0.0000000
+mushroom-honka,18,Pale wood upper rail of blind partition,fixed,3.1590000,3450,4,1645,0.0036474,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,19,Door-side glazed partition bay,fixed,1.9250000,45178,3,2636,0.0102428,0.0072079,0.0000000,0.0000000,0.0000000
+mushroom-honka,20,Middle glazed partition bay,fixed,1.7940000,41353,4,2696,0.0133531,0.0114985,0.0000000,0.0000000,0.0000000
+mushroom-honka,21,Display-side glazed partition bay,fixed,1.9560000,43453,4,2024,0.0612648,0.0237154,0.0000000,0.0000000,0.0000000
+mushroom-honka,22,Door-side tan horizontal Venetian blind,fixed,1.9030000,44567,3,2661,0.0101466,0.0086434,0.0000000,0.0000000,0.0000000
+mushroom-honka,23,Middle tan horizontal Venetian blind,fixed,1.7920000,41297,4,2710,0.0132841,0.0107011,0.0000000,0.0000000,0.0000000
+mushroom-honka,24,Display-side tan horizontal Venetian blind,fixed,1.9430000,42958,4,2238,0.0469169,0.0120643,0.0000000,0.0000000,0.0000000
+mushroom-honka,25,White-framed exterior window nearest display,fixed,1.3180000,16287,4,2792,0.3266476,0.2725645,3.0000000,3.0000000,3.0000000
+mushroom-honka,26,White-framed exterior window nearest forest picture,fixed,1.2210000,13584,4,2258,0.2041630,0.0735164,3.0000000,3.0000000,3.0000000
+mushroom-honka,27,White horizontal blind in display-side exterior window,fixed,1.3830000,16403,4,2815,0.4127886,0.3495560,3.0000000,3.0000000,0.0000000
+mushroom-honka,28,White horizontal blind in picture-side exterior window,fixed,1.0620000,15463,4,2110,0.2184834,0.0966825,0.0000000,0.0000000,0.0000000
+mushroom-honka,29,Hanging pull cord on picture-side window blind,fixed,0.6000000,80,2,321,0.1869159,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,30,Long white panel radiator below windows,fixed,1.9070000,4661,4,3475,0.5764029,0.5576978,4.0000000,4.0000000,4.0000000
+mushroom-honka,31,White radiator supply pipe and valve assembly,fixed,1.4450000,1248,4,4238,0.4242567,0.3784804,3.0000000,0.0000000,0.0000000
+mushroom-honka,32,White vertical heating pipes at display corner,fixed,1.2060000,2749,4,4579,0.4859140,0.3968115,4.0000000,3.0000000,0.0000000
+mushroom-honka,33,White low return pipe around display corner,fixed,0.4720000,1270,4,4430,0.7329571,0.7020316,0.0000000,0.0000000,0.0000000
+mushroom-honka,34,Pair of white vertical pipes at brown wall corner,fixed,2.0410000,5260,4,3920,0.2668367,0.2260204,4.0000000,4.0000000,3.0000000
+mushroom-honka,35,Light wood entrance door with tall glass pane,fixed,1.9650000,13320,3,1480,0.4081081,0.3932432,0.0000000,0.0000000,0.0000000
+mushroom-honka,36,Wood entrance door frame,fixed,2.0500000,14223,3,1432,0.4001397,0.3805866,0.0000000,0.0000000,0.0000000
+mushroom-honka,37,Glazed transom above entrance door,fixed,0.6430000,1594,3,986,0.2241379,0.1480730,0.0000000,0.0000000,0.0000000
+mushroom-honka,38,Silver overhead door closer,fixed,0.2630000,204,3,259,0.0193050,0.0038610,0.0000000,0.0000000,0.0000000
+mushroom-honka,39,Silver entrance lever handle and lock,fixed,1.3380000,113,3,271,0.3247232,0.3210332,0.0000000,0.0000000,0.0000000
+mushroom-honka,40,White HONKA 3 glass door graphic,fixed,0.8410000,3792,3,1507,0.5494360,0.5301924,0.0000000,0.0000000,0.0000000
+mushroom-honka,41,Green illuminated emergency exit sign,fixed,0.1870000,311,3,458,0.0938865,0.0698690,0.0000000,0.0000000,0.0000000
+mushroom-honka,42,Round brown wall clock with silver hands,fixed,0.2390000,502,2,650,0.0061538,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,43,Small white digital wall controller,fixed,0.1250000,92,2,127,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,44,White printed floor plan on wood partition,fixed,0.2860000,379,2,513,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,45,White square light switch beside entrance,fixed,0.0910000,63,2,105,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,46,Low white electrical outlet by waste bin,fixed,0.1050000,51,2,111,0.2972973,0.2702703,0.0000000,0.0000000,0.0000000
+mushroom-honka,47,Black-framed purple and white meeting room notice,fixed,0.3850000,3708,3,905,0.0011050,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,48,White ceiling sensor above exit sign,fixed,0.1390000,92,3,124,0.0080645,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,49,Large framed pine forest photograph,fixed,1.7100000,53617,4,4362,0.0330124,0.0293443,5.0000000,5.0000000,5.0000000
+mushroom-honka,50,Black wall-mounted flat panel display,fixed,1.5100000,19935,4,4493,0.0763410,0.0182506,8.0000000,8.0000000,8.0000000
+mushroom-honka,51,Black conference camera and speaker bar below display,fixed,0.6640000,3356,4,3653,0.1270189,0.0615932,7.0000000,6.0000000,6.0000000
+mushroom-honka,52,White cable descending from ceiling to display,fixed,0.2520000,124,4,587,0.0170358,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,53,White vertical conduit at blind-side end of display wall,fixed,0.8560000,1098,3,1980,0.0560606,0.0202020,0.0000000,0.0000000,0.0000000
+mushroom-honka,54,White square wall plate left of display table,fixed,0.1030000,108,4,333,0.3423423,0.3423423,0.0000000,0.0000000,0.0000000
+mushroom-honka,55,White double wall plate right of display table,fixed,0.1520000,608,4,2587,0.5848473,0.5574024,0.0000000,0.0000000,0.0000000
+mushroom-honka,56,White power outlet in display wall trunking,fixed,0.1070000,212,4,579,0.3609672,0.3609672,0.0000000,0.0000000,0.0000000
+mushroom-honka,57,Black plug and short looped power lead at trunking,movable,0.1000000,137,4,415,0.3493976,0.3493976,0.0000000,0.0000000,0.0000000
+mushroom-honka,58,Additional white trunking socket module,fixed,0.1030000,181,3,663,0.3634992,0.3574661,0.0000000,0.0000000,0.0000000
+mushroom-honka,59,Low wall outlet behind plant pots,fixed,0.1860000,128,2,632,0.4857595,0.4825949,0.0000000,0.0000000,0.0000000
+mushroom-honka,60,Long floating maple refreshment shelf,fixed,2.7670000,3272,4,3238,0.1466955,0.0731933,8.0000000,7.0000000,7.0000000
+mushroom-honka,61,Left metal support bracket below refreshment shelf,fixed,2.1870000,36,3,350,0.3514286,0.3485714,0.0000000,0.0000000,0.0000000
+mushroom-honka,62,Middle metal support bracket below refreshment shelf,fixed,0.1930000,77,3,308,0.2727273,0.1720779,0.0000000,0.0000000,0.0000000
+mushroom-honka,63,Right metal support bracket below refreshment shelf,fixed,0.0620000,55,3,369,0.3306233,0.2682927,0.0000000,0.0000000,0.0000000
+mushroom-honka,64,Recessed ceiling light near display on blind side,fixed,0.6790000,690,4,1303,0.0613968,0.0015349,0.0000000,0.0000000,0.0000000
+mushroom-honka,65,Recessed ceiling light near display on window side,fixed,0.5360000,435,3,653,0.0199081,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,66,Middle ceiling light on blind side,fixed,0.6380000,4802,4,1344,0.0282738,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,67,Middle ceiling light on window side,fixed,0.4430000,2050,3,1261,0.0142744,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,68,Brown-end ceiling light on blind side,fixed,0.4630000,968,3,873,0.0297824,0.0022910,0.0000000,0.0000000,0.0000000
+mushroom-honka,69,Additional recessed ceiling light above blind aisle,fixed,2.6210000,1207,2,1204,0.0008306,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,70,Long twin-grille ceiling ventilation unit,fixed,2.9010000,8171,4,937,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,71,Square white ceiling air panel,fixed,0.4620000,2214,3,1128,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,72,Round ceiling air valve nearest display and blinds,fixed,0.3940000,132,4,316,0.1012658,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,73,Round ceiling air valve centered near display,fixed,0.3600000,92,4,254,0.1732283,0.0039370,0.0000000,0.0000000,0.0000000
+mushroom-honka,74,Round ceiling air valve near display and windows,fixed,0.2430000,206,4,467,0.0235546,0.0042827,0.0000000,0.0000000,0.0000000
+mushroom-honka,75,Round ceiling air valve above blind partition,fixed,0.8090000,95,2,250,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,76,Small cream ceiling smoke detector,fixed,0.2400000,131,3,209,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,77,Small white disk ceiling sensor,fixed,0.1710000,316,3,353,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,78,Light wood conference table nearest display,movable,1.6830000,28231,4,5301,0.1986418,0.1297868,11.0000000,10.0000000,10.0000000
+mushroom-honka,79,Light wood conference table nearest refreshments,movable,1.6630000,34652,4,4874,0.2537957,0.2004514,9.0000000,9.0000000,7.0000000
+mushroom-honka,80,Recessed rectangular cable well in display-side table,fixed,0.4930000,3446,4,2912,0.4872940,0.3434066,5.0000000,5.0000000,5.0000000
+mushroom-honka,81,Detached silver cable well cover at display end,movable,0.4530000,1477,4,2882,0.1852880,0.1113810,5.0000000,5.0000000,4.0000000
+mushroom-honka,82,Recessed rectangular cable well in refreshment-side table,fixed,0.4640000,3478,4,4204,0.1546147,0.1267840,0.0000000,0.0000000,0.0000000
+mushroom-honka,83,Silver flap over refreshment-side cable well,fixed,0.4920000,5578,4,4338,0.1396957,0.1249424,3.0000000,3.0000000,3.0000000
+mushroom-honka,84,Loose black video cable with wide metal connector,movable,0.6800000,941,4,3630,0.1184573,0.1101928,3.0000000,0.0000000,0.0000000
+mushroom-honka,85,Loose black cable with smaller plug near table seam,movable,0.6280000,1180,4,3688,0.1109002,0.1057484,0.0000000,0.0000000,0.0000000
+mushroom-honka,86,Loose dark cable running into refreshment-side well,movable,0.2300000,332,4,1752,0.1301370,0.1152968,0.0000000,0.0000000,0.0000000
+mushroom-honka,87,Coiled white connection cable in display-side well,movable,0.3650000,796,3,1954,0.5107472,0.3920164,0.0000000,0.0000000,0.0000000
+mushroom-honka,88,Gray cable looping across display-side table,movable,0.9180000,1689,4,3544,0.1588600,0.1382619,4.0000000,4.0000000,4.0000000
+mushroom-honka,89,Slim black remote control on conference table,movable,0.2000000,519,4,1321,0.1052233,0.1052233,0.0000000,0.0000000,0.0000000
+mushroom-honka,90,White and purple printed conference instruction sheet,movable,0.2900000,1658,4,2361,0.0470140,0.0254130,4.0000000,4.0000000,4.0000000
+mushroom-honka,91,Clear plastic drink bottle with orange cap on table,movable,0.8650000,616,4,3646,0.1604498,0.1417992,3.0000000,0.0000000,0.0000000
+mushroom-honka,92,White mug next to orange-capped bottle,movable,0.1800000,580,4,1728,0.1626157,0.1562500,0.0000000,0.0000000,0.0000000
+mushroom-honka,93,White mug on red napkin near window-side table seam,movable,0.5250000,303,4,1878,0.1267306,0.1230032,0.0000000,0.0000000,0.0000000
+mushroom-honka,94,Flat red napkin under window-side seam mug,fabric,0.1440000,181,4,880,0.1511364,0.0818182,0.0000000,0.0000000,0.0000000
+mushroom-honka,95,White mug on red napkin near blind-side table seam,movable,0.1690000,852,4,2379,0.1092896,0.1071879,0.0000000,0.0000000,0.0000000
+mushroom-honka,96,Flat red napkin under blind-side seam mug,fabric,0.1670000,591,4,1733,0.0992499,0.0900173,0.0000000,0.0000000,0.0000000
+mushroom-honka,97,White mug by clear glass near blind-side cable cover,movable,0.1910000,701,4,2566,0.0237724,0.0202650,0.0000000,0.0000000,0.0000000
+mushroom-honka,98,Clear tumbler beside blind-side cable cover mug,movable,0.2360000,473,4,2475,0.0533333,0.0347475,3.0000000,3.0000000,0.0000000
+mushroom-honka,99,White square plate near blind-side cable cover,movable,0.1830000,856,4,2588,0.0633694,0.0513910,3.0000000,3.0000000,3.0000000
+mushroom-honka,100,Red napkin partly underneath square plate near cable cover,fabric,0.1540000,68,4,456,0.0745614,0.0614035,0.0000000,0.0000000,0.0000000
+mushroom-honka,101,White mug beside crumpled napkin toward brown end,movable,0.2550000,779,4,2571,0.0700117,0.0315053,0.0000000,0.0000000,0.0000000
+mushroom-honka,102,Clear tumbler beside brown-end mug,movable,0.2580000,567,4,2627,0.1575942,0.1199086,4.0000000,4.0000000,4.0000000
+mushroom-honka,103,White square plate carrying crumpled red napkin,movable,0.2150000,518,4,2460,0.1825203,0.1000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,104,Crumpled bright red napkin on table plate,fabric,0.2440000,591,4,2301,0.1277705,0.0595393,3.0000000,3.0000000,3.0000000
+mushroom-honka,105,White mug on plate at refreshment end of window side,movable,0.2810000,374,4,1614,0.1809170,0.1648079,0.0000000,0.0000000,0.0000000
+mushroom-honka,106,White square plate beneath refreshment-end mug,movable,0.2270000,363,4,1270,0.1818898,0.1543307,4.0000000,4.0000000,3.0000000
+mushroom-honka,107,Red napkin beside refreshment-end mug plate,fabric,0.1540000,56,4,307,0.2182410,0.1921824,0.0000000,0.0000000,0.0000000
+mushroom-honka,108,Black woven wood armchair standing alone by display and blinds,movable,0.6960000,13729,4,3269,0.3319058,0.2759254,5.0000000,5.0000000,5.0000000
+mushroom-honka,109,Black woven wood chair first on blind side by display,movable,0.9130000,3941,4,4455,0.4686869,0.3993266,7.0000000,7.0000000,6.0000000
+mushroom-honka,110,Black woven wood chair second from display on blind side,movable,0.7320000,6648,4,4264,0.3424015,0.2896341,7.0000000,7.0000000,7.0000000
+mushroom-honka,111,Black woven wood chair third from display on blind side,movable,0.7780000,5356,4,4673,0.3267708,0.2880377,6.0000000,6.0000000,6.0000000
+mushroom-honka,112,Black woven wood chair fourth from display on blind side,movable,0.4240000,5725,4,4920,0.2036585,0.1621951,6.0000000,3.0000000,3.0000000
+mushroom-honka,113,Black woven wood chair fifth from display on blind side,movable,0.6780000,13940,4,4492,0.2891808,0.2252894,4.0000000,4.0000000,4.0000000
+mushroom-honka,114,Black woven wood chair nearest refreshments on blind side,movable,0.7540000,13010,4,3381,0.2064478,0.1277728,4.0000000,4.0000000,3.0000000
+mushroom-honka,115,Black woven wood chair first on window side by display,movable,0.7290000,8538,4,5765,0.5807459,0.5450130,3.0000000,3.0000000,3.0000000
+mushroom-honka,116,Black woven wood chair second from display on window side,movable,0.4220000,2457,4,4556,0.4455663,0.4064969,5.0000000,5.0000000,5.0000000
+mushroom-honka,117,Black woven wood chair third from display on window side,movable,0.8240000,3333,4,4411,0.4921786,0.4141918,3.0000000,3.0000000,0.0000000
+mushroom-honka,118,Black woven wood chair fourth from display on window side,movable,1.2450000,2427,4,3863,0.2363448,0.1729226,7.0000000,7.0000000,7.0000000
+mushroom-honka,119,Black woven wood chair fifth from display on window side,movable,1.0090000,2152,4,3604,0.2197558,0.1792453,6.0000000,6.0000000,6.0000000
+mushroom-honka,120,Black woven wood chair nearest refreshments on window side,movable,0.4770000,1946,4,3745,0.2680908,0.1938585,6.0000000,6.0000000,6.0000000
+mushroom-honka,121,Cylindrical silver waste bin beside entrance,movable,0.3820000,1343,3,1632,0.2567402,0.2512255,0.0000000,0.0000000,0.0000000
+mushroom-honka,122,Black plastic liner folded over entrance bin,movable,0.2740000,965,3,1665,0.1765766,0.1723724,0.0000000,0.0000000,0.0000000
+mushroom-honka,123,Rectangular gray felt cable storage basket,movable,0.3220000,2621,3,3035,0.7466227,0.7357496,0.0000000,0.0000000,0.0000000
+mushroom-honka,124,Coiled white cable in gray basket,movable,0.1650000,168,1,442,0.5837104,0.5837104,0.0000000,0.0000000,0.0000000
+mushroom-honka,125,Black electronic accessory in gray basket,movable,0.0910000,95,1,249,0.5301205,0.5301205,0.0000000,0.0000000,0.0000000
+mushroom-honka,126,Bright yellow rectangular item in gray basket,movable,0.0810000,85,1,246,0.5487805,0.5447154,0.0000000,0.0000000,0.0000000
+mushroom-honka,127,Green and white flat packet in gray basket,movable,0.0930000,70,1,179,0.5642458,0.5642458,0.0000000,0.0000000,0.0000000
+mushroom-honka,128,Dark loose cord in gray basket,movable,0.2680000,969,1,1665,0.6222222,0.5963964,0.0000000,0.0000000,0.0000000
+mushroom-honka,129,Tall thin light wood pole leaning at plant corner,movable,1.2590000,1249,4,3382,0.3991721,0.3255470,3.0000000,0.0000000,0.0000000
+mushroom-honka,130,Spiky green plant in black square pot nearest windows,movable,0.6180000,4666,4,4216,0.3984820,0.3567362,4.0000000,4.0000000,4.0000000
+mushroom-honka,131,Second spiky green plant in black square pot,movable,0.5780000,4846,4,4472,0.4539356,0.3767889,4.0000000,4.0000000,3.0000000
+mushroom-honka,132,Third spiky green plant in black square pot,movable,0.6140000,4253,4,4666,0.4534934,0.4099871,3.0000000,3.0000000,3.0000000
+mushroom-honka,133,Spiky green plant in black square pot nearest brown wall,movable,0.6240000,3750,4,4318,0.4439555,0.3916165,4.0000000,3.0000000,0.0000000
+mushroom-honka,134,Tall cylindrical clear vase with pale beige filling,movable,0.2810000,3046,4,3385,0.0469719,0.0254062,4.0000000,4.0000000,4.0000000
+mushroom-honka,135,White orchid-like flower spray in shelf vase,movable,0.3530000,4431,4,3831,0.0154007,0.0007831,3.0000000,3.0000000,3.0000000
+mushroom-honka,136,Tall green fern fronds in flower arrangement,movable,0.4350000,3877,4,3837,0.0403961,0.0054730,3.0000000,3.0000000,0.0000000
+mushroom-honka,137,Small pale berry and broad-leaf filler spray in vase,movable,0.1880000,3019,4,3041,0.0351858,0.0026307,4.0000000,4.0000000,3.0000000
+mushroom-honka,138,Top folded gray textile with black branching motif,fabric,0.4400000,6009,4,3106,0.0904701,0.0701867,5.0000000,5.0000000,5.0000000
+mushroom-honka,139,Second folded gray textile on shelf,fabric,0.4410000,3997,4,3060,0.0666667,0.0650327,0.0000000,0.0000000,0.0000000
+mushroom-honka,140,Bottom folded gray textile on shelf,fabric,0.4000000,1516,4,3772,0.2192471,0.1985684,4.0000000,0.0000000,0.0000000
+mushroom-honka,141,Black rectangular tray beneath pitcher and tumblers,movable,0.3630000,2347,4,2179,0.0491051,0.0169803,3.0000000,0.0000000,0.0000000
+mushroom-honka,142,Clear handled water pitcher on glasses tray,movable,0.2080000,2112,4,2357,0.1459482,0.0199406,0.0000000,0.0000000,0.0000000
+mushroom-honka,143,Clear inverted tumbler at front left of glasses tray,movable,0.1450000,554,3,1731,0.0271519,0.0127094,0.0000000,0.0000000,0.0000000
+mushroom-honka,144,Clear inverted tumbler at front center of glasses tray,movable,0.1290000,547,3,1182,0.0126904,0.0016920,0.0000000,0.0000000,0.0000000
+mushroom-honka,145,Clear inverted tumbler at front right of glasses tray,movable,0.1800000,582,3,1169,0.0239521,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,146,Clear inverted tumbler in middle left of glasses tray,movable,0.1320000,355,3,1280,0.0554687,0.0187500,0.0000000,0.0000000,0.0000000
+mushroom-honka,147,Clear inverted tumbler in middle of glasses tray,movable,0.1630000,535,3,1548,0.0232558,0.0058140,0.0000000,0.0000000,0.0000000
+mushroom-honka,148,Clear inverted tumbler in middle right of glasses tray,movable,0.1060000,313,3,1115,0.0717489,0.0026906,0.0000000,0.0000000,0.0000000
+mushroom-honka,149,Clear inverted tumbler at rear left by pitcher,movable,0.1460000,276,3,831,0.2418773,0.0228640,0.0000000,0.0000000,0.0000000
+mushroom-honka,150,Clear inverted tumbler at rear right by pitcher,movable,0.1590000,332,3,850,0.2011765,0.0235294,0.0000000,0.0000000,0.0000000
+mushroom-honka,151,Black rectangular bottled drinks tray,movable,0.3500000,855,4,1742,0.0528129,0.0040184,3.0000000,3.0000000,3.0000000
+mushroom-honka,152,Green-capped pale drink bottle at left rear,movable,0.1680000,298,3,1187,0.0168492,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,153,Red-capped drink bottle at left rear,movable,0.1740000,188,3,808,0.0037129,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,154,Red-capped drink bottle at right rear,movable,0.1650000,167,3,726,0.0151515,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,155,Green-capped pale drink bottle on right,movable,0.2020000,506,3,1552,0.0354381,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,156,Blue-capped orange soda bottle on left,movable,0.1940000,1220,4,1573,0.0044501,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,157,Blue-capped orange soda bottle on right,movable,0.1990000,709,4,1995,0.0040100,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,158,Upright white printed refreshment notice,movable,0.2870000,1400,4,2477,0.0068631,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,159,Small natural wood sign stand,movable,0.2920000,452,4,1631,0.0091968,0.0000000,3.0000000,0.0000000,0.0000000
+mushroom-honka,160,White ceramic mug to left of insulated pots,movable,0.2850000,387,4,1107,0.0840108,0.0343270,0.0000000,0.0000000,0.0000000
+mushroom-honka,161,Small white square saucer under shelf mug,movable,0.2010000,224,3,717,0.0027894,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,162,Small transparent glass beside shelf mug,movable,0.2220000,64,2,295,0.0067797,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,163,Round white handled insulated beverage pot,movable,0.2850000,1275,4,1758,0.0398180,0.0108077,0.0000000,0.0000000,0.0000000
+mushroom-honka,164,Tall stainless steel insulated coffee pot with black lid,movable,0.4180000,1369,4,2395,0.0237996,0.0025052,0.0000000,0.0000000,0.0000000
+mushroom-honka,165,Black rectangular coffee service tray,movable,0.3540000,1183,4,1585,0.0246057,0.0050473,0.0000000,0.0000000,0.0000000
+mushroom-honka,166,White rectangular condiment caddy,movable,0.1680000,352,3,754,0.0344828,0.0079576,0.0000000,0.0000000,0.0000000
+mushroom-honka,167,Assorted upright white paper packets in condiment caddy,movable,0.1060000,101,3,412,0.0339806,0.0072816,0.0000000,0.0000000,0.0000000
+mushroom-honka,168,Blue paper packet in condiment caddy,movable,0.1010000,33,2,146,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,169,Small clear container of stirrers or sachets in caddy,movable,0.1090000,53,2,259,0.1003861,0.0038610,0.0000000,0.0000000,0.0000000
+mushroom-honka,170,White handled cup on coffee service tray,movable,0.1850000,198,3,509,0.0058939,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,171,Stack of white square side plates left of serving bowl,movable,0.1690000,2236,4,884,0.1040724,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,172,White square plate holding folded red napkins on shelf,movable,0.2800000,834,3,993,0.1631420,0.0040282,0.0000000,0.0000000,0.0000000
+mushroom-honka,173,Folded bright red napkins on shelf plate,fabric,0.1340000,483,3,776,0.1082474,0.0025773,0.0000000,0.0000000,0.0000000
+mushroom-honka,174,Large shallow black serving bowl,movable,0.2880000,12488,4,1327,0.0444612,0.0000000,3.0000000,3.0000000,0.0000000
+mushroom-honka,175,Black serving tongs inside bowl,movable,0.1750000,1556,3,894,0.0067114,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,176,Black handwritten Voisilmäpulla food label,movable,0.0930000,1339,4,803,0.0062267,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,177,White square pastry plate,movable,0.1660000,619,3,758,0.0567282,0.0026385,0.0000000,0.0000000,0.0000000
+mushroom-honka,178,Small layered pastry with white cream topping,movable,0.1320000,313,3,532,0.0451128,0.0037594,0.0000000,0.0000000,0.0000000
+mushroom-honka,179,Small white handled milk pitcher,movable,0.1570000,601,4,774,0.0413437,0.0025840,0.0000000,0.0000000,0.0000000
+mushroom-honka,180,White square saucer beneath milk pitcher,movable,0.1660000,297,3,454,0.0484581,0.0022026,0.0000000,0.0000000,0.0000000
+mushroom-honka,181,Small black handwritten milk label,movable,0.0680000,115,2,158,0.0253165,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-honka,182,Pale green tissue box with protruding tissues,movable,0.1680000,846,3,739,0.0284168,0.0108254,3.0000000,0.0000000,0.0000000
+mushroom-honka,183,Red white and blue supply box beneath tissues,movable,0.2170000,341,3,530,0.1358491,0.0433962,0.0000000,0.0000000,0.0000000
+mushroom-honka,184,White LV pump bottle with blue label,movable,0.1550000,640,3,690,0.0376812,0.0072464,0.0000000,0.0000000,0.0000000
+mushroom-honka,185,Small white floor speck near refreshment aisle,movable,0.0290000,9,3,38,0.1578947,0.1578947,0.0000000,0.0000000,0.0000000
+mushroom-honka,186,Small pale debris fleck beside window-side chairs,movable,0.0090000,3,1,20,0.7500000,0.7500000,0.0000000,0.0000000,0.0000000
+mushroom-honka,188,Dark-framed glazed corridor opening beyond door,fixed,1.8610000,7468,2,1547,0.5953458,0.5817712,0.0000000,0.0000000,0.0000000
+mushroom-honka,189,Green emergency exit marker beyond entrance,fixed,0.0920000,18,1,27,0.3333333,0.3333333,0.0000000,0.0000000,0.0000000
+mushroom-honka,190,White rectangular opaque panel on corridor glazing,fixed,1.4640000,1270,2,1224,0.5506536,0.5498366,0.0000000,0.0000000,0.0000000
+replica-room1,8,Black baseboard along sideboard wall,fixed,0.9160000,368,4,5529,0.0094050,0.0094050,0.0000000,0.0000000,0.0000000
+replica-room1,9,Black baseboard along double-window and picture wall,fixed,3.6010000,1267,4,14330,0.0046755,0.0046755,5.0000000,3.0000000,3.0000000
+replica-room1,10,Black baseboard along single-window wall,fixed,0.7600000,302,3,9181,0.5903496,0.5866463,4.0000000,0.0000000,0.0000000
+replica-room1,11,Black baseboard wrapping corner projection,fixed,0.3260000,99,3,1919,0.0635748,0.0635748,0.0000000,0.0000000,0.0000000
+replica-room1,12,Black baseboard on headboard wall beside doorway,fixed,0.5600000,372,3,2064,0.4268411,0.4268411,0.0000000,0.0000000,0.0000000
+replica-room1,13,Illuminated ceiling panel toward double window and sideboard,fixed,1.0590000,3256,4,4126,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,14,Illuminated ceiling panel above entrance end,fixed,0.6360000,1918,4,2624,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,15,Dark rectangular ceiling return grille near entrance,fixed,0.5610000,676,4,2676,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,16,Small ceiling sprinkler fitting near entrance,fixed,0.0890000,27,3,90,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,17,Illuminated ceiling panel near forest picture end,fixed,1.1280000,2180,4,5330,0.0000000,0.0000000,13.0000000,13.0000000,13.0000000
+replica-room1,18,Unlit rectangular ceiling panel over headboard end,fixed,1.1080000,2118,4,7175,0.0000000,0.0000000,13.0000000,13.0000000,13.0000000
+replica-room1,19,Square patterned ceiling air diffuser near bed,fixed,0.3020000,460,4,1466,0.0000000,0.0000000,3.0000000,3.0000000,3.0000000
+replica-room1,20,Small ceiling sprinkler fitting near bed,fixed,0.1580000,27,4,253,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,21,Wide recessed two-section window and metal frame,fixed,2.4420000,24064,4,21611,0.0019897,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,22,Gray horizontal blind on picture-side window section,fixed,1.6420000,16327,4,19950,0.0043108,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,23,Gray horizontal blind on sideboard-side window section,fixed,1.6320000,8109,4,23308,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,24,White projecting sill below wide window,fixed,2.5590000,1488,4,15906,0.0001257,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,25,Single recessed window by far bedside table,fixed,1.7330000,8045,4,22962,0.0141538,0.0139361,13.0000000,12.0000000,10.0000000
+replica-room1,26,Gray horizontal blind covering single window,fixed,1.6910000,7777,4,22371,0.0139913,0.0137678,0.0000000,0.0000000,0.0000000
+replica-room1,27,Narrow white sill below single window,fixed,1.1290000,253,3,6273,0.0384186,0.0384186,0.0000000,0.0000000,0.0000000
+replica-room1,28,Dark gray metal entrance door and sidelight frame,fixed,2.0200000,10374,4,12807,0.0425549,0.0280315,0.0000000,0.0000000,0.0000000
+replica-room1,29,Closed light brown wooden entrance door,fixed,2.0290000,4978,4,12764,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,30,Silver entrance door knob,fixed,0.1340000,74,4,535,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,31,Tall narrow glazed sidelight beside wooden door,fixed,1.9390000,5135,4,10907,0.0815990,0.0488677,0.0000000,0.0000000,0.0000000
+replica-room1,32,Wrinkled opaque white covering over sidelight,fabric,1.9060000,4065,4,10190,0.0883219,0.0478901,0.0000000,0.0000000,0.0000000
+replica-room1,33,Beige rectangular wall switch beside mirror,fixed,0.1140000,51,4,870,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,34,Small circular gray wall fitting below switch,fixed,0.0790000,21,4,650,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,35,Beige wall thermostat with dark display,fixed,0.1760000,403,4,3309,0.3082502,0.3022061,0.0000000,0.0000000,0.0000000
+replica-room1,36,Beige outlet plate nearer forest picture on long wall,fixed,0.1260000,81,4,1168,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,37,Second beige outlet plate nearer double window on long wall,fixed,0.1260000,79,4,1080,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,38,Beige outlet plate nearer bedside window on end wall,fixed,0.1040000,51,4,699,0.0071531,0.0071531,0.0000000,0.0000000,0.0000000
+replica-room1,39,Second beige outlet plate nearer corner on end wall,fixed,0.1150000,45,4,767,0.0104302,0.0104302,0.0000000,0.0000000,0.0000000
+replica-room1,40,Large silver-framed monochrome forest print,fixed,1.0970000,11943,4,17563,0.0000000,0.0000000,18.0000000,18.0000000,18.0000000
+replica-room1,41,Rectangular mirror with broad mottled brown frame,fixed,0.9030000,2579,4,22801,0.0018420,0.0002193,0.0000000,0.0000000,0.0000000
+replica-room1,42,Low natural wood sideboard with two doors three drawers and dark legs,movable,1.2060000,4404,4,26090,0.0144500,0.0117286,0.0000000,0.0000000,0.0000000
+replica-room1,43,Round tan woven floor basket beside sideboard,movable,0.5250000,1677,4,15969,0.0014403,0.0006888,0.0000000,0.0000000,0.0000000
+replica-room1,44,Brown textured throw draped over basket rim,fabric,0.4130000,1094,4,11776,0.0008492,0.0005944,0.0000000,0.0000000,0.0000000
+replica-room1,45,Tall tapered silver textured vase,movable,0.3870000,365,4,5978,0.0016728,0.0015055,0.0000000,0.0000000,0.0000000
+replica-room1,46,Green leafy flower arrangement in silver vase,movable,0.5110000,885,4,11585,0.0105309,0.0045749,0.0000000,0.0000000,0.0000000
+replica-room1,47,Small blue-gray ribbed decorative orb on books,movable,0.2900000,149,4,2290,0.0366812,0.0362445,0.0000000,0.0000000,0.0000000
+replica-room1,48,Top dark teal book beneath decorative orb,movable,0.1850000,87,4,1615,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,49,Middle dark blue book on sideboard,movable,0.2080000,100,4,2026,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,50,Bottom bright blue book on sideboard,movable,0.1840000,107,4,1841,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room1,51,Elongated pale translucent decorative dish on sideboard,movable,0.4460000,288,4,5111,0.0107611,0.0001957,0.0000000,0.0000000,0.0000000
+replica-room1,52,Large beige upholstered bed frame with low side rails,movable,2.1790000,6980,4,18312,0.0510048,0.0398646,18.0000000,18.0000000,18.0000000
+replica-room1,53,Beige upholstered headboard with dark nailhead trim,movable,1.6100000,6228,4,19285,0.0567799,0.0505056,19.0000000,19.0000000,19.0000000
+replica-room1,54,White bed sheet exposed around pillows and mattress edges,fabric,1.7640000,4117,4,14764,0.0799241,0.0545923,14.0000000,14.0000000,12.0000000
+replica-room1,55,Pale gray and white checked duvet,fabric,1.5990000,15582,4,19306,0.0073034,0.0031596,18.0000000,18.0000000,18.0000000
+replica-room1,56,Taupe plush striped throw across foot of bed,fabric,1.0420000,19526,4,16780,0.0190703,0.0092968,14.0000000,14.0000000,14.0000000
+replica-room1,57,Large ivory shag rug under bed,fabric,2.6590000,9659,4,16356,0.5217046,0.5191978,14.0000000,14.0000000,13.0000000
+replica-room1,58,White sleeping pillow on entrance side,fabric,0.7290000,1643,4,10967,0.0281754,0.0172335,9.0000000,9.0000000,9.0000000
+replica-room1,59,White sleeping pillow on window side,fabric,0.8510000,537,4,10348,0.0603981,0.0529571,14.0000000,10.0000000,9.0000000
+replica-room1,60,Gray checked pillow sham on entrance side,fabric,0.7470000,3361,4,12341,0.1449639,0.1193582,11.0000000,11.0000000,11.0000000
+replica-room1,61,Gray checked pillow sham on window side,fabric,0.8740000,852,4,11393,0.0753094,0.0631967,18.0000000,18.0000000,18.0000000
+replica-room1,62,Solid gray cushion on entrance side,movable,0.5200000,4750,4,11956,0.0266812,0.0113750,13.0000000,13.0000000,13.0000000
+replica-room1,63,Solid gray cushion on window side,movable,0.4640000,835,4,9148,0.0361828,0.0236117,20.0000000,20.0000000,20.0000000
+replica-room1,64,Dark teal accent cushion with tan embroidered motif,movable,0.5060000,1074,4,10619,0.0514173,0.0439778,17.0000000,17.0000000,17.0000000
+replica-room1,65,Natural wood nightstand with dark pulls on entrance side,movable,0.7450000,3141,4,9410,0.1691817,0.1631243,4.0000000,4.0000000,4.0000000
+replica-room1,66,Lit entrance-side lamp with patterned ceramic base and dark drum shade,movable,0.6390000,3230,4,18458,0.1029906,0.0660418,4.0000000,4.0000000,4.0000000
+replica-room1,67,Natural wood nightstand on single-window side,movable,0.9520000,578,4,6420,0.3524922,0.3482866,14.0000000,14.0000000,13.0000000
+replica-room1,68,Lit window-side lamp with patterned ceramic base and dark drum shade,movable,0.5540000,892,4,9064,0.1245587,0.1230141,20.0000000,20.0000000,20.0000000
+arkit-47430023,7,White ceiling trim above television wall,fixed,1.6810000,5388,4,1210,0.0082645,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,8,White ceiling trim above gray window wall,fixed,0.6190000,1398,1,515,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,9,White ceiling trim above dining and sofa wall,fixed,1.0340000,6228,4,676,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,10,White ceiling trim above turquoise doorway wall,fixed,3.0540000,7673,4,739,0.0595399,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,11,Wood skirting beneath television wall,fixed,0.1310000,848,2,2059,0.0689655,0.0684798,0.0000000,0.0000000,0.0000000
+arkit-47430023,12,Wood skirting beneath window,fixed,0.7330000,2137,3,1196,0.1245819,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,13,Wood skirting beneath gray sofa wall,fixed,0.4540000,3401,3,2483,0.3258155,0.3250101,0.0000000,0.0000000,0.0000000
+arkit-47430023,14,Wood skirting beneath turquoise doorway wall,fixed,0.1950000,1604,3,1320,0.0250000,0.0242424,0.0000000,0.0000000,0.0000000
+arkit-47430023,15,White rectangular wall ventilation grille,fixed,0.1950000,2504,4,1298,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,16,Light wood doorway casing to tiled hall,fixed,0.4480000,15573,4,821,0.2582217,0.2545676,0.0000000,0.0000000,0.0000000
+arkit-47430023,17,Light wood hall door with narrow glazed inserts,fixed,0.7750000,6850,1,899,0.4304783,0.4304783,0.0000000,0.0000000,0.0000000
+arkit-47430023,18,Silver threshold strip to tiled hall,fixed,0.3970000,2042,3,1128,0.0203901,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,21,Blue illuminated recessed ceiling border in hall,fixed,0.8000000,375,1,429,0.1258741,0.1258741,0.0000000,0.0000000,0.0000000
+arkit-47430023,22,Left recessed hall ceiling spotlight,fixed,0.5900000,26,1,26,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,23,Middle recessed hall ceiling spotlight,fixed,0.1680000,19,1,19,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,24,Right recessed hall ceiling spotlight,fixed,0.1920000,21,1,21,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,25,Light wood doorway casing to yellow room,fixed,0.7510000,5957,2,785,0.0038217,0.0025478,0.0000000,0.0000000,0.0000000
+arkit-47430023,26,Open light wood door to yellow room,fixed,1.8430000,18296,2,512,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,27,Metal door hinge on yellow room doorway,fixed,0.0610000,55,1,97,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,28,Silver threshold strip to yellow room,fixed,0.7360000,722,1,577,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,31,Bright white framed window in yellow room,fixed,3.8680000,4366,2,680,0.1264706,0.1220588,0.0000000,0.0000000,0.0000000
+arkit-47430023,32,White hanging curtain in yellow room,fabric,2.2920000,2794,2,953,0.2329486,0.2308499,0.0000000,0.0000000,0.0000000
+arkit-47430023,33,White sectional radiator in yellow room,fixed,1.3880000,1191,2,708,0.1073446,0.1073446,0.0000000,0.0000000,0.0000000
+arkit-47430023,34,Dark wood windowsill in yellow room,fixed,0.3680000,736,2,624,0.0833333,0.0384615,0.0000000,0.0000000,0.0000000
+arkit-47430023,35,Round white hanging lampshade in yellow room,fixed,1.2480000,777,1,658,0.2218845,0.2218845,0.0000000,0.0000000,0.0000000
+arkit-47430023,36,Dark rectangular screen in yellow room,movable,0.7990000,1473,2,860,0.1895349,0.1860465,0.0000000,0.0000000,0.0000000
+arkit-47430023,37,Wood topped cabinet or desk in yellow room,movable,1.6810000,2518,2,924,0.2294372,0.2207792,0.0000000,0.0000000,0.0000000
+arkit-47430023,38,Dark chair at desk in yellow room,movable,2.7920000,453,2,829,0.3256936,0.3256936,0.0000000,0.0000000,0.0000000
+arkit-47430023,39,Pale rectangular wall hanging in yellow room,fixed,0.5990000,553,1,947,0.4593453,0.4593453,0.0000000,0.0000000,0.0000000
+arkit-47430023,40,Small multicolored wall hanging below pale one,fixed,0.4230000,269,1,496,0.4576613,0.4576613,0.0000000,0.0000000,0.0000000
+arkit-47430023,41,Round dark edged wall object in yellow room,fixed,2.7630000,607,2,843,0.0177936,0.0177936,0.0000000,0.0000000,0.0000000
+arkit-47430023,42,Red bordered rug in yellow room,fabric,0.4850000,601,1,512,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,43,Large plain gray rectangular living room rug,fabric,0.6240000,61707,4,708,0.0028249,0.0028249,0.0000000,0.0000000,0.0000000
+arkit-47430023,44,White bordered CHICAGO WORLD'S FAIR poster with gold towers and red background,movable,0.2900000,40328,4,2670,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,45,Long light oak and dark walnut low television console,movable,1.0380000,60495,4,1499,0.0100067,0.0040027,0.0000000,0.0000000,0.0000000
+arkit-47430023,46,Raised light oak television shelf with open cubbies,movable,0.7340000,25128,4,1177,0.0365336,0.0067969,0.0000000,0.0000000,0.0000000
+arkit-47430023,47,Upper right wall cabinet with glass and dark brown doors,fixed,1.0940000,47270,4,782,0.1023018,0.0843990,0.0000000,0.0000000,0.0000000
+arkit-47430023,48,Tall two tone cupboard beside window,movable,0.4260000,66026,4,810,0.2148148,0.1740741,0.0000000,0.0000000,0.0000000
+arkit-47430023,49,Upper light oak display shelf above television,fixed,0.5070000,13074,4,1611,0.1117318,0.0322781,0.0000000,0.0000000,0.0000000
+arkit-47430023,50,Lower light oak display shelf above television,fixed,0.9920000,13167,4,1346,0.0170877,0.0029718,0.0000000,0.0000000,0.0000000
+arkit-47430023,51,Dark brown backing panel between display shelves,fixed,0.5120000,16481,4,1796,0.2544543,0.0829621,0.0000000,0.0000000,0.0000000
+arkit-47430023,52,Black flat screen television with silver lower bezel,movable,0.8180000,59816,4,1309,0.1558442,0.1550802,0.0000000,0.0000000,0.0000000
+arkit-47430023,53,Black multifunction printer atop tall cupboard,movable,0.4710000,7891,3,1000,0.0930000,0.0610000,0.0000000,0.0000000,0.0000000
+arkit-47430023,54,Dark woven storage basket beside printer,movable,0.2000000,2264,2,708,0.1412429,0.1200565,0.0000000,0.0000000,0.0000000
+arkit-47430023,55,Dark woven rectangular basket atop right cabinet,movable,0.3140000,6635,3,1099,0.0100091,0.0063694,0.0000000,0.0000000,0.0000000
+arkit-47430023,56,Long pale yellow book or folder atop right cabinet,movable,0.2890000,823,2,698,0.0186246,0.0171920,0.0000000,0.0000000,0.0000000
+arkit-47430023,57,Slim red book or case atop right cabinet,movable,0.1950000,151,1,152,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,58,Cream colored liquor bottle at left end of upper shelf,movable,0.2900000,3225,4,1509,0.0225315,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,59,Tall carved brown elephant with raised trunk,movable,0.5430000,4918,3,1100,0.0090909,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,60,Amber liquor bottle with blue cap and blue GLEN label,movable,0.2690000,2002,2,918,0.0348584,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,61,White framed bicycle photograph on upper shelf,movable,0.3070000,7558,2,1133,0.0264784,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,62,Pale yellow square note covering bicycle photograph,movable,0.0770000,588,2,624,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,63,Wooden three masted model sailing ship with white sails,movable,0.2450000,7061,4,1932,0.1185300,0.0046584,0.0000000,0.0000000,0.0000000
+arkit-47430023,64,Round amber ceramic bottle to right of ship,movable,0.2100000,2108,3,1431,0.0712788,0.0034941,0.0000000,0.0000000,0.0000000
+arkit-47430023,65,Black wine bottle with red and cream label,movable,0.2660000,1984,3,1396,0.1461318,0.0988539,0.0000000,0.0000000,0.0000000
+arkit-47430023,66,Tall brown wrapped bottle with green neck,movable,0.3010000,1525,3,1597,0.4627426,0.3819662,0.0000000,0.0000000,0.0000000
+arkit-47430023,67,Small dark bottle beside wrapped bottle,movable,0.1370000,262,2,746,0.3914209,0.1514745,0.0000000,0.0000000,0.0000000
+arkit-47430023,68,Burgundy rectangular presentation box with gold writing,movable,0.1880000,2255,3,1249,0.0592474,0.0008006,0.0000000,0.0000000,0.0000000
+arkit-47430023,69,Cream cherub figurine resting chin on hands,movable,0.1390000,4301,3,1422,0.0232068,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,70,Small clear candle jar with orange label,movable,0.1790000,1024,2,881,0.1032917,0.0601589,0.0000000,0.0000000,0.0000000
+arkit-47430023,71,Square dark JACK DANIEL'S bottle,movable,0.9400000,1271,2,1526,0.6140236,0.5412844,0.0000000,0.0000000,0.0000000
+arkit-47430023,72,Black digital clock or weather display,movable,1.2510000,2392,2,2161,0.6927348,0.6927348,0.0000000,0.0000000,0.0000000
+arkit-47430023,73,Small orange framed landscape with autumn tree,movable,0.1430000,4272,4,1601,0.0793254,0.0006246,0.0000000,0.0000000,0.0000000
+arkit-47430023,74,Twin upright cactus in round gray concrete pot,movable,0.1580000,2517,3,1278,0.0046948,0.0023474,0.0000000,0.0000000,0.0000000
+arkit-47430023,75,Small silver framed relief picture,movable,0.1610000,2896,3,1504,0.1522606,0.1416223,0.0000000,0.0000000,0.0000000
+arkit-47430023,76,Tall cream ceramic vessel with leaf cutouts,movable,0.1900000,3264,3,1352,0.0340237,0.0207101,0.0000000,0.0000000,0.0000000
+arkit-47430023,77,Horizontal dark book with red spine lettering behind glass,movable,0.1660000,734,1,1524,0.5577428,0.4645669,0.0000000,0.0000000,0.0000000
+arkit-47430023,78,Horizontal black book with gold spine lettering behind glass,movable,0.1760000,622,1,1419,0.5327696,0.3276956,0.0000000,0.0000000,0.0000000
+arkit-47430023,79,Horizontal charcoal book with pale spine details behind glass,movable,0.1760000,539,1,1322,0.4894100,0.2806354,0.0000000,0.0000000,0.0000000
+arkit-47430023,80,Thin horizontal white book beneath dark books,movable,0.1840000,361,1,928,0.4956897,0.1939655,0.0000000,0.0000000,0.0000000
+arkit-47430023,81,Leaning cream spine book in upper glass cabinet,movable,0.1650000,397,1,552,0.2807971,0.2807971,0.0000000,0.0000000,0.0000000
+arkit-47430023,82,Upright brown spine book at left of glass cabinet,movable,0.1680000,467,1,1238,0.3546042,0.0258481,0.0000000,0.0000000,0.0000000
+arkit-47430023,83,Upright black spine book beside brown book,movable,0.1870000,326,1,899,0.6373749,0.1423804,0.0000000,0.0000000,0.0000000
+arkit-47430023,84,Upright pale spine book in center of glass cabinet,movable,0.1850000,121,1,287,0.2020906,0.2020906,0.0000000,0.0000000,0.0000000
+arkit-47430023,85,Upright purple spine book in glass cabinet,movable,0.1750000,316,1,418,0.2440191,0.2440191,0.0000000,0.0000000,0.0000000
+arkit-47430023,86,Upright tan spine book near right of glass cabinet,movable,0.1690000,222,1,286,0.2237762,0.2237762,0.0000000,0.0000000,0.0000000
+arkit-47430023,87,Narrow dark spine book at right of glass cabinet,movable,0.1780000,200,1,295,0.3220339,0.3152542,0.0000000,0.0000000,0.0000000
+arkit-47430023,88,Cream shaded table lamp with dark turned stem and silver base,movable,0.3340000,4595,3,1339,0.1613144,0.0948469,0.0000000,0.0000000,0.0000000
+arkit-47430023,89,Green leafy plant in low round white ceramic planter,movable,0.2370000,6561,4,2019,0.0222883,0.0019812,0.0000000,0.0000000,0.0000000
+arkit-47430023,90,Large tan cylindrical lidded decorative box with brown bands,movable,0.1830000,4318,4,2115,0.0992908,0.0165485,0.0000000,0.0000000,0.0000000
+arkit-47430023,91,Small tan cylindrical lidded decorative box with brown bands,movable,0.1530000,2247,4,988,0.0020243,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,92,Round cream woven mat under lamp and planter,fabric,0.2440000,4318,3,1341,0.0201342,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,93,Blue rectangular box with gold script in right cubby,movable,0.2580000,3608,4,1924,0.0041580,0.0010395,0.0000000,0.0000000,0.0000000
+arkit-47430023,94,Dark oval mat beneath seashell display,fabric,0.3680000,4473,4,1549,0.0122660,0.0090381,0.0000000,0.0000000,0.0000000
+arkit-47430023,95,Large cream conch shell with glossy peach opening,movable,0.1500000,2802,3,1164,0.0979381,0.0936426,0.0000000,0.0000000,0.0000000
+arkit-47430023,96,Brown and cream striped spiny shell beside conch,movable,0.1470000,820,3,1154,0.0450607,0.0389948,0.0000000,0.0000000,0.0000000
+arkit-47430023,97,Shallow woven basket of small shells,movable,0.2010000,4209,4,1407,0.0078181,0.0035537,0.0000000,0.0000000,0.0000000
+arkit-47430023,98,Bright red coral shaped decoration in shell basket,movable,0.1360000,919,3,1025,0.0087805,0.0078049,0.0000000,0.0000000,0.0000000
+arkit-47430023,99,Small pink shell in basket,movable,0.0660000,420,2,607,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,100,Small cream spiral shell in basket,movable,0.0810000,335,2,827,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,101,Small white edged picture frame facing backward behind shells,movable,0.1720000,1857,3,1424,0.1966292,0.1727528,0.0000000,0.0000000,0.0000000
+arkit-47430023,102,Round white woven lidded box on television shelf,movable,0.1320000,1523,1,1034,0.1441006,0.0473888,0.0000000,0.0000000,0.0000000
+arkit-47430023,103,Black rectangular media device with orange badge,movable,0.1930000,1756,2,1221,0.0745291,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,104,Thin silver and black media device below black one,movable,0.1770000,788,2,1544,0.0064767,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,105,Gray rectangular fabric covered object beneath television,movable,0.1700000,4512,2,965,0.2196891,0.1989637,0.0000000,0.0000000,0.0000000
+arkit-47430023,106,Long turquoise cylindrical object beneath television,movable,0.1070000,1002,2,815,0.0466258,0.0184049,0.0000000,0.0000000,0.0000000
+arkit-47430023,107,Round dark glass lantern in cream crisscross rope net,movable,0.1780000,2467,1,567,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,108,Black television remote with colored buttons at left,movable,0.3990000,427,2,475,0.0421053,0.0421053,0.0000000,0.0000000,0.0000000
+arkit-47430023,109,Long black remote control angled toward lantern,movable,0.1620000,456,1,456,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,110,Small white edged picture frame lying face down,movable,0.4400000,1055,2,562,0.0533808,0.0533808,0.0000000,0.0000000,0.0000000
+arkit-47430023,111,Black rectangular picture frame behind remotes,movable,0.1770000,1116,1,720,0.0138889,0.0138889,0.0000000,0.0000000,0.0000000
+arkit-47430023,112,Yellow flowering orchid in white pot,movable,0.1680000,2851,3,998,0.2725451,0.2695391,0.0000000,0.0000000,0.0000000
+arkit-47430023,113,Clear glass container beside orchid,movable,0.2980000,671,1,1162,0.5593804,0.5593804,0.0000000,0.0000000,0.0000000
+arkit-47430023,114,Round green coaster under glass container,movable,0.1440000,231,1,481,0.5197505,0.5197505,0.0000000,0.0000000,0.0000000
+arkit-47430023,115,Shallow brown woven basket in left console cubby,movable,0.3820000,1062,2,956,0.2730126,0.2384937,0.0000000,0.0000000,0.0000000
+arkit-47430023,116,Small white box in left console cubby,movable,0.2080000,322,1,883,0.6353341,0.6353341,0.0000000,0.0000000,0.0000000
+arkit-47430023,117,Dark gray rectangular storage box beneath left cubby,movable,0.6200000,1874,2,1300,0.3992308,0.3723077,0.0000000,0.0000000,0.0000000
+arkit-47430023,118,White framed window beside tall cupboard,fixed,1.2000000,10810,3,564,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,119,Dark honey wood windowsill,fixed,0.2640000,1849,2,699,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,120,Brown curtain with turquoise and cream scrolling floral pattern,fabric,2.0810000,19122,4,737,0.0108548,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,121,Metal curtain rod with rounded finial,fixed,0.3470000,1098,1,512,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,122,White hanging window blind pull cord,fixed,0.9230000,1110,1,512,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,123,White sectional radiator below window,fixed,0.5620000,25580,3,948,0.0021097,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,124,Cream radiator supply pipe with elbow and valve,fixed,0.2670000,1800,3,1164,0.0060137,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,125,Thin pale cable descending below windowsill,fixed,0.5960000,1289,1,1194,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,126,Tall translucent blue green glass bottle vase in gray corner,movable,0.3780000,1070,1,512,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,127,Light oak rectangular dining table with thick square legs,movable,1.1020000,37549,4,1004,0.1384462,0.0966135,8.0000000,3.0000000,3.0000000
+arkit-47430023,128,Turquoise fabric dining table runner,fabric,0.8280000,19204,4,1467,0.2597137,0.1656442,6.0000000,6.0000000,6.0000000
+arkit-47430023,129,Dark gray dining chair nearest rug and outer table corner,movable,0.9430000,21441,4,1297,0.1904395,0.1796453,3.0000000,0.0000000,0.0000000
+arkit-47430023,130,Dark gray dining chair nearest sofa and wall,movable,0.7640000,7372,3,1698,0.3957597,0.3421673,8.0000000,0.0000000,0.0000000
+arkit-47430023,131,Dark gray dining chair on far side near flower vase,movable,0.3440000,6726,3,1428,0.4530812,0.4173669,10.0000000,7.0000000,6.0000000
+arkit-47430023,132,Dark gray dining chair under opposite side of table,movable,0.8060000,3328,3,2325,0.4739785,0.4610753,10.0000000,3.0000000,0.0000000
+arkit-47430023,133,Leafy green dining table plant in white tapered pot,movable,0.4370000,5297,4,1287,0.1025641,0.0730381,5.0000000,5.0000000,0.0000000
+arkit-47430023,134,White fluted bowl filled with brown pieces,movable,0.1340000,1417,4,1257,0.0254574,0.0206842,0.0000000,0.0000000,0.0000000
+arkit-47430023,135,White flat rectangular binder or box with purple markings,movable,0.4510000,3521,3,1659,0.1977095,0.1850512,0.0000000,0.0000000,0.0000000
+arkit-47430023,136,Small clear glass vase at back of table,movable,0.0940000,247,3,561,0.2245989,0.2245989,4.0000000,4.0000000,0.0000000
+arkit-47430023,137,Tall pink and red flowering arrangement with looping ribbon,movable,0.4970000,6717,4,1852,0.0696544,0.0615551,5.0000000,5.0000000,5.0000000
+arkit-47430023,138,White drinking vessel with red heart pattern,movable,0.5290000,880,1,530,0.0000000,0.0000000,5.0000000,0.0000000,0.0000000
+arkit-47430023,139,Upper left square light wood wall shelf,fixed,0.2510000,5821,2,1000,0.0170000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,140,Lower left square light wood wall shelf,fixed,0.2820000,8539,4,1857,0.0306947,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,141,Right square light wood wall shelf,fixed,0.2540000,4291,3,1219,0.0090238,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,142,White square planter with spiky green plant above upper shelf,movable,0.1880000,2271,3,1077,0.0037140,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,143,Black wire plant stand above upper shelf,movable,0.1910000,2806,3,1256,0.0437898,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,144,Small clear jar on upper left wall shelf top,movable,0.1010000,555,3,717,0.0320781,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,145,Left stemmed wine glass inside upper left wall shelf,movable,0.1880000,1357,2,1125,0.0142222,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,146,Right stemmed wine glass inside upper left wall shelf,movable,0.1910000,1043,2,1024,0.0458984,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,147,Dark blue upright book with red spine ends in upper cube,movable,0.1670000,180,1,258,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,148,Stack of small multicolored rectangular cases inside upper cube,movable,0.1580000,390,1,681,0.0205580,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,149,White curled swan shaped ornament atop lower cube,movable,0.1640000,1152,3,1438,0.0292072,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,150,Left tall clear drinking glass atop lower cube,movable,0.1310000,1054,3,1178,0.0653650,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,151,Right tall clear drinking glass atop lower cube,movable,0.1550000,1132,3,1266,0.0568720,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,152,White spine upright book inside lower cube,movable,0.2020000,825,3,1401,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,153,Black book with white lettering and gold graphic inside lower cube,movable,0.2070000,1135,3,1662,0.1077016,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,154,Faceted clear glass ornament inside lower cube,movable,0.1350000,824,3,1296,0.0370370,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,155,Tiny green succulent in white pot inside lower cube,movable,0.1260000,756,4,995,0.0170854,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,156,Large green succulent in rounded white pot inside right cube,movable,0.1970000,1841,3,1101,0.0181653,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,157,Black upright book with green spine mark in right cube,movable,0.1190000,673,2,897,0.0100334,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,158,Left oversized clear stemmed glass atop right cube,movable,0.2260000,1669,2,985,0.0040609,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,159,Right oversized clear stemmed glass atop right cube,movable,0.2090000,850,2,933,0.0085745,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,160,Tiny spiky plant in pale pot atop right cube,movable,0.1220000,510,2,730,0.0054795,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,161,Small silver bird shaped ornament atop right cube,movable,0.0770000,67,1,113,0.1769912,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,162,Round black rimmed white wall clock with black numerals,fixed,0.2840000,6734,2,893,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,163,White multi opening FAMILY photo collage frame,fixed,0.6410000,30327,4,879,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,164,Pale yellow note on upper left FAMILY photograph,movable,0.0740000,539,1,804,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,165,Pale yellow note on bottom left FAMILY photograph,movable,0.0850000,717,2,670,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,166,Pale yellow note on bottom middle FAMILY photograph,movable,0.0770000,521,1,512,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,167,Pale yellow note on bottom right FAMILY photograph,movable,0.0800000,595,1,512,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,168,Left white framed leaf silhouette wall decoration,fixed,0.7130000,7909,2,559,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,169,Right white framed leaf silhouette wall decoration,fixed,0.7170000,11140,2,571,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,170,Gray upholstered sofa with dark sides,movable,0.7530000,65578,4,874,0.0354691,0.0125858,0.0000000,0.0000000,0.0000000
+arkit-47430023,171,Light gray fabric cover draped over sofa seat,fabric,1.6350000,29701,3,862,0.0046404,0.0011601,0.0000000,0.0000000,0.0000000
+arkit-47430023,172,Left large monochrome city print sofa cushion,fabric,0.5260000,7821,1,512,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,173,Middle monochrome city print sofa cushion,fabric,0.5350000,11294,2,518,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,174,Right large monochrome city print sofa cushion,fabric,0.4940000,14329,3,1063,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,175,Small plain gray square sofa cushion,fabric,0.2660000,2407,1,513,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,176,Pale folded cloth over right sofa back,fabric,0.2480000,1409,1,512,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,177,Dark gray square upholstered ottoman beside sofa,movable,0.5840000,11002,1,517,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,178,Turquoise cover draped over ottoman,fabric,0.5880000,9097,1,516,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,179,Black and red printed rectangular carton on ottoman,movable,0.4290000,4439,1,512,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,180,White framed portrait on turquoise wall,fixed,0.2870000,4940,1,512,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,181,Pale yellow square note covering portrait face,movable,0.0940000,450,1,450,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,182,Second white edged wall frame beside portrait,fixed,0.2490000,354,1,354,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,183,Blue disposable shoe cover on left foot,fabric,0.7820000,1943,2,691,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-47430023,184,Blue disposable shoe cover on right foot,fabric,2.0260000,1517,2,1369,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,11,Dark skirting along whiteboard wall,fixed,1.2360000,1214,4,2337,0.3658537,0.3209243,4.0000000,0.0000000,0.0000000
+mushroom-coffee_room,12,Dark skirting along chair wall,fixed,1.9450000,980,4,1743,0.4629948,0.4102123,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,13,Dark floor rail below glazing,fixed,1.0090000,5235,4,1888,0.4375000,0.4131356,3.0000000,0.0000000,0.0000000
+mushroom-coffee_room,14,White accordion folding partition,fixed,2.5560000,66000,4,3110,0.0697749,0.0556270,4.0000000,4.0000000,4.0000000
+mushroom-coffee_room,15,Upper track of folding partition,fixed,2.8520000,1236,4,2123,0.0876119,0.0471032,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,16,Narrow white partition end stile,fixed,2.2260000,2453,3,2182,0.0215399,0.0041247,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,17,Small recessed partition latch,fixed,0.1750000,59,3,214,0.0046729,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,18,Round metal partition lock,fixed,0.1080000,38,3,136,0.1176471,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,19,Dark brown entrance door,fixed,1.7370000,13057,4,3497,0.0769231,0.0140120,3.0000000,3.0000000,0.0000000
+mushroom-coffee_room,20,Silver entrance door lever,fixed,0.2240000,179,4,437,0.0114416,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,21,Silver thumbturn above door lever,fixed,0.1000000,98,4,291,0.0343643,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,22,Illuminated green emergency exit sign,fixed,2.7280000,349,4,1570,0.0777070,0.0012739,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,23,White rectangular room notice beside door,fixed,0.1630000,617,4,1037,0.0009643,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,24,Small white label on door,fixed,0.1070000,53,4,163,0.0613497,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,25,Square white wall control beside door,fixed,0.0920000,694,4,939,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,26,Small label above entrance switch bank,fixed,0.1010000,101,4,249,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,27,White vertical three-knob control and outlet panel,fixed,0.2930000,2045,4,1667,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,28,Venetian blind nearest entrance door,fixed,1.5820000,52880,4,3590,0.0701950,0.0381616,7.0000000,6.0000000,5.0000000
+mushroom-coffee_room,29,Middle Venetian blind with open horizontal gap,fixed,1.2350000,52266,4,3490,0.0166189,0.0088825,6.0000000,6.0000000,6.0000000
+mushroom-coffee_room,30,Wide Venetian blind toward display end of sofa,fixed,1.8460000,32299,4,2177,0.1883326,0.1841984,5.0000000,5.0000000,5.0000000
+mushroom-coffee_room,31,Narrow corner Venetian blind beside sofa,fixed,2.1350000,3051,4,2305,0.4659436,0.4390456,3.0000000,3.0000000,3.0000000
+mushroom-coffee_room,32,Narrow return Venetian blind behind left of display,fixed,1.6640000,2964,4,2163,0.3069810,0.2986593,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,33,Wide return Venetian blind behind right of display,fixed,2.2090000,15675,4,1962,0.5219164,0.4775739,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,34,Left full-length orange gold and cream curtain panel,fabric,2.5460000,56530,4,4468,0.1056401,0.0393912,4.0000000,4.0000000,4.0000000
+mushroom-coffee_room,35,Middle full-length orange gold and cream curtain panel,fabric,2.9150000,47032,4,3853,0.0394498,0.0085648,6.0000000,6.0000000,6.0000000
+mushroom-coffee_room,36,Right full-length orange gold and cream curtain panel,fabric,2.6450000,67998,4,3184,0.0747487,0.0370603,6.0000000,5.0000000,5.0000000
+mushroom-coffee_room,37,Ceiling-mounted curtain track,fixed,3.9310000,462,4,1461,0.2286105,0.1546886,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,38,Long ceiling ventilation grille over doorway side,fixed,0.2340000,1132,3,1613,0.1946683,0.1847489,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,39,Second high ventilation grille near projector side,fixed,0.4390000,282,2,990,0.4515152,0.3000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,40,Lower ceiling rectangular air grille near display,fixed,0.7640000,433,3,658,0.0395137,0.0045593,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,41,Square flush ceiling access panel near partition,fixed,0.3500000,542,4,1469,0.0272294,0.0197413,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,42,Perforated ceiling grille above whiteboard end,fixed,0.1640000,1105,1,642,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,43,Round ceiling diffuser above chair wall,fixed,0.3710000,252,4,734,0.3215259,0.2370572,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,44,Recessed strip light above entrance and partition aisle,fixed,1.3670000,2320,4,2742,0.1309263,0.0317287,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,45,Recessed strip light above blind-side sofa,fixed,1.2910000,2857,4,2376,0.0824916,0.0025253,3.0000000,3.0000000,3.0000000
+mushroom-coffee_room,46,Recessed strip light near display corner,fixed,0.7680000,620,3,660,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,47,Suspended strip light near whiteboard and curtains,fixed,1.4000000,4123,4,2567,0.2002337,0.1394624,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,48,Suspended strip light near whiteboard and entrance end,fixed,0.9830000,2546,4,2264,0.1581272,0.1241166,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,49,Middle suspended strip light toward curtains,fixed,1.4020000,1765,4,1857,0.0737749,0.0403877,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,50,Middle suspended strip light toward entrance,fixed,1.2080000,6547,4,2208,0.0498188,0.0357790,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,51,Suspended strip light above curtain-side chair stack,fixed,1.2960000,3061,4,1667,0.1553689,0.0707858,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,52,Suspended strip light above partition-side chairs,fixed,1.3600000,3000,4,2331,0.1544402,0.0840841,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,53,Large white magnetic writing board with metal frame,fixed,2.5210000,46515,4,3349,0.0000000,0.0000000,3.0000000,3.0000000,3.0000000
+mushroom-coffee_room,54,Long upper whiteboard wall rail,fixed,3.0310000,3371,4,3079,0.0305294,0.0064956,3.0000000,3.0000000,3.0000000
+mushroom-coffee_room,55,Left retractable projection screen housing,fixed,0.8730000,4518,4,2279,0.0223782,0.0057043,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,56,Short looped pull cord on left projection screen,fixed,0.8580000,125,3,335,0.0298507,0.0029851,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,57,White support bracket at right end of left screen,fixed,0.2800000,783,4,2531,0.0711181,0.0379297,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,58,Right retractable projection screen housing,fixed,2.3660000,3443,4,3479,0.1373958,0.0497269,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,59,Long white pull cord on right projection screen,fixed,2.3960000,1174,4,3238,0.0222359,0.0064855,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,60,White left support bracket of right projection screen,fixed,0.4700000,565,3,1574,0.2331639,0.1683609,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,61,White curtain-end support bracket of right screen,fixed,0.3140000,496,4,3039,0.2333004,0.1227377,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,62,Upper dark blue magnet on writing board,movable,0.0450000,28,4,56,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,63,Lower dark blue magnet on writing board,movable,0.0600000,23,4,36,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,64,Green and white marker on left board ledge,movable,0.1430000,39,4,78,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,65,Red and white marker on middle board ledge,movable,0.1310000,72,4,121,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,66,Black and white marker on right board ledge,movable,0.1380000,50,4,124,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,67,Gray horizontal power raceway beneath whiteboard,fixed,2.4050000,3542,4,2662,0.0672427,0.0154020,5.0000000,4.0000000,4.0000000
+mushroom-coffee_room,68,Vertical gray raceway below left end of board,fixed,0.5480000,455,4,1646,0.2995140,0.2588092,4.0000000,0.0000000,0.0000000
+mushroom-coffee_room,69,Leftmost white power outlet with black plug,fixed,0.1470000,123,4,345,0.0144928,0.0086957,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,70,First central twin power outlet under board,fixed,0.0990000,145,4,462,0.0411255,0.0324675,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,71,Second central twin power outlet under board,fixed,0.0850000,144,4,427,0.0070258,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,72,Small square data outlet under board,fixed,0.0900000,152,4,465,0.0086022,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,73,Twin power outlet nearest flower table,fixed,0.1050000,100,4,248,0.1370968,0.0161290,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,74,Black lead plugged into left whiteboard outlet,movable,0.5350000,132,4,550,0.3200000,0.3036364,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,75,Blue and white pen at left end of raceway,movable,0.1480000,40,3,118,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,76,Rounded black board eraser at left of raceway,movable,0.1260000,69,3,205,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,77,Short pale item beside rounded board eraser,movable,0.0950000,49,3,147,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,78,Flat black rectangular eraser on raceway,movable,0.1090000,68,3,191,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,79,Small black item hanging over raceway edge,movable,0.0730000,60,3,202,0.0445545,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,80,Second blue and white pen on raceway,movable,0.0700000,26,3,95,0.0526316,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,81,Short black item beside second blue pen,movable,0.0690000,33,3,161,0.0186335,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,82,Second black rectangular board eraser,movable,0.1210000,79,4,233,0.0429185,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,83,Small wedge-shaped black item on raceway,movable,0.0620000,32,4,95,0.0421053,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,84,Small irregular black item at end of eraser group,movable,0.0630000,35,4,125,0.0880000,0.0560000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,85,Red and white marker on raceway near flowers,movable,0.1370000,47,4,119,0.0588235,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,86,Horizontal gray rail high on projector wall,fixed,2.1430000,2244,4,1927,0.0788791,0.0467047,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,87,Lower gray raceway behind stacked chairs,fixed,0.9640000,7044,4,3089,0.5500162,0.5131110,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,88,Tall dark gray projector cable raceway,fixed,1.8850000,9285,4,2336,0.0800514,0.0470890,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,89,Vertical multi-outlet strip above projector,fixed,0.4320000,525,4,1386,0.0836941,0.0714286,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,90,Black ceiling-mounted projector,fixed,0.5520000,1015,4,1321,0.0794852,0.0446631,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,91,Metal projector suspension post and ceiling plate,fixed,0.7270000,997,4,1647,0.1007893,0.0704311,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,92,Short looped black projector connection lead,movable,0.4920000,317,3,856,0.2207944,0.1507009,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,93,Long black projector lead descending toward chairs,movable,1.4600000,3058,4,2627,0.1065855,0.0612866,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,94,Second thin hanging projector cable,movable,1.2860000,2168,4,2515,0.0946322,0.0699801,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,95,Loose projector cable connector resting on chair,movable,0.2720000,183,4,645,0.4031008,0.3317829,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,96,Small metal fastener protruding from chair wall,fixed,0.0720000,22,2,84,0.0119048,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,97,Large black flat-panel display,movable,0.9970000,31423,4,2429,0.5282009,0.2717168,3.0000000,3.0000000,3.0000000
+mushroom-coffee_room,98,Black wheeled display stand with central column,movable,0.8850000,4932,4,2066,0.2971926,0.2763795,4.0000000,3.0000000,0.0000000
+mushroom-coffee_room,99,Thin black display cable hanging on left of column,movable,0.7400000,1078,4,2242,0.3104371,0.2890277,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,100,Second loose display cable trailing toward floor,movable,0.7920000,5226,4,1923,0.3291732,0.2990120,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,101,Rectangular recessed floor service hatch,fixed,0.3900000,562,2,992,0.4647177,0.4647177,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,102,Narrow exposed floor channel beside service hatch,fixed,0.2460000,203,2,448,0.3772321,0.3772321,3.0000000,3.0000000,0.0000000
+mushroom-coffee_room,103,Three-seat burnt-orange sofa against blinds,movable,1.8760000,36814,4,3219,0.3075489,0.2556695,8.0000000,8.0000000,8.0000000
+mushroom-coffee_room,104,Freestanding three-seat rust-orange sofa,movable,1.8060000,35760,4,2542,0.4040126,0.3257278,10.0000000,10.0000000,10.0000000
+mushroom-coffee_room,105,Teal three-seat sofa against patterned curtains,movable,1.9960000,15386,4,3282,0.2510664,0.2038391,6.0000000,6.0000000,6.0000000
+mushroom-coffee_room,106,Low red upholstered bench under whiteboard,movable,1.2510000,13975,4,3461,0.2877781,0.2606183,3.0000000,3.0000000,3.0000000
+mushroom-coffee_room,107,Large pale wood oval table between orange sofas,movable,1.3110000,18071,4,3157,0.1400063,0.1108647,9.0000000,8.0000000,8.0000000
+mushroom-coffee_room,108,Pale wood oval two-pedestal table in front of teal sofa,movable,1.3500000,8519,4,2590,0.2872587,0.2305019,6.0000000,6.0000000,6.0000000
+mushroom-coffee_room,109,Small pale wood single-pedestal flower table,movable,0.6580000,4056,4,2319,0.1539457,0.0957309,4.0000000,4.0000000,4.0000000
+mushroom-coffee_room,110,White tapered flower vase,movable,0.2200000,430,4,1266,0.0039494,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,111,Tall white orchids with red flowers and trailing foliage,movable,0.7740000,5672,4,3765,0.0897742,0.0260292,4.0000000,4.0000000,4.0000000
+mushroom-coffee_room,112,Black remote with broad light gray button strip,movable,0.1970000,241,4,705,0.0581560,0.0581560,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,113,Middle black remote with white button grid,movable,0.1890000,372,4,1062,0.0536723,0.0499058,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,114,Third narrow black remote beside papers,movable,0.1780000,271,4,798,0.0476190,0.0413534,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,115,Black printed information sheet with white border and QR code,movable,0.3040000,1988,4,2073,0.0328027,0.0246020,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,116,White paper stack beneath black information sheet,movable,0.3130000,2135,4,2104,0.0323194,0.0242395,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,117,Small translucent blue and green packet,movable,0.2390000,612,4,1173,0.0136402,0.0068201,3.0000000,3.0000000,0.0000000
+mushroom-coffee_room,118,Dark blue booklet on teal-sofa table,movable,0.3060000,550,4,768,0.0429688,0.0091146,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,119,Small blue and white pen beside booklet,movable,0.1700000,50,3,131,0.0076336,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,120,Top red-seat maple armchair in cable-side stack,movable,0.8790000,26358,4,2786,0.2641780,0.2200287,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,121,Second maple armchair in cable-side stack,movable,0.8660000,25098,4,2694,0.2728285,0.2238307,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,122,Third maple armchair in cable-side stack,movable,0.7110000,13545,4,2353,0.2949426,0.2566936,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,123,Fourth maple armchair in cable-side stack,movable,0.7080000,12730,4,2239,0.2996874,0.2518982,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,124,Fifth maple armchair in cable-side stack,movable,0.6990000,12470,4,2205,0.3011338,0.2594104,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,125,Sixth maple armchair in cable-side stack,movable,0.6540000,11612,4,2195,0.3002278,0.2583144,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,126,Bottom maple armchair in cable-side stack,movable,0.6340000,10948,4,2116,0.3052930,0.2741021,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,127,Top red-seat maple armchair in partition-side stack,movable,0.8410000,17036,4,2108,0.2395636,0.1408918,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,128,Second maple armchair in partition-side stack,movable,0.9350000,6692,4,2192,0.2887774,0.2034672,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,129,Third maple armchair in partition-side stack,movable,0.7340000,14344,4,2025,0.2380247,0.1427160,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,130,Fourth maple armchair in partition-side stack,movable,0.7130000,10913,4,1938,0.2425181,0.1646027,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,131,Fifth maple armchair in partition-side stack,movable,0.7770000,7787,4,1829,0.2799344,0.1880809,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,132,Sixth maple armchair in partition-side stack,movable,0.7800000,6752,4,1776,0.3001126,0.1987613,0.0000000,0.0000000,0.0000000
+mushroom-coffee_room,133,Bottom maple armchair in partition-side stack,movable,0.7790000,5788,4,1699,0.3225427,0.2271925,0.0000000,0.0000000,0.0000000
+replica-room0,7,Black baseboard along sideboard wall,fixed,4.2240000,1044,4,27295,0.0123099,0.0074006,0.0000000,0.0000000,0.0000000
+replica-room0,8,Black baseboard along door and photograph wall,fixed,1.5770000,590,4,18206,0.2588158,0.2587059,0.0000000,0.0000000,0.0000000
+replica-room0,9,Black baseboard beneath long windows,fixed,3.1260000,635,4,11005,0.1700136,0.1696502,3.0000000,0.0000000,0.0000000
+replica-room0,10,Black baseboard behind armchairs,fixed,4.1050000,284,4,10143,0.3726708,0.3715863,18.0000000,15.0000000,11.0000000
+replica-room0,13,Light brown wooden entrance door,fixed,2.0540000,4991,4,27681,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,14,Dark gray door and sidelight frame,fixed,2.0560000,7959,4,30326,0.0035943,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,15,Tall narrow frosted glass sidelight,fixed,1.8410000,1628,4,22937,0.0139077,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,16,Silver lever door handle,fixed,0.1250000,50,4,1896,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,17,Beige rectangular digital wall thermostat,fixed,0.1890000,158,4,2622,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,18,Beige wall switch plate below thermostat,fixed,0.1520000,86,4,1752,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,19,Small dark wall fitting beside sideboard near door,fixed,0.0820000,14,4,358,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,20,Low pale electrical outlet near sideboard window corner,fixed,0.1910000,30,4,507,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,21,Large rectangular window assembly along sofa wall,fixed,5.5180000,20890,4,15845,0.0010729,0.0008836,20.0000000,20.0000000,20.0000000
+replica-room0,22,Blue-gray horizontal blind nearest sideboard,fixed,1.5820000,2998,4,18446,0.0004337,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,23,Second blue-gray blind along sofa wall,fixed,1.4450000,6412,4,16475,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,24,Middle blue-gray blind along sofa wall,fixed,1.4140000,9140,4,11672,0.0000000,0.0000000,19.0000000,19.0000000,19.0000000
+replica-room0,25,Fourth blue-gray blind along sofa wall,fixed,1.4120000,5687,4,9409,0.0000000,0.0000000,20.0000000,20.0000000,20.0000000
+replica-room0,26,Blue-gray blind nearest corner lamp on sofa wall,fixed,1.4160000,2581,4,13700,0.0199270,0.0176642,20.0000000,16.0000000,15.0000000
+replica-room0,27,Three-section window assembly behind armchairs,fixed,3.5970000,13774,4,24103,0.0042733,0.0042318,20.0000000,20.0000000,18.0000000
+replica-room0,28,Narrow left horizontal blind behind armchairs,fixed,1.6870000,3130,4,20189,0.0007430,0.0007430,0.0000000,0.0000000,0.0000000
+replica-room0,29,Middle horizontal blind behind armchairs,fixed,1.6650000,6043,4,23131,0.0060957,0.0060525,0.0000000,0.0000000,0.0000000
+replica-room0,30,Right horizontal blind behind armchairs,fixed,1.6870000,4327,4,21962,0.0041435,0.0041435,0.0000000,0.0000000,0.0000000
+replica-room0,31,Pale outlet plate nearest long window at chair corner,fixed,0.1070000,16,3,582,0.4175258,0.4175258,0.0000000,0.0000000,0.0000000
+replica-room0,32,Pale middle outlet plate at chair corner,fixed,0.0940000,17,3,531,0.3126177,0.3126177,0.0000000,0.0000000,0.0000000
+replica-room0,33,Pale outlet plate nearest corner column behind end tables,fixed,0.1160000,16,3,444,0.2319820,0.2319820,0.0000000,0.0000000,0.0000000
+replica-room0,34,Small black fitting at end of long window sill,fixed,0.1380000,16,3,616,0.5633117,0.5551948,0.0000000,0.0000000,0.0000000
+replica-room0,35,Recessed rectangular ceiling light above sideboard end,fixed,1.1560000,950,4,6821,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,36,Recessed rectangular ceiling light toward long windows,fixed,1.1390000,1009,3,1011,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,37,Large recessed rectangular ceiling light over seating area,fixed,1.1350000,2048,4,5299,0.0000000,0.0000000,10.0000000,10.0000000,10.0000000
+replica-room0,38,Recessed rectangular ceiling light near armchair windows,fixed,1.1600000,886,4,5356,0.0007468,0.0000000,14.0000000,13.0000000,5.0000000
+replica-room0,39,Rectangular ceiling ventilation grille near entrance,fixed,0.5550000,158,4,2232,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,40,Square louvered ceiling air diffuser near sideboard end,fixed,0.2590000,318,4,580,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,41,Ceiling air diffuser above armchair end,fixed,0.2630000,155,4,1162,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,42,Small round recessed ceiling fitting near sideboard,fixed,0.1220000,51,4,479,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,43,Small white ceiling-mounted detector near door wall,fixed,0.1730000,59,4,349,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,44,Small ceiling sprinkler fitting near armchair end,fixed,0.0920000,17,4,331,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,45,Small round ceiling fitting by long-window seating end,fixed,0.1260000,27,4,97,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,47,Black-framed square grid mirror above sideboard,fixed,0.9170000,2853,4,21880,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,48,Long brown wood-grain sideboard with black metal hardware,movable,1.8900000,3797,4,25822,0.0151034,0.0090620,0.0000000,0.0000000,0.0000000
+replica-room0,49,Small silver and glass lantern on sideboard,movable,0.3890000,180,4,2571,0.0167250,0.0101128,0.0000000,0.0000000,0.0000000
+replica-room0,50,White candle inside sideboard lantern,movable,0.1290000,26,3,692,0.0028902,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,51,Dark green upper book beside lantern,movable,0.2240000,85,4,1461,0.0095825,0.0075291,0.0000000,0.0000000,0.0000000
+replica-room0,52,Dark lower book beneath green sideboard book,movable,0.2310000,65,4,1680,0.0142857,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,53,Long shallow silver leaf-shaped sideboard ornament,movable,0.3510000,93,4,1499,0.0100067,0.0000000,0.0000000,0.0000000,0.0000000
+replica-room0,54,Round gold decorative vessel with narrow top,movable,0.3540000,316,4,3513,0.0099630,0.0037005,0.0000000,0.0000000,0.0000000
+replica-room0,55,Thin dark decorative stem rising from gold vessel,movable,0.2570000,18,4,603,0.0480929,0.0331675,0.0000000,0.0000000,0.0000000
+replica-room0,56,Large black-and-white boat and shoreline canvas,fixed,1.7720000,9267,4,24392,0.0025828,0.0022548,0.0000000,0.0000000,0.0000000
+replica-room0,57,White two-seat sofa beneath boat canvas,movable,2.1820000,7810,4,26373,0.0544496,0.0349600,19.0000000,19.0000000,19.0000000
+replica-room0,58,Charcoal ribbed cushion at chair end of boat sofa,fabric,0.3800000,616,4,14517,0.0257629,0.0086795,17.0000000,17.0000000,17.0000000
+replica-room0,59,Cream cushion with muted green woodland print,fabric,0.3940000,755,4,17597,0.0002273,0.0000000,17.0000000,17.0000000,17.0000000
+replica-room0,60,Plain gray cushion at lamp end of boat sofa,fabric,0.3960000,795,4,14926,0.0031489,0.0010720,0.0000000,0.0000000,0.0000000
+replica-room0,61,Cream botanical leaf-print cushion at lamp end of boat sofa,fabric,0.3470000,783,4,16132,0.0053930,0.0004339,0.0000000,0.0000000,0.0000000
+replica-room0,62,White drum-shade lamp beside boat sofa,movable,0.4020000,1599,4,19410,0.0336425,0.0250386,0.0000000,0.0000000,0.0000000
+replica-room0,63,Higher round brown nesting table beside boat sofa,movable,0.9620000,1063,4,20551,0.0785363,0.0609216,0.0000000,0.0000000,0.0000000
+replica-room0,64,Lower round brown nesting table beside boat sofa,movable,0.9270000,550,4,15584,0.0427361,0.0421586,0.0000000,0.0000000,0.0000000
+replica-room0,65,Cream cylindrical planter with FLOWERS label,movable,0.1640000,496,4,7864,0.0005086,0.0005086,0.0000000,0.0000000,0.0000000
+replica-room0,66,Small green and yellow succulent arrangement in planter,movable,0.2460000,193,4,3546,0.0064862,0.0064862,0.0000000,0.0000000,0.0000000
+replica-room0,67,White two-seat sofa beneath long windows,movable,2.0950000,7007,4,21397,0.1037061,0.0790298,20.0000000,20.0000000,20.0000000
+replica-room0,68,Brown-gray textured throw draped over window sofa arm,fabric,0.6790000,2333,4,16581,0.1435981,0.1166395,18.0000000,18.0000000,18.0000000
+replica-room0,69,Shiny mottled gold and gray cushion on throw,fabric,0.4450000,1844,4,11908,0.0356063,0.0120087,19.0000000,19.0000000,19.0000000
+replica-room0,70,Cream cushion with dark tree silhouette on window sofa,fabric,0.3610000,1219,4,12825,0.0003119,0.0002339,20.0000000,20.0000000,20.0000000
+replica-room0,71,Rust orange square cushion on window sofa,fabric,0.4360000,770,4,12119,0.0616387,0.0221140,20.0000000,20.0000000,20.0000000
+replica-room0,72,Dark brown open basket beside window sofa,movable,0.6390000,705,4,7332,0.4425805,0.4364430,5.0000000,5.0000000,5.0000000
+replica-room0,73,Left cream wingback armchair facing coffee table,movable,0.8430000,3817,4,27556,0.0302656,0.0279431,20.0000000,20.0000000,20.0000000
+replica-room0,74,Right cream wingback armchair facing coffee table,movable,0.8490000,2944,4,28891,0.0583227,0.0534076,20.0000000,20.0000000,20.0000000
+replica-room0,75,Light blue rectangular lumbar cushion on left chair,fabric,0.4160000,420,4,7656,0.0163271,0.0101881,0.0000000,0.0000000,0.0000000
+replica-room0,76,Light blue rectangular lumbar cushion on right chair,fabric,0.3970000,312,4,7146,0.0442205,0.0421215,3.0000000,3.0000000,3.0000000
+replica-room0,77,White drum-shade lamp at window sofa and armchair corner,movable,1.4930000,1650,4,14848,0.0495690,0.0460668,15.0000000,14.0000000,14.0000000
+replica-room0,78,Higher round wood end table with bright book at window corner,movable,0.6540000,599,4,10874,0.1567041,0.0922384,0.0000000,0.0000000,0.0000000
+replica-room0,79,Lower round wood end table with magazine at window corner,movable,0.5570000,333,4,11625,0.5264516,0.5234409,0.0000000,0.0000000,0.0000000
+replica-room0,80,Bright yellow book with red-orange spine on corner table,movable,0.2020000,217,4,2285,0.2564551,0.2564551,0.0000000,0.0000000,0.0000000
+replica-room0,81,Dark book beneath yellow corner-table book,movable,0.1850000,80,3,1724,0.4953596,0.4930394,0.0000000,0.0000000,0.0000000
+replica-room0,82,Illustrated dark-cover magazine on lower corner table,movable,0.4520000,176,4,3514,0.1215139,0.1206602,0.0000000,0.0000000,0.0000000
+replica-room0,83,Large pale beige and gray geometric-patterned rug,fabric,3.0120000,11998,4,16974,0.1451632,0.1428656,20.0000000,20.0000000,20.0000000
+replica-room0,84,Tan round upholstered ottoman nearest boat sofa,movable,0.5720000,2632,4,19413,0.0380673,0.0229228,0.0000000,0.0000000,0.0000000
+replica-room0,85,Tan round upholstered ottoman nearest window sofa,movable,0.6100000,3511,4,20442,0.0418746,0.0314548,0.0000000,0.0000000,0.0000000
+replica-room0,86,Oval rustic brown coffee table with dark metal bands,movable,1.2470000,3557,4,19634,0.1059896,0.0961597,20.0000000,20.0000000,20.0000000
+replica-room0,87,Clear narrow-neck glass vase with rounded base on coffee table,movable,0.3830000,317,4,7355,0.1297077,0.1235894,12.0000000,12.0000000,12.0000000
+replica-room0,88,Tall yellow flower and leafy branch arrangement,movable,1.5270000,478,4,15217,0.0464612,0.0410068,20.0000000,20.0000000,20.0000000
+replica-room0,89,White rounded patterned ceramic pot with brown open rim,movable,0.2330000,564,4,7985,0.0053851,0.0013776,20.0000000,20.0000000,20.0000000
+replica-room0,90,Small round dark and brass-colored container on coffee-table books,movable,0.0650000,70,4,1079,0.3132530,0.1278962,0.0000000,0.0000000,0.0000000
+replica-room0,91,Dark green upper coffee-table book with gold decoration,movable,0.2670000,211,4,3905,0.0632522,0.0381562,0.0000000,0.0000000,0.0000000
+replica-room0,92,Burgundy lower coffee-table book,movable,0.2950000,342,4,4420,0.0319005,0.0187783,0.0000000,0.0000000,0.0000000
+replica-room0,93,Small silver branching antler-shaped coffee-table ornament,movable,0.2000000,121,4,1744,0.0051606,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-48018375,9,Pale wood skirting along sofa wall,fixed,0.2540000,1033,3,2691,0.5670754,0.5436641,0.0000000,0.0000000,0.0000000
+arkit-48018375,10,Pale wood skirting along kitchen facing wall,fixed,0.8260000,638,4,4244,0.3656927,0.1156927,0.0000000,0.0000000,0.0000000
+arkit-48018375,11,Pale wood skirting along TV wall,fixed,0.2290000,412,3,2225,0.6471910,0.6400000,7.0000000,0.0000000,0.0000000
+arkit-48018375,12,Pale wood skirting around hallway partition,fixed,1.1300000,6813,4,4731,0.1764955,0.1367576,0.0000000,0.0000000,0.0000000
+arkit-48018375,15,Polished brown top of kitchen serving ledge,fixed,0.7270000,1561,4,1753,0.1796920,0.0884199,0.0000000,0.0000000,0.0000000
+arkit-48018375,18,Dark brown bathroom doorway and jamb,fixed,1.8870000,2939,1,1228,0.5627036,0.5610749,0.0000000,0.0000000,0.0000000
+arkit-48018375,19,Dark open bathroom door,fixed,1.8420000,1485,1,2265,0.7620309,0.7417219,0.0000000,0.0000000,0.0000000
+arkit-48018375,20,Dark blue hanging garment at bathroom doorway,fabric,1.3340000,428,1,1616,0.7073020,0.6726485,0.0000000,0.0000000,0.0000000
+arkit-48018375,22,White bathroom washbasin,fixed,0.7020000,149,1,149,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-48018375,23,Dark bathroom vanity below basin,fixed,0.6500000,494,1,533,0.0600375,0.0393996,0.0000000,0.0000000,0.0000000
+arkit-48018375,24,Bathroom basin faucet,fixed,0.2310000,41,1,41,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-48018375,25,Rectangular bathroom wall mirror,fixed,0.6990000,228,1,421,0.4584323,0.4584323,0.0000000,0.0000000,0.0000000
+arkit-48018375,26,Round beige bathroom floor mat,fabric,0.7140000,262,1,920,0.4815217,0.4804348,0.0000000,0.0000000,0.0000000
+arkit-48018375,27,White switch plate beneath wooden face,fixed,0.2750000,94,2,254,0.1377953,0.1377953,0.0000000,0.0000000,0.0000000
+arkit-48018375,28,Small white hallway wall switch,fixed,0.1120000,43,1,100,0.5700000,0.5700000,0.0000000,0.0000000,0.0000000
+arkit-48018375,29,Dark fringed mat near hallway doorway,fabric,0.2350000,365,3,1481,0.6414585,0.6043214,0.0000000,0.0000000,0.0000000
+arkit-48018375,30,White sheet bearing BLACKMAIL film poster,movable,0.2710000,6158,4,4517,0.2368829,0.1970334,0.0000000,0.0000000,0.0000000
+arkit-48018375,31,Carved dark brown wooden face wall ornament,fixed,0.2940000,3655,4,1778,0.0224972,0.0084364,0.0000000,0.0000000,0.0000000
+arkit-48018375,34,Gray and tan brick patterned kitchen backsplash,fixed,1.1880000,3765,3,1212,0.5676568,0.5676568,0.0000000,0.0000000,0.0000000
+arkit-48018375,35,Cream upper kitchen cabinet on right,fixed,0.5390000,977,2,808,0.3650990,0.3650990,0.0000000,0.0000000,0.0000000
+arkit-48018375,36,Cream upper kitchen cabinet above extractor,fixed,1.1510000,1199,3,1590,0.5805031,0.5805031,0.0000000,0.0000000,0.0000000
+arkit-48018375,37,White projecting cooker extractor hood,fixed,0.5480000,621,3,962,0.3004158,0.2744283,0.0000000,0.0000000,0.0000000
+arkit-48018375,38,White kitchen cooker with dark burner grates,movable,1.5110000,1130,3,957,0.2215256,0.1870428,0.0000000,0.0000000,0.0000000
+arkit-48018375,39,Black stovetop kettle with arched handle,movable,0.3590000,260,3,469,0.2707889,0.2558635,0.0000000,0.0000000,0.0000000
+arkit-48018375,40,Small wall mounted utility unit above kitchen bricks,fixed,0.3290000,207,2,248,0.1653226,0.1653226,0.0000000,0.0000000,0.0000000
+arkit-48018375,41,Exposed kitchen utility pipes,fixed,0.5990000,771,2,662,0.2235650,0.2235650,0.0000000,0.0000000,0.0000000
+arkit-48018375,42,Small round kitchen wall vent,fixed,0.0980000,26,1,26,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-48018375,43,Kitchen ceiling light with three white shades,fixed,1.3860000,393,2,620,0.2967742,0.2935484,0.0000000,0.0000000,0.0000000
+arkit-48018375,44,Green container on top of kitchen cupboard,movable,0.7050000,42,2,111,0.6216216,0.6216216,0.0000000,0.0000000,0.0000000
+arkit-48018375,45,Yellow green container beside green one,movable,0.7530000,61,2,158,0.6139241,0.6139241,0.0000000,0.0000000,0.0000000
+arkit-48018375,46,Pink and white hanging kitchen cloth,fabric,0.3570000,278,3,359,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-48018375,47,Dark square hanging kitchen potholder,fabric,0.2550000,139,2,193,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-48018375,48,Red and green patterned hanging kitchen accessory,fabric,0.2480000,221,3,274,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-48018375,49,Red and black fruit bowl on serving ledge,movable,0.2270000,660,4,1383,0.1315980,0.0455531,0.0000000,0.0000000,0.0000000
+arkit-48018375,50,Bunch of yellow bananas,movable,0.2500000,442,4,1030,0.0524272,0.0194175,0.0000000,0.0000000,0.0000000
+arkit-48018375,51,Red apple at left of fruit bowl,movable,0.1450000,99,3,253,0.0948617,0.0079051,0.0000000,0.0000000,0.0000000
+arkit-48018375,52,Small yellow fruit among apples and bananas,movable,0.2720000,58,2,228,0.1885965,0.0307018,0.0000000,0.0000000,0.0000000
+arkit-48018375,53,Dark red fruit behind bananas,movable,0.7560000,23,2,123,0.2439024,0.1056911,0.0000000,0.0000000,0.0000000
+arkit-48018375,54,Green bottle behind fruit bowl,movable,0.7850000,119,2,422,0.3199052,0.2559242,0.0000000,0.0000000,0.0000000
+arkit-48018375,55,Flat pink red packet on kitchen ledge,movable,0.1180000,352,2,745,0.1530201,0.1395973,0.0000000,0.0000000,0.0000000
+arkit-48018375,56,Thin blue green packet underneath pink packet,movable,0.2740000,113,2,256,0.1601562,0.0820312,0.0000000,0.0000000,0.0000000
+arkit-48018375,57,Brown shallow bowl containing small brown pieces,movable,0.2700000,603,4,1394,0.1936872,0.1370158,0.0000000,0.0000000,0.0000000
+arkit-48018375,58,Small white standing rectangular frame on ledge,movable,0.1830000,140,3,355,0.3690141,0.2028169,0.0000000,0.0000000,0.0000000
+arkit-48018375,59,Turquoise patterned tissue box with white tissue,movable,0.2180000,1055,4,1676,0.1855609,0.1014320,0.0000000,0.0000000,0.0000000
+arkit-48018375,60,Tall honey wood glass front display cupboard,movable,1.4450000,22842,4,3620,0.2320442,0.1618785,0.0000000,0.0000000,0.0000000
+arkit-48018375,61,White teacup on upper left display shelf,movable,0.1280000,163,2,525,0.1428571,0.0533333,0.0000000,0.0000000,0.0000000
+arkit-48018375,62,White saucer under upper left teacup,movable,0.0750000,54,2,193,0.0673575,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-48018375,63,White patterned bowl on upper right display shelf,movable,0.1430000,212,2,586,0.2525597,0.1587031,0.0000000,0.0000000,0.0000000
+arkit-48018375,64,Small white cup beside patterned bowl,movable,0.1080000,103,2,353,0.4249292,0.1019830,0.0000000,0.0000000,0.0000000
+arkit-48018375,65,Clear stemware at left of middle display shelf,movable,0.3450000,379,2,1057,0.2630085,0.1655629,0.0000000,0.0000000,0.0000000
+arkit-48018375,66,Clear glass next to left stemware,movable,0.3540000,179,2,688,0.4941860,0.2674419,0.0000000,0.0000000,0.0000000
+arkit-48018375,67,Clear tall glass near center of display shelf,movable,0.2450000,125,2,604,0.3841060,0.2268212,0.0000000,0.0000000,0.0000000
+arkit-48018375,68,Clear glass at right of middle display shelf,movable,0.2510000,185,2,777,0.4041184,0.2960103,0.0000000,0.0000000,0.0000000
+arkit-48018375,69,White mug with black vertical markings,movable,0.1330000,613,4,1231,0.1007311,0.0113729,0.0000000,0.0000000,0.0000000
+arkit-48018375,70,Dark blue mug on lower display shelf,movable,0.1980000,403,3,1086,0.3176796,0.1187845,0.0000000,0.0000000,0.0000000
+arkit-48018375,71,Blue and white mug near center of lower shelf,movable,0.1990000,340,3,1295,0.2864865,0.1382239,0.0000000,0.0000000,0.0000000
+arkit-48018375,72,Turquoise green mug at front of lower shelf,movable,0.1420000,506,4,1132,0.0406360,0.0114841,0.0000000,0.0000000,0.0000000
+arkit-48018375,73,White handled mug at lower shelf left front,movable,0.1490000,303,3,1004,0.0617530,0.0079681,0.0000000,0.0000000,0.0000000
+arkit-48018375,74,Dark rimmed cream mug behind front mugs,movable,0.1580000,366,3,1089,0.1698806,0.0661157,0.0000000,0.0000000,0.0000000
+arkit-48018375,75,Pink glass at back of lower display shelf,movable,0.2100000,198,2,667,0.3388306,0.2968516,0.0000000,0.0000000,0.0000000
+arkit-48018375,76,Small light beige cup at left of lower shelf,movable,0.1520000,132,1,380,0.3684211,0.2657895,0.0000000,0.0000000,0.0000000
+arkit-48018375,77,Charcoal gray upholstered armchair,movable,0.9080000,43718,4,4406,0.2748525,0.1591012,0.0000000,0.0000000,0.0000000
+arkit-48018375,78,Small white rectangular item in armchair cushion gap,movable,0.0770000,100,4,407,0.4103194,0.3906634,0.0000000,0.0000000,0.0000000
+arkit-48018375,79,Dark gray two seat sofa,movable,1.7510000,21436,4,3016,0.2012599,0.1405836,0.0000000,0.0000000,0.0000000
+arkit-48018375,80,Geometric teal ochre white cushion at window end,fabric,0.3610000,5241,4,2287,0.2142545,0.1884565,0.0000000,0.0000000,0.0000000
+arkit-48018375,81,Geometric teal ochre white cushion at lamp end,fabric,0.3820000,1269,4,1841,0.1265617,0.0787615,0.0000000,0.0000000,0.0000000
+arkit-48018375,82,Black floor lamp with white uplight beside sofa,movable,1.7750000,2269,4,2777,0.2916817,0.2412676,0.0000000,0.0000000,0.0000000
+arkit-48018375,83,Black floor lamp power cord along sofa wall,movable,0.7380000,1030,3,3315,0.3782805,0.3728507,0.0000000,0.0000000,0.0000000
+arkit-48018375,84,White wall outlet near glass display cupboard,fixed,0.1080000,86,2,297,0.5488215,0.5454545,0.0000000,0.0000000,0.0000000
+arkit-48018375,85,Black plug in outlet by display cupboard,movable,0.0740000,24,2,122,0.6311475,0.6311475,0.0000000,0.0000000,0.0000000
+arkit-48018375,86,Large black framed warm colored abstract painting,fixed,1.0420000,13201,4,2320,0.0008621,0.0008621,0.0000000,0.0000000,0.0000000
+arkit-48018375,87,Left narrow gold ground figurative wall panel,fixed,0.6220000,5001,4,1667,0.1007798,0.0785843,0.0000000,0.0000000,0.0000000
+arkit-48018375,88,Right narrow gold ground figurative wall panel,fixed,0.6020000,3118,4,2182,0.0004583,0.0004583,0.0000000,0.0000000,0.0000000
+arkit-48018375,89,Black and white framed print above tall plants,fixed,0.7930000,3860,3,1257,0.0461416,0.0182975,0.0000000,0.0000000,0.0000000
+arkit-48018375,90,Living room ceiling fixture with clustered white globes,fixed,0.2320000,881,2,740,0.0486486,0.0121622,0.0000000,0.0000000,0.0000000
+arkit-48018375,91,Smaller cream striped leafy cane plant,movable,0.6160000,8286,4,1993,0.1319619,0.0577020,0.0000000,0.0000000,0.0000000
+arkit-48018375,92,Short metallic gold cylindrical plant pot,movable,0.2580000,1734,4,1590,0.0918239,0.0301887,0.0000000,0.0000000,0.0000000
+arkit-48018375,93,Tall green and yellow striped leafy plant,movable,0.7830000,24866,4,2677,0.3395592,0.2786702,0.0000000,0.0000000,0.0000000
+arkit-48018375,94,Tall dark gray ribbed tapered plant pot,movable,0.5730000,5472,4,2325,0.4159140,0.3522581,0.0000000,0.0000000,0.0000000
+arkit-48018375,95,White framed left window sash,fixed,1.5290000,9340,3,1198,0.3405676,0.3071786,0.0000000,0.0000000,0.0000000
+arkit-48018375,96,White framed right window sash,fixed,2.3870000,10841,4,1340,0.1059701,0.0828358,0.0000000,0.0000000,0.0000000
+arkit-48018375,97,Glazed white balcony door,fixed,1.4600000,7289,4,1413,0.2031139,0.1670205,0.0000000,0.0000000,0.0000000
+arkit-48018375,98,Polished dark reddish brown window sill,fixed,0.9460000,5539,4,1274,0.0062794,0.0007849,4.0000000,3.0000000,3.0000000
+arkit-48018375,99,White finned radiator beneath windows,fixed,0.8590000,7142,4,1441,0.0575989,0.0069396,3.0000000,0.0000000,0.0000000
+arkit-48018375,100,Dark brown curtain at left side of window,fabric,0.8150000,11437,3,1197,0.0609858,0.0459482,6.0000000,0.0000000,0.0000000
+arkit-48018375,101,Sheer white patterned curtain beside left drape,fabric,0.8470000,8606,3,1072,0.0531716,0.0513060,0.0000000,0.0000000,0.0000000
+arkit-48018375,102,Dark brown curtain beside balcony door and plants,fabric,1.9150000,10599,4,1599,0.2282677,0.1344590,0.0000000,0.0000000,0.0000000
+arkit-48018375,103,White overhead window curtain track,fixed,0.6280000,784,2,976,0.1342213,0.0952869,0.0000000,0.0000000,0.0000000
+arkit-48018375,104,Black metal balcony railing with dark privacy panel,fixed,2.1840000,6302,3,1235,0.3473684,0.3028340,0.0000000,0.0000000,0.0000000
+arkit-48018375,105,Small striped fringed mat inside balcony door,fabric,0.6230000,2702,4,1165,0.0738197,0.0480687,0.0000000,0.0000000,0.0000000
+arkit-48018375,106,Black floor lamp with glowing white bowl by window,movable,0.1820000,10221,4,1051,0.0152236,0.0133206,7.0000000,0.0000000,0.0000000
+arkit-48018375,107,Small grasslike plant on window sill,movable,0.2090000,758,4,788,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-48018375,108,Lime green flowerpot on window sill,movable,0.1250000,540,4,658,0.0167173,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-48018375,109,Red glass candle holder left of sill plant,movable,0.1080000,175,3,227,0.0000000,0.0000000,3.0000000,3.0000000,0.0000000
+arkit-48018375,110,Red glass candle holder nearest balcony door,movable,0.1320000,405,4,558,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-48018375,111,Rectangular rug striped red gray turquoise and navy,fabric,1.5350000,29384,4,3204,0.3592385,0.3021223,0.0000000,0.0000000,0.0000000
+arkit-48018375,112,Brown wooden coffee table with rounded corners,movable,1.0230000,15410,4,3000,0.1263333,0.0570000,0.0000000,0.0000000,0.0000000
+arkit-48018375,113,Red square with white snowflake on coffee table,movable,0.1940000,592,4,979,0.0633299,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-48018375,114,Tall brown bookcase with drop front and lower cupboard,movable,0.9750000,29634,4,4683,0.3531924,0.3010890,9.0000000,5.0000000,5.0000000
+arkit-48018375,115,Trailing green plant on top of bookcase,movable,0.4700000,3317,3,1163,0.0825451,0.0421324,0.0000000,0.0000000,0.0000000
+arkit-48018375,116,Left red lidded archive box with brass label,movable,0.1600000,1215,2,869,0.0909091,0.0817031,0.0000000,0.0000000,0.0000000
+arkit-48018375,117,Right red lidded archive box with brass label,movable,0.1500000,654,2,742,0.0188679,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-48018375,118,Pale horizontal book beside archive boxes,movable,0.1480000,192,2,374,0.2272727,0.2139037,0.0000000,0.0000000,0.0000000
+arkit-48018375,119,Dark horizontal book beneath pale book,movable,0.0680000,83,2,225,0.3422222,0.3422222,0.0000000,0.0000000,0.0000000
+arkit-48018375,120,Dark blue upright volume at left of top book shelf,movable,0.1750000,59,2,151,0.3311258,0.2582781,0.0000000,0.0000000,0.0000000
+arkit-48018375,121,Narrow bright blue spined volume beside left book,movable,0.1790000,125,1,144,0.1319444,0.1319444,4.0000000,0.0000000,0.0000000
+arkit-48018375,122,Green trimmed dark volume on top shelf,movable,0.1760000,147,1,175,0.1485714,0.1485714,3.0000000,0.0000000,0.0000000
+arkit-48018375,123,Black upright volume with white edged spine,movable,0.1670000,130,1,220,0.1363636,0.1363636,3.0000000,0.0000000,0.0000000
+arkit-48018375,124,Brown leaning volume near center of top shelf,movable,0.1550000,194,2,331,0.2024169,0.1601208,3.0000000,3.0000000,3.0000000
+arkit-48018375,125,Reddish brown leaning volume next to blue volumes,movable,0.0910000,91,2,210,0.3666667,0.3000000,3.0000000,0.0000000,0.0000000
+arkit-48018375,126,Blue leaning volume at right of upright top shelf books,movable,0.2320000,214,2,379,0.1873351,0.1372032,0.0000000,0.0000000,0.0000000
+arkit-48018375,127,Orange spined disc case toward left of middle shelf,movable,0.1330000,136,2,274,0.3284672,0.3284672,4.0000000,3.0000000,0.0000000
+arkit-48018375,128,Red spined disc case in left middle shelf group,movable,0.1470000,106,1,208,0.2740385,0.2740385,3.0000000,0.0000000,0.0000000
+arkit-48018375,129,Light blue spined disc case in middle shelf group,movable,0.1430000,69,1,156,0.3589744,0.3589744,0.0000000,0.0000000,0.0000000
+arkit-48018375,130,Yellow ochre spined disc case near center of middle shelf,movable,0.1290000,75,1,155,0.3096774,0.3096774,0.0000000,0.0000000,0.0000000
+arkit-48018375,131,Bright red spined disc case near middle of row,movable,0.1700000,80,2,255,0.4745098,0.4745098,0.0000000,0.0000000,0.0000000
+arkit-48018375,132,Cream spined disc case beside bright red case,movable,0.1300000,47,1,114,0.3947368,0.3947368,0.0000000,0.0000000,0.0000000
+arkit-48018375,133,Blue spined disc case in right half of row,movable,0.1420000,40,1,121,0.5371901,0.5289256,0.0000000,0.0000000,0.0000000
+arkit-48018375,134,Pale yellow spined disc case in right half of row,movable,0.0790000,33,1,94,0.4893617,0.4893617,0.0000000,0.0000000,0.0000000
+arkit-48018375,135,White spined tall book at left of lower open shelf,movable,0.2220000,77,1,237,0.5400844,0.5021097,0.0000000,0.0000000,0.0000000
+arkit-48018375,136,Black spined tall book beside white volume,movable,0.2110000,43,1,169,0.6213018,0.6153846,0.0000000,0.0000000,0.0000000
+arkit-48018375,137,Pale green spined book on lower open shelf,movable,0.2190000,82,1,266,0.5827068,0.5150376,0.0000000,0.0000000,0.0000000
+arkit-48018375,138,Thick beige spined book on lower open shelf,movable,0.2300000,123,1,354,0.5762712,0.4774011,0.0000000,0.0000000,0.0000000
+arkit-48018375,139,Green spined book next to thick beige book,movable,0.2300000,89,1,274,0.6496350,0.5474453,0.0000000,0.0000000,0.0000000
+arkit-48018375,140,Turquoise spined book on lower open shelf,movable,0.2330000,78,1,253,0.6837945,0.5770751,0.0000000,0.0000000,0.0000000
+arkit-48018375,141,Orange spined book on lower open shelf,movable,0.2150000,62,1,242,0.7438017,0.6652893,0.0000000,0.0000000,0.0000000
+arkit-48018375,142,Dark teal spined book on lower open shelf,movable,0.1880000,92,1,285,0.6771930,0.6105263,0.0000000,0.0000000,0.0000000
+arkit-48018375,143,Red spined tall book near right of lower book row,movable,0.1940000,81,1,270,0.7000000,0.6407407,0.0000000,0.0000000,0.0000000
+arkit-48018375,144,Cream spined volume at right end of lower book row,movable,0.1860000,100,1,389,0.7403599,0.5835476,0.0000000,0.0000000,0.0000000
+arkit-48018375,145,Upper thin horizontal dark book at lower shelf right,movable,0.0880000,94,2,244,0.2540984,0.1311475,0.0000000,0.0000000,0.0000000
+arkit-48018375,146,Middle thin horizontal light edged book at lower shelf right,movable,0.1720000,70,2,197,0.2893401,0.1167513,0.0000000,0.0000000,0.0000000
+arkit-48018375,147,Bottom horizontal dark book at lower shelf right,movable,0.1790000,60,2,237,0.2827004,0.1223629,0.0000000,0.0000000,0.0000000
+arkit-48018375,148,Wide rectangular gold framed wall mirror above TV,fixed,0.9050000,1918,3,1064,0.0667293,0.0319549,0.0000000,0.0000000,0.0000000
+arkit-48018375,149,Narrow black framed pale print to right of mirror,fixed,0.1600000,2714,3,635,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-48018375,150,Low wooden TV console with open shelves and doors,movable,1.1460000,17331,4,4467,0.3060219,0.2263264,7.0000000,7.0000000,7.0000000
+arkit-48018375,151,Black flat screen television with silver V stand,movable,0.8040000,15138,4,3626,0.1900165,0.1268616,8.0000000,4.0000000,4.0000000
+arkit-48018375,152,Black rectangular floor speaker left of television,movable,0.2680000,2486,4,4152,0.5739403,0.4605010,0.0000000,0.0000000,0.0000000
+arkit-48018375,153,Black rectangular floor speaker right of television,movable,0.1920000,733,3,1776,0.4003378,0.3018018,5.0000000,0.0000000,0.0000000
+arkit-48018375,154,Black electronic component on top open TV shelf,movable,0.2970000,377,3,2757,0.1505259,0.0928546,0.0000000,0.0000000,0.0000000
+arkit-48018375,155,Black stereo component on middle TV shelf,movable,0.2310000,545,3,3858,0.3657335,0.2936755,0.0000000,0.0000000,0.0000000
+arkit-48018375,156,Thin silver disc player on bottom TV shelf,movable,0.1850000,457,3,3345,0.3602392,0.2565022,0.0000000,0.0000000,0.0000000
+arkit-48018375,157,Small pale rectangular device behind television,movable,0.1130000,322,3,886,0.3115124,0.1365688,0.0000000,0.0000000,0.0000000
+arkit-48018375,158,Black connected leads behind television,movable,1.0070000,1376,4,3384,0.3820922,0.1826241,6.0000000,6.0000000,3.0000000
+arkit-48018375,159,Looped black cable on floor below TV console,movable,0.2910000,193,4,1189,0.1875526,0.0159798,3.0000000,3.0000000,0.0000000
+arkit-48018375,160,Dark mottled jaw shaped ornament on left end of console,movable,0.1420000,871,4,1655,0.0253776,0.0241692,0.0000000,0.0000000,0.0000000
+arkit-48018375,161,Red white snowflake square on TV console,movable,0.2340000,1730,4,2167,0.0424550,0.0230734,3.0000000,3.0000000,3.0000000
+arkit-48018375,162,Red and turquoise striped flat item beneath snowflake square,movable,0.1560000,601,4,1440,0.0715278,0.0604167,0.0000000,0.0000000,0.0000000
+arkit-48018375,163,Tiny white ornament on right side of TV console,movable,0.1000000,71,2,182,0.0274725,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-48018375,164,Honey brown chest of drawers near window,movable,0.7400000,7509,4,1382,0.1801737,0.1222865,9.0000000,8.0000000,8.0000000
+arkit-48018375,165,Bushy small green plant on chest of drawers,movable,0.2500000,791,3,881,0.1112372,0.0896708,0.0000000,0.0000000,0.0000000
+arkit-48018375,166,Red flowerpot on chest of drawers,movable,0.1910000,227,3,409,0.1198044,0.0782396,3.0000000,3.0000000,0.0000000
+arkit-48018375,167,White cylindrical candle or cup on chest,movable,0.0910000,467,3,635,0.0220472,0.0125984,7.0000000,4.0000000,4.0000000
+arkit-48018375,168,Square silver gray mat beneath white cylinder,movable,0.1390000,269,2,388,0.0000000,0.0000000,4.0000000,4.0000000,0.0000000
+arkit-48018375,169,Small narrow clear bottle on chest,movable,0.1510000,29,1,66,0.0909091,0.0909091,0.0000000,0.0000000,0.0000000
+arkit-48018375,170,Small amber red glass holder at right of chest,movable,0.1540000,87,1,135,0.0000000,0.0000000,4.0000000,0.0000000,0.0000000
+arkit-41069021,17,Open honey-brown wood living room door,fixed,1.0960000,29560,4,1282,0.0436817,0.0085803,0.0000000,0.0000000,0.0000000
+arkit-41069021,18,Chrome lever handle on living room door,fixed,0.1880000,222,4,365,0.0876712,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,19,Small dark floor-mounted doorstop beneath open door,fixed,0.0880000,84,3,184,0.2826087,0.1413043,0.0000000,0.0000000,0.0000000
+arkit-41069021,20,White molded living room doorway casing and jamb,fixed,1.3430000,8235,4,1458,0.0706447,0.0651578,0.0000000,0.0000000,0.0000000
+arkit-41069021,21,Small metal latch strike on white door jamb,fixed,1.5680000,49,2,105,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,22,Closed brown interior door visible across hallway,fixed,1.8550000,2286,3,717,0.0278940,0.0209205,0.0000000,0.0000000,0.0000000
+arkit-41069021,23,White trim around closed hallway interior door,fixed,0.7440000,2379,2,743,0.0376851,0.0269179,0.0000000,0.0000000,0.0000000
+arkit-41069021,24,Small dark metal handle on hallway interior door,fixed,0.2540000,44,1,44,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,25,Further brown hallway door with exposed lock hardware,fixed,1.9440000,1824,3,1536,0.5859375,0.5826823,0.0000000,0.0000000,0.0000000
+arkit-41069021,26,Metal lock and handle hardware on further hallway door,fixed,0.2720000,68,2,89,0.0898876,0.0898876,0.0000000,0.0000000,0.0000000
+arkit-41069021,27,Round white flush-mounted ceiling light,fixed,0.3420000,3128,3,1186,0.0042159,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,28,Small white ceiling detector near doorway,fixed,0.1640000,94,3,201,0.1592040,0.0497512,0.0000000,0.0000000,0.0000000
+arkit-41069021,29,Narrow surface-mounted white ceiling conduit,fixed,0.2970000,167,3,358,0.2625698,0.1452514,0.0000000,0.0000000,0.0000000
+arkit-41069021,30,Silver-framed abstract geometric wall print,movable,0.6720000,11775,4,1474,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,31,Loose white-bordered CHAPLIN MODERN TIMES picture on floor,movable,0.3000000,4050,4,2220,0.2558559,0.2522523,0.0000000,0.0000000,0.0000000
+arkit-41069021,32,Dark brown two-seat leather sofa,movable,1.5450000,45119,4,4346,0.1849977,0.1109066,0.0000000,0.0000000,0.0000000
+arkit-41069021,33,Yellow cream and charcoal floral cushion at window end,fabric,0.4210000,15578,4,3964,0.0098385,0.0010091,0.0000000,0.0000000,0.0000000
+arkit-41069021,34,Yellow cream and charcoal floral cushion at door end,fabric,0.4270000,11692,4,4561,0.0587590,0.0427538,0.0000000,0.0000000,0.0000000
+arkit-41069021,35,Square wood-framed glass side table by door,movable,0.5570000,10337,4,3354,0.1884317,0.1571258,0.0000000,0.0000000,0.0000000
+arkit-41069021,36,Dark-screen smartphone with silver edge on side table,movable,0.4220000,548,4,2183,0.2725607,0.2134677,0.0000000,0.0000000,0.0000000
+arkit-41069021,37,White phone charging lead,movable,0.2700000,93,4,434,0.1520737,0.1198157,0.0000000,0.0000000,0.0000000
+arkit-41069021,38,Black phone charger plug,movable,0.1130000,102,4,309,0.0873786,0.0550162,0.0000000,0.0000000,0.0000000
+arkit-41069021,39,White double wall socket above sofa side table,fixed,0.1590000,610,4,1084,0.0415129,0.0267528,0.0000000,0.0000000,0.0000000
+arkit-41069021,40,Rectangular brown taupe and cream striped rug,fabric,1.4510000,22465,4,3101,0.1841342,0.1589810,3.0000000,3.0000000,3.0000000
+arkit-41069021,41,Long rectangular oak-framed glass coffee table,movable,1.0340000,11039,4,2700,0.0577778,0.0333333,7.0000000,5.0000000,3.0000000
+arkit-41069021,42,Off-white electric wall heater with dark upper grille,fixed,0.6910000,7812,4,2392,0.2027592,0.1868729,0.0000000,0.0000000,0.0000000
+arkit-41069021,43,Tall chrome floor lamp with white cylindrical shade,movable,1.7380000,10863,4,1900,0.0942105,0.0778947,0.0000000,0.0000000,0.0000000
+arkit-41069021,44,Pale coiled electrical lead beside floor lamp base,movable,0.2610000,309,3,979,0.4647600,0.4371808,0.0000000,0.0000000,0.0000000
+arkit-41069021,45,White electrical outlet to left of lamp stem,fixed,0.1450000,281,3,574,0.0731707,0.0470383,0.0000000,0.0000000,0.0000000
+arkit-41069021,46,White wall outlet between floor lamp and heater,fixed,0.2040000,145,2,334,0.3832335,0.1556886,0.0000000,0.0000000,0.0000000
+arkit-41069021,47,Large bright window with white frame,fixed,1.2030000,22620,4,671,0.1132638,0.0536513,0.0000000,0.0000000,0.0000000
+arkit-41069021,48,White projecting window sill,fixed,0.2640000,3863,3,805,0.2024845,0.1913043,0.0000000,0.0000000,0.0000000
+arkit-41069021,49,Olive green full-length curtain at lamp end,fabric,1.7760000,8686,4,1249,0.1032826,0.0992794,0.0000000,0.0000000,0.0000000
+arkit-41069021,50,Olive green full-length curtain at fan end,fabric,1.7900000,20811,4,1500,0.0306667,0.0120000,0.0000000,0.0000000,0.0000000
+arkit-41069021,51,White translucent gathered window curtain,fabric,0.9650000,23578,4,674,0.0994065,0.0459941,0.0000000,0.0000000,0.0000000
+arkit-41069021,52,Long metallic outer curtain pole with rings,fixed,0.2630000,2925,2,608,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,53,Narrow inner rail for sheer curtain,fixed,0.1650000,497,2,515,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,54,Small dark curtain pole support bracket,fixed,0.0490000,27,1,27,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,55,Black wall-mounted flat-screen television,fixed,0.8530000,7251,3,1148,0.0130662,0.0052265,7.0000000,6.0000000,5.0000000
+arkit-41069021,56,Dark wood console desk with pale frosted-glass top,movable,1.1810000,19039,4,2752,0.0908430,0.0530523,6.0000000,5.0000000,5.0000000
+arkit-41069021,57,Slim silver disc player on console,movable,0.3680000,9864,4,2587,0.0023193,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,58,Small light gray remote control on disc player,movable,0.1420000,869,4,1042,0.0057582,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,59,Long black multibutton remote on disc player,movable,0.1670000,939,4,1188,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,60,Yellow red and white AV connector leads behind player,movable,0.1350000,175,3,729,0.1687243,0.0164609,0.0000000,0.0000000,0.0000000
+arkit-41069021,61,Thin dark cable hanging from right side of console,movable,0.5680000,701,4,2605,0.3466411,0.3355086,0.0000000,0.0000000,0.0000000
+arkit-41069021,62,Black floor-level cable with yellow connector behind console,movable,0.4390000,422,3,1365,0.3655678,0.3655678,0.0000000,0.0000000,0.0000000
+arkit-41069021,63,Short dark wire descending behind console wastebasket,movable,0.2020000,52,2,317,0.7476341,0.7476341,0.0000000,0.0000000,0.0000000
+arkit-41069021,64,Small tapered silver-gray wastebasket under console,movable,0.3330000,3866,4,2961,0.2573455,0.2144546,0.0000000,0.0000000,0.0000000
+arkit-41069021,65,Translucent white wastebasket liner,movable,0.3180000,2693,4,2890,0.3041522,0.2550173,0.0000000,0.0000000,0.0000000
+arkit-41069021,66,Tall rectangular smoky glass vase in fan corner,movable,0.4410000,2007,4,2952,0.3255420,0.2842141,0.0000000,0.0000000,0.0000000
+arkit-41069021,67,Arrangement of dry brown decorative branches,movable,0.4360000,5966,4,2722,0.2997796,0.2479794,0.0000000,0.0000000,0.0000000
+arkit-41069021,68,White pedestal fan with circular grille and round base,movable,1.1510000,8442,4,2165,0.1856813,0.1066975,3.0000000,0.0000000,0.0000000
+arkit-41069021,69,White double electrical socket behind vase,fixed,0.2270000,257,3,1261,0.3584457,0.3235527,0.0000000,0.0000000,0.0000000
+arkit-41069021,70,Second white electrical outlet beside fan,fixed,0.1520000,296,2,947,0.2470961,0.1795143,0.0000000,0.0000000,0.0000000
+arkit-41069021,71,Black mains plug beside dried branches,movable,0.1080000,91,3,415,0.3686747,0.3277108,0.0000000,0.0000000,0.0000000
+arkit-41069021,72,Second dark plug behind fan and vase,movable,0.3900000,49,2,271,0.1881919,0.1808118,0.0000000,0.0000000,0.0000000
+arkit-41069021,73,Looping dark electrical lead behind fan,movable,0.3720000,519,3,2434,0.3385374,0.3175842,0.0000000,0.0000000,0.0000000
+arkit-41069021,74,Pale electrical cord beside fan pedestal,movable,0.5200000,624,3,2830,0.3724382,0.3028269,0.0000000,0.0000000,0.0000000
+arkit-41069021,75,Round white dining table with chrome pedestal base,movable,0.7950000,2671,4,1568,0.0720663,0.0350765,11.0000000,11.0000000,10.0000000
+arkit-41069021,76,Brown molded dining chair with chrome sled legs by console,movable,0.8430000,3104,4,2421,0.1474597,0.0974804,11.0000000,10.0000000,8.0000000
+arkit-41069021,77,Second brown dining chair beside tall kitchen cabinet,movable,0.8470000,2266,4,1468,0.1621253,0.1069482,8.0000000,8.0000000,8.0000000
+arkit-41069021,78,Flat dark brown rectangular mat or folder on dining table,movable,0.3190000,218,2,244,0.0040984,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,79,Small black handheld device on dining table,movable,0.0920000,77,2,94,0.0531915,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,80,Large brushed-metal kitchen bin with black lid,movable,0.4900000,3999,4,1266,0.1058452,0.0924171,0.0000000,0.0000000,0.0000000
+arkit-41069021,81,Red wall-mounted fire safety pouch with black pull strap,fixed,0.3710000,384,4,654,0.1666667,0.1483180,0.0000000,0.0000000,0.0000000
+arkit-41069021,82,White light switch on kitchen entrance wall,fixed,0.1410000,87,3,171,0.2923977,0.2222222,0.0000000,0.0000000,0.0000000
+arkit-41069021,83,Metal ceiling spotlight track above kitchen,fixed,0.2500000,215,4,329,0.0395137,0.0212766,0.0000000,0.0000000,0.0000000
+arkit-41069021,84,First small adjustable kitchen spotlight at entrance end,fixed,0.3610000,55,3,123,0.1626016,0.0406504,0.0000000,0.0000000,0.0000000
+arkit-41069021,85,Second adjustable kitchen spotlight,fixed,0.0970000,23,2,33,0.3030303,0.0303030,0.0000000,0.0000000,0.0000000
+arkit-41069021,86,Third adjustable kitchen spotlight,fixed,0.1590000,25,2,44,0.3181818,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,87,Fourth adjustable kitchen spotlight at cooker end,fixed,0.2030000,78,3,161,0.1304348,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,88,Light maple upper kitchen cupboard above microwave,fixed,0.7500000,3235,4,1568,0.1422194,0.1122449,0.0000000,0.0000000,0.0000000
+arkit-41069021,89,Light maple upper cupboard to right of sink,fixed,0.7580000,4036,4,2073,0.0646406,0.0356971,3.0000000,3.0000000,3.0000000
+arkit-41069021,90,Maple upper corner cupboard left of extractor hood,fixed,0.6840000,2884,3,1837,0.1072401,0.0348394,0.0000000,0.0000000,0.0000000
+arkit-41069021,91,Maple upper cupboard right of extractor hood,fixed,0.6870000,3006,3,1758,0.3185438,0.3014790,0.0000000,0.0000000,0.0000000
+arkit-41069021,92,Pale wood cornice over sink-wall kitchen cupboards,fixed,1.7170000,1695,4,1074,0.0502793,0.0037244,0.0000000,0.0000000,0.0000000
+arkit-41069021,93,Pale wood cornice over cooking-wall cupboards,fixed,1.4450000,743,2,873,0.1111111,0.0595647,0.0000000,0.0000000,0.0000000
+arkit-41069021,94,Tall two-section maple pantry cabinet at kitchen end,fixed,1.3540000,32024,4,1587,0.0989288,0.0371771,8.0000000,4.0000000,4.0000000
+arkit-41069021,95,Small dark under-cabinet light above microwave,fixed,0.1300000,36,3,140,0.2714286,0.1928571,0.0000000,0.0000000,0.0000000
+arkit-41069021,96,Small dark under-cabinet light to right of sink,fixed,0.2740000,66,4,190,0.1052632,0.0421053,0.0000000,0.0000000,0.0000000
+arkit-41069021,97,Small under-cabinet light at cooking corner,fixed,0.6020000,47,3,208,0.1057692,0.0336538,0.0000000,0.0000000,0.0000000
+arkit-41069021,98,Small dark under-cabinet light beside tall pantry,fixed,0.5520000,51,2,192,0.5729167,0.5572917,0.0000000,0.0000000,0.0000000
+arkit-41069021,99,Glossy white tiled backsplash behind sink,fixed,2.0120000,9950,4,2532,0.0643760,0.0410742,0.0000000,0.0000000,0.0000000
+arkit-41069021,100,Light tiled backsplash behind cooking counter,fixed,1.5330000,5292,3,2634,0.2885345,0.2657555,0.0000000,0.0000000,0.0000000
+arkit-41069021,101,Dark charcoal countertop along sink wall,fixed,1.9040000,3866,4,2327,0.1422432,0.0640309,0.0000000,0.0000000,0.0000000
+arkit-41069021,102,Dark charcoal countertop along cooker wall,fixed,1.6670000,4101,4,2207,0.1971001,0.0987766,0.0000000,0.0000000,0.0000000
+arkit-41069021,103,Stainless steel sink with integrated draining board and two bowls,fixed,0.9920000,1678,4,1943,0.1240350,0.0612455,0.0000000,0.0000000,0.0000000
+arkit-41069021,104,Curved chrome kitchen mixer faucet,fixed,0.3400000,434,4,1298,0.0431433,0.0254237,0.0000000,0.0000000,0.0000000
+arkit-41069021,105,Silver and black countertop microwave oven,movable,0.4490000,1283,4,1628,0.1941032,0.1830467,0.0000000,0.0000000,0.0000000
+arkit-41069021,106,White electrical socket next to microwave,fixed,0.2390000,46,2,113,0.3185841,0.3185841,0.0000000,0.0000000,0.0000000
+arkit-41069021,107,Wooden kitchen knife block,movable,0.2110000,199,4,554,0.0685921,0.0072202,0.0000000,0.0000000,0.0000000
+arkit-41069021,108,Group of black-handled knives in wooden block,movable,0.2320000,158,4,576,0.0017361,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,109,Compact reflective stainless steel toaster,movable,0.2690000,609,4,1201,0.1240633,0.0674438,0.0000000,0.0000000,0.0000000
+arkit-41069021,110,Stainless electric kettle with black handle and base,movable,0.3380000,446,4,956,0.0240586,0.0188285,0.0000000,0.0000000,0.0000000
+arkit-41069021,111,White kitchen wall socket behind countertop appliances,fixed,0.2600000,75,3,284,0.3204225,0.2464789,0.0000000,0.0000000,0.0000000
+arkit-41069021,112,Black appliance plugs behind toaster and kettle,movable,0.1680000,49,3,192,0.3802083,0.2708333,0.0000000,0.0000000,0.0000000
+arkit-41069021,113,Stainless steel chimney extractor hood with projecting canopy,fixed,0.4640000,2144,4,1642,0.2953715,0.2637028,0.0000000,0.0000000,0.0000000
+arkit-41069021,114,Black inset electric hob with front control knobs,fixed,1.0780000,1780,4,2047,0.1900342,0.0747435,0.0000000,0.0000000,0.0000000
+arkit-41069021,115,Rectangular metal wire trivet beside hob,movable,0.3430000,364,3,802,0.2867830,0.2630923,0.0000000,0.0000000,0.0000000
+arkit-41069021,116,White cooker isolation switch with red rocker,fixed,0.0960000,55,2,176,0.6022727,0.6022727,0.0000000,0.0000000,0.0000000
+arkit-41069021,117,Partially visible purple packet at pantry end of counter,movable,0.1320000,42,1,142,0.7042254,0.7042254,0.0000000,0.0000000,0.0000000
+arkit-41069021,118,Built-in stainless steel oven with black glass door,fixed,0.5850000,3965,4,2086,0.1208054,0.0431448,0.0000000,0.0000000,0.0000000
+arkit-41069021,119,Wide light wood base cabinet below microwave,fixed,0.7010000,4920,4,2199,0.0868577,0.0864029,0.0000000,0.0000000,0.0000000
+arkit-41069021,120,Narrow light wood base cabinet beneath draining board,fixed,0.6900000,4256,4,2212,0.0009042,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,121,Wide light wood under-sink cupboard,fixed,0.7110000,5452,4,2567,0.0136346,0.0003896,3.0000000,3.0000000,0.0000000
+arkit-41069021,122,Narrow maple corner base cupboard left of oven,fixed,0.7300000,1956,4,2247,0.1646640,0.0035603,0.0000000,0.0000000,0.0000000
+arkit-41069021,123,Shallow maple drawer directly right of oven,fixed,0.4500000,894,3,1536,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,124,Second shallow maple drawer right of oven,fixed,0.4090000,910,3,1594,0.0006274,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,125,Third maple drawer right of oven,fixed,0.3840000,917,3,1670,0.0029940,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,126,Deep bottom maple drawer right of oven,fixed,0.4450000,1702,3,1638,0.0091575,0.0006105,0.0000000,0.0000000,0.0000000
+arkit-41069021,127,Recessed silver toe kick under sink-wall cabinets,fixed,1.5960000,1619,4,1874,0.1478122,0.1040555,3.0000000,3.0000000,3.0000000
+arkit-41069021,128,Recessed silver toe kick under cooker-wall cabinets,fixed,1.4030000,910,4,1357,0.2137067,0.0788504,4.0000000,4.0000000,4.0000000
+arkit-41069021,129,Horizontal metal pull on upper pantry door,fixed,0.1840000,112,2,177,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,130,Horizontal metal pull on lower pantry door,fixed,0.1720000,93,2,159,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,131,Vertical metal pull on cupboard above microwave,fixed,0.2100000,96,3,275,0.0836364,0.0836364,0.0000000,0.0000000,0.0000000
+arkit-41069021,132,Vertical metal pull on upper cupboard right of sink,fixed,0.2150000,110,4,354,0.0762712,0.0762712,0.0000000,0.0000000,0.0000000
+arkit-41069021,133,Vertical metal pull on upper cupboard left of hood,fixed,0.2040000,89,3,299,0.0033445,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,134,Vertical metal pull on upper cupboard right of hood,fixed,0.1630000,89,3,407,0.3931204,0.3710074,0.0000000,0.0000000,0.0000000
+arkit-41069021,135,Horizontal metal pull below microwave,fixed,0.2400000,137,3,370,0.0594595,0.0594595,0.0000000,0.0000000,0.0000000
+arkit-41069021,136,Horizontal metal pull below draining board,fixed,0.2560000,145,4,437,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,137,Horizontal metal pull below sink,fixed,0.2480000,159,4,543,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,138,Small metal pull on corner base cupboard,fixed,0.1620000,62,3,285,0.1929825,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,139,Metal bar pull on top drawer beside oven,fixed,0.1770000,99,3,373,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,140,Metal bar pull on second drawer beside oven,fixed,0.1690000,95,3,309,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,141,Metal bar pull on third drawer beside oven,fixed,0.1950000,118,3,432,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+arkit-41069021,142,Metal bar pull on deep bottom drawer beside oven,fixed,0.1730000,44,3,176,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,17,White folding end partition left bank,fixed,1.8450000,4831,4,591,0.0406091,0.0406091,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,18,White folding end partition right bank,fixed,1.9340000,40931,4,1172,0.0767918,0.0691126,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,19,End folding partition overhead guide track,fixed,4.7900000,2110,3,512,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,20,Left silver pull on end partition,fixed,0.5770000,23,3,34,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,21,Right silver pull on end partition,fixed,0.5260000,19,3,31,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,22,Round lock below end partition pull,fixed,0.5680000,16,3,27,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,23,Central folding partition bank beside red armchairs,fixed,1.4950000,29594,4,1910,0.4397906,0.3874346,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,24,Central folding partition bank beside blue ball,fixed,0.7630000,36160,4,1622,0.5030826,0.4654747,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,25,Central partition recessed overhead rail,fixed,4.1390000,1041,3,556,0.0791367,0.0791367,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,26,Silver pull on red chair side folding door,fixed,0.2110000,111,4,297,0.0673401,0.0269360,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,27,Round lock on red chair side folding door,fixed,0.0670000,67,3,115,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,28,Silver pull on ball side folding door,fixed,0.1180000,139,3,277,0.2707581,0.2707581,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,29,White vertical partition closing stile by plush toy,fixed,1.7480000,15527,3,1588,0.3721662,0.2701511,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,30,Left facing rectangular handle on closing stile,fixed,0.2030000,80,1,200,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,31,Right facing rectangular handle on closing stile,fixed,0.1940000,35,1,94,0.5319149,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,32,Latch and lock on closing stile,fixed,0.1340000,99,1,253,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,33,White meeting window frame behind woven basket and tree,fixed,2.7310000,8003,4,878,0.3382688,0.3041002,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,34,Striped translucent meeting window behind tree,fixed,0.6160000,4358,4,1323,0.4361300,0.4036281,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,35,White framed meeting window behind glass cupboard,fixed,2.3620000,3664,3,1159,0.5064711,0.4926661,3.0000000,0.0000000,0.0000000
+mushroom-olohuone,36,White framed meeting window behind drawing board,fixed,1.5340000,5893,3,1500,0.6486667,0.6366667,3.0000000,0.0000000,0.0000000
+mushroom-olohuone,37,Meeting window beside folded wall and sanitizer cupboard,fixed,2.0530000,10766,3,712,0.1558989,0.1432584,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,38,Striped window at blue exercise ball,fixed,1.6550000,17307,4,2058,0.4062196,0.3838678,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,39,White crossbar window over orange beanbags,fixed,1.1470000,11851,3,1056,0.0587121,0.0473485,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,40,White crossbar window behind small purple sofa,fixed,4.1830000,7319,3,972,0.1111111,0.0936214,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,41,White framed lounge window behind plush toy,fixed,1.6120000,28056,4,2726,0.5535583,0.5326486,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,42,White framed lounge window behind rainbow sofa left end,fixed,3.4420000,29277,3,2314,0.5630942,0.5488332,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,43,White framed lounge window behind rainbow sofa right end,fixed,1.7390000,23192,3,1816,0.5748899,0.5660793,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,44,White framed lounge window behind orchid cabinet,fixed,1.1040000,3348,3,589,0.0033956,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,45,White framed window behind stacked stools and shelving,fixed,1.5560000,11865,3,1743,0.4675846,0.4371773,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,46,White framed lounge window behind beige sofa,fixed,2.2550000,4831,3,1926,0.6651090,0.6256490,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,47,White framed lounge window behind dark bookcase sofa,fixed,1.0050000,16722,3,1173,0.3452685,0.3350384,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,48,White framed window beside rear gray sofa,fixed,1.4820000,13371,3,1480,0.3540541,0.3378378,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,49,Gold striped window behind blank rear easel,fixed,1.6130000,17678,3,1462,0.2934337,0.2578659,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,50,White exit door beneath illuminated sign,fixed,1.1450000,5668,3,561,0.0017825,0.0017825,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,51,Silver exit door lever and lock,fixed,0.1170000,41,2,55,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,52,Large gray Venetian blind in white frame,fixed,1.7670000,20543,4,1750,0.1708571,0.1462857,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,53,Blind hanging pull cord,fixed,1.0960000,710,1,781,0.0166453,0.0128041,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,54,Dark books photographic wall covering left of screen,fixed,1.4900000,8581,3,1371,0.2035011,0.1429613,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,55,White books photographic wall covering right of screen,fixed,1.6340000,11888,4,1107,0.1029810,0.0767841,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,56,Large white retractable projection screen,fixed,1.7240000,25122,4,769,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,57,White projection screen roller housing,fixed,3.4900000,1718,3,581,0.0378657,0.0120482,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,58,White ceiling mounted video projector,fixed,0.2550000,1314,4,717,0.0055788,0.0013947,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,59,Projector ceiling mounting bracket,fixed,0.1510000,123,2,160,0.0250000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,60,White wall speaker left of projection screen,fixed,0.2200000,291,3,359,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,61,White wall speaker right of projection screen,fixed,0.1670000,173,3,180,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,62,Small wall speaker beside blind,fixed,0.2300000,198,2,329,0.3191489,0.2948328,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,63,White suspended speaker by red chair partition,fixed,0.7530000,552,3,551,0.0381125,0.0381125,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,64,White suspended speaker by ball side partition,fixed,0.2730000,153,2,153,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,65,White round analog clock over meeting whiteboard,fixed,1.8110000,175,2,239,0.2677824,0.2677824,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,66,White round analog clock over exit,fixed,0.1780000,23,3,23,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,67,Green illuminated emergency exit sign,fixed,,0,4,0,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,68,Small framed wall picture by coat stand,fixed,,0,3,0,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,69,Small framed certificate on rear purple wall,fixed,0.2980000,671,3,746,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,70,Blue display wall control beside folding door,fixed,0.0960000,62,2,86,0.2790698,0.2790698,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,71,White wired control unit above blue ball,fixed,0.2240000,150,2,256,0.3281250,0.3281250,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,72,Small white switch below blue ball wall control,fixed,0.0880000,57,1,173,0.4277457,0.4277457,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,73,White wall switch near exit upper,fixed,0.4780000,125,3,179,0.0279330,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,74,White wall switch bank near exit lower,fixed,0.2020000,300,3,432,0.0439815,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,75,Small square wall fitting above exit switches,fixed,0.1170000,118,2,141,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,76,Low white socket beside exit blind,fixed,0.1200000,117,3,205,0.1365854,0.0195122,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,77,White wall control bank beside woven chair,fixed,0.2430000,135,2,410,0.6512195,0.5853659,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,78,Vertical outlet strip with connected black leads by woven chair,fixed,0.3820000,628,3,1399,0.4810579,0.4739099,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,79,Black hanging looped power cable at folding partition,movable,0.4220000,389,3,1100,0.4127273,0.4090909,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,80,White baseboard raceway below tree windows,fixed,5.8430000,4165,3,1247,0.4683240,0.4498797,3.0000000,0.0000000,0.0000000
+mushroom-olohuone,81,White baseboard raceway below orange beanbag windows,fixed,0.6110000,3035,3,1417,0.3994354,0.3733239,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,82,White baseboard raceway behind rainbow sofa,fixed,0.5260000,2431,3,1899,0.6087414,0.5934702,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,83,Double electrical socket behind left pink chair,fixed,0.3680000,105,2,436,0.4655963,0.4518349,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,84,Second double electrical socket behind left pink chair,fixed,0.0750000,113,2,439,0.4236902,0.3917995,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,85,Three outlet plate at rainbow sofa right end,fixed,0.1160000,226,1,355,0.3492958,0.3380282,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,86,Two outlet plate at rainbow sofa right end,fixed,0.0880000,156,1,230,0.3217391,0.3217391,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,87,Four outlet plate below striped ball window,fixed,0.1760000,116,2,231,0.1385281,0.1385281,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,88,Double outlet below striped ball window,fixed,0.1040000,58,2,124,0.3225806,0.2903226,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,89,White socket plate beside orange beanbag,fixed,0.0970000,70,2,151,0.1986755,0.1986755,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,90,White baseboard raceway behind dark sofas,fixed,3.6150000,2894,3,1237,0.4801940,0.4801940,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,91,White baseboard raceway beside turquoise chair,fixed,3.6730000,1363,2,808,0.0915842,0.0730198,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,92,Outlet plate next to wastebasket,fixed,0.1320000,49,1,49,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,93,Upper audiovisual outlet bank in projection corner,fixed,0.7790000,582,2,1310,0.4679389,0.3717557,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,94,Lower audiovisual outlet bank in projection corner,fixed,0.2370000,164,1,342,0.4327485,0.3362573,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,95,Vertical network outlet bank beside black books mural,fixed,0.2110000,166,1,322,0.4658385,0.4037267,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,96,Low white cable channel along screen wall,fixed,0.3880000,1511,2,1396,0.3782235,0.3345272,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,97,Floor service hatch with dark rectangular border,fixed,0.3130000,106,4,135,0.1555556,0.0962963,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,98,Small pale floor tab at tree end of partition,movable,0.1260000,146,3,171,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,99,Small pale floor tab at sofa end of partition,movable,2.4380000,14,2,14,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,100,Long ceiling grille near meeting sofa end,fixed,1.6550000,629,2,573,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,101,Second ceiling grille along meeting sofa wall,fixed,3.9000000,160,2,160,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,102,Third ceiling grille along meeting sofa wall,fixed,6.1160000,372,2,415,0.0216867,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,103,Large rectangular grille over exit,fixed,0.6830000,674,2,512,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,104,Dark rectangular grille above blind,fixed,0.5890000,415,2,584,0.0993151,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,105,Lounge soffit grille nearest rainbow sofa,fixed,3.8400000,860,3,791,0.1276865,0.0707965,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,106,Lounge soffit grille above orchid cabinet,fixed,0.3370000,346,3,382,0.0287958,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,107,Lounge soffit grille above turquoise chair,fixed,0.2540000,24,3,24,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,108,Lounge soffit grille near coat rack,fixed,,0,3,0,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,109,Lounge soffit grille nearest exit,fixed,,0,3,0,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,110,Large ceiling grille on bookshelf side,fixed,4.4170000,540,2,693,0.0317460,0.0288600,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,111,Second ceiling grille on bookshelf side,fixed,4.5050000,57,2,136,0.1691176,0.1617647,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,112,Round recessed light above meeting room left corner,fixed,0.1810000,59,2,59,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,113,Round recessed light above meeting room sofa cabinet,fixed,0.2230000,8,2,8,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,114,Round recessed light by meeting window middle,fixed,0.1850000,90,1,165,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,115,Small metal rim ceiling light over orange beanbags,fixed,0.1680000,23,1,23,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,116,Round recessed light above tree corner,fixed,0.2170000,35,3,35,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,117,Round recessed light above tree side cupboard,fixed,0.2430000,11,2,11,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,118,Round recessed light above meeting whiteboard,fixed,5.5140000,134,2,168,0.1309524,0.1190476,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,119,Round recessed light by meeting room folding wall,fixed,0.2540000,18,2,32,0.4375000,0.4375000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,120,Large round ceiling downlight in meeting area,fixed,3.9630000,286,2,286,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,121,Smaller downlight near end partition,fixed,0.2900000,6,2,7,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,122,Round white ceiling detector in meeting area,fixed,6.4490000,125,3,125,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,123,Small round ceiling sensor beside meeting detector,fixed,7.0170000,33,2,33,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,124,Round ceiling light above folding partition,fixed,3.1910000,59,2,73,0.0547945,0.0273973,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,125,White circular ceiling sensor over central aisle,fixed,2.8080000,204,3,273,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,126,White tiered ceiling fixture nearest central partition,fixed,0.8890000,503,3,583,0.0068611,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,127,Second tiered ceiling fixture across central aisle,fixed,0.1870000,19,2,21,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,128,Recessed metallic light beside ceiling projector,fixed,1.6140000,205,2,205,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,129,Round downlight between projector and partition,fixed,2.0970000,40,2,46,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,130,Smaller round downlight over central seating aisle,fixed,0.2070000,50,3,50,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,131,Ceiling downlight toward projection screen,fixed,0.1550000,8,3,16,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,132,Ceiling downlight closer to screen housing,fixed,,0,3,0,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,133,Lounge border downlight above first round table,fixed,1.1140000,83,2,97,0.0103093,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,134,Lounge border downlight above second round table,fixed,0.2210000,26,2,45,0.4222222,0.4222222,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,135,Lounge border downlight above cabinet,fixed,,0,2,0,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,136,Lounge border metal rim light above coat stand,fixed,0.1410000,16,2,16,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,137,Lounge border downlight over blind,fixed,0.7440000,117,2,140,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,138,Dark small ceiling fitting above rear lounge,fixed,0.1010000,6,2,9,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,139,White ceiling spot on central crossbeam,fixed,,0,2,0,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,140,Meeting table section toward closed partition,movable,1.6430000,6117,4,1194,0.1072027,0.0544389,3.0000000,3.0000000,0.0000000
+mushroom-olohuone,141,Meeting table section toward lounge,movable,2.0840000,5540,4,1162,0.1712565,0.1084337,6.0000000,4.0000000,4.0000000
+mushroom-olohuone,142,Black meeting chair tree side nearest end partition,movable,0.2550000,1499,3,702,0.2108262,0.2022792,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,143,Purple garment draped on end meeting chair,fabric,0.2760000,1007,3,669,0.1614350,0.1509716,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,144,Black meeting chair tree side second,movable,1.5410000,86,3,170,0.0294118,0.0235294,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,145,Black meeting chair tree side third,movable,0.5450000,134,3,333,0.0990991,0.0840841,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,146,Black meeting chair tree side fourth,movable,2.3160000,39,3,109,0.1743119,0.1100917,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,147,Black meeting chair tree side fifth,movable,0.3150000,429,3,742,0.1778976,0.1738544,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,148,Black meeting chair tree side nearest lounge,movable,0.2890000,744,3,939,0.1916933,0.1821086,3.0000000,0.0000000,0.0000000
+mushroom-olohuone,149,Black meeting chair rug side nearest end partition,movable,3.9370000,688,3,1013,0.1105627,0.0552813,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,150,Black meeting chair rug side second,movable,3.0640000,1510,3,1202,0.1688852,0.1073211,3.0000000,0.0000000,0.0000000
+mushroom-olohuone,151,Black meeting chair rug side third,movable,0.7700000,2207,3,1328,0.1784639,0.1144578,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,152,Black meeting chair rug side fourth,movable,1.6920000,3941,3,1288,0.1420807,0.1071429,4.0000000,0.0000000,0.0000000
+mushroom-olohuone,153,Black meeting chair rug side fifth,movable,2.9720000,3856,3,1042,0.1842610,0.1545106,3.0000000,0.0000000,0.0000000
+mushroom-olohuone,154,Black meeting chair rug side nearest lounge,movable,3.7010000,1210,3,851,0.2491187,0.2373678,3.0000000,0.0000000,0.0000000
+mushroom-olohuone,155,Large circular purple meeting rug,fabric,1.9300000,22742,4,1058,0.0047259,0.0047259,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,156,Small green meeting table plant in patterned silver pot,movable,0.4780000,492,4,794,0.0214106,0.0062972,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,157,Tall narrow leaved indoor tree in brown planter,movable,1.5860000,47899,4,1273,0.3417125,0.2521603,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,158,Wide woven basket under corner window by tree,movable,0.4510000,2681,3,966,0.1262940,0.1055901,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,159,Cream shaggy mat over tree side basket,fabric,0.6000000,2923,3,822,0.0644769,0.0547445,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,160,Stacked wooden stool by tree top,movable,0.3930000,1548,3,1116,0.4310036,0.4041219,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,161,Stacked wooden stool by tree second,movable,0.5400000,1845,3,1103,0.3834995,0.3635539,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,162,Stacked wooden stool by tree third,movable,0.5510000,1630,3,1110,0.3594595,0.3405405,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,163,Stacked wooden stool by tree fourth,movable,0.5570000,1742,3,1098,0.3579235,0.3233151,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,164,Stacked wooden stool by tree bottom,movable,0.5090000,1474,3,1070,0.3523364,0.3186916,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,165,Low light wood cupboard beside tree,movable,0.9330000,8061,4,1470,0.4503401,0.4265306,4.0000000,0.0000000,0.0000000
+mushroom-olohuone,166,Clear glass pitcher inside meeting cupboard,movable,0.6700000,232,2,410,0.2975610,0.2195122,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,167,Second clear glass pitcher inside meeting cupboard,movable,0.3500000,340,2,509,0.2829077,0.2770138,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,168,White bottle on tree side cupboard,movable,0.3910000,17,2,52,0.2884615,0.2884615,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,169,Freestanding white wheeled drawing board covered in red and blue sketches,movable,1.1780000,10857,4,1319,0.2850644,0.2539803,5.0000000,4.0000000,4.0000000
+mushroom-olohuone,170,Gray easel with blank white paper behind drawing board,movable,1.7370000,2628,3,715,0.2041958,0.1832168,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,171,Black and gray floor dustpan with long handle,movable,1.2880000,205,1,237,0.1012658,0.0970464,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,172,Small light wood cabinet beside red chair partition,movable,0.8300000,968,2,519,0.0038536,0.0038536,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,173,White pump bottle on partition side cabinet,movable,0.3250000,27,2,27,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,174,Second white pump bottle on partition side cabinet,movable,0.6860000,52,2,52,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,175,Small green plant on partition side cabinet,movable,0.9650000,72,2,81,0.0123457,0.0123457,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,176,Black woven strap chair with pale wood frame,movable,0.4940000,10093,4,736,0.0217391,0.0108696,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,177,Purple two seat sofa next to meeting rug,movable,1.0820000,4371,4,868,0.1543779,0.1186636,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,178,Red satin cushion on small purple sofa,fabric,3.2650000,670,3,770,0.1714286,0.1701299,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,179,Small dark cushion with pale corner on purple sofa,fabric,1.4090000,22,2,38,0.0263158,0.0263158,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,180,Low woven tub with projecting wooden rim beside sofa,movable,0.5450000,3555,4,678,0.0206490,0.0147493,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,181,Dark gray circular pad on woven tub,fabric,0.5000000,2173,3,661,0.0045386,0.0030257,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,182,Single wooden seat stool beside end partition,movable,0.3580000,1445,3,609,0.0804598,0.0722496,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,183,Small glass front cupboard behind purple sofa,movable,0.7230000,2714,4,736,0.1168478,0.0978261,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,184,White pump dispenser on sofa cupboard left,movable,1.7770000,109,3,162,0.1296296,0.0740741,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,185,White pump dispenser with dark label on sofa cupboard,movable,0.0770000,127,3,175,0.0685714,0.0057143,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,186,White pump dispenser on sofa cupboard right,movable,0.0880000,144,3,186,0.0268817,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,187,Dark stapler shaped item on sofa cupboard,movable,0.5330000,108,2,144,0.1527778,0.0069444,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,188,Stack of white papers on sofa cupboard,movable,0.6060000,138,2,181,0.0994475,0.0276243,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,189,Cream folded fabric on sofa cupboard,fabric,0.2310000,311,2,349,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,190,Small green flat item on sofa cupboard,movable,0.1280000,43,2,56,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,191,Pink and blue paper stack on sofa cupboard,movable,0.1630000,139,2,191,0.1518325,0.0366492,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,192,Long brown cardboard roll leaning in corner,movable,0.9280000,843,2,528,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,193,Large blue ribbed exercise ball by folded partition,movable,0.4990000,4366,4,1943,0.4822440,0.4688626,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,194,Woven tub beside blue exercise ball,movable,0.5730000,2235,3,1486,0.3882907,0.3371467,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,195,Cream shag mat over ball side tub,fabric,0.6970000,5405,4,1753,0.2156303,0.1945237,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,196,Orange beanbag nearest blue ball,fabric,1.4130000,23937,4,1345,0.1605948,0.0750929,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,197,Second large orange beanbag on purple rug,fabric,1.0480000,18338,4,1133,0.1015004,0.0661959,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,198,Small magenta beanbag behind orange beanbags,fabric,0.6170000,587,2,512,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,199,Small red beanbag beside central shelving,fabric,0.4740000,3153,3,877,0.4013683,0.4013683,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,200,Red rounded lounge chair nearest meeting table,movable,0.7210000,19586,4,1611,0.2588454,0.1464929,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,201,Second red rounded lounge chair toward screen,movable,0.7530000,15057,4,1503,0.3825682,0.2741184,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,202,Pink sled chair in aisle near red chairs,movable,2.2210000,1743,4,996,0.2419679,0.2309237,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,203,Pink sled chair beside toy pedestal,movable,0.7440000,18217,4,2911,0.4163518,0.3692889,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,204,Pink sled chair beside orchid cabinet,movable,0.5520000,9398,4,1277,0.1566171,0.1010180,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,205,Purple lounge sofa with rainbow cushions,movable,1.8280000,23753,4,3169,0.4433575,0.4004418,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,206,Beige textured throw across rainbow sofa,fabric,1.4210000,6271,4,2322,0.2394488,0.2273902,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,207,Left rainbow striped cushion,fabric,0.3830000,5473,4,2327,0.2101418,0.1916631,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,208,Right rainbow striped cushion,fabric,0.4270000,3006,4,1984,0.2938508,0.2691532,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,209,Round birch pedestal table with green marker,movable,0.7940000,9953,4,2580,0.2798450,0.2240310,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,210,Second round birch pedestal table by rainbow sofa,movable,0.7010000,3754,4,2041,0.1646252,0.1234689,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,211,Green and white marker on first round table,movable,0.5300000,69,4,258,0.3565891,0.2248062,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,212,Purple circular rug beneath marker table,fabric,1.1110000,12248,4,2709,0.4278331,0.3898117,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,213,Purple circular rug beneath second table,fabric,1.0200000,3178,4,2145,0.2741259,0.2517483,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,214,Black square side table supporting gray cylinder,movable,0.5800000,2598,3,2140,0.7032710,0.6672897,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,215,Tall light gray cylindrical pouf on side table,movable,0.4890000,5508,4,2345,0.4085288,0.3752665,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,216,Purple plush dinosaur with green belly,movable,0.3030000,1508,4,1746,0.3510882,0.3436426,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,217,Long gray and light wood storage cabinet below orchids,movable,0.6510000,9285,4,1036,0.3079151,0.2644788,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,218,Bright fuchsia miniature table lamp,movable,0.1080000,1468,4,645,0.1333333,0.1286822,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,219,White power lead and loose plug from pink lamp,movable,0.8810000,283,1,511,0.4187867,0.4070450,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,220,Pink flowering orchid in pale blue pot,movable,2.0850000,303,3,447,0.0693512,0.0671141,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,221,Dark magenta orchid in patterned silver pot,movable,0.5550000,373,3,456,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,222,Coiled black cable on orchid cabinet,movable,0.4120000,144,2,168,0.0178571,0.0059524,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,223,Blue exercise ball by orchid cabinet,movable,0.5400000,481,4,814,0.1289926,0.1216216,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,224,Turquoise armchair next to exit door,movable,0.9030000,21217,4,767,0.2359844,0.1447197,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,225,White and gray patterned cushion on turquoise chair,fabric,0.3590000,1497,3,521,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,226,Small round pedestal table beside blue ball,movable,0.4680000,652,3,669,0.1195815,0.0941704,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,227,White bin with black plastic liner beside turquoise chair,movable,0.3160000,3407,1,760,0.3263158,0.3263158,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,228,Tall gray freestanding coat stand next to turquoise chair,movable,1.0830000,348,3,399,0.1102757,0.1102757,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,229,Central open square compartment bookcase,movable,1.5510000,15096,4,1449,0.2263630,0.1766736,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,230,Tall narrow glazed display cabinet behind stool stack,movable,1.1840000,6111,4,1641,0.4302255,0.3845216,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,231,Stack of lounge stools top wooden stool,movable,0.5380000,6366,3,1863,0.2699946,0.2361782,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,232,Stack of lounge stools second wooden stool,movable,0.4900000,5497,3,1830,0.2704918,0.2349727,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,233,Stack of lounge stools third wooden stool,movable,0.4770000,5040,3,1760,0.2806818,0.2346591,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,234,Stack of lounge stools fourth wooden stool,movable,0.4540000,4600,3,1765,0.2957507,0.2470255,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,235,Stack of lounge stools fifth wooden stool,movable,0.3990000,3296,3,1756,0.3183371,0.2676538,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,236,Stack of lounge stools sixth wooden stool,movable,0.4030000,3712,3,1723,0.3313987,0.2855485,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,237,Stack of lounge stools seventh wooden stool,movable,0.3820000,2740,3,1710,0.3555556,0.3093567,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,238,Stack of lounge stools bottom wooden stool,movable,0.3120000,2037,3,1651,0.3815869,0.3416111,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,239,Small peach paper lantern with loop on shelf,movable,0.2220000,312,3,862,0.5672854,0.5475638,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,240,Flat yellow books on top of central shelf,movable,0.6690000,96,2,339,0.5575221,0.5516224,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,241,Small spiky green plant on central bookcase,movable,1.5650000,303,4,846,0.1335697,0.1205674,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,242,Rolled red and black sheet on central bookcase,movable,0.1000000,228,3,453,0.1412804,0.1081678,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,243,Small colorful folded paper figure on bookcase,movable,2.1610000,250,4,382,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,244,Dark brown ceramic bowl in upper cubby,movable,0.1140000,856,2,740,0.1027027,0.0621622,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,245,Red translucent storage box in left middle cubby,movable,0.3180000,1913,4,1491,0.2736419,0.2649229,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,246,Second dark red storage box below first,movable,0.3340000,891,3,1291,0.4477149,0.4229280,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,247,Horizontal pile of magazines in middle cubby,movable,0.2680000,2197,3,1039,0.0356112,0.0192493,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,248,Yellow covered top book on magazine pile,movable,0.2180000,594,2,721,0.0748960,0.0194175,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,249,White matching book series with blue spine ends,movable,0.1720000,1458,3,840,0.0011905,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,250,Leaning blue and white book group on central shelf,movable,0.3390000,362,2,549,0.1948998,0.1639344,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,251,White binders with yellow stripe on central shelf,movable,0.2860000,1458,3,831,0.0734055,0.0276775,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,252,Vertical white paper files below yellow stripe binders,movable,0.7460000,365,2,626,0.1293930,0.1198083,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,253,Upright cream booklet series in upper left cubby,movable,0.2500000,1299,3,1308,0.3134557,0.3134557,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,254,Dark purple book beside cream booklet series,movable,0.2550000,255,2,602,0.2541528,0.2541528,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,255,Dark teal upper shelf volume,movable,0.2000000,575,3,727,0.0536451,0.0055021,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,256,Blue spine books in top central cubby,movable,0.2940000,248,2,462,0.0692641,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,257,White files in upper right central cubby,movable,0.2550000,346,2,575,0.0156522,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,258,Large gray volume with white 6 on spine,movable,0.2190000,254,2,342,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,259,Pale blue book series at top right,movable,0.2750000,630,2,705,0.1092199,0.0539007,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,260,Beige two cushion couch by central shelving,movable,0.8670000,11219,4,1156,0.2595156,0.2352941,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,261,Black and cream patterned cushion leaning next to beige couch,fabric,0.4210000,1658,3,1285,0.3408560,0.3206226,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,262,Pink sled chair nearest stacked stools,movable,0.6870000,20576,4,1396,0.0236390,0.0157593,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,263,Pink sled chair nearest shelf aisle end,movable,0.7390000,7898,4,1297,0.1580571,0.1279877,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,264,Pink sled chair facing beige couch at shelf end,movable,0.3870000,3533,4,1371,0.1896426,0.1407732,5.0000000,0.0000000,0.0000000
+mushroom-olohuone,265,Pink sled chair facing beige couch at coffee table,movable,1.2090000,9491,4,1364,0.1994135,0.1407625,4.0000000,4.0000000,3.0000000
+mushroom-olohuone,266,Rectangular pale wood coffee table with lower shelf,movable,0.9510000,9397,4,776,0.0721649,0.0567010,3.0000000,3.0000000,0.0000000
+mushroom-olohuone,267,Small green grass plant on pale coffee table,movable,0.3510000,218,3,244,0.0081967,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,268,Dark round shag rug beneath central pink chairs,fabric,1.0740000,14856,4,1387,0.5364095,0.4772891,4.0000000,0.0000000,0.0000000
+mushroom-olohuone,269,Dark gray cylindrical pouf between central pink chairs,movable,0.4390000,12965,4,1272,0.2704403,0.2327044,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,270,Turquoise armchair between beige sofa and bookcase,movable,0.8390000,9160,4,926,0.1187905,0.0820734,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,271,Blue green striped cushion on turquoise armchair,fabric,0.0840000,210,3,318,0.0911950,0.0597484,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,272,Light wood bookcase between turquoise and gray seats,movable,1.3990000,33776,4,1673,0.1757322,0.1446503,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,273,Stack of flat books on top of dark sofa bookcase,movable,0.8050000,897,2,722,0.1204986,0.0290859,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,274,Horizontal dark book at upper shelf,movable,0.2400000,1693,1,629,0.0413355,0.0238474,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,275,Blue horizontal book above upright computer books,movable,0.2280000,318,1,438,0.1621005,0.0091324,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,276,Dark blue upright book at far left upper shelf,movable,0.2350000,141,1,305,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,277,Blue upright volume beside dark blue book,movable,0.2340000,206,1,420,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,278,Pale purple upright book at upper left,movable,0.2250000,31,1,75,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,279,Thick cream volume on upper left shelf,movable,0.2280000,391,1,525,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,280,Red and white Web based volume,movable,0.1930000,163,1,226,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,281,Slim white volume beside red Web book,movable,0.1810000,52,1,104,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,282,White Agent volume,movable,0.2050000,156,1,239,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,283,Pale blue Artificial Intelligence volume,movable,0.2170000,440,1,580,0.1034483,0.0155172,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,284,Pale mauve tall volume on upper shelf,movable,0.2180000,273,1,399,0.1077694,0.0501253,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,285,Dark blue book at upper cubby divider,movable,0.2240000,347,1,493,0.2474645,0.0466531,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,286,Large white Artificial Intelligence Luger book,movable,0.2260000,1005,1,632,0.0411392,0.0411392,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,287,Thin dark green computational book,movable,0.2270000,445,1,529,0.0245747,0.0245747,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,288,Magenta Case Based Reasoning book,movable,0.2300000,613,1,586,0.0426621,0.0426621,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,289,Cream Artificial Intelligence paperback,movable,0.1520000,98,1,130,0.0692308,0.0692308,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,290,Black Advanced Prolog book,movable,0.2190000,325,1,389,0.0437018,0.0385604,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,291,Black The Art of Prolog book,movable,0.2170000,888,1,585,0.0341880,0.0341880,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,292,Dark Prolog Programming for Artificial Intelligence book,movable,0.1740000,268,1,313,0.0383387,0.0383387,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,293,Red Pattern Recognition volume,movable,0.2230000,1128,1,582,0.0360825,0.0360825,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,294,Black volume at right end of upper shelf,movable,0.2170000,359,1,448,0.0736607,0.0580357,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,295,Large white binder laid horizontally in lower computer shelf,movable,0.2240000,943,1,643,0.1057543,0.0497667,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,296,Green leaning book in lower right cubby,movable,0.2760000,434,1,591,0.0812183,0.0287648,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,297,Maroon National Language volume,movable,0.2340000,657,1,669,0.1509716,0.0373692,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,298,Dark blue white lettered volume beside maroon book,movable,0.2230000,474,1,609,0.1543514,0.0279146,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,299,Brown Principles volume,movable,0.2290000,290,1,456,0.2609649,0.0394737,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,300,Blue Human and Information Systems volume,movable,0.2410000,606,1,699,0.2174535,0.1087268,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,301,Dark blue Artificial Intelligence volume on lower shelf,movable,0.2360000,668,1,725,0.2110345,0.1531034,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,302,Dark green rightmost lower volume,movable,0.2470000,582,1,650,0.0830769,0.0723077,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,303,Turquoise volume in lower middle cubby,movable,0.2040000,294,1,412,0.0776699,0.0436893,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,304,Dark blue volume in lower middle cubby,movable,0.2240000,275,1,453,0.3532009,0.0529801,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,305,Yellow volume in lower middle cubby,movable,0.2010000,111,1,262,0.5343511,0.0610687,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,306,Black volume beside yellow book,movable,0.2420000,294,1,610,0.3590164,0.1000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,307,Cream volume at lower middle divider,movable,0.2420000,334,1,686,0.0583090,0.0510204,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,308,Purple horizontal volume at top of reverse bookcase,movable,0.2410000,498,1,576,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,309,Blue spine book on reverse upper shelf,movable,0.2100000,329,1,385,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,310,Dark purple Java volume,movable,0.2160000,335,1,396,0.0303030,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,311,Black volume beside Java,movable,0.2300000,464,1,572,0.0104895,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,312,Cream book with black top label,movable,0.2270000,537,1,622,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,313,Second cream book with red bottom label,movable,0.2250000,332,1,391,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,314,Green upright book in upper reverse right cubby,movable,0.2140000,200,1,236,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,315,Black book with white title in upper reverse right cubby,movable,0.2300000,304,1,412,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,316,Brown book beside black reverse shelf book,movable,0.2340000,190,1,420,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,317,Pale upright volume near reverse bookcase edge,movable,0.2460000,147,1,329,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,318,Red and gray matching book series on reverse lower shelf,movable,0.2580000,1117,1,648,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,319,Green spine book beside reverse red series,movable,0.2350000,140,1,179,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,320,Horizontal pale blue volume above reverse red series,movable,0.1850000,23,1,37,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,321,Red horizontal book on reverse middle shelf,movable,0.1920000,85,1,178,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,322,Blue leaning volume in reverse middle cubby,movable,0.2240000,256,1,531,0.1487759,0.0018832,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,323,Thick gray upright binder on reverse middle shelf,movable,0.2300000,364,1,733,0.0300136,0.0300136,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,324,Brown upright volume in right middle cubby,movable,0.1970000,171,1,410,0.1365854,0.0780488,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,325,Dark charcoal two seat sofa beside bookcase,movable,1.7090000,32120,4,1372,0.2317784,0.1793003,3.0000000,0.0000000,0.0000000
+mushroom-olohuone,326,Black and white geometric cushion on charcoal sofa,fabric,0.3330000,1616,3,990,0.1868687,0.1303030,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,327,Brown upright cushion against bookcase end of charcoal sofa,fabric,0.3590000,5163,3,913,0.0394304,0.0262870,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,328,Brown flat cushion on charcoal sofa,fabric,0.4430000,1148,3,868,0.0714286,0.0403226,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,329,Dark charcoal armchair facing central shelving,movable,0.8650000,6472,3,905,0.2961326,0.1966851,3.0000000,3.0000000,0.0000000
+mushroom-olohuone,330,Cream patterned cushion on charcoal armchair,fabric,0.3310000,342,2,450,0.1155556,0.1022222,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,331,Second dark charcoal armchair facing screen,movable,1.0170000,8828,3,854,0.3126464,0.2037471,3.0000000,0.0000000,0.0000000
+mushroom-olohuone,332,Bright pink cylindrical ottoman between dark chairs,movable,0.4580000,4439,2,833,0.2280912,0.2184874,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,333,Small gray cylindrical ottoman beside pink ottoman,movable,0.3130000,3879,2,960,0.2500000,0.2395833,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,334,White multi outlet power strip on gray ottoman,movable,0.4810000,56,1,96,0.3229167,0.3229167,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,335,Small round light wood pedestal table by charcoal chairs,movable,0.2210000,513,3,657,0.1750381,0.1567732,5.0000000,3.0000000,0.0000000
+mushroom-olohuone,336,Small green plant on round table by charcoal chairs,movable,0.1070000,150,3,235,0.1446809,0.1404255,4.0000000,0.0000000,0.0000000
+mushroom-olohuone,337,Long gray rear sofa beneath striped window,movable,1.5220000,23342,4,1697,0.1143194,0.0777843,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,338,Cream patterned cushion on gray rear sofa,fabric,0.3900000,3748,4,1417,0.0592802,0.0331687,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,339,Black and white swirl cushion on gray rear sofa,fabric,0.3880000,1892,3,848,0.1933962,0.1167453,3.0000000,3.0000000,0.0000000
+mushroom-olohuone,340,Purple rear sofa facing into lounge,movable,1.4460000,37614,4,1707,0.1253661,0.0702988,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,341,Purple folded throw over rear sofa arm,fabric,0.3490000,5062,4,1996,0.0170341,0.0040080,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,342,Burgundy rectangular rug beneath rear sofas,fabric,2.3700000,8973,4,1259,0.5266084,0.5131056,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,343,Black square coffee table nearest window sofa,movable,0.5160000,2844,2,875,0.1165714,0.0880000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,344,Black square coffee table nearest aisle,movable,0.5700000,7486,2,852,0.1279343,0.0340376,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,345,Pink sled chair facing projection screen,movable,0.6210000,4169,3,516,0.0019380,0.0019380,3.0000000,0.0000000,0.0000000
+mushroom-olohuone,346,Blank tan flipchart easel by striped rear window,movable,0.9880000,11433,3,1447,0.0172771,0.0103663,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,347,Small black side table in rear window corner,movable,0.5180000,651,3,1636,0.6191932,0.6118582,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,348,Purple cup shaped lamp on black side table,movable,0.3170000,332,3,524,0.1202290,0.1145038,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,349,Small grass plant in black and white pot on rear side table,movable,0.4280000,282,3,467,0.1456103,0.1263383,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,350,Low wooden open shelf beneath projection screen,movable,0.6960000,11925,4,1110,0.0630631,0.0531532,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,351,Gray door cabinet beneath screen right end,movable,0.7120000,3639,3,1269,0.1323877,0.0898345,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,352,Silver double door cupboard beneath screen left end,movable,0.6630000,2329,3,1033,0.2536302,0.2342691,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,353,Small plant in dark pot on screen cupboard,movable,0.3020000,200,3,289,0.0103806,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,354,Small plant in pale pot on screen shelf,movable,0.2240000,140,3,215,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,355,Small white cylindrical device with dark circular face,movable,0.7180000,188,3,260,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,356,White and black round electronic device,movable,0.3760000,459,3,647,0.0077280,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,357,Small clear rectangular container on screen cabinet,movable,0.1590000,63,1,67,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,358,Stack of thin folders in screen shelf,movable,0.4700000,144,2,160,0.0437500,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,359,Round high presentation table with light wood top,movable,0.5590000,2400,4,1107,0.0560072,0.0379404,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,360,White rectangular audiovisual device on presentation table,movable,1.3130000,202,2,320,0.0281250,0.0031250,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,361,Black electronics unit beneath presentation tabletop,movable,0.4230000,703,2,694,0.0734870,0.0417867,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,362,Second black electronics unit under presentation tabletop,movable,1.5580000,239,2,405,0.0345679,0.0123457,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,363,Small flat black item on presentation table right,movable,0.8620000,63,2,120,0.1500000,0.1500000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,364,White and black camera shaped device on small stand,movable,2.0840000,201,2,403,0.0148883,0.0099256,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,365,Slim black circular base stand in front of cabinet,movable,2.0090000,410,2,808,0.2599010,0.2561881,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,366,Black cylindrical stool in front of presentation station,movable,0.4660000,3835,4,863,0.1251448,0.0579374,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,367,Coiled black cable on presentation stool,movable,0.3900000,895,2,703,0.0056899,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,368,White wheeled flipchart with pencil scribbles,movable,1.7030000,18586,4,2227,0.0395150,0.0179614,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,369,White flipchart paper pad with gray loops and green square,movable,0.8080000,11129,4,2052,0.0155945,0.0063353,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,370,Tall metal stool with black seat in front of flipchart,movable,1.4490000,2916,3,2123,0.1521432,0.1154027,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,371,Silver uplighter left of coat rack,movable,1.5250000,1341,3,1423,0.1243851,0.1004919,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,372,Silver curved uplighter right of coat rack,movable,1.4390000,1543,3,1863,0.1143317,0.0799785,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,373,Black branching coat rack with square base beside flipchart,movable,1.6530000,3250,4,1823,0.1766319,0.1360395,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,374,Red hanging cloth on coat rack,fabric,0.2770000,205,3,561,0.0623886,0.0552585,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,375,Small pale pink hanging plush doll,movable,0.1660000,340,3,834,0.0659472,0.0623501,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,376,White spherical spiky floor lamp,movable,1.9620000,2565,4,1623,0.3191620,0.2273567,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,377,Small orange beanbag in presentation corner,fabric,0.3810000,3979,4,1104,0.3550725,0.3306159,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,378,White power strip on floor by high table,movable,0.5090000,86,2,247,0.1012146,0.0728745,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,379,Black loose power cord from silver uplighter,movable,0.4210000,263,3,632,0.1787975,0.1772152,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,380,Second black floor lamp power cord,movable,0.4510000,560,3,1204,0.1071429,0.0797342,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,381,Black plugged cable from presentation corner left socket,movable,0.7850000,388,2,1109,0.3390442,0.2714157,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,382,Black plugged cable from presentation corner second socket,movable,0.9280000,173,2,673,0.2719168,0.2005944,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,383,Thick white coiled cable bundle by screen wall,movable,1.3700000,1532,2,1560,0.4423077,0.3173077,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,384,Black hanging cable bundle beneath presentation equipment,movable,1.7700000,1848,2,1301,0.0230592,0.0130669,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,385,Loose black cable across floor in front of screen,movable,0.9250000,1165,3,1554,0.2181467,0.2097812,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,386,White pump sanitizer bottle on audiovisual cupboard,movable,1.2580000,330,2,661,0.2708018,0.2420575,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,387,Yellow rectangular organizer on audiovisual cupboard,movable,0.1710000,94,2,155,0.1806452,0.1741935,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,388,White printed booklet on audiovisual cupboard,movable,0.2350000,156,2,186,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,389,Small black and red stationery items on audiovisual cupboard,movable,0.1730000,115,2,176,0.0965909,0.0625000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,390,Clear drinking glass on audiovisual cupboard,movable,1.4990000,81,2,239,0.2719665,0.2426778,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,391,Small black power adapter at rear window,movable,0.1520000,73,2,257,0.5097276,0.5097276,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,392,Loose white cable below dark sofa windows,movable,1.2130000,494,2,904,0.4457965,0.4457965,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,408,Framed corridor research poster behind meeting sofa cabinet,fixed,8.9750000,2287,2,707,0.2743989,0.2729844,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,409,Small corridor wall notice beside meeting sofa window,fixed,8.5040000,151,2,152,0.0065789,0.0065789,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,410,Framed diagram behind tree window,fixed,,0,2,0,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,411,Large white notice behind meeting cupboard,fixed,0.3400000,11,2,33,0.3333333,0.3333333,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,412,Dark corridor poster behind striped ball window,fixed,1.8300000,407,2,881,0.4562997,0.4540295,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,413,White corridor poster behind striped ball window,fixed,1.6530000,593,2,1221,0.5626536,0.5626536,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,414,Research poster with magenta footer behind orange beanbags,fixed,0.2110000,686,2,830,0.1602410,0.1349398,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,415,White research poster behind central door stile,fixed,1.8330000,3519,2,1016,0.4960630,0.4960630,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,416,Framed academic poster behind rainbow sofa,fixed,1.6550000,5370,3,1137,0.3869833,0.3834653,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,417,Framed Formal Sciences poster behind beige couch,fixed,2.6510000,1351,2,1682,0.6456599,0.6432818,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,418,Small framed black and yellow picture by beige couch,fixed,0.2080000,272,2,686,0.2944606,0.2857143,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,419,Data Management Research Topics poster behind rear easel,fixed,1.2010000,4220,3,1611,0.3978895,0.3494724,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,420,Red circular wall fitting beyond rear window,fixed,0.0940000,24,1,48,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,421,White corridor bulletin board behind dark sofa,fixed,4.2990000,2003,2,1433,0.2240056,0.2205164,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,422,White corridor door handle behind plush toy,fixed,0.3370000,55,1,152,0.6381579,0.6381579,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,423,Small white notice on wall behind orange beanbag,fixed,2.0730000,60,2,160,0.3562500,0.3562500,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,424,Small white wall panel behind blue ball window,fixed,0.0640000,56,2,158,0.4873418,0.4873418,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,425,White low socket row below meeting drawing board,fixed,0.1410000,197,2,484,0.5392562,0.5227273,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,426,White low socket row below meeting flipchart,fixed,1.5020000,163,2,276,0.2210145,0.2210145,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,427,Small dark wall fitting above end partition,fixed,,0,2,0,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,428,Small white ceiling fitting beside end partition,fixed,,0,2,0,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,429,Round recessed fitting above folding door,fixed,0.7480000,86,2,86,0.0000000,0.0000000,0.0000000,0.0000000,0.0000000
+mushroom-olohuone,430,Thin white trim around central beam at folded door,fixed,3.4490000,1367,3,547,0.0639854,0.0639854,0.0000000,0.0000000,0.0000000

@@ -1,0 +1,2114 @@
+{
+  "name": "arkit-41069021",
+  "acceptance": "d48cbd5bd523dac95dee9ad48e8c12dcd844957b890a37fa8e8674984e966139",
+  "proof": {
+    "room": "arkit-41069021",
+    "stages": {
+      "guided-old": {
+        "targeted": {
+          "credits": 95.4576,
+          "count": 62,
+          "seconds": 584.7378630638123,
+          "tokens": {
+            "input_tokens": 5361010,
+            "cached_input_tokens": 5245160,
+            "output_tokens": 19836,
+            "reasoning_output_tokens": 3047
+          },
+          "receipt": "e8bea231958471d683643a6306cddcd3af240d494b2c04ade6402a0d6bbf1479"
+        },
+        "targeted-review": {
+          "credits": 8.5832,
+          "count": 1,
+          "seconds": 96.30246162414551,
+          "tokens": {
+            "input_tokens": 24016,
+            "cached_input_tokens": 0,
+            "output_tokens": 3780,
+            "reasoning_output_tokens": 573
+          },
+          "receipt": "800ec713479955671e0025959893392971526cec596042e7e61ef9090def4a79"
+        }
+      }
+    },
+    "scores": {
+      "guided-old": {
+        "sha": "093c14a2b2fcfe506b3f1f293a336f9da3b68054fde95a54bf124a72b4b5e833",
+        "receipt": "5389cd90faf532982711fd18335dc72c02b6ba74196e82e8e537c1a15cd495d7",
+        "LPIPS": 0.32846514210104943,
+        "CD": 46.80576481541697,
+        "D": 64.69651892684467,
+        "nodes": 147,
+        "groups": 42
+      }
+    },
+    "gates": {
+      "guided-old": {
+        "draft": "3bcd32dd7a47e36c5d95d50b6cb1d8617e0efe5ab22229c0db68ab853555d862",
+        "candidate": "093c14a2b2fcfe506b3f1f293a336f9da3b68054fde95a54bf124a72b4b5e833",
+        "before": 6.5,
+        "after": 7.2,
+        "keep": true,
+        "errors": []
+      }
+    }
+  },
+  "timing": {
+    "prior_edit": {
+      "B": 945.2500467300415
+    }
+  },
+  "endpoints": {
+    "N": {
+      "sha": "3bcd32dd7a47e36c5d95d50b6cb1d8617e0efe5ab22229c0db68ab853555d862",
+      "boxes": {
+        "6wkDEUU2uUskLubg": [
+          "table",
+          true,
+          true
+        ],
+        "Dq3Qr37UakwpIQYp": [
+          "oven",
+          true,
+          true
+        ],
+        "GcfYdYqtjyq84VJj": [
+          "cabinet",
+          true,
+          false
+        ],
+        "Kg3TN3RKt41TRexs": [
+          "cabinet",
+          false,
+          false
+        ],
+        "M4Ol8lWaaxIEwXO8": [
+          "cabinet",
+          true,
+          true
+        ],
+        "PC2Khr2pMVIlP7j8": [
+          "cabinet",
+          true,
+          false
+        ],
+        "WVmShO3aRJN76BVc": [
+          "chair",
+          true,
+          true
+        ],
+        "X8PyoT9WztVOsC1U": [
+          "table",
+          true,
+          true
+        ],
+        "cFKzW4AKdupmjk8Z": [
+          "cabinet",
+          true,
+          true
+        ],
+        "f94dTOoz97XNsmGI": [
+          "cabinet",
+          true,
+          true
+        ],
+        "mPJvI0Pxiil86iIa": [
+          "sofa",
+          true,
+          true
+        ],
+        "mwAWyOf0oPO85Zwm": [
+          "cabinet",
+          true,
+          false
+        ],
+        "n53EBc28Jgmi3hDf": [
+          "tv_monitor",
+          false,
+          false
+        ],
+        "nedxKuGFavRwqIfx": [
+          "chair",
+          true,
+          true
+        ],
+        "rTjFVVlcOptJSo1b": [
+          "table",
+          true,
+          true
+        ],
+        "ttby0uMQcAKubH4Q": [
+          "table",
+          true,
+          true
+        ],
+        "uMD5e11v5QhIgNvm": [
+          "cabinet",
+          true,
+          true
+        ],
+        "wasebR6RH6RCPTTj": [
+          "cabinet",
+          true,
+          true
+        ]
+      },
+      "LPIPS": 0.3362207435071468,
+      "CD": 46.82790477064676,
+      "D": 64.66804170106352,
+      "views": {
+        "4788": [
+          0.25460004806518555,
+          67.97598379629629
+        ],
+        "4876": [
+          0.26585349440574646,
+          56.22106481481482
+        ],
+        "4965": [
+          0.3082733154296875,
+          37.984664351851855
+        ],
+        "5054": [
+          0.2884955406188965,
+          47.97815393518518
+        ],
+        "5143": [
+          0.20628903806209564,
+          30.32769097222222
+        ],
+        "5232": [
+          0.29141783714294434,
+          39.26866319444444
+        ],
+        "5321": [
+          0.3188450038433075,
+          54.01475694444444
+        ],
+        "5410": [
+          0.4793609082698822,
+          68.92722800925925
+        ],
+        "5499": [
+          0.4487120509147644,
+          73.43026620370371
+        ],
+        "5588": [
+          0.5287742614746094,
+          87.99189814814815
+        ],
+        "5676": [
+          0.3628968596458435,
+          82.99696180555556
+        ],
+        "5765": [
+          0.3078109920024872,
+          74.36342592592592
+        ],
+        "5854": [
+          0.24669188261032104,
+          83.54311342592592
+        ],
+        "5943": [
+          0.2270251214504242,
+          52.04856972586413
+        ],
+        "6032": [
+          0.323544979095459,
+          61.03159299911005
+        ],
+        "6121": [
+          0.3847622275352478,
+          72.44285300925925
+        ],
+        "6210": [
+          0.36559557914733887,
+          81.08362268518519
+        ],
+        "6299": [
+          0.39024120569229126,
+          70.52589699074075
+        ],
+        "6388": [
+          0.3444972038269043,
+          75.18807870370371
+        ],
+        "6477": [
+          0.3807273209095001,
+          76.01634837962963
+        ]
+      }
+    },
+    "B": {
+      "sha": "093c14a2b2fcfe506b3f1f293a336f9da3b68054fde95a54bf124a72b4b5e833",
+      "boxes": {
+        "6wkDEUU2uUskLubg": [
+          "table",
+          true,
+          true
+        ],
+        "Dq3Qr37UakwpIQYp": [
+          "oven",
+          true,
+          true
+        ],
+        "GcfYdYqtjyq84VJj": [
+          "cabinet",
+          true,
+          false
+        ],
+        "Kg3TN3RKt41TRexs": [
+          "cabinet",
+          false,
+          false
+        ],
+        "M4Ol8lWaaxIEwXO8": [
+          "cabinet",
+          true,
+          true
+        ],
+        "PC2Khr2pMVIlP7j8": [
+          "cabinet",
+          true,
+          false
+        ],
+        "WVmShO3aRJN76BVc": [
+          "chair",
+          true,
+          true
+        ],
+        "X8PyoT9WztVOsC1U": [
+          "table",
+          true,
+          true
+        ],
+        "cFKzW4AKdupmjk8Z": [
+          "cabinet",
+          true,
+          true
+        ],
+        "f94dTOoz97XNsmGI": [
+          "cabinet",
+          true,
+          true
+        ],
+        "mPJvI0Pxiil86iIa": [
+          "sofa",
+          true,
+          true
+        ],
+        "mwAWyOf0oPO85Zwm": [
+          "cabinet",
+          true,
+          false
+        ],
+        "n53EBc28Jgmi3hDf": [
+          "tv_monitor",
+          false,
+          false
+        ],
+        "nedxKuGFavRwqIfx": [
+          "chair",
+          true,
+          true
+        ],
+        "rTjFVVlcOptJSo1b": [
+          "table",
+          true,
+          true
+        ],
+        "ttby0uMQcAKubH4Q": [
+          "table",
+          true,
+          true
+        ],
+        "uMD5e11v5QhIgNvm": [
+          "cabinet",
+          true,
+          true
+        ],
+        "wasebR6RH6RCPTTj": [
+          "cabinet",
+          true,
+          true
+        ]
+      },
+      "LPIPS": 0.32846514210104943,
+      "CD": 46.80576481541697,
+      "D": 64.69651892684467,
+      "views": {
+        "4788": [
+          0.24472516775131226,
+          67.97598379629629
+        ],
+        "4876": [
+          0.2615496814250946,
+          56.22106481481482
+        ],
+        "4965": [
+          0.3052288293838501,
+          37.984664351851855
+        ],
+        "5054": [
+          0.30572518706321716,
+          48.097511574074076
+        ],
+        "5143": [
+          0.18589085340499878,
+          30.338541666666668
+        ],
+        "5232": [
+          0.2573816180229187,
+          39.297598379629626
+        ],
+        "5321": [
+          0.3234069049358368,
+          54.02199074074075
+        ],
+        "5410": [
+          0.47628721594810486,
+          69.27806712962963
+        ],
+        "5499": [
+          0.4433583617210388,
+          73.34346064814815
+        ],
+        "5588": [
+          0.5147747993469238,
+          87.99189814814815
+        ],
+        "5676": [
+          0.36953675746917725,
+          82.99696180555556
+        ],
+        "5765": [
+          0.31624919176101685,
+          74.37065972222221
+        ],
+        "5854": [
+          0.22687044739723206,
+          83.48524305555556
+        ],
+        "5943": [
+          0.1891659051179886,
+          51.977800953516095
+        ],
+        "6032": [
+          0.30671483278274536,
+          61.18362503708098
+        ],
+        "6121": [
+          0.3841628134250641,
+          72.49348958333334
+        ],
+        "6210": [
+          0.361068993806839,
+          81.16319444444444
+        ],
+        "6299": [
+          0.3827762007713318,
+          70.44994212962963
+        ],
+        "6388": [
+          0.3427276611328125,
+          75.21701388888889
+        ],
+        "6477": [
+          0.3717014193534851,
+          76.04166666666666
+        ]
+      }
+    }
+  },
+  "proposals": {
+    "B": {
+      "seconds": 946.81618475914,
+      "changed": [
+        "I12_White_window_wall_skirting_board",
+        "I13_White_skirting_along_TV_and_dining_wall",
+        "I14_White_skirting_behind_sofa_and_end_table",
+        "I16_White_skirting_at_kitchen_entrance_partition",
+        "I15_White_hallway_skirting",
+        "I17_Open_honey_brown_wood_living_room_door",
+        "I18_Chrome_lever_handle_on_living_room_door",
+        "I19_Small_dark_floor_mounted_doorstop_beneath_open_door",
+        "I22_Closed_brown_interior_door_visible_across_hallway",
+        "I23_White_trim_around_closed_hallway_interior_door",
+        "I24_Small_dark_metal_handle_on_hallway_interior_door",
+        "I25_Further_brown_hallway_door_with_exposed_lock_hardwar",
+        "I26_Metal_lock_and_handle_hardware_on_further_hallway_do",
+        "I49_Olive_green_full_length_curtain_at_lamp_end",
+        "I50_Olive_green_full_length_curtain_at_fan_end",
+        "I84_First_small_adjustable_kitchen_spotlight_at_entrance",
+        "I85_Second_adjustable_kitchen_spotlight",
+        "I86_Third_adjustable_kitchen_spotlight",
+        "I87_Fourth_adjustable_kitchen_spotlight_at_cooker_end",
+        "I44_Pale_coiled_electrical_lead_beside_floor_lamp_base",
+        "I32_Dark_brown_two_seat_leather_sofa",
+        "I33_Yellow_cream_and_charcoal_floral_cushion_at_window_e",
+        "I34_Yellow_cream_and_charcoal_floral_cushion_at_door_end",
+        "I57_Slim_silver_disc_player_on_console",
+        "I58_Small_light_gray_remote_control_on_disc_player",
+        "I59_Long_black_multibutton_remote_on_disc_player",
+        "I60_Yellow_red_and_white_AV_connector_leads_behind_playe",
+        "I61_Thin_dark_cable_hanging_from_right_side_of_console",
+        "I63_Short_dark_wire_descending_behind_console_wastebaske",
+        "I65_Translucent_white_wastebasket_liner",
+        "I67_Arrangement_of_dry_brown_decorative_branches",
+        "I73_Looping_dark_electrical_lead_behind_fan",
+        "I74_Pale_electrical_cord_beside_fan_pedestal",
+        "I80_Large_brushed_metal_kitchen_bin_with_black_lid",
+        "I81_Red_wall_mounted_fire_safety_pouch_with_black_pull_s",
+        "I119_Wide_light_wood_base_cabinet_below_microwave",
+        "I120_Narrow_light_wood_base_cabinet_beneath_draining_boar",
+        "I121_Wide_light_wood_under_sink_cupboard",
+        "I122_Narrow_maple_corner_base_cupboard_left_of_oven",
+        "I126_Deep_bottom_maple_drawer_right_of_oven",
+        "I94_Tall_two_section_maple_pantry_cabinet_at_kitchen_end",
+        "I128_Recessed_silver_toe_kick_under_cooker_wall_cabinets",
+        "I88_Light_maple_upper_kitchen_cupboard_above_microwave",
+        "I89_Light_maple_upper_cupboard_to_right_of_sink",
+        "I90_Maple_upper_corner_cupboard_left_of_extractor_hood",
+        "I91_Maple_upper_cupboard_right_of_extractor_hood",
+        "I103_Stainless_steel_sink_with_integrated_draining_board_",
+        "I104_Curved_chrome_kitchen_mixer_faucet"
+      ],
+      "added": [
+        "Hall_recessed_downlight"
+      ],
+      "flagged": [
+        "I101_Dark_charcoal_countertop_along_sink_wall",
+        "I102_Dark_charcoal_countertop_along_cooker_wall",
+        "I103_Stainless_steel_sink_with_integrated_draining_board_",
+        "I104_Curved_chrome_kitchen_mixer_faucet",
+        "I105_Silver_and_black_countertop_microwave_oven",
+        "I109_Compact_reflective_stainless_steel_toaster",
+        "I110_Stainless_electric_kettle_with_black_handle_and_base",
+        "I118_Built_in_stainless_steel_oven_with_black_glass_door",
+        "I119_Wide_light_wood_base_cabinet_below_microwave",
+        "I11_Cream_hallway_walls_beyond_open_door",
+        "I120_Narrow_light_wood_base_cabinet_beneath_draining_boar",
+        "I121_Wide_light_wood_under_sink_cupboard",
+        "I122_Narrow_maple_corner_base_cupboard_left_of_oven",
+        "I123_Shallow_maple_drawer_directly_right_of_oven",
+        "I124_Second_shallow_maple_drawer_right_of_oven",
+        "I125_Third_maple_drawer_right_of_oven",
+        "I126_Deep_bottom_maple_drawer_right_of_oven",
+        "I127_Recessed_silver_toe_kick_under_sink_wall_cabinets",
+        "I128_Recessed_silver_toe_kick_under_cooker_wall_cabinets",
+        "I12_White_window_wall_skirting_board",
+        "I17_Open_honey_brown_wood_living_room_door",
+        "I19_Small_dark_floor_mounted_doorstop_beneath_open_door",
+        "I1_Light_oak_plank_floor_throughout_living_room_and_kit",
+        "I20_White_molded_living_room_doorway_casing_and_jamb",
+        "I22_Closed_brown_interior_door_visible_across_hallway",
+        "I23_White_trim_around_closed_hallway_interior_door",
+        "I25_Further_brown_hallway_door_with_exposed_lock_hardwar",
+        "I26_Metal_lock_and_handle_hardware_on_further_hallway_do",
+        "I2_Off_white_continuous_ceiling",
+        "I31_Loose_white_bordered_CHAPLIN_MODERN_TIMES_picture_on",
+        "I32_Dark_brown_two_seat_leather_sofa",
+        "I33_Yellow_cream_and_charcoal_floral_cushion_at_window_e",
+        "I34_Yellow_cream_and_charcoal_floral_cushion_at_door_end",
+        "I3_Cream_wall_behind_sofa_and_framed_artwork",
+        "I43_Tall_chrome_floor_lamp_with_white_cylindrical_shade",
+        "I44_Pale_coiled_electrical_lead_beside_floor_lamp_base",
+        "I49_Olive_green_full_length_curtain_at_lamp_end",
+        "I4_Cream_window_wall",
+        "I56_Dark_wood_console_desk_with_pale_frosted_glass_top",
+        "I57_Slim_silver_disc_player_on_console",
+        "I58_Small_light_gray_remote_control_on_disc_player",
+        "I59_Long_black_multibutton_remote_on_disc_player",
+        "I5_Cream_television_and_dining_wall",
+        "I60_Yellow_red_and_white_AV_connector_leads_behind_playe",
+        "I64_Small_tapered_silver_gray_wastebasket_under_console",
+        "I65_Translucent_white_wastebasket_liner",
+        "I66_Tall_rectangular_smoky_glass_vase_in_fan_corner",
+        "I67_Arrangement_of_dry_brown_decorative_branches",
+        "I68_White_pedestal_fan_with_circular_grille_and_round_ba",
+        "I6_Kitchen_rear_wall_above_sink",
+        "I73_Looping_dark_electrical_lead_behind_fan",
+        "I74_Pale_electrical_cord_beside_fan_pedestal",
+        "I7_Kitchen_cooking_wall_behind_hood_and_hob",
+        "I80_Large_brushed_metal_kitchen_bin_with_black_lid",
+        "I81_Red_wall_mounted_fire_safety_pouch_with_black_pull_s",
+        "I88_Light_maple_upper_kitchen_cupboard_above_microwave",
+        "I89_Light_maple_upper_cupboard_to_right_of_sink",
+        "I8_Cream_partition_above_and_around_living_room_doorway",
+        "I90_Maple_upper_corner_cupboard_left_of_extractor_hood",
+        "I91_Maple_upper_cupboard_right_of_extractor_hood",
+        "I92_Pale_wood_cornice_over_sink_wall_kitchen_cupboards",
+        "I93_Pale_wood_cornice_over_cooking_wall_cupboards",
+        "I94_Tall_two_section_maple_pantry_cabinet_at_kitchen_end",
+        "I99_Glossy_white_tiled_backsplash_behind_sink",
+        "I9_Narrow_cream_partition_beside_microwave"
+      ],
+      "nodes": 146,
+      "review": "d297eec5b27156bde6e3bd5ac276de599c5e0de9e53449483459a0ce71f91567"
+    },
+    "U": {
+      "seconds": 945.2500467300415,
+      "changed": [
+        "I17_Open_honey_brown_wood_living_room_door",
+        "I18_Chrome_lever_handle_on_living_room_door",
+        "I31_Loose_white_bordered_CHAPLIN_MODERN_TIMES_picture_on",
+        "I49_Olive_green_full_length_curtain_at_lamp_end",
+        "I50_Olive_green_full_length_curtain_at_fan_end",
+        "I32_Dark_brown_two_seat_leather_sofa",
+        "I33_Yellow_cream_and_charcoal_floral_cushion_at_window_e",
+        "I34_Yellow_cream_and_charcoal_floral_cushion_at_door_end",
+        "I56_Dark_wood_console_desk_with_pale_frosted_glass_top",
+        "I57_Slim_silver_disc_player_on_console",
+        "I58_Small_light_gray_remote_control_on_disc_player",
+        "I59_Long_black_multibutton_remote_on_disc_player",
+        "I60_Yellow_red_and_white_AV_connector_leads_behind_playe",
+        "I61_Thin_dark_cable_hanging_from_right_side_of_console",
+        "I63_Short_dark_wire_descending_behind_console_wastebaske",
+        "I66_Tall_rectangular_smoky_glass_vase_in_fan_corner",
+        "I68_White_pedestal_fan_with_circular_grille_and_round_ba",
+        "I80_Large_brushed_metal_kitchen_bin_with_black_lid",
+        "I120_Narrow_light_wood_base_cabinet_beneath_draining_boar",
+        "I121_Wide_light_wood_under_sink_cupboard",
+        "I95_Small_dark_under_cabinet_light_above_microwave",
+        "I96_Small_dark_under_cabinet_light_to_right_of_sink",
+        "I97_Small_under_cabinet_light_at_cooking_corner",
+        "I98_Small_dark_under_cabinet_light_beside_tall_pantry",
+        "I92_Pale_wood_cornice_over_sink_wall_kitchen_cupboards",
+        "I93_Pale_wood_cornice_over_cooking_wall_cupboards",
+        "I99_Glossy_white_tiled_backsplash_behind_sink",
+        "I100_Light_tiled_backsplash_behind_cooking_counter",
+        "I103_Stainless_steel_sink_with_integrated_draining_board_",
+        "I104_Curved_chrome_kitchen_mixer_faucet",
+        "I118_Built_in_stainless_steel_oven_with_black_glass_door",
+        "I117_Partially_visible_purple_packet_at_pantry_end_of_cou",
+        "I105_Silver_and_black_countertop_microwave_oven"
+      ],
+      "added": [
+        "Cooker_end_double_socket"
+      ],
+      "flagged": [
+        "I101_Dark_charcoal_countertop_along_sink_wall",
+        "I102_Dark_charcoal_countertop_along_cooker_wall",
+        "I103_Stainless_steel_sink_with_integrated_draining_board_",
+        "I104_Curved_chrome_kitchen_mixer_faucet",
+        "I105_Silver_and_black_countertop_microwave_oven",
+        "I109_Compact_reflective_stainless_steel_toaster",
+        "I110_Stainless_electric_kettle_with_black_handle_and_base",
+        "I118_Built_in_stainless_steel_oven_with_black_glass_door",
+        "I119_Wide_light_wood_base_cabinet_below_microwave",
+        "I11_Cream_hallway_walls_beyond_open_door",
+        "I120_Narrow_light_wood_base_cabinet_beneath_draining_boar",
+        "I121_Wide_light_wood_under_sink_cupboard",
+        "I122_Narrow_maple_corner_base_cupboard_left_of_oven",
+        "I123_Shallow_maple_drawer_directly_right_of_oven",
+        "I124_Second_shallow_maple_drawer_right_of_oven",
+        "I125_Third_maple_drawer_right_of_oven",
+        "I126_Deep_bottom_maple_drawer_right_of_oven",
+        "I127_Recessed_silver_toe_kick_under_sink_wall_cabinets",
+        "I128_Recessed_silver_toe_kick_under_cooker_wall_cabinets",
+        "I12_White_window_wall_skirting_board",
+        "I17_Open_honey_brown_wood_living_room_door",
+        "I19_Small_dark_floor_mounted_doorstop_beneath_open_door",
+        "I1_Light_oak_plank_floor_throughout_living_room_and_kit",
+        "I20_White_molded_living_room_doorway_casing_and_jamb",
+        "I22_Closed_brown_interior_door_visible_across_hallway",
+        "I23_White_trim_around_closed_hallway_interior_door",
+        "I25_Further_brown_hallway_door_with_exposed_lock_hardwar",
+        "I26_Metal_lock_and_handle_hardware_on_further_hallway_do",
+        "I2_Off_white_continuous_ceiling",
+        "I31_Loose_white_bordered_CHAPLIN_MODERN_TIMES_picture_on",
+        "I32_Dark_brown_two_seat_leather_sofa",
+        "I33_Yellow_cream_and_charcoal_floral_cushion_at_window_e",
+        "I34_Yellow_cream_and_charcoal_floral_cushion_at_door_end",
+        "I3_Cream_wall_behind_sofa_and_framed_artwork",
+        "I43_Tall_chrome_floor_lamp_with_white_cylindrical_shade",
+        "I44_Pale_coiled_electrical_lead_beside_floor_lamp_base",
+        "I49_Olive_green_full_length_curtain_at_lamp_end",
+        "I4_Cream_window_wall",
+        "I56_Dark_wood_console_desk_with_pale_frosted_glass_top",
+        "I57_Slim_silver_disc_player_on_console",
+        "I58_Small_light_gray_remote_control_on_disc_player",
+        "I59_Long_black_multibutton_remote_on_disc_player",
+        "I5_Cream_television_and_dining_wall",
+        "I60_Yellow_red_and_white_AV_connector_leads_behind_playe",
+        "I64_Small_tapered_silver_gray_wastebasket_under_console",
+        "I65_Translucent_white_wastebasket_liner",
+        "I66_Tall_rectangular_smoky_glass_vase_in_fan_corner",
+        "I67_Arrangement_of_dry_brown_decorative_branches",
+        "I68_White_pedestal_fan_with_circular_grille_and_round_ba",
+        "I6_Kitchen_rear_wall_above_sink",
+        "I73_Looping_dark_electrical_lead_behind_fan",
+        "I74_Pale_electrical_cord_beside_fan_pedestal",
+        "I7_Kitchen_cooking_wall_behind_hood_and_hob",
+        "I80_Large_brushed_metal_kitchen_bin_with_black_lid",
+        "I81_Red_wall_mounted_fire_safety_pouch_with_black_pull_s",
+        "I88_Light_maple_upper_kitchen_cupboard_above_microwave",
+        "I89_Light_maple_upper_cupboard_to_right_of_sink",
+        "I8_Cream_partition_above_and_around_living_room_doorway",
+        "I90_Maple_upper_corner_cupboard_left_of_extractor_hood",
+        "I91_Maple_upper_cupboard_right_of_extractor_hood",
+        "I92_Pale_wood_cornice_over_sink_wall_kitchen_cupboards",
+        "I93_Pale_wood_cornice_over_cooking_wall_cupboards",
+        "I94_Tall_two_section_maple_pantry_cabinet_at_kitchen_end",
+        "I99_Glossy_white_tiled_backsplash_behind_sink",
+        "I9_Narrow_cream_partition_beside_microwave"
+      ],
+      "nodes": 146,
+      "review": "d297eec5b27156bde6e3bd5ac276de599c5e0de9e53449483459a0ce71f91567"
+    }
+  },
+  "regions": {
+    "BU": [
+      [
+        4788,
+        0.6457243798582533,
+        -272.1315306593889,
+        52.972889041304676,
+        0.0,
+        0.0
+      ],
+      [
+        4876,
+        0.5304587477137631,
+        -380.64940855528886,
+        59.032775944025296,
+        0.0,
+        0.0
+      ],
+      [
+        4965,
+        0.4173971907864655,
+        -176.99783819634962,
+        13.312451774691345,
+        0.0003978587962962963,
+        0.0
+      ],
+      [
+        5054,
+        0.6886038237311386,
+        -183.18836269718796,
+        -63.27896614464256,
+        0.0001808449074074074,
+        3.616898148148148e-05
+      ],
+      [
+        5143,
+        0.8600626571787837,
+        -347.61051216468525,
+        -126.55277873037649,
+        0.00010850694444444444,
+        0.0
+      ],
+      [
+        5232,
+        0.6493180584133517,
+        -153.1631956351928,
+        31.33870658531475,
+        0.0,
+        3.616898148148148e-05
+      ],
+      [
+        5321,
+        0.5954843249885688,
+        -29.630148200541086,
+        91.65936559308794,
+        3.616898148148148e-05,
+        0.0
+      ],
+      [
+        5410,
+        0.66072423696845,
+        53.771310228052116,
+        59.17057887040847,
+        0.00043402777777777775,
+        0.0014467592592592592
+      ],
+      [
+        5499,
+        0.545622928097851,
+        16.64130313119189,
+        81.8654347184118,
+        -0.001048900462962963,
+        0.0
+      ],
+      [
+        5588,
+        0.5333576245999085,
+        -69.4827526053574,
+        165.19070192234418,
+        0.0,
+        0.0
+      ],
+      [
+        5676,
+        0.36929869684499317,
+        -62.349603718945275,
+        179.7108916561881,
+        0.0,
+        0.0
+      ],
+      [
+        5765,
+        0.5038687414266118,
+        -84.7587127057613,
+        193.43046029568663,
+        0.0,
+        7.233796296296296e-05
+      ],
+      [
+        5854,
+        0.892602237654321,
+        -162.09516222755678,
+        22.850688490702634,
+        0.002459490740740741,
+        0.0
+      ],
+      [
+        5943,
+        0.9908014689071788,
+        7.187747080285009,
+        0.4805908017070567,
+        -0.0005587008343265793,
+        3.7246722288438616e-05
+      ],
+      [
+        6032,
+        0.8681234282121628,
+        -377.34302007125433,
+        30.210053964715737,
+        -0.003003559774547612,
+        0.00011124295461287452
+      ],
+      [
+        6121,
+        0.7094121513488797,
+        -371.1375719212011,
+        38.80793586153026,
+        0.00021701388888888888,
+        3.616898148148148e-05
+      ],
+      [
+        6210,
+        0.6183949188385917,
+        -221.39788082514102,
+        79.05784596002897,
+        0.00043402777777777775,
+        0.0
+      ],
+      [
+        6299,
+        0.7357449559899406,
+        -43.8388072035513,
+        -11.191244308222828,
+        -0.00010850694444444444,
+        0.00010850694444444444
+      ],
+      [
+        6388,
+        0.6355184756515775,
+        -111.02153587486666,
+        21.247200550602045,
+        0.0,
+        0.00028935185185185184
+      ],
+      [
+        6477,
+        0.7738643832876086,
+        -123.87191834324034,
+        10.39934425487731,
+        3.616898148148148e-05,
+        0.00028935185185185184
+      ]
+    ]
+  },
+  "rows": [
+    [
+      4788,
+      {
+        "55": [
+          9657,
+          196288,
+          {
+            "N": [
+              7266,
+              939015286.33
+            ],
+            "B": [
+              7266,
+              676106169.67
+            ],
+            "U": [
+              7266,
+              647125939.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      4876,
+      {
+        "55": [
+          5887,
+          118517,
+          {
+            "N": [
+              1652,
+              375863779.33
+            ],
+            "B": [
+              1652,
+              256809145.33
+            ],
+            "U": [
+              1652,
+              244947981.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      4965,
+      {
+        "55": [
+          10920,
+          219407,
+          {
+            "N": [
+              2250,
+              952700671.0
+            ],
+            "B": [
+              2250,
+              639073797.67
+            ],
+            "U": [
+              2250,
+              634284117.33
+            ]
+          }
+        ],
+        "56": [
+          511,
+          10229,
+          {
+            "N": [
+              511,
+              109321591.33
+            ],
+            "B": [
+              511,
+              29358577.0
+            ],
+            "U": [
+              511,
+              71333984.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      5054,
+      {
+        "55": [
+          3243,
+          65213,
+          {
+            "N": [
+              1059,
+              238087212.33
+            ],
+            "B": [
+              1059,
+              249780042.0
+            ],
+            "U": [
+              1059,
+              250112832.33
+            ]
+          }
+        ],
+        "56": [
+          1383,
+          27739,
+          {
+            "N": [
+              1261,
+              200397564.33
+            ],
+            "B": [
+              1261,
+              65403276.0
+            ],
+            "U": [
+              1260,
+              146692752.33
+            ]
+          }
+        ],
+        "76": [
+          33,
+          677,
+          {
+            "N": [
+              33,
+              3794478.67
+            ],
+            "B": [
+              33,
+              4233387.67
+            ],
+            "U": [
+              33,
+              4689980.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      5143,
+      {
+        "55": [
+          572,
+          11539,
+          {
+            "N": [
+              0,
+              16616048.67
+            ],
+            "B": [
+              0,
+              12623105.0
+            ],
+            "U": [
+              0,
+              14941123.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      5232,
+      {
+        "55": [
+          3734,
+          75472,
+          {
+            "N": [
+              1035,
+              469157925.33
+            ],
+            "B": [
+              1035,
+              367415411.33
+            ],
+            "U": [
+              1035,
+              331659450.33
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      5321,
+      {
+        "56": [
+          1016,
+          19903,
+          {
+            "N": [
+              1016,
+              57717199.67
+            ],
+            "B": [
+              1016,
+              7002386.33
+            ],
+            "U": [
+              1016,
+              32852813.0
+            ]
+          }
+        ],
+        "75": [
+          1657,
+          33655,
+          {
+            "N": [
+              1655,
+              68036634.67
+            ],
+            "B": [
+              1655,
+              92851681.67
+            ],
+            "U": [
+              1655,
+              78409839.67
+            ]
+          }
+        ],
+        "76": [
+          4413,
+          89382,
+          {
+            "N": [
+              2894,
+              406195524.0
+            ],
+            "B": [
+              2894,
+              428021995.33
+            ],
+            "U": [
+              2894,
+              418807216.0
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      5410,
+      {
+        "40": [
+          4620,
+          93579,
+          {
+            "N": [
+              2651,
+              553307347.67
+            ],
+            "B": [
+              2651,
+              623298830.0
+            ],
+            "U": [
+              2651,
+              602684948.67
+            ]
+          }
+        ],
+        "41": [
+          1826,
+          37042,
+          {
+            "N": [
+              1477,
+              171829903.33
+            ],
+            "B": [
+              1477,
+              198140551.67
+            ],
+            "U": [
+              1477,
+              185976058.67
+            ]
+          }
+        ],
+        "56": [
+          387,
+          7686,
+          {
+            "N": [
+              323,
+              11235584.0
+            ],
+            "B": [
+              323,
+              11891443.33
+            ],
+            "U": [
+              322,
+              12220242.33
+            ]
+          }
+        ],
+        "76": [
+          768,
+          15993,
+          {
+            "N": [
+              541,
+              58878805.0
+            ],
+            "B": [
+              541,
+              48427175.33
+            ],
+            "U": [
+              541,
+              58414552.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      5499,
+      {
+        "40": [
+          6859,
+          138892,
+          {
+            "N": [
+              3340,
+              806233567.67
+            ],
+            "B": [
+              3340,
+              910746166.33
+            ],
+            "U": [
+              3340,
+              873058759.0
+            ]
+          }
+        ],
+        "41": [
+          2685,
+          54260,
+          {
+            "N": [
+              1833,
+              273216256.67
+            ],
+            "B": [
+              1833,
+              309529334.67
+            ],
+            "U": [
+              1833,
+              285896933.67
+            ]
+          }
+        ],
+        "68": [
+          54,
+          986,
+          {
+            "N": [
+              52,
+              2619189.67
+            ],
+            "B": [
+              52,
+              3024827.33
+            ],
+            "U": [
+              52,
+              2796217.67
+            ]
+          }
+        ],
+        "76": [
+          43,
+          1028,
+          {
+            "N": [
+              43,
+              2164356.0
+            ],
+            "B": [
+              43,
+              1973808.33
+            ],
+            "U": [
+              43,
+              1298409.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      5588,
+      {
+        "40": [
+          8612,
+          173643,
+          {
+            "N": [
+              6736,
+              1223794487.0
+            ],
+            "B": [
+              6736,
+              1343458323.67
+            ],
+            "U": [
+              6736,
+              1291501761.33
+            ]
+          }
+        ],
+        "41": [
+          2052,
+          40955,
+          {
+            "N": [
+              1587,
+              217567396.67
+            ],
+            "B": [
+              1587,
+              255872745.33
+            ],
+            "U": [
+              1587,
+              233604639.67
+            ]
+          }
+        ],
+        "56": [
+          56,
+          1238,
+          {
+            "N": [
+              3,
+              9085311.67
+            ],
+            "B": [
+              3,
+              7722076.33
+            ],
+            "U": [
+              3,
+              8466917.33
+            ]
+          }
+        ],
+        "75": [
+          99,
+          2163,
+          {
+            "N": [
+              99,
+              8071517.33
+            ],
+            "B": [
+              99,
+              8591663.67
+            ],
+            "U": [
+              99,
+              7065300.33
+            ]
+          }
+        ],
+        "76": [
+          1593,
+          32777,
+          {
+            "N": [
+              1527,
+              79283221.0
+            ],
+            "B": [
+              1527,
+              67099394.33
+            ],
+            "U": [
+              1527,
+              70515932.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      5676,
+      {
+        "75": [
+          5282,
+          106788,
+          {
+            "N": [
+              5277,
+              188935926.33
+            ],
+            "B": [
+              5277,
+              236345154.67
+            ],
+            "U": [
+              5277,
+              206946431.67
+            ]
+          }
+        ],
+        "76": [
+          5200,
+          105133,
+          {
+            "N": [
+              4254,
+              455666683.0
+            ],
+            "B": [
+              4254,
+              473201612.0
+            ],
+            "U": [
+              4254,
+              461243823.33
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      5765,
+      {
+        "75": [
+          3660,
+          74157,
+          {
+            "N": [
+              3407,
+              389332389.33
+            ],
+            "B": [
+              3407,
+              444715794.0
+            ],
+            "U": [
+              3407,
+              415724837.0
+            ]
+          }
+        ],
+        "76": [
+          604,
+          12223,
+          {
+            "N": [
+              486,
+              50004916.0
+            ],
+            "B": [
+              486,
+              54665090.0
+            ],
+            "U": [
+              486,
+              51982403.0
+            ]
+          }
+        ],
+        "77": [
+          657,
+          13466,
+          {
+            "N": [
+              398,
+              28749736.0
+            ],
+            "B": [
+              398,
+              55388047.67
+            ],
+            "U": [
+              398,
+              53574238.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      5854,
+      {
+        "75": [
+          67,
+          1378,
+          {
+            "N": [
+              30,
+              7019001.67
+            ],
+            "B": [
+              30,
+              7302404.67
+            ],
+            "U": [
+              30,
+              7160595.67
+            ]
+          }
+        ],
+        "77": [
+          348,
+          7048,
+          {
+            "N": [
+              189,
+              12514607.33
+            ],
+            "B": [
+              189,
+              26888236.33
+            ],
+            "U": [
+              189,
+              25912802.0
+            ]
+          }
+        ],
+        "89": [
+          112,
+          2267,
+          {
+            "N": [
+              54,
+              3111690.0
+            ],
+            "B": [
+              52,
+              1095599.0
+            ],
+            "U": [
+              53,
+              1139028.67
+            ]
+          }
+        ],
+        "94": [
+          915,
+          18526,
+          {
+            "N": [
+              486,
+              44291335.67
+            ],
+            "B": [
+              514,
+              24783020.0
+            ],
+            "U": [
+              495,
+              24251808.33
+            ]
+          }
+        ],
+        "121": [
+          768,
+          15539,
+          {
+            "N": [
+              748,
+              5570038.0
+            ],
+            "B": [
+              744,
+              5674573.33
+            ],
+            "U": [
+              742,
+              4875000.33
+            ]
+          }
+        ],
+        "127": [
+          202,
+          4159,
+          {
+            "N": [
+              194,
+              24433235.0
+            ],
+            "B": [
+              195,
+              12054367.0
+            ],
+            "U": [
+              192,
+              20772756.0
+            ]
+          }
+        ],
+        "128": [
+          54,
+          1088,
+          {
+            "N": [
+              2,
+              2928602.33
+            ],
+            "B": [
+              2,
+              6512541.67
+            ],
+            "U": [
+              2,
+              4898028.33
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      5943,
+      {
+        "89": [
+          105,
+          2186,
+          {
+            "N": [
+              47,
+              3343757.67
+            ],
+            "B": [
+              44,
+              2068999.33
+            ],
+            "U": [
+              45,
+              1631312.33
+            ]
+          }
+        ],
+        "94": [
+          344,
+          6980,
+          {
+            "N": [
+              38,
+              16114754.0
+            ],
+            "B": [
+              39,
+              19687428.33
+            ],
+            "U": [
+              38,
+              17943438.0
+            ]
+          }
+        ],
+        "121": [
+          382,
+          7705,
+          {
+            "N": [
+              376,
+              2950395.33
+            ],
+            "B": [
+              376,
+              12087296.67
+            ],
+            "U": [
+              376,
+              9586045.0
+            ]
+          }
+        ],
+        "127": [
+          83,
+          1756,
+          {
+            "N": [
+              83,
+              7649674.33
+            ],
+            "B": [
+              83,
+              3652474.0
+            ],
+            "U": [
+              83,
+              6578638.33
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      6032,
+      {
+        "75": [
+          691,
+          14011,
+          {
+            "N": [
+              570,
+              28566758.0
+            ],
+            "B": [
+              570,
+              37726495.0
+            ],
+            "U": [
+              570,
+              31876571.33
+            ]
+          }
+        ],
+        "77": [
+          297,
+          6009,
+          {
+            "N": [
+              149,
+              13502080.67
+            ],
+            "B": [
+              149,
+              16837849.67
+            ],
+            "U": [
+              149,
+              16361427.67
+            ]
+          }
+        ],
+        "89": [
+          105,
+          2145,
+          {
+            "N": [
+              29,
+              8222044.33
+            ],
+            "B": [
+              27,
+              678591.67
+            ],
+            "U": [
+              27,
+              4911206.0
+            ]
+          }
+        ],
+        "94": [
+          299,
+          6028,
+          {
+            "N": [
+              58,
+              8873022.0
+            ],
+            "B": [
+              72,
+              8619462.67
+            ],
+            "U": [
+              68,
+              8565002.0
+            ]
+          }
+        ],
+        "121": [
+          40,
+          831,
+          {
+            "N": [
+              31,
+              1088068.0
+            ],
+            "B": [
+              30,
+              354071.67
+            ],
+            "U": [
+              29,
+              476902.67
+            ]
+          }
+        ],
+        "127": [
+          128,
+          2593,
+          {
+            "N": [
+              97,
+              18537812.33
+            ],
+            "B": [
+              98,
+              9249735.67
+            ],
+            "U": [
+              97,
+              15865345.33
+            ]
+          }
+        ],
+        "128": [
+          44,
+          900,
+          {
+            "N": [
+              1,
+              3957710.67
+            ],
+            "B": [
+              1,
+              7526937.67
+            ],
+            "U": [
+              1,
+              5940175.0
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      6121,
+      {
+        "41": [
+          28,
+          590,
+          {
+            "N": [
+              16,
+              5695098.33
+            ],
+            "B": [
+              16,
+              5488455.33
+            ],
+            "U": [
+              16,
+              6123648.67
+            ]
+          }
+        ],
+        "75": [
+          1686,
+          34070,
+          {
+            "N": [
+              807,
+              138069056.33
+            ],
+            "B": [
+              807,
+              146775359.0
+            ],
+            "U": [
+              807,
+              143120237.0
+            ]
+          }
+        ],
+        "76": [
+          930,
+          18479,
+          {
+            "N": [
+              860,
+              24824002.33
+            ],
+            "B": [
+              860,
+              29856480.0
+            ],
+            "U": [
+              860,
+              27702038.33
+            ]
+          }
+        ],
+        "77": [
+          394,
+          7788,
+          {
+            "N": [
+              284,
+              15444790.67
+            ],
+            "B": [
+              284,
+              19845394.0
+            ],
+            "U": [
+              284,
+              20359569.67
+            ]
+          }
+        ],
+        "128": [
+          84,
+          1665,
+          {
+            "N": [
+              6,
+              7278632.67
+            ],
+            "B": [
+              6,
+              13701926.0
+            ],
+            "U": [
+              6,
+              10743177.33
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      6210,
+      {
+        "75": [
+          1743,
+          35010,
+          {
+            "N": [
+              1497,
+              183752370.0
+            ],
+            "B": [
+              1497,
+              193767664.0
+            ],
+            "U": [
+              1497,
+              191131751.67
+            ]
+          }
+        ],
+        "77": [
+          666,
+          13236,
+          {
+            "N": [
+              412,
+              18619357.67
+            ],
+            "B": [
+              412,
+              28205392.0
+            ],
+            "U": [
+              412,
+              29245913.67
+            ]
+          }
+        ],
+        "94": [
+          72,
+          1398,
+          {
+            "N": [
+              5,
+              3435444.67
+            ],
+            "B": [
+              12,
+              5987495.33
+            ],
+            "U": [
+              8,
+              6293852.33
+            ]
+          }
+        ],
+        "128": [
+          83,
+          1652,
+          {
+            "N": [
+              2,
+              3340309.67
+            ],
+            "B": [
+              2,
+              8167069.0
+            ],
+            "U": [
+              2,
+              5923452.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      6299,
+      {
+        "75": [
+          408,
+          8268,
+          {
+            "N": [
+              291,
+              6810698.33
+            ],
+            "B": [
+              291,
+              8476684.33
+            ],
+            "U": [
+              291,
+              8611425.33
+            ]
+          }
+        ],
+        "77": [
+          1562,
+          31422,
+          {
+            "N": [
+              953,
+              15208993.33
+            ],
+            "B": [
+              953,
+              15898403.33
+            ],
+            "U": [
+              953,
+              18074819.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      6388,
+      {
+        "75": [
+          1520,
+          30552,
+          {
+            "N": [
+              1365,
+              162225495.33
+            ],
+            "B": [
+              1365,
+              171086847.33
+            ],
+            "U": [
+              1365,
+              164376165.67
+            ]
+          }
+        ],
+        "76": [
+          312,
+          6195,
+          {
+            "N": [
+              312,
+              1132803.67
+            ],
+            "B": [
+              312,
+              1417367.67
+            ],
+            "U": [
+              312,
+              1634222.33
+            ]
+          }
+        ],
+        "77": [
+          1337,
+          27333,
+          {
+            "N": [
+              994,
+              35053953.0
+            ],
+            "B": [
+              994,
+              23117101.0
+            ],
+            "U": [
+              994,
+              26878160.67
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      6477,
+      {
+        "41": [
+          36,
+          734,
+          {
+            "N": [
+              36,
+              472812.0
+            ],
+            "B": [
+              36,
+              623652.33
+            ],
+            "U": [
+              36,
+              374621.33
+            ]
+          }
+        ],
+        "75": [
+          829,
+          16785,
+          {
+            "N": [
+              649,
+              61141294.33
+            ],
+            "B": [
+              649,
+              64742595.33
+            ],
+            "U": [
+              649,
+              63009831.33
+            ]
+          }
+        ],
+        "76": [
+          110,
+          2149,
+          {
+            "N": [
+              105,
+              247005.33
+            ],
+            "B": [
+              105,
+              461809.67
+            ],
+            "U": [
+              105,
+              506254.67
+            ]
+          }
+        ],
+        "77": [
+          981,
+          19845,
+          {
+            "N": [
+              894,
+              29975088.67
+            ],
+            "B": [
+              894,
+              17371934.67
+            ],
+            "U": [
+              894,
+              21168553.67
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

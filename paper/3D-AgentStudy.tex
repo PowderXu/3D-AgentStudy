@@ -1,0 +1,2113 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=1.02in,headheight=13pt,headsep=15pt,footskip=26pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath,microtype,booktabs,array,graphicx,xcolor,caption,fancyhdr}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{ochre}{HTML}{914619}
+\usepackage{titlesec}
+% Keep the figures' own transparency groups. Adding a second /Group breaks strict PDF readers.
+\makeatletter
+\ifdefined\Gread@transgrouptrue
+  \let\Gread@transgrouptrue\Gread@transgroupfalse
+\fi
+\makeatother
+\definecolor{navy}{HTML}{132942}
+\definecolor{pine}{HTML}{106254}
+\definecolor{slate}{HTML}{485D71}
+\usepackage[colorlinks,urlcolor=pine,citecolor=pine,linkcolor=pine,
+  pdfauthor={Fangze Xu},pdfkeywords={coding agents, 3D reconstruction, planning, feedback, RGB-D},
+  pdftitle={3D-AgentStudy: Planning and Feedback in Coding Agents for 3D Room Reconstruction},pdfsubject={Agent architecture, tool use and revision in nine RGB-D rooms}]{hyperref}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\itshape 3D-AgentStudy}
+\fancyhead[R]{\small\itshape Planning and Feedback in 3D Room Reconstruction}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\fancypagestyle{drafttitle}{%
+  \fancyhead{}
+  \renewcommand{\headrulewidth}{0pt}
+  \fancyfoot[L]{\small\itshape Draft / Not peer reviewed}}
+\titleformat{\section}{\large\bfseries}{\thesection}{0.65em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.65em}{}
+\titlespacing*{\section}{0pt}{12pt}{4pt}
+\titlespacing*{\subsection}{0pt}{8pt}{2pt}
+\captionsetup{font=small,labelfont=bf,justification=raggedright,singlelinecheck=false}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{1.5pt}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\renewcommand{\arraystretch}{1.18}
+\newcommand{\subtitleline}[1]{\noindent{\large\bfseries #1\par}\vspace{5pt}}
+\newcommand{\finding}[2]{\par\smallskip\noindent{\bfseries Finding #1.\enspace #2}\par\nobreak\noindent}
+\title{3D-AgentStudy: Planning and Feedback in Coding Agents\\for 3D Room Reconstruction}
+\author{Fangze Xu}
+\date{}
+\makeatletter
+\renewcommand{\maketitle}{%
+  \thispagestyle{drafttitle}
+  \enlargethispage{12pt}
+  \setlength{\intextsep}{6pt}
+  \vspace*{-34pt}
+  {\centering
+   {\fontsize{18}{21}\selectfont\bfseries\@title\par}
+   \vspace{8pt}
+   {\large\bfseries\@author\par}
+   Independent Researcher\par
+   \href{mailto:fzgundam98@gmail.com}{\texttt{fzgundam98@gmail.com}}\par}
+  \vspace{6pt}}
+\makeatother
+\renewenvironment{abstract}
+  {\par{\centering\bfseries Abstract\par}\vspace{2pt}\small
+   \leftskip=14pt\rightskip=14pt\noindent}
+  {\par}
+\begin{document}
+\maketitle
+\begin{abstract}
+When should a coding agent delegate planning or seek guidance on repairs? Using one model for RGB-D room reconstruction, we compare four workflows in three rooms and study planning and feedback in nine. A single editor produced movable parts in every room. With an object survey, on-demand tools and automatic fitting, drafts without a separate planner had 5.9\% lower mean LPIPS than Vanilla Agent at 1.7\% more model credits and 18.9\% more time. This comparison bundles several changes. With the survey fixed, advance planning supplied 52 candidate meshes versus 15 on demand, with no consistent gain in both depth and color. Given the same draft, reviewer guidance concentrated edits more strongly on flagged mesh nodes in 15 of 18 pairs. In those 15 pairs, guided repair yielded more regions with joint gains than autonomous repair once, tied seven times and trailed seven times. \textbf{Planning and guidance changed behavior more consistently than they improved reconstruction.} We recommend preserving editor autonomy and adding structure selectively.
+
+\end{abstract}
+\section{Introduction}
+Multimodal coding agents can inspect images, write scene programs and revise them after rendering~\cite{gpt4report,legoanything}. When one editor can perform all three functions, what does it gain from a separate planner or reviewer?
+
+LiteReality-Agent distributes object jobs, AHa-3D checks geometry during editing, and GAMES orders work by spatial dependency~\cite{lr,aha,games}. These designs combine two choices. What evidence and tools can the editor use? Who sets priorities for construction (\textbf{planning}) and revision (\textbf{feedback})? Comparing complete systems alone cannot separate the two.
+
+\textbf{3D-AgentStudy} examines these choices in RGB-D room reconstruction. We can trace a proposed mesh into the Blender program and check the result from unseen views. We first compare workflows. An intermediate configuration, the Unplanned draft, gives the editor a survey and tools while leaving decisions to it. We then hold that survey fixed for planning and each draft fixed for repair.
+
+\smallskip
+\noindent\textbf{RQ1.} What does a single coding agent achieve, and what do structured workflows add?\par
+\noindent\textbf{RQ2.} Before construction, what does an explicit plan add to on-demand tool use?\par
+\noindent\textbf{RQ3.} Given the same draft, what does a reviewer's guidance add to autonomous repair?\par\smallskip
+\noindent\textbf{Contribution.} We connect decisions to tool use, local repairs and held-out quality. We recommend preserving editor autonomy and adding structure where measured gains justify its costs.
+\begin{figure}[!h]
+\centering
+% Each row has one study name, with its source directly underneath.
+% The four columns denote functions, irrespective of implementation.
+\begin{tikzpicture}[x=1pt,y=-1pt,
+  every node/.style={font=\sffamily\fontsize{8.55}{10}\selectfont,text=navy,align=center,inner sep=0pt},
+  study/.style={anchor=west,font=\sffamily\bfseries\fontsize{9.3}{11}\selectfont},
+  source/.style={anchor=west,text=slate,font=\sffamily\fontsize{8.1}{9}\selectfont},
+  head/.style={font=\sffamily\bfseries\fontsize{9.2}{11}\selectfont},
+  arrow/.style={draw=pine,line width=.95pt,-{Stealth[length=3.5pt]}}
+]
+\node[study] at (1,6) {RQ1 workflow};
+\node[source] at (1,17) {Design source};
+\foreach \x/\titleword in {137/Perception,230/Planning,323/Construction,416/Feedback}{
+  \fill[navy,rounded corners=2pt] (\x-41,0) rectangle (\x+41,23);
+  \node[head,text=white] at (\x,11.5) {\titleword};
+  \foreach \y in {26,55,84} \fill[slate!6] (\x-41,\y) rectangle (\x+41,\y+27);
+  \fill[pine!9] (\x-41,113) rectangle (\x+41,140);
+}
+\draw[arrow] (178,11.5)--(189,11.5);
+\draw[arrow] (271,11.5)--(282,11.5);
+\draw[arrow] (364,8)--(375,8);
+\draw[arrow] (375,15)--(364,15);
+
+\node[study] at (1,34) {Vanilla Agent};
+\node[source] at (1,45) {Our baseline};
+\node at (137,39.5) {Editor inspects\\RGB-D views};
+\node at (230,39.5) {Editor selects\\tools and order};
+\node at (323,39.5) {Editor scripts\\the room};
+\node at (416,39.5) {Editor checks\\its own work};
+
+\node[study] at (1,63) {Object-wise};
+\node[source] at (1,74) {From LiteReality-Agent};
+\node at (137,68.5) {Estimate layout\\from RGB-D};
+\node at (230,68.5) {Assign jobs\\by object};
+\node at (323,68.5) {Build assets\\and assemble};
+\node at (416,68.5) {Check contacts\\and revise};
+
+\node[study] at (1,92) {3D feedback};
+\node[source] at (1,103) {From AHa-3D};
+\node at (137,97.5) {Use measured\\depth and poses};
+\node at (230,97.5) {Prioritize gaps\\in coverage};
+\node at (323,97.5) {Edit geometry,\\then appearance};
+\node at (416,97.5) {Recheck coverage\\during editing};
+
+\node[study,text=pine] at (1,121) {Planned + Guided};
+\node[source] at (1,132) {Our paired workflow};
+\node at (137,126.5) {Survey objects\\across views};
+\node at (230,126.5) {Planner suggests\\supports and tools};
+\node at (323,126.5) {Editor adapts\\or scripts assets};
+\node at (416,126.5) {Reviewer cites\\defects and views};
+
+\foreach \x in {230,416} \draw[arrow] (\x,140)--(\x,150);
+\node[study,text=pine] at (1,158) {Paired tests};
+\node[source] at (1,169) {Nine rooms};
+\foreach \x in {230,416} \fill[pine,rounded corners=2pt] (\x-132,150) rectangle (\x+41,178);
+\node[head,text=white] at (184.5,158) {RQ2\quad Planned vs.\ Unplanned};
+\node[text=white] at (184.5,169) {Same survey $\rightarrow$ two drafts};
+\node[head,text=white] at (370.5,158) {RQ3\quad Guided vs.\ Self};
+\node[text=white] at (370.5,169) {Same draft $\rightarrow$ two repairs};
+
+\draw[slate!45] (0,184)--(457,184);
+\node[study,text=ochre] at (1,194) {Outside RQ1};
+\node[anchor=west,text=slate] at (98,194) {\textbf{GAMES} adaptation\quad 3/3 rooms initialized after recovery, 0/3 completed appearance};
+\end{tikzpicture}
+\caption{Four shared functions in three rooms. Each workflow appears with its design source (Appendix~\ref{app:source-map}). Vanilla Agent and Planned + Guided also run in six further rooms. RQ2 and RQ3 vary decisions within our workflow.}
+\label{fig:architectures}
+\end{figure}
+
+\clearpage\setlength{\intextsep}{12pt plus 2pt minus 2pt}
+\section{From published architectures to shared functions}
+\textbf{Vanilla Agent.} SceneCraft and LEGO-Anything use visual feedback to revise scene programs~\cite{scenecraft,legoanything}. Coding studies find that added structure helps differently across tasks and models~\cite{lita,scaleagents,harnesseffects}. Our baseline assigns perception, planning, construction and feedback to one editor in one session. A function can also be implemented by a tool or a separate session.
+
+\textbf{Object-wise (adapted from LiteReality-Agent).} We retain per-object jobs, room assembly and verification~\cite{lr,code}. We infer a layout from RGB-D because our rooms lack RoomPlan scans. The scheduler commits to object jobs before assembly. RQ2 examines a related choice in our paired workflow, whether to prepare assets in advance or let the editor request them while coding.
+
+\textbf{3D feedback (adapted from AHa-3D).} We retain geometry checks during construction and subsequent appearance editing~\cite{aha}. We use measured depth and poses and omit GPU X-ray and view suggestions. Work on self-critique and scene evaluation~\cite{selfrefine,scenecritic} motivates RQ3. After construction, should the editor diagnose errors itself or receive a reviewer's findings and prioritized views?
+\par\textbf{GAMES adaptation (excluded).} GAMES orders refinement by support and attachment~\cite{games}. Our runs stopped before completing appearance. Appendix~\ref{app:source-map} separates the intended functions from the stages we completed.
+
+\section{Tracing decisions from the survey to the exported room}\label{sec:method}
+\textbf{Planned + Guided} uses separate sessions of the same model to plan, build, review and revise. The planner recommends supports and tools. The editor decides what enters the Blender program. RQ2 changes who plans and when assets are prepared. RQ3 changes the information it sees before revising the draft.
+
+\begin{figure}[!h]
+\centering
+\input{architecture.tex}
+\caption{Who chooses the geometry? In Planned + Guided the editor can reject every candidate. In Unplanned it can request meshes itself. Both use the same survey and fitting tools. Test views enter only after selection.}
+\label{fig:paired-workflow}
+\end{figure}
+
+\textbf{From evidence to code.} We link SAM 2.1 masks~\cite{sam} across views using measured depth and poses. In Planned, the planner reads this survey and the images. The system prepares TRELLIS.2 meshes~\cite{trellis} for up to three nominated objects with up to two crops each. In Unplanned, the editor can request one batch while coding. Both paths freeze the draft after fitting and collision checks.
+
+\textbf{Feedback after the draft.} A reviewer compares renders only with measured views. A fresh editor proposes one revision. Both paths use the review for selection. Only Guided receives it before editing. Planned repairs can also use meshes from screened Atlas views of occluded objects~\cite{atlas}. A revision must pass technical checks and strictly improve the review score to replace the draft (Appendix~\ref{app:mechanics}).
+
+\textbf{The woven chair in Honka.} The planner nominated chair 108 for TRELLIS.2. The editor used one of two meshes. During Guided repair it found one candidate inverted and the other tilted, then scripted the frame using view 12. The next review still flagged wide chair backs and incorrect angles. We return to this chair in Section~\ref{sec:heterogeneity}.
+\clearpage
+\section{Experimental setup}\label{sec:experimental}
+\subsection{What changes and what stays fixed}
+Given calibrated RGB-D views, the task is to write a room program with individually movable parts. We fix GPT-6.3 Astra~\cite{gpt63card}, the modeling view pool and 20 held-out poses per room. Tools, budgets and view selection can differ. We freeze exports before scoring. Agents never see test images or scores.
+
+\begin{table}[!h]
+\centering\small
+\caption{Nine rooms from three datasets. Each contributes 20 test views and four paired revision paths. For Replica we use RGB-D sequences rendered by the iMAP authors~\cite{imap} and distributed by NICE-SLAM~\cite{niceslam}.}\label{tab:sets}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llllr@{}}
+\toprule
+Set & ARKitScenes \cite{arkit} & MuSHRoom \cite{mushroom} & Replica \cite{replica} & Test views\\
+\midrule
+A & 42444953 (bathroom) & Honka & room1 & 60\\
+B & 47430023 & Coffee Room & room0 & 60\\
+C & 48018375, 41069021 & Olohuone & --- & 60\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{RQ1. Compare workflows.} Vanilla Agent and Planned + Guided cover nine rooms. Only three of six Object-wise attempts yielded measurable source rebuilds. These three rooms form set A for the four-way comparison. We chose B and C without that screen. We also compare Vanilla Agent with the Unplanned draft on all nine as a post hoc check before repair.
+
+\textbf{RQ2. Match the survey.} Both editors get the same inventory, masks, points and fitting tools. \emph{Unplanned} means no separate planner. The editor chooses supports and requests tools itself. Vanilla Agent lacks this survey and fitting stage. Only repairs of planned drafts can use Atlas candidates.
+
+\textbf{RQ3. Match the draft.} Each of the 18 drafts in RQ2 supplies two repairs with the same assets, ten image pairs, time limit and selection rule. Guided sees the critique and up to four cited pairs first. Self-Refinement (Self) diagnoses defects independently, starting with pairs 1, 4, 7 and 10. Both can inspect all ten. We added Unplanned + Guided retrospectively using archived drafts and reviews.
+
+\textbf{Repeats.} We rebuilt C from inputs and repeated both repairs on three planned drafts selected for large changes (Honka, Replica room0 and room1). Repeats stay paired with their room (Appendix~\ref{app:replication}).
+
+\begin{table}[!h]
+\centering\small
+\caption{RQ2 compares fitted drafts before repair. RQ3 compares columns within each row. Both paths pay for review and apply the same selection rule. Unplanned and Self identify separate decisions.}\label{tab:design}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule
+Construction & Guided revision & Autonomous revision\\
+\midrule
+Explicit plan & Planned + Guided (also in RQ1) & Planned + Self\\
+On demand & Unplanned + Guided & Unplanned + Self\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{Measuring behavior, quality and cost}
+
+\textbf{Rooms.} Each room has equal weight. Depth agreement $D$ averages the fraction of valid samples within 5\,cm of observed depth over views. Missing predictions count as misses. Chamfer distance (CD) averages the two directed mean nearest-neighbor distances between visible surface centroids in 2\,cm voxels. F1 uses 5\,cm. We apply no pose adjustment. We report luminance SSIM~\cite{ssim}, PSNR and LPIPS (SqueezeNet v0.1)~\cite{lpips}.
+
+\textbf{Instances and surfaces.} Four ARKitScenes rooms have independent 3D boxes. In all rooms, we match test pixels to survey regions. Within each region we average depth agreement $D_{\rm reg}$ and RGB mean squared error (MSE, 8-bit channels) over eligible views. A joint gain requires at least two percentage points (pp) higher $D_{\rm reg}$ and at least 5\% lower MSE relative to the reference. A joint loss reverses both criteria. These post hoc counts weight regions equally. Regions within rooms share a scene (Appendix~\ref{app:regions}).
+
+\textbf{Behavior.} We trace generated meshes by source file, count edits to flagged and unflagged nodes before selection and test independent movement of nodes and groups. Files, nodes and survey regions can map to different parts of an object.
+
+\textbf{Resources.} Recorded minutes exclude evaluation and queue time. We price fresh input, cached input and output at \$8, \$0.40 and \$40 per million tokens (25 model credits per dollar). Estimated USD adds \$2.24208 per instance hour and excludes Atlas, supervision and unmetered rebuilds. We compute contrasts before rounding (Appendix~\ref{app:records}).
+\clearpage
+\section{Results}\label{sec:results}
+\subsection{RQ1. What does a single coding agent achieve, and what do structured workflows add?}\label{sec:baseline}
+
+\textbf{One editor, nine rooms.} Vanilla Agent had no supplied inventory, automatic fitting stage or independent reviewer. It produced movable parts in every room. All 1,367 declared nodes and 990 groups passed move-and-restore tests. Seven exports replayed byte for byte. We scored the first export in Honka and 47430023. In Olohuone all 418 nodes passed the movement test, yet depth agreement was only 44.58\%.
+
+\begin{table}[!h]
+\centering\small
+\caption{Set A. Quality metrics average three rooms with 20 test poses each. Resources sum recorded stages. CD is in mm and PSNR in dB. Estimated USD excludes Atlas, supervision and unmetered source rebuilds. Bold marks the best recorded value in each column.}\label{tab:primary}\label{tab:arch-cost}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrr@{}}
+\toprule
+Workflow & $D$ (\%) $\uparrow$ & F1 $\uparrow$ & CD $\downarrow$ & SSIM $\uparrow$ & PSNR $\uparrow$ & LPIPS $\downarrow$ & Responses & Min. & USD\\
+\midrule
+Vanilla Agent & 66.50 & .797 & 38.16 & .660 & 12.27 & .3080 & \textbf{168} & \textbf{61.4} & \textbf{13.49}\\
+Object-wise & \textbf{68.79} & \textbf{.843} & 35.68 & .662 & 12.44 & .2801 & 3,578 & 292.3 & 237.78\\
+3D feedback & 64.45 & .774 & 38.99 & .652 & 11.75 & .3668 & 838 & 219.3 & 76.55\\
+Planned + Guided & 65.60 & .826 & \textbf{35.13} & \textbf{.682} & \textbf{14.44} & \textbf{.2566} & 262 & 163.5 & 28.40\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Comparison limits.} Scores apply to our adaptations. None of six Object-wise attempts passed native publication. We scored three source rebuilds, all of which failed the independent motion check. One 3D feedback room required offline recovery. All four workflows fell below 70\% depth agreement in the bathroom (Appendix~\ref{sec:operational}).
+
+\textbf{Room quality.} Object-wise led on depth agreement and F1. Planned + Guided led on CD and the three image metrics. Its CD lead over Object-wise depended on room1. One repeat review would restore the bathroom draft and reverse their LPIPS ranking (.2943 vs.\ .2801, Appendix~\ref{app:judge}).
+
+\textbf{What did the additional work buy?} Across nine rooms, Planned + Guided lowered mean LPIPS from .34737 to .32023 relative to Vanilla Agent. Mean CD barely changed (61.22 to 61.49\,mm). The workflow used more than twice the model credits and took 483.6 versus 172.4 minutes (Table~\ref{tab:combined}).
+\subsubsection{Where did the work go?}\label{sec:allocation}
+Vanilla Agent had the lowest estimated cost and took the least time in each room in A. Planned + Guided used 44\% and 25\% less recorded time than Object-wise and 3D feedback, respectively. Its estimated cost was 88\% and 63\% lower, subject to the exclusions in Table~\ref{tab:primary}.
+
+\begin{table}[!h]
+\centering\small
+\caption{Where each workflow spent most of its model budget in A. Shares compare the listed tasks with the entire workflow. Tasks can span several decisions in Figure~\ref{fig:architectures}. Appendix~\ref{app:attempts} separates model and instance costs.}\label{tab:roles}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+Workflow & Task & Responses & Model USD & Share of model cost\\
+\midrule
+Vanilla Agent & Single editor & 168 & 11.20 & 100.0\%\\
+Object-wise & Individual object jobs & 2,699 & 152.62 & 67.3\%\\
+3D feedback & Geometry editing & 490 & 47.89 & 70.1\%\\
+Planned + Guided & Construction and repair & 250 & 16.77 & 75.2\%\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+In A, planning and initial review together cost \$1.80 in Planned + Guided. The construction and repair work they directed consumed 75.2\% of model spending (Table~\ref{tab:roles}). Comparing only the cost of the planner and reviewer would miss changes in the work that follows.
+\par\smallskip\noindent\textbf{Why inspect individual objects?} A lower room LPIPS can reflect a large surface such as a wall. The next comparison asks whether the same workflows recover the depth and color of individual objects.
+\clearpage
+\subsubsection{Which errors are visible at object scale?}
+
+\textbf{Comparable surfaces.} Of 1,363 survey entries outside the room shell, 169 (12.4\%) have support in two modeling views and at least 25 valid depth pixels in each of at least three test views. They yield 1,288 region--view pairs. This selection favors visible objects in the shared inventory. It cannot detect objects the survey missed.
+
+\begin{table}[!h]
+\centering\small
+\caption{The same 77 regions in set A, averaged equally. Each metric first averages eligible views within a region. The last column gives the result of averaging regions within rooms and then weighting the three rooms equally.}\label{tab:object-primary}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Workflow & $D_{\rm reg}$ (\%) $\uparrow$ & RGB MSE $\downarrow$ & Room-weighted $D_{\rm reg}$ (\%)\\
+\midrule
+Vanilla Agent & 52.36 & 5,524 & 45.63\\
+Object-wise & 53.46 & 6,106 & 41.71\\
+3D feedback & \textbf{64.37} & 6,914 & \textbf{57.19}\\
+Planned + Guided & 56.52 & \textbf{3,616} & 50.39\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{figure}[!h]
+\centering
+% The underlines mark multiview scores, not errors at the displayed pixel.
+\begin{tikzpicture}[x=.39pt,y=-.39pt]
+\node[anchor=north west,inner sep=0] at (0,0) {\includegraphics[width=393.9pt]{objects-architectures.pdf}};
+\foreach \x/\y in {672/224,672/430,468/635}
+  \draw[pine,line width=1.25pt] (\x-27,\y)--(\x+27,\y);
+\foreach \x/\y in {945/224,335/430,945/635}
+  \draw[ochre,line width=1.25pt] (\x-26,\y)--(\x+26,\y);
+\end{tikzpicture}
+\caption{Selected examples. Underlines mark the \textcolor{pine}{highest depth agreement} and \textcolor{ochre}{lowest RGB MSE} across eligible views. The gray cushion illustrates the split. 3D feedback led on depth but had the largest color error.}\label{fig:object-primary}
+\end{figure}
+
+\textbf{Coverage.} In four annotated rooms, Planned + Guided matched 35 of 50 observable boxes at IoU .25 versus 27 for Vanilla Agent. Seven of the eight net gains came from 41069021. At .50 the counts were 28 and 23, or 15 each without that room (Appendix~\ref{app:regions}).
+
+\finding{1}{One editor built movable parts in every room, with gaps in coverage.} Planned + Guided improved both depth and color over Vanilla Agent in 72 of 169 regions and worsened both in 17. In A, 3D feedback led on regional depth and Planned + Guided on color. These metrics favored different workflows in 47 of their 77 pairwise comparisons, or 38 with both thresholds applied.
+
+\textbf{From Vanilla Agent to the Unplanned draft.} With a survey, on-demand tools and automatic fitting (Table~\ref{tab:combined}), mean LPIPS fell from .34737 to .32675 ($-5.9\%$). Model credits rose 1.7\% and time rose 18.9\%. LPIPS fell in five rooms and CD fell in six. Both fell in three. Omitting any one room preserved the mean LPIPS advantage. Replacing only the three Unplanned drafts in C with their rebuilds reversed the mean CD ranking (Appendix~\ref{app:bridge}). This comparison cannot separate the contributions of survey, tools and fitting. RQ2 holds them fixed.
+\clearpage
+\subsection{RQ2. Before construction, what does an explicit plan add to on-demand tool use?}\label{sec:decomposition}
+Does an explicit plan help once both editors have the same survey and fitting tools? We compare drafts before repair and follow their candidate meshes into the selected scenes.
+
+\textbf{Preparation.} The planner triggered TRELLIS.2 in all nine rooms. Editors requested it in three, where the two policies generated 16 and 15 meshes from observed crops. The other six rooms account for \textbf{36 of the 37} additional candidates.
+
+\begin{table}[!h]
+\centering\small
+\caption{Distinct TRELLIS.2 sources in nine rooms. Indented rows partition the first row by the unplanned editor's request. Counts include partial reuse and rolled-back drafts. The Atlas row counts meshes made from generated views.}\label{tab:adoption}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Branch and source & Generated & In draft & After Guided & After Self\\
+\midrule
+Planned, observed crops & 52 & 15 & 6 & 5\\
+\quad Request in unplanned branch (3 rooms) & 16 & 7 & 5 & 4\\
+\quad No request in unplanned branch (6 rooms) & \textbf{36} & 8 & \textbf{1} & 1\\
+\midrule
+Unplanned, observed crops & 15 & 6 & 6 & 6\\
+Planned, Atlas crops during repair & 17 & --- & 1 & 1\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Adoption.} Of the 36 extra candidates in rooms without requests, eight entered drafts and only one survived Guided selection, via rollback. The groups may differ in difficulty. After Guided selection each path retained six sources from observed crops. Planned also retained one Atlas mesh (Appendix~\ref{app:adoption}).
+
+
+
+\textbf{Following a plan without using a mesh.} All 101 uniquely mapped support declarations in A agreed with the plan. Even a discarded mesh could inform a scripted replacement (Appendix~\ref{app:plan-record}).
+
+\begin{table}[!h]
+\centering\small
+\caption{Nine first builds. Compare Vanilla Agent with the Unplanned draft for the change in available tools and evidence, then compare the two drafts for RQ2. Quality averages rooms. Totals count shared stages once per path and include rejected work. Credits measure model use. USD adds instance time and excludes Atlas.}\label{tab:combined}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+Construction & Revision & LPIPS $\downarrow$ & CD (mm) $\downarrow$ & $D$ (\%) $\uparrow$ & Minutes & Credits & Est.\ USD\\
+\midrule
+Vanilla Agent & In session & .34737 & 61.22 & 60.17 & 172.4 & 872.30 & 41.34\\
+Planned & Draft only & .34397 & 61.72 & 60.78 & 258.8 & 862.67 & 44.18\\
+Unplanned & Draft only & .32675 & 60.59 & 62.52 & 205.0 & 887.47 & 43.16\\
+\midrule
+Planned & Guided & .32023 & 61.49 & 60.94 & 483.6 & 1,807.02 & 90.35\\
+Planned & Self & .31955 & 61.58 & 61.09 & 472.2 & 1,848.82 & 91.60\\
+Unplanned & Guided & .30991 & 60.72 & 64.34 & 393.3 & 1,826.10 & 87.74\\
+Unplanned & Self & .31655 & 59.59 & 64.20 & 393.2 & 1,930.89 & 91.93\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Draft quality.} Planned and Unplanned matched 35 and 38 of 50 boxes at .25 IoU and 28 each at .50. Revisions preserved those matches. Planning raised mean regional depth agreement by 1.28~pp but lowered room agreement by 1.74~pp. Across 169 regions we counted 36 joint gains, 44 joint losses and 37 trade-offs relative to Unplanned. The mean absolute depth change was 10.47~pp.
+
+\textbf{Resources.} Unplanned was faster in all nine rooms (20.8\% overall). Credits rose in eight rooms and by 2.9\% overall. Including instance time, estimated draft cost fell from \$44.18 to \$43.16.
+\par\textbf{From drafting to repair.} Full Unplanned paths took 18.7\% less time with Guided and 16.7\% less with Self, using 1.1\% and 4.4\% more credits. These comparisons also change eligibility for Atlas during repair.
+\finding{2}{Advance planning supplied more candidates without a consistent joint gain.} Advance preparation saved model credits but took longer. The comparison includes asset scheduling. On rebuilding C, Unplanned was again faster with lower mean CD, while LPIPS rankings reversed in every room (Appendix~\ref{app:fresh}).
+\clearpage
+\subsection{RQ3. Given the same draft, what does a reviewer's guidance add to autonomous repair?}\label{sec:feedback}
+Whole paths can differ at drafting (Figure~\ref{fig:object-paths}). For each of the 18 drafts we therefore compare Guided and Self with access to the same assets. We count proposed edits first, then check the selected output. A rejected proposal counts as work and leaves the draft unchanged.
+
+\textbf{Proposed edits.} The targeting gap is the percentage of flagged nodes edited minus the percentage of unflagged nodes edited. We count a face-count change or a bounding-box shift over 1\,mm. Guided had a larger gap in eight of nine planned pairs (mean 37.5 vs.\ 22.0~pp) and seven of nine unplanned pairs (40.4 vs.\ 31.6~pp).
+
+\textbf{Selected outputs.} Seven Guided and six Self revisions replaced planned drafts, versus eight and nine on unplanned drafts. Including rollbacks, Guided and Self recorded 17 and 26 joint gains on planned drafts and 9 and 30 on unplanned drafts. The last two rows of Table~\ref{tab:balance} compare the selected outputs directly.
+
+\begin{table}[!h]
+\centering\small
+\caption{Each row compares 169 regions. Gain and loss require both changes to clear their thresholds (2~pp in depth and 5\% in MSE). Mixed means opposite directions above threshold. One means exactly one metric cleared its threshold. Neither means both changes fell short. The last column averages signed differences.}\label{tab:balance}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+Output & Reference & Joint gain & Joint loss & Mixed & One & Neither & $\Delta D_{\rm reg}$ (pp)\\
+\midrule
+Guided & Planned draft & 17 & 15 & 12 & 81 & 44 & $+0.05$\\
+Self & Planned draft & 26 & 6 & 13 & 62 & 62 & $+0.92$\\
+Guided & Unplanned draft & 9 & 4 & 12 & 86 & 58 & $+0.43$\\
+Self & Unplanned draft & 30 & 4 & 17 & 81 & 37 & $+3.66$\\
+\midrule
+Guided & Planned + Self & 7 & 16 & 14 & 77 & 55 & $-0.88$\\
+Guided & Unplanned + Self & 8 & 27 & 16 & 82 & 36 & $-3.23$\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Did the additional edits help?} Guided alone changed 197 flagged nodes on planned drafts. Of 138 in retained proposals, only 34 had enough test coverage. Ten improved jointly over the draft and two worsened. Five beat Self on both metrics, including four of the ten that improved over the draft. This subset cannot establish a success rate for all 197 (Appendix~\ref{sec:local}).
+
+\textbf{Recovery and preservation.} At an exploratory 50\% depth cutoff on unplanned drafts, Guided preserved all 113 qualifying regions and recovered one of 56 below it. Self recovered 12 and lost three. At 40\% and 60\%, Guided also lost regions (Appendix~\ref{app:region-checks}).
+
+\begin{figure}[!h]
+\centering
+\begin{tikzpicture}[x=1pt,y=-1pt,font=\sffamily\footnotesize,text=navy]
+\node[anchor=west,font=\sffamily\bfseries\footnotesize] at (0,0) {Frozen draft};
+\node[font=\sffamily\bfseries\footnotesize] at (157,0) {Targeting gap difference (pp)};
+\node[font=\sffamily\bfseries\footnotesize] at (340,0) {Room depth difference (pp)};
+\foreach \tick in {0,10,20,30}{
+  \draw[slate!24] ({82+5*\tick},9)--({82+5*\tick},49);
+  \node[text=slate] at ({82+5*\tick},56) {\tick};}
+\foreach \tick in {-3,-2,-1,0,1,2,3}{
+  \draw[slate!24] ({340+24*\tick},9)--({340+24*\tick},49);
+  \node[text=slate] at ({340+24*\tick},56) {$\tick$};}
+\draw[slate!80] (340,9)--(340,49);
+\foreach \room/\y/\a/\b/\c/\d in {Honka/15/19.6/11.5/0.157/-0.669,room0/29/25.5/17.7/-2.854/1.726,room1/43/3.6/1.8/0.735/-0.739}{
+  \node[anchor=west] at (0,\y) {\room};
+  \foreach \u/\v in {{82+5*\a}/{82+5*\b},{340+24*\c}/{340+24*\d}}{
+    \draw[slate!70,line width=1pt] ({\u},\y)--({\v},\y);
+    \fill[ochre] ({\u},\y) circle[radius=2.6pt];
+    \fill[pine] ({\v-2.4},{\y-2.4}) rectangle ({\v+2.4},{\y+2.4});}}
+\end{tikzpicture}
+\caption{Guided minus Self on three frozen planned drafts. \textcolor{ochre}{\textbf{Circles}} mark first edits and \textcolor{pine}{\textbf{squares}} repeat edits. Positive values indicate a larger targeting gap (left) or higher depth agreement (right) for Guided.}\label{fig:repeat}
+\end{figure}
+
+\textbf{Did stronger targeting translate into more gains?} In the 15 pairs where Guided focused more on flagged nodes, it led on joint gains \textbf{once} (planned 41069021), tied seven times at zero and trailed seven times. Self led in the other three pairs (Table~\ref{tab:room-joint}). The unit here is a draft pair.
+
+\textbf{Cost of guidance.} Guided saved 41.8 model credits on planned drafts and 104.8 on unplanned drafts relative to Self. It took 11.4 and 0.16 more minutes, respectively. Both paid for review (Table~\ref{tab:repair-work}).
+
+\textbf{Repeatability.} On three planned drafts selected for large changes, Guided kept its targeting advantage, but room depth and CD rankings reversed in each case (Figure~\ref{fig:repeat} and Table~\ref{tab:frozen-pairs}). Across 97 regions, mean absolute depth differences were 4.23~pp between runs of the same policy and 4.21~pp between policies. Two runs per policy cannot establish equivalence.
+\clearpage
+\subsubsection{When do image and geometry scores favor different revisions?}\label{sec:heterogeneity}
+Lower LPIPS and CD favor a repair, as does higher $D$. We check whether the ranking depends on the draft.
+
+\begin{table}[!h]
+\centering\small
+\caption{Guided minus Self on first builds. The interaction is the planned gap minus the unplanned gap, averaged over nine rooms. The range shows the interaction after omitting each room in turn. Differences use unrounded scores.}\label{tab:interaction}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Metric & Planned & Unplanned & Interaction & Leave-one-room-out range\\
+\midrule
+LPIPS & $+.00067$ & $-.00664$ & $+.00731$ & $[+.00337,+.01086]$\\
+CD (mm) & $-0.082$ & $+1.128$ & $-1.210$ & $[-1.648,-0.296]$\\
+$D$ (pp) & $-0.155$ & $+0.137$ & $-0.292$ & $[-0.586,+0.447]$\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Appearance and geometry.} On unplanned drafts (Table~\ref{tab:ug}), Guided lowered LPIPS in seven rooms and raised CD in seven. Six showed both. Omitting 48018375 reduced the CD gap from 1.13 to 0.23\,mm. The mean $D$ gap was $+0.137$~pp. LPIPS and CD interactions kept their signs under single-room omissions. In C, the LPIPS interaction reversed on rebuild and the CD interaction shrank from $-2.06$ to $-0.09$\,mm (Appendix~\ref{app:replace}). These comparisons are exploratory.
+
+\begin{figure}[!h]
+\centering
+\begingroup
+\sffamily\footnotesize\color{navy}
+\setlength{\tabcolsep}{1.5pt}
+\renewcommand{\arraystretch}{1.06}
+% Crop the invalid lower border of the reference at pose 1117 identically in all four panels.
+\newcommand{\photocell}[2]{\includegraphics[width=84pt,trim=0 #2 0 0,clip]{#1.png}}
+\newcommand{\repairrow}[7]{%
+  \multicolumn{4}{@{}l@{}}{\textbf{#1}\hspace{8pt}\textcolor{slate}{#2}}\\[1.5pt]
+  \photocell{#3-R}{#4}&\photocell{#3-P}{#4}&\photocell{#3-S}{#4}&\photocell{#3-G}{#4}\\[-1pt]
+  Depth / RGB MSE & #5 & #6 & #7\\[4pt]}
+\begin{tabular}{@{}cccc@{}}
+\textbf{Reference} & \textbf{Planned draft} & \textbf{Planned + Self} & \textbf{Planned + Guided}\\
+\midrule
+\repairrow{A\quad Striped throw}{room1 \quad frame 1117 \quad 14 views}{throw-1117}{92bp}{71.7\% / 8,149}{52.9\% / 1,143}{\textbf{79.1\% / 857}}
+\repairrow{B\quad Charcoal cushion}{room0 \quad frame 1149 \quad 17 views}{charcoal-1149}{0bp}{74.5\% / 7,581}{\textbf{73.7\% / 7,747}}{35.6\% / 13,504}
+\repairrow{C\quad Embroidered cushion}{room1 \quad frame 1086 \quad 17 views}{embroidered-1086}{0bp}{17.7\% / 4,758}{26.0\% / \textbf{850}}{\textbf{59.3\%} / 2,206}
+\end{tabular}
+\endgroup
+\caption{Two repairs of each Replica draft. Bold marks the better repair by multiview depth agreement or color error. Guided led on both in A, Self in B. The metrics split in C. We chose examples after scoring. Appendix~\ref{app:views} shows another view of A with the opposite color ranking.}\label{fig:object-repair}
+\end{figure}
+
+\textbf{On repeat.} In the Honka chair region (Section~\ref{sec:method}), both repairs first raised depth agreement by about six points. RGB error rose 29.6\% with Guided and fell 16.3\% with Self. Both reduced it on repeat (Appendix~\ref{app:frozen}). Guided took the cushion from 74.5\% depth agreement to 35.6\% and 75.5\% in two runs. Its lead on the throw changed from $+26.2$ to $-5.2$~pp while RGB error remained lower.
+
+\finding{3}{Guidance redirected edits more reliably than it improved reconstruction.} Self yielded more joint gains on both draft types. Guided saved model credits and often improved LPIPS at the expense of CD on unplanned drafts. Both policies kept the reviewer for selection.
+\clearpage
+\section{When is a separate role worth the cost?}
+\subsection{Separate the evidence an editor receives from the decisions it makes}
+Planned + Guided improved depth and color over Vanilla Agent in 72 regions. Yet planning and guidance each showed mixed results in the paired comparisons. These findings address different decisions (Table~\ref{tab:interpret}).
+
+Vanilla Agent must identify objects from the input views. The Unplanned editor already has an inventory and fitting tools and can request a mesh while coding. Its mean LPIPS was lower even before repair. This observation motivates testing how much direction the editor needs once those capabilities are available.
+
+\begin{table}[!h]
+\centering\small
+\caption{What the comparisons can establish. RQ1 motivates the two more controlled comparisons. Each successive question holds more of the starting scene fixed.}\label{tab:interpret}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{.205\linewidth}>{\raggedright\arraybackslash}p{.342\linewidth}>{\raggedright\arraybackslash}p{.382\linewidth}@{}}
+\toprule
+Decision & Evidence & Limit on attribution\\
+\midrule
+RQ1. Compare workflows & A single editor produced movable parts in all nine rooms but missed annotated objects. & Only three selected rooms supported all four workflows. Tools and budgets differed across workflows.\\[3pt]
+Post hoc. Compare with Vanilla Agent & Unplanned drafts had lower mean LPIPS at similar model cost. & The survey, tool access and fitting changed together. Drafts also took more time.\\[3pt]
+RQ2. Delegate planning & More meshes entered drafts. The two paths retained equal numbers of observed sources after Guided repair. & Advance planning included asset preparation. An unused mesh could still inform code.\\[3pt]
+RQ3. Direct repair & Guidance redirected edits. Self yielded more joint gains. & Guidance changed both the critique and initial view order. Both paths used review for acceptance.\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{Preserve editor autonomy and introduce structure selectively}
+\textbf{Check what the editor misses.} A movement test can certify every declared part while overlooking an absent chair. In four annotated rooms, neither repair policy added a matched box on first builds. If missing objects are the main concern, check coverage at drafting before allocating more time to repair.
+
+\textbf{Measure the work a planner creates.} In nine rooms, on-demand requests saved 53.8 minutes at a cost of 24.8 extra model credits. Choose a schedule according to the tighter resource constraint and track which candidates enter the code.
+
+\textbf{Decide what counts as a successful repair.} On six unplanned drafts, Guided reduced LPIPS while increasing CD. When physical fit matters, examine geometry alongside appearance. Use separate criteria for guiding an edit and for accepting it.
+
+\subsection{Scope of the recommendation}
+We studied one model in nine rooms. The four-way comparison covers three retrospectively selected rooms with unequal budgets and two adaptations. Only planned repairs could use Atlas. Unplanned + Guided was retrospective. Only three rooms had independent rebuilds. The design does not test whether newer models need less structure.
+
+Regions share a room program and exclude many objects. The regional depth gap between Unplanned + Self and Planned + Guided changed from $+2.33$ to $-1.06$~pp with equal room weights. The same model edited and reviewed scenes in separate sessions. Repeated reviews cover A only. We have no human ratings.
+
+\section{Conclusion}
+A single editor produced movable parts in all nine rooms. With a survey, fitting and on-demand tools, the same model achieved lower mean LPIPS at similar model cost but with more time. Once the editors shared a survey and fitting tools, advance planning expanded the candidate pool and guidance redirected repairs. Neither consistently improved both depth and color. We recommend preserving editor autonomy, measuring the errors that remain and adding a role when observed improvements in quality, time or model use justify its costs. We have yet to test a policy that chooses roles automatically.
+\clearpage
+\fancyhead[R]{\small\itshape References}
+\pdfbookmark[1]{References}{refs}
+\begingroup
+\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{1.35pt}
+\setlength{\parsep}{0pt}
+\bibitem{legoanything} X. Li et al. \href{https://arxiv.org/abs/2609.36380}{LEGO-Anything: Coding Agents for 3D Scene Reconstruction}. arXiv:2609.36380, 2026.
+\bibitem{lita} H. Dai et al. \href{https://arxiv.org/abs/2509.25873}{Lita: Light Agent Uncovers the Agentic Coding Capabilities of LLMs}. arXiv:2509.25873, 2025.
+\bibitem{harnesseffects} H. Hu et al. \href{https://arxiv.org/abs/2609.32459}{Beyond the Model: Demystifying Harness Effects in Software Engineering Agents}. arXiv:2609.32459, 2026.
+\bibitem{gpt63card} OpenAI. \href{https://deploymentsafety.openai.com/gpt-6-3-astra}{GPT-6.3 Astra System Card}. System card, 2026.
+\bibitem{gpt4report} OpenAI. \href{https://arxiv.org/abs/2303.08774}{GPT-4 Technical Report}. arXiv:2303.08774, 2023.
+\bibitem{scaleagents} Y. Kim et al. \href{https://arxiv.org/abs/2512.08296}{Towards a Science of Scaling Agent Systems}. arXiv:2512.08296, 2025.
+\bibitem{scenecraft} Z. Hu et al. \href{https://proceedings.mlr.press/v235/hu24g.html}{SceneCraft: An LLM Agent for Synthesizing 3D Scenes as Blender Code}. ICML, 2024.
+\bibitem{lr} Z. Huang et al. \href{https://arxiv.org/abs/2610.01863}{LiteReality-Agent: An Agentic System for Interactable 3D Indoor Scene Reconstruction}. arXiv:2610.01863, 2026.
+\bibitem{aha} C. Xu, S. Bian and J. Gao. \href{https://arxiv.org/abs/2612.15487}{AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim}. arXiv:2612.15487, 2026.
+\bibitem{games} L. Lv et al. \href{https://arxiv.org/abs/2612.23639}{GAMES: Hierarchical Graph-Guided Agentic Modeling for Editable Scenes from Multi-View RGB Images}. arXiv:2612.23639, 2026.
+\bibitem{selfrefine} A. Madaan et al. \href{https://proceedings.neurips.cc/paper_files/paper/2023/hash/91edff07232fb1b55a505a9e9f6c0ff3-Abstract-Conference.html}{Self-Refine: Iterative Refinement with Self-Feedback}. Advances in Neural Information Processing Systems 36, 2023.
+\bibitem{scenecritic} K. Sengupta et al. \href{https://arxiv.org/abs/2604.13035}{SceneCritic: A Symbolic Evaluator for 3D Indoor Scene Synthesis}. arXiv:2604.13035, 2026.
+\bibitem{code} LiteReality. \href{https://github.com/LiteReality/LiteReality-Agent}{LiteReality-Agent source repository}. We adapted revision \texttt{28ffe1f}.
+\bibitem{sam} N. Ravi et al. \href{https://arxiv.org/abs/2408.00714}{SAM 2: Segment Anything in Images and Videos}. arXiv:2408.00714, 2024.
+\bibitem{trellis} J. Xiang et al. \href{https://arxiv.org/abs/2512.14692}{Native and Compact Structured Latents for 3D Generation}. arXiv:2512.14692, 2025.
+\bibitem{atlas} World Labs. \href{https://docs.atlas.worldlabs.ai/atlas-generate}{Atlas posed RGB-D generation}. Developer documentation.
+\bibitem{arkit} G. Baruch et al. \href{https://arxiv.org/abs/2111.08897}{ARKitScenes: A Diverse Real-World Dataset for 3D Indoor Scene Understanding Using Mobile RGB-D Data}. arXiv:2111.08897, 2021.
+\bibitem{mushroom} X. Ren et al. \href{https://xuqianren.github.io/publications/MuSHRoom/}{MuSHRoom: Multi-Sensor Hybrid Room Dataset for Joint 3D Reconstruction and Novel View Synthesis}. WACV, 2024.
+\bibitem{replica} J. Straub et al. \href{https://arxiv.org/abs/1906.05797}{The Replica Dataset: A Digital Replica of Indoor Spaces}. arXiv:1906.05797, 2019.
+\bibitem{ssim} Z. Wang, A. C. Bovik, H. R. Sheikh and E. P. Simoncelli. \href{https://ece.uwaterloo.ca/~z70wang/research/ssim/}{Image Quality Assessment: From Error Visibility to Structural Similarity}. IEEE Transactions on Image Processing, 2004.
+\bibitem{lpips} R. Zhang et al. \href{https://arxiv.org/abs/1801.03924}{The Unreasonable Effectiveness of Deep Features as a Perceptual Metric}. CVPR, 2018.
+\bibitem{fire} H. Xia et al. \href{https://xiahongchi.github.io/Fire3D/}{FIRE3D: Feed-forward Interactive 3D Scene Reconstruction Within A Minute}. Project and implementation.
+\bibitem{imap} E. Sucar, S. Liu, J. Ortiz and A. J. Davison. \href{https://openaccess.thecvf.com/content/ICCV2021/papers/Sucar_iMAP_Implicit_Mapping_and_Positioning_in_Real-Time_ICCV_2021_paper.pdf}{iMAP: Implicit Mapping and Positioning in Real-Time}. ICCV, 2021.
+\bibitem{niceslam} Z. Zhu et al. \href{https://openaccess.thecvf.com/content/CVPR2022/papers/Zhu_NICE-SLAM_Neural_Implicit_Scalable_Encoding_for_SLAM_CVPR_2022_paper.pdf}{NICE-SLAM: Neural Implicit Scalable Encoding for SLAM}. CVPR, 2022.
+\end{thebibliography}
+\medskip
+\noindent\textbf{Reference images and data credits}\par
+\noindent The figures pair reference images with renders of the reconstructed rooms. We rotated, resized or cropped reference images for comparison and added labels and measurement overlays where indicated.\par
+\noindent\textbf{ARKitScenes.} Reference images from Apple Inc.~\cite{arkit}, under the \href{https://github.com/apple-aiml-research/ARKitScenes/blob/main/LICENSE}{ARKitScenes license}.\par
+\noindent\textbf{MuSHRoom.} Xuqian Ren, \href{https://doi.org/10.5281/zenodo.10230733}{\emph{iPhone dataset (Basic Data)}, v3}~\cite{mushroom}, Zenodo, 2023. The source images are licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.\par
+\noindent\textbf{Replica.} For room0 and room1 we use the iMAP renderings~\cite{imap} distributed through \href{https://github.com/cvg/nice-slam#replica-1}{NICE-SLAM}~\cite{niceslam}. The \href{https://github.com/facebookresearch/Replica-Dataset/blob/main/LICENSE}{Replica Dataset Research Terms} apply to the underlying scenes~\cite{replica}.
+\endgroup
+\clearpage
+\appendix
+\setcounter{table}{0}
+\setcounter{figure}{0}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\theHtable}{supp.\arabic{table}}
+\renewcommand{\theHfigure}{supp.\arabic{figure}}
+\fancyhead[R]{\small\itshape\hyperref[supp:map]{Supplementary material}}
+\titlespacing*{\subsubsection}{0pt}{7pt}{2pt}
+\pdfbookmark[1]{Guide to the supplementary material}{suppguide}
+\phantomsection\label{supp:map}
+\subtitleline{From agent decisions to measured outcomes}
+\noindent RQ1 compares complete workflows and examines the Unplanned draft before repair. RQ2 holds the survey fixed to study planning. RQ3 holds each draft fixed to study guidance. Mesh sources, edited nodes and visible regions measure different outcomes.\par\smallskip
+\begingroup
+\small
+\renewcommand{\arraystretch}{1.16}
+\newcommand{\guideentry}[2]{\hyperref[#1]{#2} & \ref{#1} & \pageref{#1}\\}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Question and evidence & Appendix & Page\\
+\midrule
+\multicolumn{3}{@{}l}{\textbf{RQ1. What does a single coding agent achieve, and what do structured workflows add?}}\\
+\guideentry{app:whole}{One editor and three structured workflows at the same test poses}
+\guideentry{app:regions}{Shared surfaces and independently annotated boxes}
+\guideentry{app:source-map}{Shared functions, source designs, adaptations and the excluded GAMES attempt}
+\guideentry{app:workflows}{Object-wise (LiteReality-Agent) and the common evaluation protocol}
+\guideentry{app:decision-map}{3D feedback (AHa-3D) and the cost of geometry and appearance}
+\guideentry{app:feedforward}{Supplementary feed-forward reference outside the agent comparison}
+\guideentry{sec:operational}{Failed attempts, movement checks and offline recovery}
+\guideentry{app:attempts}{Model and machine costs, including records of failed attempts}
+\guideentry{app:records}{Stage costs and quality in set A}
+\guideentry{app:bridge}{Vanilla Agent versus the Unplanned draft in each room and under alternative builds}
+\midrule
+\multicolumn{3}{@{}l}{\textbf{RQ2. Before construction, what does an explicit plan add to on-demand tool use?}}\\
+\guideentry{app:plan-record}{Matched construction inputs, tool requests and costs in A}
+\guideentry{app:mechanics}{How candidates are ranked, fitted and checked}
+\guideentry{sec:plans}{Plans and the room editor's choices for individual objects}
+\guideentry{app:adoption}{Candidate meshes, verified use and the effect of rolling back edits}
+\guideentry{app:levels}{Draft quality by object type, size and visibility}
+\midrule
+\multicolumn{3}{@{}l}{\textbf{RQ3. Given the same draft, what does a reviewer's guidance add to autonomous repair?}}\\
+\guideentry{sec:review}{Who sees the review and how the feedback loop ends}
+\guideentry{app:repair-record}{What Guided and Self share and what each costs in A}
+\guideentry{sec:extension}{Which nodes editors targeted before selection}
+\guideentry{sec:transfer}{What survived selection and what rejected work cost}
+\guideentry{app:unplanned}{On-demand drafts with autonomous revision and their archived inputs}
+\guideentry{app:spill}{Differences inside and outside the target mask}
+\guideentry{app:local}{Projected mesh nodes and visibility criteria}
+\guideentry{sec:local}{Which of 34 visible nodes edited only by Guided also improved over Self}
+\guideentry{app:region-checks}{Fixed regions, weighting, thresholds and cost per recovery}
+\midrule
+\multicolumn{3}{@{}l}{\textbf{How robust is the gap between agent behavior and reconstruction quality?}}\\
+\guideentry{app:replication}{Completing the four paths in the same nine rooms}
+\guideentry{app:room-recovery}{Proposal targeting and selected gains, losses and recoveries by room}
+\guideentry{app:frozen}{Targeting and quality on repeat repairs, including the Honka chair}
+\guideentry{app:fresh}{Repeat construction from a fresh survey of the same inputs}
+\guideentry{app:replace}{Recompute nine-room contrasts with repeat builds in C}
+\guideentry{app:checklist}{Incremental costs, data integrity and numerical reproduction}
+\guideentry{app:views}{When a single view reverses the multiview ranking}
+\guideentry{sec:robust}{Sensitivity to room and dataset choice}
+\guideentry{sec:ablations}{Additional controls on repair tools and editor context}
+\guideentry{app:targets}{Edit definitions and residual defects in set A}
+\guideentry{app:judge}{Repeated reviews of the same scenes in set A}
+\guideentry{app:judge-mean}{Averaging review scores over valid pairs}
+\bottomrule
+\end{tabular*}
+\endgroup
+
+\smallskip
+\noindent\textbf{Room sets.} Table~\ref{tab:sets} lists the rooms. Appendix~\ref{app:extension} covers eligibility, replay and costs in sets B and C. Appendix~\ref{app:replication} documents the added Guided branch.
+\par\noindent\textbf{Units.} Nine rooms supply 18 drafts and 36 proposals. Each path is evaluated on 169 regions.
+\clearpage
+\section{RQ1. One agent and three structured workflows}\label{app:whole}
+A successful movement test establishes control over a declared part. A missing part never enters that test. We therefore compare aligned renders and check which independently annotated objects the workflows recovered (Appendix~\ref{app:regions}).
+
+\begin{figure}[!h]
+\centering
+\includegraphics[width=\linewidth]{room-examples.pdf}
+\caption{One held-out pose per room in set A. Rows show ARKitScenes 42444953 (camera 2129), MuSHRoom Honka (65) and Replica room1 (991). Each row uses the middle of three previously selected display cameras. All methods share that pose.}
+\label{fig:examples}
+\end{figure}
+
+In the bathroom (Figure~\ref{fig:examples}), all four workflows place a toilet near the rear wall, yet its position in the frame varies. The Planned + Guided result omits much of the radiator visible on the right. In Honka, the window covering and the wall behind the screen help distinguish the four renders. The 3D feedback result shows a similar bed and window layout in room1, but its bright window and striped bedding differ from the reference.
+
+\begin{table}[!h]
+\centering\small
+\caption{Independent movement in the selected Planned + Guided exports. Each count reports successful move-and-restore tests over declared items. Gap is the largest measured separation at a declared support.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Room & Mesh nodes & Groups & Measurable supports & Gap (mm)\\
+\midrule
+42444953 & 73/73 & 20/20 & 6/6 & 1.673\\
+Honka & 193/193 & 88/88 & 82/83 & 3.000\\
+room1 & 68/68 & 28/28 & 14/14 & 0.000\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+All 334 mesh nodes and 136 declared groups could move independently and return to their initial poses. One Honka support could not be measured. A movable group can still contain incomplete geometry, and contact diagnostics depend on the declared support graph.
+\clearpage
+\section{Matching surfaces across workflows and checking object coverage}\label{app:regions}
+For RQ1 we need surfaces we can find across different scene graphs. RQ2 and RQ3 reuse those surfaces to follow a draft through revision. We fix the regions from measured views before comparing outputs. The independent boxes provide a separate check on which objects were recovered.
+
+\textbf{Scope.} We used frozen scenes, camera splits, first-hit arrays, RGB renders and sensor depths. The original series comprised six paths per room and six additional outputs from the other two workflows in A. We applied the same fixed regions to the nine later Guided revisions of unplanned drafts and the repeats. Rollbacks reuse draft geometry. Each output was selected before its own test scores were computed. The later branch and repeat samples were chosen after the first analysis.
+
+\subsection{Building the reference regions}
+
+\textbf{Inputs.} The modeling survey has 1,487 entries including 124 shell elements. We verify that both draft branches share its observations. For each usable mask we back-project the modeling depth to a point set in the common metric frame. We retain shell points as competitors in the association step. The survey is independent of the generated meshes but is an input to both draft branches. It can favor its inventory conventions and gives no coverage estimate for objects it missed.
+
+\textbf{Association.} For a held-out point $p$ with sensor confidence at least 2 and depth in $(0.1,5)$ metres, let $d_{jf}(p)$ be its nearest distance to the modeling points for entry $j$ in input view $f$. Set $d_j(p)=\min_f d_{jf}(p)$ and let $j^*$ minimize $d_j$. We assign $p$ to $j^*$ only when
+\[
+ d_{j^*}(p)\leq 3\,\mathrm{cm},\qquad
+ \min_{j\ne j^*} d_j(p)> d_{j^*}(p)+5\,\mathrm{mm},\qquad
+ \#\{ f:d_{j^*f}(p)\leq 6\,\mathrm{cm}\}\geq2 .
+\]
+We discard shell assignments. The first two tests alone yield 214 non-shell regions with at least 25 depth pixels in at least three test views. Requiring support from a second modeling view leaves 169. A single-view mask for a drinking vessel, for example, had associated a brown background surface with the vessel. The additional filter excludes this case but cannot guarantee semantic accuracy.
+
+\textbf{Pooling.} For each eligible camera we compute depth agreement on the reference rays and RGB MSE over the associated high-resolution pixels in the valid image rectangle, using the nearest depth sample. MSE averages squared differences over the three 8-bit channels. We average each metric across a region's eligible views before calculating changes. Each pixel belongs to at most one reference region. An occluding surface can still change the score. We use first-hit mesh names for inspection only.
+
+\subsection{Independent instance annotations}
+An ARKitScenes box qualifies if at least two modeling frames each supply 64 or more samples inside it with a 2\,cm tolerance. At each intersection-over-union (IoU) threshold, a one-to-one assignment maximizes the number of matches, then total IoU. It ignores class labels. Annotation and survey IDs differ.
+
+\begin{table}[!h]
+\centering\small
+\caption{Matched boxes on first builds at IoU .25 / .50. Both selected revisions preserved their draft's matched annotation IDs at each threshold. Appendix~\ref{app:fresh} reports the rebuilds.}\label{tab:boxes-nine}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+ARKitScenes & Observable & Vanilla Agent & Planned and both edits & Unplanned and both edits\\
+\midrule
+42444953 & 3 & 2 / 1 & 2 / 1 & 2 / 1\\
+47430023 & 15 & 9 / 8 & 9 / 8 & 10 / 8\\
+48018375 & 14 & 8 / 6 & 9 / 6 & 10 / 6\\
+41069021 & 18 & 8 / 8 & 15 / 13 & 16 / 13\\
+\midrule
+Total & 50 & 27 / 23 & 35 / 28 & 38 / 28\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+At .25, Vanilla Agent, planned and unplanned drafts matched 8, 14 and 16 of 20 cabinets. Each matched all six tables, all four sofas and five of eight chairs. At .50 the cabinet counts fell to 6, 10 and 10. Mesh granularity can prevent a match even when the visible surface is plausible.
+\clearpage
+\section{Which functions did we retain from the published designs?}\label{app:source-map}
+We use the same four functions as Figure~\ref{fig:architectures} for each source and its adaptation. A function describes a job, such as choosing the next object. Its inputs, tools and implementation can differ. The study names in bold identify the workflows in the results. \textbf{Vanilla Agent} and \textbf{Planned + Guided} are our own configurations (Section~\ref{sec:method}).
+\par\medskip
+\begingroup
+\small
+\renewcommand{\arraystretch}{1.22}
+\newcommand{\functionrow}[3]{\textbf{#1} & #2 & #3\\}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{.153\linewidth}>{\raggedright\arraybackslash}p{.382\linewidth}>{\raggedright\arraybackslash}p{.402\linewidth}@{}}
+\toprule
+\textbf{Function} & \textbf{Authors' design} & \textbf{Our implementation}\\
+\midrule
+\multicolumn{3}{@{}l}{\color{pine}\sffamily\bfseries Object-wise\quad /\quad Adapted from LiteReality-Agent~\cite{lr,code}}\\
+\functionrow{Perception}{Read a RoomPlan layout and scan observations.}{Estimate a compatible layout from calibrated RGB-D views.}
+\functionrow{Planning}{Separate the room into object jobs before assembly.}{Retain the scheduler and job sequence. Route model decisions to the shared model.}
+\functionrow{Construction}{Reconstruct individual assets and assemble an editable room.}{Retain per-object reconstruction, including TRELLIS.2, and room assembly.}
+\functionrow{Feedback}{Inspect the room, correct layout errors and check support and collisions.}{Retain the checks and serialize costly validation. Score source rebuilds after publication failures.}
+\midrule
+\multicolumn{3}{@{}l}{\color{pine}\sffamily\bfseries 3D feedback\quad /\quad Adapted from AHa-3D~\cite{aha}}\\
+\functionrow{Perception}{Estimate depth and camera poses with Pi3X.}{Use measured depth and poses to construct the reference geometry.}
+\functionrow{Planning}{Use geometric discrepancies to prioritize objects and propose views.}{One geometry worker chooses gaps from coverage evidence without the view suggestion tool.}
+\functionrow{Construction}{Edit a scene program in geometry and appearance stages.}{Retain the shell, geometry and appearance stages. One scene required offline recovery.}
+\functionrow{Feedback}{Inspect 3D discrepancies with tools including X-ray overlays.}{Retain coverage checks during editing. Use CPU previews and omit GPU X-ray.}
+\midrule
+\multicolumn{3}{@{}l}{\color{ochre}\sffamily\bfseries GAMES adaptation\quad /\quad Excluded from RQ1~\cite{games}}\\
+\functionrow{Perception}{Estimate scene geometry from posed images with Pi3X.}{Supply the archived Pi3X predictions for the same modeling frames.}
+\functionrow{Planning}{Order refinement by support and attachment relations.}{Run the graph parser. Recovery included layout retries and an unresolved support chain.}
+\functionrow{Construction}{Initialize assets and refine the room in hierarchy order.}{All three rooms reached initialization after recovery. Refinement remained incomplete.}
+\functionrow{Feedback}{Check geometry and contacts, then refine materials and lighting.}{We obtained intermediate checks. No room completed the native appearance stage.}
+\bottomrule
+\end{tabular*}
+\endgroup
+\par\medskip
+\noindent\textbf{Why the outputs differ in eligibility.} Object-wise reached room editing and left source from which we could rebuild each scored room. Our GAMES adaptation (revision \texttt{384c299b}) yielded earlier checkpoints. In the first window, 42444953 failed the wall layout check, Honka lacked a complete support chain for a vase, and room1 timed out during background editing. After recovery, room1 retained a background update, 42444953 had a separate offline rebuild and Honka retained the initialization. We exclude these partial outputs and their costs. This records failures under our protocol, with no inference about the source method's reliability.
+\par\smallskip
+\noindent\textbf{Connection to the paired tests.} RQ2 compares advance planning and asset preparation with the editor's own on-demand choices. RQ3 varies whether a separate diagnosis guides repair. These tests examine two decisions in our paired workflow. They do not measure the effect of removing a component from either published system.
+\clearpage
+\subtitleline{RQ1 \textbar\ Object-wise (adapted from LiteReality-Agent)}
+
+\textbf{Single-agent reference.} Vanilla Agent receives images, metric depth and poses. It can inspect its work and revise Blender code. It receives no object survey, external plan or independent repair critique. The Continuous ablation (Appendix~\ref{sec:single}) also uses one context for editing but keeps the survey, planning and review.
+\subsection{Planning by object and feedback after assembly}\label{app:workflows}
+Object-wise adapts LiteReality-Agent revision \texttt{28ffe1f}~\cite{lr,code}. Its scheduler assigns object jobs, including TRELLIS.2 reconstruction, before assembly. A room editor then uses checks to revise the scene before publication. These are the planning and feedback decisions in Figure~\ref{fig:architectures}. Table~\ref{tab:changes} records the changes to this workflow.
+
+\begin{table}[!h]
+\caption{Differences between the source checkout and the system that produced the measured rooms. The additional layout estimate and later layout corrections are separate interventions.}
+\label{tab:changes}
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}p{0.18\linewidth}p{0.28\linewidth}p{0.47\linewidth}@{}}
+\toprule
+Component & Upstream path & Adapted execution\\
+\midrule
+Layout input & Scanner supplies a RoomPlan layout. & A separately metered Astra role estimates the layout from modeling RGB-D and cameras. We replay its script and pack the result as a compatible USDZ.\\
+Layout correction & A Claude role can propose edits to the native layout state. & Codex returns structured commands. The adapter validates arguments, calls native layout tools and returns observations. The original deterministic checks remain in the loop.\\
+Object decisions & The workflow selects providers by task. & We route classification, procedural generation, chair grouping and completeness checks through Codex. We configure GPT-6.3 Astra for room editing and the other model roles.\\
+Reference images & Provider-specific image services. & The subscription image tool handles reference requests. These inputs may differ from outputs of the original services.\\
+Camera and host & Native capture metadata and runtime. & We derive a missing projection matrix from calibrated intrinsics on recognized inputs, bind Linux paths and use local weights.\\
+Validation & Native whole-room checks. & We serialize memory-intensive checks and reuse complete reports with matching fingerprints. Original publication outcomes remain visible.\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsubsection{Where the comparison can diverge}
+Inferred walls can affect layout correction, object placement and scene validation. The shared language model does not equalize these opportunities for error. Object-wise had a 48\,GiB host memory limit and a 7,500-second ceiling in addition to layout inference. The planner had 300 seconds, the room editor 1,200 seconds and the asset batch 900 seconds. We record stage times under each policy.
+
+\subsubsection{Provenance of the three external scenes}
+The Object-wise pipeline failed native publication in all three selected rooms. We rebuilt each scored GLB from the last verifiable editor source. A scene that reopens and renders can still contain linked nodes or missing objects. These outcomes apply to the adapter and resource limits described here.
+
+\subsubsection{Matching the test measurements}
+For each test pose we evaluate the prediction on the registered $256\times192$ depth grid. The valid set has confidence at least 2 and observed depth strictly between 0.1 and 5\,m. Coverage pools valid pixels with a predicted depth across views. Agreement counts predictions within 5\,cm and gives views equal weight. A missing prediction is a miss. We back-project visible points into a shared frame for CD and F1. The RGB metrics use the valid image rectangle. We keep the camera calibration fixed.
+\clearpage
+\subtitleline{RQ1 \textbar\ 3D feedback (adapted from AHa-3D)}
+\subsection{Geometry checks during construction}\label{app:decision-map}
+In 3D feedback, the geometry editor uses coverage discrepancies to choose the next task. This feedback acts during construction. RQ3 supplies a critique after construction. We adapt AHa-3D~\cite{aha} revision \texttt{4c5fb63}, replacing Pi3X depth and poses with calibrated measurements. We back-project depths excluding invalid pixels and discontinuities. One worker checks coverage in agent mode. Shell construction and appearance editing remain enabled. Without Vulkan in the isolated Blender process we used software Workbench previews and omitted GPU X-ray and view suggestion tools.
+
+\textbf{Common setup.} The 3D feedback and feed-forward runs used an L40S host with 48\,GiB of host memory and a 7,500-second first-pass limit per job. We record the last readable room, exit status and reason for failure. The same 20 test cameras per room remained hidden throughout.
+
+\textbf{Recovery and scoring.} In the bathroom a GPU preview failed after material authoring. We checked all 1,746 files and resumed on a copy with CPU Cycles, without further model calls. For the other scans we retained calibrated projection while resetting the saved pixel aspect to avoid conflicting EXR headers. Proposed materials never improved validation error on reserved modeling views, so we scored the original material projects. The exported glTF omits lights and some material operations. All 1,434 nodes passed movement checks. No comparable support graph was available.
+\subsubsection{Time and model accounting}\label{sec:feedback-cost}
+
+\begin{table}[!h]
+\centering\small
+\caption{3D feedback by room. Total USD combines model and instance use. We include offline recovery and exclude independent evaluation. A geometry edit can involve many model responses.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Room & Edits & Responses & Minutes & Peak MiB & Model USD & Total USD\\
+\midrule
+42444953 & 3 & 229 & 57.48 & 8,311 & 17.21 & 19.36\\
+Honka & 13 & 379 & 100.12 & 6,977 & 34.02 & 37.76\\
+room1 & 4 & 230 & 61.69 & 6,889 & 17.13 & 19.43\\
+\midrule
+All rooms & 20 & 838 & 219.28 & --- & 68.35 & 76.55\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+We matched all 12 sessions by thread ID to the three geometry task records and the appearance trace in each room. The 103 turns yielded 838 unique responses whose token counts matched each room's usage record. In the three geometry editing sessions with context compaction, the sums exceeded the final session summaries by \$0.22, \$0.84 and \$0.22 in table order. We use the response sums as estimates of usage, independent of actual payments. The source package includes the counts in \texttt{3d-feedback-usage.json}.
+
+\begin{table}[!h]
+\centering\small
+\caption{Model cost by task and estimated elapsed minutes by phase. Geometry includes inventory, shell construction and editing. We sum before rounding.}\label{tab:feedback-time}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{Model cost (USD)} & \multicolumn{2}{c}{Elapsed minutes}\\
+\cmidrule(lr){2-5}\cmidrule(l){6-7}
+Room & Inventory & Shell & Geometry editing & Appearance & Geometry & Appearance\\
+\midrule
+42444953 & 0.76 & 2.94 & 10.17 & 3.34 & 35.16 & 22.32\\
+Honka & 1.16 & 1.81 & 26.61 & 4.42 & 72.81 & 27.30\\
+room1 & 0.86 & 1.06 & 11.10 & 4.10 & 33.10 & 28.59\\
+\midrule
+All rooms & 2.79 & 5.82 & 47.89 & 11.86 & 141.07 & 78.21\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+We estimate geometry time from dispatch to the file timestamp of the verified geometry result (Table~\ref{tab:feedback-time}). All geometry responses preceded this boundary and all appearance responses followed it. Inventory and shell construction overlapped. Appearance includes the remaining active time and 10.89 minutes of offline recovery in the bathroom. The two phases cost \$56.49 and \$11.86 in model use, plus \$5.27 and \$2.92 in instance time, respectively.
+\clearpage
+\subtitleline{Supplementary reference \textbar\ Feed-forward meshes}
+\subsection{How closely do the predicted meshes match the scans?}\label{app:feedforward}
+
+\textbf{Adapter.}\label{app:ff-adapter}
+Our adapter for FIRE3D \cite{fire} revision \texttt{b2e5eb6} supplies 56, 56 and 60 calibrated, upright RGB-D frames at $384\times512$ pixels. The last sequence samples evenly from 180 modeling views. We replace the dataset reader, omit annotations and ground-truth detection scores, and keep predicted instances. This reference has no language-model editing loop. In the perception branch the depth sample and projection coordinates differ by eight pixels at stride 16. The reconstruction branch uses tile centers. We preserve these conventions. Before evaluation we apply the upstream Blender import rotation to the world-space mesh, checking that the triangles and texture payload are unchanged.
+We independently checked all 172 depth maps against their rotated, confidence-filtered originals. The maximum displacement at one metre across five camera rays per frame was below 0.001, 0.33 and 1.86\,mm respectively. Across all 89 objects, composing the original meshes with their recorded transforms reproduced 8,575,697 triangles and placed every vertex within $10^{-9}$\,m of the scored scene. Our environment used the AnyUp cross-attention fallback because NATTEN was unavailable.
+
+This reference changes model, input sampling and computation together. The differences cannot be attributed to agent editing alone.
+
+\begin{table}[!h]
+\centering\small
+\caption{Feed-forward results and two agent references at the same 20 test poses per room. The final row averages the three Feed-forward results with equal room weights. CD is in mm and PSNR in dB. Movable counts meshes that passed the move and reset test. The 3D feedback run on 42444953 resumed offline.}\label{tab:feedforward}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrr@{}}
+\toprule
+Room & Workflow & $D$ (\%) & F1 & CD & SSIM & PSNR & LPIPS & Movable\\
+\midrule
+42444953 & Feed-forward & 8.45 & .275 & 106.11 & .614 & 10.02 & .462 & 24/24\\
+ & 3D feedback & 25.53 & .538 & 52.54 & .805 & 11.17 & .491 & 684/684\\
+ & Planned + Guided & 30.37 & .655 & 44.15 & .808 & 12.56 & .306 & 73/73\\
+\midrule
+Honka & Feed-forward & 29.60 & .510 & 85.46 & .441 & 9.11 & .537 & 50/50\\
+ & 3D feedback & 71.55 & .790 & 54.84 & .451 & 9.64 & .399 & 408/408\\
+ & Planned + Guided & 75.46 & .851 & 48.47 & .537 & 13.56 & .297 & 193/193\\
+\midrule
+room1 & Feed-forward & 31.37 & .319 & 252.51 & .369 & 7.29 & .485 & 15/15\\
+ & 3D feedback & 96.27 & .993 & 9.60 & .700 & 14.43 & .210 & 342/342\\
+ & Planned + Guided & 90.97 & .971 & 12.77 & .701 & 17.18 & .167 & 68/68\\
+\midrule
+Mean & Feed-forward & 23.14 & .368 & 148.03 & .475 & 8.81 & .4947 & ---\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsubsection{Instance recovery and surface accuracy}
+All 24 predicted instances in the bathroom decoded into meshes, including the background. Geometry covered 80.09\% of valid pixels. Two of three observable boxes matched at IoU .25 and none at .50. The native model's predicted count cannot serve as the denominator of a recall measure.
+
+In Honka 50 of 53 predicted boxes proceeded to mesh generation. In room1 all 15 did. Coverage was 97.45\% and 98.94\%, but depth agreement was only 29.60\% and 31.37\%. All 89 meshes passed the motion test. Each room's background counts as one mesh.
+
+
+\textbf{Interpretation.} This reference separates the ability to move exported meshes from agreement with measured surfaces. We exclude it from the four-workflow comparison and all planning and revision contrasts.
+\clearpage
+\subtitleline{Workflow reliability and recovery}
+\section{Which failures affect the comparison?}\label{sec:operational}
+\noindent RQ1 includes all measurable scenes in A. Distinguish three outcomes when interpreting its rankings. Did the original workflow finish? Can the exported parts move independently? Does the geometry agree with test depth? Recovery may produce a measurable scene even when the first two checks fail.
+
+\begin{table}[!h]
+\centering\small
+\caption{Scored outputs in set A. Affected counts rooms with a restart, source rebuild or fallback. We charge the recorded work on the original attempt. Object-wise rebuilds were unmetered.}
+\label{tab:operational}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llllr@{}}
+\toprule
+Workflow & 42444953 & Honka & room1 & Affected\\
+\midrule
+Planned + Guided & Revised & Revised (resumed) & Revised & 1/3\\
+Vanilla Agent & Delivered & First export & Delivered & 1/3\\
+Object-wise & Rebuilt & Rebuilt & Rebuilt & 3/3\\
+3D feedback & CPU appearance & Final & Final & 1/3\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{What would a strict screen exclude?}\label{app:screen}
+The common screen requires 20 test frames, at least 16 with $\geq 10\%$ usable depth, and 20 appearance comparisons. Minimum values are 90\% pixel coverage, 70\% depth agreement and mean luminance SSIM of 0.40. Every mesh must move and reset independently. All four workflows had 20 supported views and over 99.7\% coverage in each room.
+
+Every workflow missed the bathroom depth criterion. Object-wise had 19, 18 and 20 dependent nodes in the three rooms. The other three workflows passed in Honka and room1. Filtering would remove every paired comparison against Object-wise.
+
+\subsection{Where the workflows stopped}
+
+\textbf{Scene construction.} On Honka the planner recorded three brackets supporting one shelf. The graph reader initially allowed one support. We corrected the reader and resumed from the verified survey and plan. In Vanilla Agent, a byte mismatch on replay blocked publication on Honka. We scored the unchanged first export.
+
+\textbf{Acceptance and rendering.} Object-wise failed support or visual checks in all three rooms. We rebuilt the last editor source in each case. None of the six original attempts passed native publication. On 42444953, 3D feedback resumed appearance offline on the CPU after a GPU preview failed.
+
+\textbf{GAMES adaptation (excluded).} Recovery yielded three initializations but no completed appearance stage. The available checkpoints precede a comparable final room. We exclude their scores and costs from RQ1. Appendix~\ref{app:source-map} records which stages each room reached.
+
+\subsection{What recovery cost}
+The 480.18 seconds before the Honka interruption count toward Planned + Guided because the resumed run reused that work. Vanilla Agent readback and 3D feedback recovery used no new model calls. We charge Vanilla Agent through the failed replay (Appendix~\ref{app:records}). The Object-wise rebuild cost is unknown. Appendix~\ref{app:attempts} separates matched costs from recorded work on rooms without an export.
+
+\subsection{Scope of the evidence}
+The three rooms were selected after reviewing Object-wise outcomes. Time limits, adapters, rendering backends and publication checks differed. Retries and test cameras do not constitute independent repetitions of a workflow. These records describe completion and recovery under this protocol. They cannot establish run-to-run stability, general failure rates or a reliability ranking.
+\clearpage
+\subtitleline{Resource accounting \textbar\ What the totals include}
+\subsection{Charges by room and unsuccessful attempts}\label{app:attempts}
+Model charges accounted for 97.7\% of the estimated cost difference between Object-wise and Planned + Guided and 95.7\% between 3D feedback and Planned + Guided. A single response may cover several decisions in Figure~\ref{fig:architectures}.
+
+\begin{table}[!h]
+\centering\small
+\caption{Estimated costs in USD for the runs in Table~\ref{tab:arch-cost}. The last column gives model cost per 100 responses. We sum unrounded records before rounding each entry. Totals exclude Atlas and unmetered rebuilds.}\label{tab:spend}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Model cost by room} & \multicolumn{2}{c}{All rooms} & Model cost per\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}
+Workflow & 42444953 & Honka & room1 & Model & Instance & 100 responses\\
+\midrule
+Vanilla Agent & 3.54 & 3.79 & 3.87 & 11.20 & 2.29 & 6.66\\
+Object-wise & 49.69 & 92.65 & 84.52 & 226.86 & 10.92 & 6.34\\
+3D feedback & 17.21 & 34.02 & 17.13 & 68.35 & 8.19 & 8.16\\
+\textbf{Planned + Guided} & 7.90 & 7.31 & 7.07 & 22.29 & 6.11 & 8.51\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Planned + Guided had the highest cost per 100 responses but used fewer responses than either adaptation in every room. Cost per response depends on the mix of fresh input, cached input and output tokens.
+\subsubsection{What did the original six Object-wise attempts cost?}
+The three rows without a measurable export never entered the matched quality comparison. Two stopped during layout validation and one lacked a required asset. All three have incomplete metering. We include the recorded portions here and leave missing charges unknown. None of the six passed native publication.
+
+\begin{table}[!h]
+\centering\small
+\caption{Original Object-wise runs, grouped by availability of a measurable source rebuild. Unmetered rebuilds and later diagnostics are excluded. The last two totals include incompletely metered work.}\label{tab:six-attempts}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+Room & Measurable & Responses & Minutes & Model credits & Combined USD\\
+\midrule
+42444953 & Yes & 774 & 78.06 & 1,242.15 & 52.60\\
+Honka & Yes & 1,505 & 102.74 & 2,316.36 & 96.49\\
+room1 & Yes & 1,299 & 111.48 & 2,112.98 & 88.69\\
+Kokko & No & 60 & 16.56 & 354.74 & 14.81\\
+45663149 & No & 1,444 & 66.43 & 2,106.22 & 86.73\\
+room2 & No & 62 & 13.31 & 391.78 & 16.17\\
+\midrule
+Matched & 3/3 & 3,578 & 292.29 & 5,671.49 & 237.78\\
+Unscored & 0/3 & 1,566 & 96.30 & 2,852.74 & 117.71\\
+All attempts & 3/6 & 5,144 & 388.59 & 8,524.23 & 355.49\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The unscored attempts account for about one third of the observed model credits. We lack comparable runs of every workflow on these six rooms. We therefore compare matched costs only in Table~\ref{tab:arch-cost}.
+\clearpage
+\subtitleline{RQ1 \textbar\ Per-room accounting and sensitivity}
+\section{Set A. Experimental record and per-room costs}\label{app:records}
+We inherited camera splits and measurement rules from an earlier registration (\texttt{f6524ee0}). Its 24-room schedule was superseded. Set A comprises the three measurable Object-wise rebuilds among six attempts. We matched all 20 camera IDs per room and checked the archived plans, reviews and scored scenes. All means use unrounded scores.
+
+\begin{table}[!h]
+\caption{Sensitivity of the four main workflows to removing one room. Each entry gives mean CD in mm and mean LPIPS over the remaining pair. Lower values are better. No scene was refitted.}\label{tab:omit}
+\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Omitted room & Vanilla Agent & Object-wise & 3D feedback & Planned + Guided\\
+\midrule
+42444953 & 32.01 / .2545 & 31.13 / .2628 & 32.22 / .3045 & 30.62 / .2319\\
+Honka & 32.54 / .2959 & 29.66 / .2545 & 31.07 / .3507 & 28.46 / .2366\\
+room1 & 49.93 / .3737 & 46.26 / .3228 & 53.69 / .4451 & 46.31 / .3013\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+In room order (42444953, Honka, room1), Planned + Guided achieved lower LPIPS at 20, 17 and 15 test poses against Vanilla Agent, 15, 16 and 18 against Object-wise and 20 in each room against 3D feedback. We compare unrounded scores at the same camera ID. Each room has one reconstruction per workflow, so nearby poses share the same geometric and material decisions.
+
+\subsection{How to interpret the time estimates}
+We use the rates in Section~\ref{sec:experimental} to estimate charges from usage records. We count failed starts within measured paths and charge reused artifacts once. We list one packaging interruption separately (Appendix~\ref{app:second}). Estimates exclude independent scoring, waits and some supervision. The original Object-wise attempts took 78:04, 102:45 and 111:29 (minutes and seconds). They include layout, object jobs, assembly and editing. Separate rebuilds were unmetered. For inconsistent 3D feedback summaries we use deduplicated responses (Appendix~\ref{sec:feedback-cost}).
+
+\textbf{Recovering the Vanilla Agent estimate for Honka.} The run stopped when replay failed to reproduce the first export byte for byte. The original meter remains marked incomplete. We matched the first export to the scored scene by its SHA-256 digest. The model log records 59 responses with 102,157 fresh input tokens, 3,793,336 cached input tokens and 36,279 output tokens. At the study rates this gives \$3.786 in model use. On 21 December 2026 the run lasted 1,102.38\,s from launch to failed exit, adding \$0.687 in instance time. We include this attempt in Table~\ref{tab:arch-cost}. The separate evaluation of the first export used no new model responses. Totals use unrounded values.
+
+\begin{table}[!h]
+\centering\small
+\caption{Set A. Mean quality and total work per path, including shared work once. USD excludes Atlas.}\label{tab:stages}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Output & $D$ (\%) $\uparrow$ & CD (mm) $\downarrow$ & PSNR (dB) $\uparrow$ & LPIPS $\downarrow$ & Responses & Minutes & Est.\ USD\\
+\midrule
+Vanilla Agent & 66.50 & 38.16 & 12.27 & .3080 & 168 & 61.4 & 13.49\\
+\midrule
+Planned draft & 65.01 & 35.60 & 13.00 & .3078 & 121 & 91.3 & 14.56\\
+Unplanned draft & 67.19 & 39.93 & 13.68 & .2636 & 138 & 68.5 & 14.30\\
+\midrule
+\textbf{Planned + Guided} & 65.60 & 35.13 & 14.44 & .2566 & 262 & 163.5 & 28.40\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Scope.} We charge shared inputs once per standalone path. In A, 2.56\,mm of the 3.03\,mm CD advantage of Planned + Guided over Vanilla Agent was present in the planned draft. Its LPIPS advantage grew from .0002 to .0514 after repair. Comparing either draft with Vanilla Agent also changes perception and fitting.
+\par\smallskip\noindent\textbf{Where the time went.} Object-wise spent 140.7 minutes on room authoring and checks after 90.1 minutes of object reconstruction. In 3D feedback, geometry editing accounted for \$15.98 of Honka's \$16.85 excess model cost over the other rooms' mean. Planned + Guided used 115 construction and 135 repair responses (\$7.57 and \$9.20). Its six Atlas requests would add an estimated \$0.42.
+\clearpage
+\subtitleline{RQ1 to RQ2 \textbar\ What can the editor do without a planner?}
+\subsection{From Vanilla Agent to the Unplanned draft}\label{app:bridge}
+We compare the Vanilla Agent export with the fitted Unplanned draft before repair. Both editors set their own priorities. The latter also has a survey, on-demand meshes and automatic fitting. These change together.
+
+\begin{table}[!h]
+\centering\small
+\renewcommand{\arraystretch}{1.08}
+\caption{Unplanned draft minus Vanilla Agent on first builds. Lower LPIPS and CD and higher $D$ favor Unplanned. Positive resource differences indicate extra work.}\label{tab:bridge}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+Set & Room & $\Delta$LPIPS & $\Delta$CD (mm) & $\Delta D$ (pp) & $\Delta$Minutes & $\Delta$Credits\\
+\midrule
+A & 42444953 & $-0.08931$ & $+7.88$ & $-2.01$ & $-0.09$ & $+11.22$\\
+ & Honka & $-0.03844$ & $-0.54$ & $+4.61$ & $+5.94$ & $+0.64$\\
+ & room1 & $-0.00545$ & $-2.04$ & $-0.51$ & $+1.25$ & $+1.88$\\
+B & 47430023 & $+0.01776$ & $-1.15$ & $+1.74$ & $+6.17$ & $-1.99$\\
+ & Coffee Room & $+0.01640$ & $-2.78$ & $+2.97$ & $+4.99$ & $+6.04$\\
+ & room0 & $+0.00543$ & $-7.83$ & $+15.61$ & $+3.30$ & $-0.53$\\
+C & 48018375 & $-0.02816$ & $+4.96$ & $+6.73$ & $+2.39$ & $+2.53$\\
+ & 41069021 & $+0.00524$ & $+2.40$ & $-10.32$ & $+3.31$ & $-6.44$\\
+ & Olohuone & $-0.06900$ & $-6.53$ & $+2.39$ & $+5.27$ & $+1.82$\\
+\midrule
+& Mean & $-.02062$ & $-0.62$ & $+2.36$ & $+3.61$ & $+1.69$\\
+& Total & --- & --- & --- & $+32.52$ & $+15.18$\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{How often did the metrics agree?} Honka, Olohuone and room1 had lower LPIPS and CD. Five rooms traded a gain in one metric for a loss in the other. Both worsened in 41069021. Removing any one room kept mean LPIPS lower ($-.02541$ to $-.01203$). The CD difference ranged from $-1.69$ to $+0.28$\,mm.
+
+\textbf{Changing the drafts.} Replacing only the three Unplanned drafts in C with their archived rebuilds kept mean LPIPS lower ($-.01607$) but reversed the mean CD difference ($+0.43$\,mm). We kept the original Vanilla Agent exports. This asymmetric check measures sensitivity to draft choice. It does not replicate both workflows.
+
+\textbf{Reproduction.} In \texttt{outputs/replicate-01/paths.csv}, pair N and V in round 1 by room. Compute relative changes against V using unrounded means for quality and totals for work. Estimated USD rose from \$41.34 to \$43.16.
+
+\begin{figure}[!h]
+\centering
+\includegraphics[width=.674\linewidth]{objects-paths.pdf}
+\caption{Why the draft matters for RQ3. Self raised depth agreement over its own draft by 75.6~pp for the cushion and 63.0~pp for the sofa. Both planned repairs in Coffee Room reverted. The cabinet differs at drafting. These examples change both decisions, so they cannot isolate guidance.}\label{fig:object-paths}
+\end{figure}
+\clearpage
+\subtitleline{RQ2 and RQ3 \textbar\ Shared inputs and costs in set A}
+\subsection{How the editor obtained assets with and without a plan}\label{app:plan-record}
+Both drafts used GPT-6.3 Astra at high reasoning effort, a 1,200\,s editing limit and a \$5 draft target including \$0.17 for checks. Both reused the same survey, masks, test split and evaluator. Planned asset preparation preceded the editing session. An unplanned editor could request one batch and continue building during generation. This retrospective comparison varies scheduling as well as the information given to the editor.
+
+\textbf{Charging shared work.} Each draft path includes three surveys totaling 69.51 credits. Beyond these surveys, planning and construction used 209.35 credits in 118 responses. Construction alone without a planner used 224.11 in 135 responses. The editors worked for 35.54 and 34.86 minutes, respectively. Elapsed draft time also includes tool execution, fitting, checks and any recorded recovery. Sums use unrounded values.
+\subsubsection{Which object-level plans reached the final room?}
+The planner assigned special methods to 12 of 77 inventory entries in the bathroom, 57 of 190 in Honka and 23 of 68 in room1. The other 243 received the parametric default. Entries can represent parts or duplicates.
+
+\begin{table}[!h]
+\centering\small
+\caption{The 92 non-default recommendations. A match means the editor declared the planned method at that stage. The last three columns partition the entries by final status.}\label{tab:routes}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Planned method & Planned & Draft match & Final match & Parametric & Merged or omitted\\
+\midrule
+Generated mesh & 6 & 4 & 0 & 6 & 0\\
+Occluded object & 19 & 6 & 1 & 18 & 0\\
+Draped surface & 28 & 22 & 22 & 0 & 6\\
+Transparent surface & 37 & 37 & 37 & 0 & 0\\
+Simulated paper & 2 & 2 & 2 & 0 & 0\\
+\midrule
+Total & 92 & 71 & 62 & 24 & 6\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Draping, transparency and paper accounted for 61 of the 62 final matches. The editor omitted five clothing items and merged a duplicate napkin. Nine draft matches changed to parametric modeling. Of 18 meshes generated from observed crops, four contributed geometry to drafts, three only in part. We traced none to the three Guided exports in A.
+
+\textbf{Support relations.} Plans proposed 288 pairs (52, 175 and 61), including wall attachments. The editor declared 103 horizontal supports for eligible movable groups. Two Honka pairs involved merged IDs. All 101 uniquely mapped pairs agreed with the plan, including 70 on non-floor bases. These different scopes preclude estimating retention across all planned pairs.
+\subsection{What did the editors see, and what did selection cost?}\label{app:repair-record}
+We verified the same fitted GLB, editable source and pre-edit evidence for each pair. Self-Refinement received the same candidate files, material estimates, light evidence, modeling views and renders. We removed the findings and their view priorities. Four evenly spaced pairs appeared first. The original draft score remained with the selection procedure. No editor had access to the other revision.
+
+\textbf{Replay and selection.} The repair target was 600\,s with a 1,200\,s ceiling. All six candidates passed the technical checks and outscored their drafts. None reached the strict score threshold of eight. All 335 autonomous meshes and 136 groups moved independently. The node analysis excludes one new bathroom light. The three autonomous replays differed in bytes but reproduced vertices, groups and movement exactly. Maximum RGB differences across 25 cameras per room were 1, 1 and 10 on a 0--255 scale.
+
+\textbf{Revision costs.} After shared preparation the three Self edits and final reviews used 302.54 credits. Guided used 253.58. Full revision from the planned draft added 72.3 minutes, including 11.0 for supplementary mesh preparation. The full path charges this work once. Appendix~\ref{sec:ablations} compares repair tools under a shared critique.
+\clearpage
+\section{How we trace decisions through construction and repair}\label{app:mechanics}
+\subsection{RQ2. From observations to object-level tool choices}
+The survey links views without a supplied object list. SAM 2.1~\cite{sam} produces masks. We back-project points into a common metric frame. The planner sees images and the measured inventory. It returns proposed tools and a directed support graph without calling tools. The on-demand editor makes both decisions while coding. Visible spans can underestimate object size.
+
+The planner nominates rigid objects and lists occluded objects separately. We consider the rigid nominations first, then occluded objects until we have up to three usable IDs. For each we rank crops by mask area times mask fit and retain at most two. TRELLIS.2~\cite{trellis} generates one mesh per crop with seed 42, the 512 pipeline, a target of 20,000 faces and 1,024-pixel textures. We test eight yaw angles and scale to the central 96\% of measured coordinates on each axis. The initial score averages over $K$ usable modeling views,
+\[
+ S = \frac{1}{K}\sum_{k=1}^{K} s_k,\qquad
+ s_k=\operatorname{IoU}(H_k,M_k)+\frac{0.48}{N}\sum_{i=1}^{N}\frac{v_{ik}}{1+(e_{ik}/0.025)^2}.
+\]
+$H_k$ is the projected convex hull of $N$ sampled vertices and $M_k$ the observed mask. We set $v_{ik}=1$ for vertices inside the mask with confident depth between 0.1 and 5\,m and zero elsewhere. The axial error $e_{ik}$ is in metres. If any sampled vertex projects at a depth below 0.05\,m, the whole view scores zero. The editor can reject the highest-ranked mesh or build a procedural replacement.
+
+Uncrumple supplies 18 simulated paper shapes. The editor models draped surfaces in Blender. The draft uses a single-layer glass estimate. During repair, eligible panes also receive a two-field fit for geometry and transmission.
+
+During planned repair, Atlas \cite{atlas} can propose views of occluded objects. We added this option after the first run began and retained it for later rooms. We provide masked object RGB, depth and relative poses. A supervisor screens the results. TRELLIS.2 converts selected crops to meshes. The editor receives generated candidates separately from the observed images used for scoring.
+
+\subsection{RQ3. One feedback cycle and two information conditions}\label{sec:review}
+A fresh reviewer compares the fitted draft with ten measured views. Its report names objects, cites views, describes defects and suggests repairs. Guided sees the report and up to four cited pairs first. Self starts with pairs 1, 4, 7 and 10 and diagnoses errors independently. Both can inspect all pairs, edit shapes and materials, use assets or add objects while preserving protected IDs and groups.
+
+\textbf{Where the loop closes.} Both paths use a fresh repair editor and the same draft score for selection. Self refers to independent diagnosis by that editor. Only Guided receives the report. Each path allows one proposal. A rejection ends the cycle.
+
+\textbf{Which scene do we keep?} We use one review per eligible checkpoint. A revision must rebuild, preserve protected groups and pass modeling-depth and support checks before a fresh review. We keep it only if its score strictly increases and it passes reopening and movement checks. A technical rejection skips the final review. A rejected revision returns the original draft. Held-out scores never enter this decision.
+
+\textbf{Does the scene pass visual review?} The reviewer must explicitly approve the room, report all objects reviewed, list no issues or unverified items and assign at least 8 out of 10. A retained revision can fall short of this standard. Both assessments use modeling views and come from model sessions, without human preference judgments.
+
+Appendix~\ref{app:targets} describes residual defects, including the chairs discussed in Section~\ref{sec:method}.
+
+\subsection{Which decisions remain with the editor?}\label{sec:edit-trace}
+A method declaration documents the editor's choice. We verify imported geometry and evaluate the exported scene separately.
+
+\textbf{Tracing supports.} We compare a declared child and parent to the plan only if each mesh maps to one inventory ID.
+
+\textbf{Tracing edits.} Review issues identify flagged nodes. We match draft nodes to proposed and selected revisions. A changed face count or a shift over 1\,mm in any world-space bounding-box limit counts as a geometric edit. This rule misses material-only changes and some deformations (Appendix~\ref{app:targets}).
+\clearpage
+\section{RQ2. From tool requests to draft quality}\label{sec:plans}
+We score both fitted drafts before repair. The three examples below show why a request may leave no geometry in the export. Appendix~\ref{app:adoption} traces adoption across nine rooms. Appendix~\ref{app:levels} compares quality on the same regions.
+\subsection{What changed during construction in set A?}
+Both editors shared the survey, masks, points, Blender tools, fitting and editing limit. The unplanned editor chose supports and methods directly. It could request one batch of meshes, simulated sheets and transparent surface estimates. No unplanned editor in A requested a mesh. All 336 unplanned mesh nodes and 126 groups passed movement checks.
+
+\begin{table}[!h]
+\centering\small
+\caption{Two fitted drafts before any review. With and Without refer to the planner. The last row gives room means and a total count of poses with strictly lower LPIPS without the planner.}\label{tab:planning}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{$D$ (\%) $\uparrow$} & \multicolumn{2}{c}{CD (mm) $\downarrow$} & \multicolumn{2}{c}{F1 $\uparrow$} & \multicolumn{2}{c}{LPIPS $\downarrow$} & No plan\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Room & With & Without & With & Without & With & Without & With & Without & wins\\
+\midrule
+Bathroom & 30.37 & 35.41 & 44.39 & 58.33 & .653 & .532 & .4189 & .3258 & 20/20\\
+Honka & 74.79 & 75.55 & 49.20 & 48.86 & .842 & .846 & .3020 & .2939 & 13/20\\
+room1 & 89.87 & 90.61 & 13.22 & 12.58 & .968 & .979 & .2024 & .1713 & 20/20\\
+\midrule
+All rooms & 65.01 & 67.19 & 35.60 & 39.93 & .821 & .786 & .3078 & .2636 & 53/60\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{A reversal in the bathroom.} In all three rooms, editors without a planner achieved higher depth agreement and lower LPIPS. In the bathroom, however, surface precision fell from .703 to .566 and recall from .609 to .501. The planned draft's 13.94\,mm advantage there accounts for its entire mean CD lead. Across Honka and room1, mean CD was 30.72\,mm without planning and 31.21\,mm with planning.
+
+\textbf{Where the time went.} Planning itself cost \$0.81 across three rooms. Including the survey, the planned drafts cost less in model use (\$11.15 versus \$11.74). They took 22.8 more minutes overall, although editor time differed by only 0.7 minutes. Instance time offset the model savings, leaving a \$0.26 difference in estimated total cost. The planner triggered automatic asset preparation. All 101 uniquely mapped support declarations agreed with the plan, even as the editor replaced proposed meshes (Appendix~\ref{app:plan-record}).
+
+\subsection{When does a proposed mesh survive in set A?}
+Table~\ref{tab:decisions} follows three planned asset choices from observed fit to export. The editor may reject a high-scoring candidate if its hidden side or orientation conflicts with the scene.
+
+\begin{table}[!h]
+\centering\small
+\caption{Three decisions in A. Candidate scores use modeling views only. Section~\ref{app:adoption} traces geometry in all nine rooms.}\label{tab:decisions}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{.19\linewidth}>{\raggedright\arraybackslash}p{.38\linewidth}>{\raggedright\arraybackslash}p{.355\linewidth}@{}}
+\toprule
+Object & Evidence available to the editor & Decision in the final room\\
+\midrule
+Bathroom basin & The candidate merged the basin with the taps and brush and crossed the wall. & Discard the mesh and model the rim and fittings in code.\\
+Honka chair 108 & All 18,586 generated triangles appeared in the fitted draft. & Replace the mesh with scripted geometry. The Continuous ablation retained it (Appendix~\ref{sec:single}).\\
+Lamp in room1 & A new candidate scored 1.102 against 1.066 for the draft, with no detected collision. & Use procedural geometry because the hidden shape and finish were uncertain.\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+None of the three Planned + Guided outputs in A retained verifiable TRELLIS.2 geometry. Both simulated paper items survived in Honka. We charge generation time even for discarded meshes.
+\clearpage
+\subtitleline{RQ2 \textbar\ From candidate meshes to retained geometry}
+\subsection{Which candidates reached the exported room?}\label{app:adoption}
+We traced TRELLIS.2 files in nine first builds. Planning prepared candidates in advance. On demand, the editor requested a batch in 47430023, 48018375 and Olohuone. Only planned repairs had Atlas meshes. Both repairs of a given draft shared the same files. These counts measure reuse. Draft quality is evaluated independently in Table~\ref{tab:combined}.
+
+\begin{table}[!h]
+\small\centering
+\caption{Distinct TRELLIS.2 sources. O and A identify observed and Atlas crops. D, G and S count sources traced in the draft and selected Guided and Self exports. G and S combine both crop types and include rollbacks. Dashes indicate no request.}\label{tab:asset-room}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrr@{}}
+\toprule
+&\multicolumn{5}{c}{Planned}&\multicolumn{4}{c}{Unplanned}\\
+\cmidrule(lr){2-6}\cmidrule(lr){7-10}
+&\multicolumn{2}{c}{Generated}&\multicolumn{3}{c}{Traced}&Generated&\multicolumn{3}{c}{Traced}\\
+Room & O & A & D & G & S & O & D & G & S\\
+\midrule
+42444953 & 6 & 4 & 0 & 0 & 0 & --- & --- & --- & ---\\
+Honka & 6 & 2 & 1 & 0 & 0 & --- & --- & --- & ---\\
+room1 & 6 & 1 & 3 & 0 & 0 & --- & --- & --- & ---\\
+\midrule
+47430023 & 5 & 2 & 3 & 3 & 3 & 5 & 2 & 2 & 2\\
+Coffee Room & 6 & 3 & 1 & 1 & 1 & --- & --- & --- & ---\\
+room0 & 6 & 2 & 1 & 0 & 0 & --- & --- & --- & ---\\
+\midrule
+48018375 & 5 & 1 & 3 & 2 & 1 & 4 & 2 & 2 & 2\\
+41069021 & 6 & 1 & 2 & 0 & 0 & --- & --- & --- & ---\\
+Olohuone & 6 & 1 & 1 & 1 & 1 & 6 & 2 & 2 & 2\\
+\midrule
+Total & 52 & 17 & 15 & \textbf{7} & 6 & 15 & 6 & 6 & 6\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Reconciling Table~\ref{tab:adoption}.} In rooms with on-demand requests, planned and unplanned generation used 16 and 15 observed crops. Elsewhere the counts were 36 and zero. Of those 36, eight entered drafts. Only the Coffee Room orchid was traceable after Guided selection. Planned + Guided retained five draft sources, switched crops for the elephant and added one Atlas relief. Planned + Self used five observed sources and one Atlas mesh. The on-demand paths kept all six observed sources.
+
+\textbf{Unit and timing.} A candidate is a distinct mesh file identified by its SHA-256 digest. We count it once per output even when the editor splits it across nodes or uses it twice, as for the two red chairs in Olohuone. We exclude procedural geometry, paper simulation and material changes. Sixteen Atlas requests yielded views from which 17 crops proceeded to TRELLIS.2. These 17 meshes joined the 52 original candidates at repair.
+
+\textbf{Geometry check.} We matched drafts and selected exports to scored files by digest. We checked each available source against nodes with at least 100 faces, irrespective of editor declarations. Unique vertex neighborhoods supplied landmarks for affine alignment. We required 12 or more matching landmarks and counted a source if at least one triangle then matched all three vertices within 0.1\,mm, allowing permutations. In practice, every positive source matched at least 2,920 distinct faces in a single node. Requiring 1,000 matches would give the same counts. A zero cannot exclude tiny fragments, remeshing or nonrigid edits.
+
+\textbf{Selection matters.} Both planned edits reverted in Coffee Room and Olohuone. The orchid and chair therefore count in both outputs. Planned Self also reverted in 47430023. Of 15 planned draft sources, five persisted under Guided, two through rollback. Both policies used the same Atlas-derived relief in 48018375. This is one unique source across the two paths.
+
+\textbf{What adoption tells us.} In 47430023 the editor chose another view of the elephant because it preserved the plinth. In 48018375 one original candidate included the wall and the other lost facial relief. The editor checked the Atlas mesh against observed views 364 and 1183. Reuse can follow rollback, and a rejected mesh can inform a scripted repair. Neither observation measures an improvement in quality.
+
+\textbf{Numerical record.} The source bundle includes \texttt{asset-traces.csv} with the source and scene digests, largest verified face count per node and selection decisions. The table excludes repeat runs.
+\clearpage
+\section{RQ2. Which quality differences precede repair?}\label{app:levels}
+
+\textbf{Grouping.} We used the survey's fixed, movable and fabric labels. Size is the longest side of the observed point span, using the 2nd and 98th percentiles along each axis from the modeling packet. The estimate can be small for partially observed objects or inflated by a mask that includes background.
+
+\textbf{Occlusion.} Project up to 512 evenly indexed points per entry into each modeling camera, retaining the closest per entry and pixel. We measure the fraction with reliable observed depth more than 10\,cm in front. This includes self-occlusion and calibration errors. The two higher bins were combined because only five entries exceeded 50\%. At a 20\,cm tolerance, 124 and 45 regions fell in the lower and higher groups, with worse agreement in the latter on every path.
+
+\begin{table}[!h]
+\centering\small
+\caption{Mean $D_{\rm reg}$ (\%) across 169 regions grouped by type, span and occlusion. P and N denote planned and unplanned drafts. G and S denote Guided and Self revisions.}\label{tab:region-groups}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+Group & Regions & Vanilla Agent & P & N & P + G & P + S & N + G & N + S\\
+\midrule
+Fixed & 52 & 53.6 & 66.4 & 64.4 & 66.2 & 66.7 & 64.2 & 64.5\\
+Movable & 93 & 54.1 & 56.5 & 55.7 & 57.7 & 57.5 & 56.5 & 58.6\\
+Fabric & 24 & 49.2 & 56.1 & 54.6 & 52.4 & 57.8 & 54.6 & 68.8\\
+\midrule
+At most 0.5\,m & 45 & 49.4 & 59.7 & 55.6 & 57.3 & 60.3 & 55.3 & 61.3\\
+Over 0.5 through 1.5\,m & 83 & 50.8 & 54.6 & 54.7 & 55.7 & 55.8 & 55.2 & 56.7\\
+Over 1.5\,m & 41 & 62.5 & 69.0 & 68.2 & 69.7 & 69.9 & 69.2 & 72.9\\
+\midrule
+Occlusion $\leq20\%$ & 113 & 59.5 & 66.8 & 64.6 & 66.7 & 67.9 & 64.9 & 68.7\\
+Occlusion $>20\%$ & 56 & 40.7 & 44.7 & 45.3 & 44.9 & 45.2 & 45.9 & 48.0\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Mean depth agreement was lower in the higher occlusion group on all seven paths. On fabric, Unplanned + Self gained 14.2 points over its draft, while Guided changed the mean by less than 0.1 point. Replica supplied 16 of the 24 fabric regions. Without them the Self gain fell to 3.0 points. The data do not establish a preference for Self on fabric in a new room.
+
+\begin{figure}[!h]
+\centering
+\includegraphics[width=.80\linewidth]{objects-construction.pdf}
+\caption{Selected crops share a camera within each row. Numbers give multiview depth agreement and RGB MSE. The blind differs already at drafting. In Coffee Room both planned revisions rolled back. The last column shows Planned + Guided.}\label{fig:object-construction}
+\end{figure}
+\clearpage
+\section{RQ3. What changed before and after selection?}\label{sec:extension}
+Each RQ2 draft supplies two repairs. Table~\ref{tab:extension} compares selected rooms against their starting points, while Table~\ref{tab:targets} counts proposed edits before selection. A rejected edit contributes to targeting and cost but leaves quality unchanged. Appendix~\ref{app:room-recovery} pairs these measures by draft.
+
+\begin{table}[!h]
+\centering\small
+\renewcommand{\arraystretch}{1.08}
+\caption{Mean quality in three disjoint sets of three rooms. Lower LPIPS and CD (mm) and higher $D$ (\%) are better. The last four rows include the original selection rule and any rollbacks.}\label{tab:extension}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{A. Original} & \multicolumn{3}{c}{B. First extension} & \multicolumn{3}{c}{C. Second extension}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Output & LPIPS & CD & $D$ & LPIPS & CD & $D$ & LPIPS & CD & $D$\\
+\midrule
+Vanilla Agent & .3080 & 38.16 & 66.50 & .3379 & 56.17 & 60.71 & .3961 & 89.33 & 53.30\\
+Planned draft & .3078 & 35.60 & 65.01 & .3483 & 55.04 & 67.37 & .3758 & 94.50 & 49.97\\
+Unplanned draft & .2636 & 39.93 & 67.19 & .3511 & 52.25 & 67.48 & .3655 & 89.60 & 52.90\\
+Planned + Self & .2582 & 35.40 & 65.24 & .3297 & 54.81 & 68.01 & .3708 & 94.52 & 50.01\\
+Planned + Guided & .2566 & 35.13 & 65.60 & .3376 & 54.86 & 67.22 & .3664 & 94.50 & 49.99\\
+Unplanned + Guided & .2502 & 39.73 & 67.77 & .3296 & 51.27 & 69.75 & .3499 & 91.15 & 55.48\\
+Unplanned + Self & .2519 & 39.73 & 67.64 & .3453 & 49.92 & 71.86 & .3524 & 89.12 & 53.09\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{How often did editors act on flagged nodes?}
+
+\textbf{Paired repairs.} Guided and Self-Refinement (Self) shared the planned draft, assets, lighting evidence and ten image--render pairs. Guided saw the critique and up to four cited pairs first. Self saw pairs 1, 4, 7 and 10 first without the critique. Both could inspect all pairs.
+
+\textbf{Edit targets.}\label{sec:targets} We apply the same draft flags and geometric change rule (Appendix~\ref{sec:edit-trace}) to both proposals.
+
+\begin{table}[!h]
+\centering\small
+\renewcommand{\arraystretch}{1.05}
+\caption{Proposed geometric changes to 1,605 draft nodes. Gap is the edit rate on flagged nodes minus that on other nodes in percentage points. The last column counts flagged nodes changed only by Guided.}\label{tab:targets}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{Self-Refinement} & \multicolumn{3}{c}{Guided repair} & Guided\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Room & Flagged & Other & Gap & Flagged & Other & Gap & only\\
+\midrule
+Bathroom & 20/51 & 8/22 & 2.9 & 28/51 & 6/22 & 27.6 & 10\\
+Honka & 60/138 & 9/55 & 27.1 & 82/138 & 7/55 & 46.7 & 31\\
+room1 & 20/55 & 0/13 & 36.4 & 22/55 & 0/13 & 40.0 & 4\\
+\midrule
+47430023 & 28/90 & 3/95 & 28.0 & 59/90 & 7/95 & 58.2 & 33\\
+Coffee Room & 45/116 & 1/17 & 32.9 & 77/116 & 1/17 & 60.5 & 37\\
+room0 & 31/62 & 3/34 & 41.2 & 45/62 & 2/34 & 66.7 & 14\\
+\midrule
+48018375 & 35/141 & 8/100 & 16.8 & 60/141 & 43/100 & -0.4 & 36\\
+41069021 & 22/66 & 11/77 & 19.0 & 26/66 & 7/77 & 30.3 & 10\\
+Olohuone & 35/95 & 164/378 & -6.5 & 51/95 & 173/378 & 7.9 & 22\\
+\midrule
+Pooled nodes & 296/814 & 207/791 & 10.2 & 450/814 & 246/791 & 24.2 & 197\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Guided had a larger targeting gap in eight rooms. The room means were 37.5~pp for Guided and 22.0~pp for Self. Pooling nodes gives 24.2 and 10.2~pp. In 48018375, 41 of the 43 unflagged nodes changed by Guided were disc cases in a row that the reviewer described but only partly enumerated. A single edit to a collection can move many nodes.
+\clearpage
+\section{RQ3. Which repairs survived, and what did they cost?}\label{sec:transfer}
+
+\textbf{Planned drafts.} Of nine revisions, seven Guided and six Self replaced the draft. Both reverted in Coffee Room after review and in Olohuone after changing a protected group. All work on rejected candidates is charged.
+
+\begin{table}[!h]
+\centering\small
+\caption{Revision from identical planned drafts. Wins count test views with lower LPIPS for Guided than Self. The two shared rollbacks account for all 40 tied views. The last row gives room means and total wins.}\label{tab:repair-paired}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{LPIPS $\downarrow$} & \multicolumn{2}{c}{CD (mm) $\downarrow$} & \multicolumn{2}{c}{$D$ (\%) $\uparrow$} & Guided\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Room & Draft & Self & Guided & Self & Guided & Self & Guided & wins\\
+\midrule
+Bathroom & .4189 & .3072 & .3060 & 44.09 & 44.15 & 30.19 & 30.37 & 10/20\\
+Honka & .3020 & .2895 & .2966 & 48.94 & 48.47 & 75.30 & 75.46 & 5/20\\
+room1 & .2024 & .1778 & .1673 & 13.16 & 12.77 & 90.24 & 90.97 & 20/20\\
+\midrule
+47430023 & .5431 & .5431 & .5548 & 114.18 & 112.98 & 50.12 & 50.59 & 7/20\\
+Coffee Room & .2525 & .2525 & .2525 & 33.57 & 33.57 & 69.15 & 69.15 & 0/20\\
+room0 & .2493 & .1935 & .2056 & 16.67 & 18.02 & 84.77 & 81.91 & 0/20\\
+\midrule
+48018375 & .4488 & .4406 & .4206 & 133.04 & 132.86 & 39.46 & 39.42 & 17/20\\
+41069021 & .3215 & .3146 & .3215 & 48.82 & 48.91 & 65.70 & 65.67 & 6/20\\
+Olohuone & .3571 & .3571 & .3571 & 101.71 & 101.71 & 44.88 & 44.88 & 0/20\\
+\midrule
+All nine & .3440 & .3196 & .3202 & 61.58 & 61.49 & 61.09 & 60.94 & 65/180\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{A shared technical failure.} Both Olohuone proposals changed a protected bookcase group and increased the declared group count from 268 to 275. Both replayed exactly, so the change was reproducible. The original rule rejected both before final review. The tie therefore reflects selection. We have no reviewer preference between the proposals.
+
+\begin{table}[!h]
+\centering\small
+\caption{Mean within-room targeting gaps (percentage points) before and after selection. A rollback gives zero selected gap. Credits cover editing and any final review. Positive savings favor Guided.}\label{tab:extension-targets}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Proposed gap} & \multicolumn{2}{c}{Selected gap} & \multicolumn{2}{c}{Model credits} & Guided savings\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Rooms & Self & Guided & Self & Guided & Self & Guided & (\%)\\
+\midrule
+A. Original & 22.1 & 38.1 & 22.1 & 38.1 & 302.54 & 253.58 & 16.2\\
+B. First extension & 34.0 & 61.8 & 13.7 & 41.6 & 306.70 & 309.18 & $-0.8$\\
+C. Second extension & 9.8 & 12.6 & 12.0 & 10.0 & 301.35 & 306.03 & $-1.6$\\
+\midrule
+All nine & 22.0 & 37.5 & 15.9 & 29.9 & 910.59 & 868.80 & 4.6\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+In C the targeting contrast reversed after selection. Guided used 4.6\% fewer repair and final-review credits on planned drafts overall. All net savings came from A. The full Guided path took 11.4 more minutes than Planned + Self.
+
+\begin{table}[!h]
+\centering\small
+\caption{Revision only, summed over nine first builds per row. We subtract the matching draft from each full path in Table~\ref{tab:combined} before rounding. Totals include the initial review, preparation after drafting, rejected work and eligible final reviews. Gains and losses count regions relative to the shared draft.}\label{tab:repair-work}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+Draft & Revision & Minutes & Model credits & Kept edits & Gains & Losses\\
+\midrule
+Planned & Guided & 224.81 & 944.35 & 7/9 & 17 & 15\\
+Planned & Self & 213.39 & 986.15 & 6/9 & 26 & 6\\
+Unplanned & Guided & 188.35 & 938.63 & 8/9 & 9 & 4\\
+Unplanned & Self & 188.19 & 1,043.42 & 9/9 & 30 & 4\\
+\bottomrule
+\end{tabular*}
+\end{table}
+\clearpage
+\section{What happens outside the target region?}\label{app:spill}
+
+\textbf{Two definitions.} We compare Guided with the selected Self scene on the same planned draft. The first mask is the union of projections in the draft and both selected outputs for flagged nodes changed geometrically only in Guided's proposal. This definition depends on the subsequent edits. The second mask uses the draft projection of every node flagged in the initial review. It is fixed before the editor acts and can cover most of the frame. Both include the two rooms where both paths returned the draft.
+
+\textbf{An additive decomposition.} For a frame with valid RGB window $\Omega$, let $e_A(p)$ be the channel-averaged squared difference from the reference image for output $A$. For target pixels $T$ we compute
+\[
+ C(T) = \frac{1}{|\Omega|}\sum_{p\in T}\big(e_{\rm Guided}(p)-e_{\rm Self}(p)\big),\qquad
+ \Delta\mathrm{MSE}=C(T)+C(\Omega\setminus T).
+\]
+We first normalize both sums by the same image area and then average over the 20 cameras. Consequently, entries are contributions to whole-image error, not mean errors normalized within each part. This decomposition applies to RGB MSE. It does not decompose LPIPS.
+
+\begin{table}[!h]
+\centering\small
+\caption{Guided minus Self in squared 8-bit intensity units. Negative values favor Guided. Area is the mean percentage of the RGB window covered by a mask. The two pairs of contributions sum to the same total before rounding.}\label{tab:spill}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Only Guided proposed a change} & \multicolumn{3}{c}{All originally flagged} & \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Room & Area & Inside & Outside & Area & Inside & Outside & Total\\
+\midrule
+Bathroom & 8.5 & 74.6 & 1547.8 & 46.4 & 251.9 & 1370.5 & 1622.4\\
+Honka & 16.8 & $-17.2$ & 53.7 & 91.3 & 20.9 & 15.6 & 36.5\\
+room1 & 5.5 & 1.2 & $-87.8$ & 96.6 & $-83.7$ & $-3.0$ & $-86.6$\\
+47430023 & 3.1 & $-102.0$ & 251.2 & 43.2 & 131.2 & 18.0 & 149.2\\
+Coffee Room & 11.2 & 0.0 & 0.0 & 99.8 & 0.0 & 0.0 & 0.0\\
+room0 & 10.7 & 124.8 & $-67.3$ & 96.2 & 100.1 & $-42.6$ & 57.5\\
+48018375 & 9.3 & 97.6 & $-134.5$ & 82.0 & 102.7 & $-139.7$ & $-36.9$\\
+41069021 & 0.3 & $-3.4$ & 98.3 & 63.8 & $-48.3$ & 143.1 & 94.8\\
+Olohuone & 14.3 & 0.0 & 0.0 & 59.3 & 0.0 & 0.0 & 0.0\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Different explanations for the same room score.} In 47430023 the first mask gives a local benefit of 102.0 units and a loss of 251.2 elsewhere. Under the broader mask both contributions favor Self. In 41069021 both definitions show local benefits and larger losses elsewhere. In the bathroom the outside region alone accounts for 1,547.8 of 1,622.4 units under the narrow mask. Differences in exposure, materials and visible occluders can all affect these totals.
+
+\textbf{Sensitivity.} For Honka, room1 and 47430023 the sign pattern changes when the mask changes. For room0, 48018375 and 41069021 the opposite signs persist. Observing poorer pixels outside a mask does not establish that editing the targeted mesh caused that loss.
+
+\textbf{Data index.} The archive under \texttt{outputs/object-audit-nine/} links scene hashes to scores for the original comparisons. The files \texttt{coverage.csv}, \texttt{objects.csv} and \texttt{mesh-correspondence.csv} list candidates, region means and first-hit meshes. The last records a spatial association only. The corresponding \texttt{inside-outside.csv} contains both mask definitions. The separate folder \texttt{outputs/replicate-01/} covers the completed comparison and repeats.
+\clearpage
+\subtitleline{Conditional analysis \textbar\ Nodes changed only by Guided}
+\section{How we assessed edits to individual nodes}\label{app:local}
+
+\textbf{Cohort.} We matched planned draft nodes by name. Guided alone changed 197 flagged nodes. Of these, 138 belonged to retained proposals and 34 also met the visibility rule. Five more qualified in the rejected Olohuone proposal. We exclude them from delivered outcomes. These projected node masks are defined by the edits. They form a separate analysis from the 169 survey regions fixed across methods in Appendix~\ref{app:regions}.
+
+\textbf{Pixels and visibility.} We use archived renders and first-hit IDs at $256\times192$ depth resolution. Guided versus draft uses their projected union. Guided versus Self adds the selected Self projection. We associate each RGB pixel in the sensor window with its nearest depth ray. We compute $D$ at valid depths and RGB MSE over the region regardless of depth confidence. The same 34 nodes qualify in both comparisons.
+
+\textbf{Aggregation.} Each eligible view has at least 25 valid depth pixels. We weight views equally and require three per node. For reference $R$ and Guided $G$, Figure~\ref{fig:local} shows $100(D_G-D_R)$ for depth fractions and $100(1-\mathrm{MSE}_G/\mathrm{MSE}_R)$ using view means. Positive values favor Guided. We chose thresholds post hoc in A and B and kept them for C. Selection used no test scores.
+
+\textbf{Threshold sensitivity.} Against Self, joint gains and losses change from five and four to three and three at stricter thresholds. Counting any nonzero change in the stored values gives 12 joint gains and seven losses. Against the draft, eight of nine single-metric gains and all six single-metric losses concern color.
+
+\begin{table}[!h]
+\centering\small
+\renewcommand{\arraystretch}{1.05}
+\caption{Local sensitivity. The first four rows use all retained, assessable regions. Alternative projections were available for A and B only. We keep that subset separate.}\label{tab:local-sensitive}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Reference and region & $D$ (points) & MSE (\%) & Eligible & Both better & Both worse\\
+\midrule
+Draft, union & 2 & 5 & 34 & 10 & 2\\
+Draft, union & 5 & 10 & 34 & 5 & 2\\
+Self, three-way union & 2 & 5 & 34 & 5 & 4\\
+Self, three-way union & 5 & 10 & 34 & 3 & 3\\
+\midrule
+Draft, union (A, B) & 2 & 5 & 26 & 9 & 2\\
+Draft only (A, B) & 2 & 5 & 25 & 5 & 2\\
+Intersection (A, B) & 2 & 5 & 20 & 2 & 2\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!h]
+\centering\small
+\caption{All four nodes with the same joint outcome under three region definitions in A and B. Values use the union with the draft. Positive RGB reduction means lower error.}\label{tab:local-examples}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+Room & Node & Views & Draft $D$ (\%) & Guided $D$ (\%) & RGB reduction (\%)\\
+\midrule
+room1 & Window-side pillow (I59) & 19 & 6.8 & 33.7 & $+68.6$\\
+Honka & Radiator (I030) & 4 & 17.5 & 57.8 & $+18.9$\\
+Honka & Cable well cover (I083) & 3 & 96.3 & 88.0 & $-26.5$\\
+room0 & Sofa cushion (I58) & 17 & 54.9 & 21.1 & $-64.6$\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Input-view checks.} Of 66 retained A and B nodes with too little test evidence, 44 qualified on modeling views. Depth agreement rose at 18, fell at 11 and stayed within threshold at 15. Of 37 rejected Coffee Room nodes, seven qualified on review views using draft masks. RGB error fell at three and rose at four. We exclude these checks from test counts.
+
+\textbf{From regions to rooms.} In A and B we summed differences in squared RGB error inside and outside the union of draft and selected target masks, dividing by full valid image size. Mean contributions (Guided minus Self, 8-bit RGB) were $-102.0$ and $+251.2$ in 47430023, $+124.8$ and $-67.3$ in room0. In 47430023 the 12 views without targets averaged $+.01871$ LPIPS and the other eight $+.00114$.
+\clearpage
+\section{Outcomes for the 34 visible nodes edited only by Guided}\label{sec:local}
+\textbf{Which nodes can we assess?} Of 197 flagged nodes changed geometrically only by Guided, 59 belonged to rejected revisions (37 in Coffee Room and 22 in Olohuone). Of the 138 retained nodes, 104 lacked test coverage. We assess the remaining 34 across seven rooms, including 15 in Honka. In \texttt{outputs/expand-02/rq3-regions.csv}, columns 3 and 4 classify changes against the draft and Self. Column 5 records Guided retention. The 34 nodes cannot establish a success rate for all 197.
+
+\textbf{Two comparisons.} Each node needs 25 valid depth pixels in at least three views. We use a two-way projected union against the draft and a three-way union against Self. Thresholds are two percentage points in depth agreement and 5\% in RGB MSE (Appendix~\ref{app:local}).
+
+\begin{table}[!h]
+\centering\small
+\caption{Local outcomes for Guided relative to each reference. In the One columns only one metric crossed its threshold. Opposed means one metric improved and the other worsened. Each eligible node counts once.}\label{tab:local}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrr@{}}
+\toprule
+& & & \multicolumn{2}{c}{Gains} & \multicolumn{2}{c}{Losses} & & Below both\\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Reference & Rooms & $n$ & Both & One & Both & One & Opposed & thresholds\\
+\midrule
+Draft & A & 20 & 9 & 5 & 1 & 2 & 1 & 2\\
+& B & 6 & 0 & 1 & 1 & 1 & 2 & 1\\
+& C & 8 & 1 & 3 & 0 & 3 & 0 & 1\\
+& \textbf{All} & 34 & \textbf{10} & 9 & \textbf{2} & 6 & 3 & 4\\
+\midrule
+Self & A & 20 & 4 & 6 & 1 & 7 & 2 & 0\\
+& B & 6 & 0 & 1 & 3 & 0 & 2 & 0\\
+& C & 8 & 1 & 3 & 0 & 3 & 0 & 1\\
+& \textbf{All} & 34 & \textbf{5} & 10 & \textbf{4} & 10 & 4 & 1\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{figure}[!h]
+\centering
+\begin{tikzpicture}[x=1.70pt,y=.59pt, every node/.style={font=\sffamily\fontsize{8}{9}\selectfont, text=navy,inner sep=1pt}]
+% Horizontal axis: depth agreement change in points. Vertical axis: relative RGB error reduction.
+\foreach \shift/\reference in {0/draft,136/Self}{
+  \begin{scope}[shift={(\shift,0)}]
+    \node[font=\sffamily\small\bfseries] at (2,103) {Guided vs.\ \reference};
+    \fill[slate!12] (-2,-120) rectangle (2,85);
+    \fill[slate!12] (-55,-5) rectangle (59,5);
+    \foreach \x in {-50,-25,0,25,50}{
+      \draw[slate!23,thin] (\x,-120)--(\x,85);
+      \node[below] at (\x,-123) {$\x$};
+    }
+    \foreach \y in {-100,-50,0,50}{
+      \draw[slate!23,thin] (-55,\y)--(59,\y);
+      \node[left] at (-56,\y) {$\y$};
+    }
+    \draw[slate!65,thin] (-55,0)--(59,0) (0,-120)--(0,85);
+    \draw[slate!45,thin] (-55,-120) rectangle (59,85);
+  \end{scope}
+}
+\node[rotate=90] at (-72,-17) {RGB error reduction (\%)};
+\node at (70,-157) {Change in depth agreement (percentage points)};
+\begin{scope}[shift={(0,0)}]
+  \foreach \x/\y in {26.878/68.575, 6.250/38.617, 2.858/43.419, 2.477/24.074, 43.541/25.339, 40.222/18.901, 7.213/7.029, 51.957/57.319, 3.637/53.240, -8.313/-26.533, -36.660/60.709, 6.172/3.401, 1.236/47.570, 0.000/74.269, -0.754/18.237, 0.686/16.550, -0.016/-10.696, 0.319/-67.336, -0.056/1.034, -0.328/-2.649}
+    \fill[pine,opacity=.8] (\x,\y) circle[radius=2.1pt];
+  \foreach \x/\y in {-33.821/-64.591, -5.712/26.341, -7.915/12.963, 0.103/8.778, -0.381/-8.004, -0.830/0.109}
+    \draw[ochre,thick,fill=white] (\x,\y) ++(0,5)--++(1.75,-5)--++(-1.75,-5)--++(-1.75,5)--cycle;
+  \foreach \x/\y in {-0.020/-46.820, -0.617/11.539, 0.113/8.328, 0.000/-4.954, 0.000/-10.612, -0.831/59.218, 2.337/36.815, 0.000/-42.572}
+    \draw[navy,thick,fill=white,fill opacity=.7] (\x,\y) ++(-1.4,-4) rectangle ++(2.8,8);
+\end{scope}
+\begin{scope}[shift={(136,0)}]
+  \foreach \x/\y in {28.933/14.640, 0.054/-10.602, 2.810/9.798, 0.711/8.608, 43.541/4.004, 38.423/2.877, 7.213/-28.040, 51.957/43.025, 0.060/6.639, -8.599/-20.360, -36.660/54.898, 6.201/10.105, 1.236/12.132, 0.212/-108.660, -0.754/-27.204, 0.686/-5.007, -0.003/15.926, 0.319/-104.454, 0.169/-7.852, -1.562/-5.014}
+    \fill[pine,opacity=.8] (\x,\y) circle[radius=2.1pt];
+  \foreach \x/\y in {-47.960/-110.145, -5.712/26.341, -7.915/7.595, 0.486/6.585, -5.878/-68.847, -10.989/-7.414}
+    \draw[ochre,thick,fill=white] (\x,\y) ++(0,5)--++(1.75,-5)--++(-1.75,-5)--++(-1.75,5)--cycle;
+  \foreach \x/\y in {-0.077/-46.468, -0.617/11.318, 0.113/8.893, 0.000/-3.952, 0.000/-10.658, -0.701/59.526, 2.337/33.104, 0.000/-33.821}
+    \draw[navy,thick,fill=white,fill opacity=.7] (\x,\y) ++(-1.4,-4) rectangle ++(2.8,8);
+\end{scope}
+\node[anchor=east] at (24,69) {Pillow};
+\node[anchor=west] at (-31,-65) {Cushion};
+\node[anchor=west] at (168,16) {Pillow};
+\node[anchor=west] at (91,-109) {Cushion};
+\fill[pine] (-1,-179) circle[radius=2.1pt];
+\node[right] at (2,-179) {A. Original};
+\draw[ochre,thick,fill=white] (50,-174)--(51.75,-179)--(50,-184)--(48.25,-179)--cycle;
+\node[right] at (53,-179) {B. First extension};
+\draw[navy,thick,fill=white] (116,-183) rectangle (118.8,-175);
+\node[right] at (120,-179) {C. Second extension};
+\end{tikzpicture}
+\caption{The same 34 retained nodes against two references. The left panel uses the union of draft and Guided projections. The right adds the selected Self projection. Shading marks changes below each threshold. Some points overlap.}\label{fig:local}
+\end{figure}
+
+\textbf{Improvement over the draft.} Ten nodes gained jointly and two lost jointly. Four of the ten also cleared both thresholds against Self. The fifth joint gain against Self, a shelf in Honka, cleared only the depth threshold against the draft. The window-side pillow in room1 improved on both measures in all 19 views relative to the draft. The cushion in room0 worsened on both in all 17.
+
+\textbf{Value beyond autonomous revision.} Against Self, Guided gained on one or both measures without a loss at 15 nodes, lost at 14, and had mixed or subthreshold changes at five. Even two toe kicks in 41069021 differed. At the sink, depth agreement rose 2.34 points and RGB error fell 33.1\%. At the cooker, depth agreement was unchanged and RGB error rose 33.8\%. These comparisons describe regions that can include neighboring surfaces.
+\clearpage
+\section{Regional weighting, thresholds and repair costs}\label{app:region-checks}
+We check whether joint gains persist under alternative weights, thresholds and visibility rules. Table~\ref{tab:all-region} changes the weight of each room. Table~\ref{tab:pair-robust} tests the joint gain rule and sample. Table~\ref{tab:depth-cutoffs} focuses on depth recovery.
+
+\begin{table}[!h]
+\centering\small
+\caption{All regions across nine rooms. Each row uses the same 169 regions and 1,288 region--view pairs. Region weighting averages all regions directly. Room weighting first averages within each room.}\label{tab:all-region}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Region weighting} & \multicolumn{2}{c}{Room weighting} & Regions with\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Path & $D_{\rm reg}$ (\%) & MSE & $D_{\rm reg}$ (\%) & MSE & $D_{\rm reg}\geq50\%$\\
+\midrule
+Vanilla Agent & 53.23 & 5,811 & 51.40 & 6,630 & 95\\
+Planned draft & 59.47 & 4,186 & 56.36 & 4,643 & 110\\
+Unplanned draft & 58.19 & 4,115 & 52.14 & 4,413 & 113\\
+Planned + Guided & 59.52 & 3,614 & 56.38 & 3,733 & 110\\
+Planned + Self & 60.39 & 3,523 & 57.02 & 3,643 & 113\\
+Unplanned + Guided & 58.61 & 3,694 & 52.62 & 3,658 & 114\\
+Unplanned + Self & 61.84 & 3,483 & 55.32 & 3,581 & 122\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Room dependence.} The number of eligible regions ranges from six to 48 per room (Table~\ref{tab:room-joint}). Giving rooms equal weight, Planned + Guided trailed Planned + Self by 0.63 points. Omitting one room at a time gave $-0.91$ to $+0.14$ points. The positive endpoint excludes room0. Unplanned + Self gained 3.19 points over its draft and Unplanned + Guided gained 0.48.
+
+\begin{table}[!h]
+\centering\small
+\caption{Joint gains / losses relative to each draft. Each row after the first changes one rule or removes one dataset. Masks stay fixed. P and N denote planned and unplanned drafts.}\label{tab:pair-robust}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Rule & Regions & P + Guided & P + Self & N + Guided & N + Self\\
+\midrule
+Primary (2 points, 5\% MSE) & 169 & 17 / 15 & 26 / 6 & 9 / 4 & 30 / 4\\
+5 points, 10\% MSE & 169 & 9 / 10 & 16 / 3 & 5 / 3 & 24 / 2\\
+At least five test views & 90 & 10 / 9 & 18 / 4 & 8 / 3 & 22 / 3\\
+At least 50 depth pixels per view & 138 & 15 / 9 & 24 / 5 & 10 / 4 & 27 / 4\\
+Excluding Replica & 120 & 9 / 8 & 11 / 6 & 3 / 3 & 14 / 2\\
+%
+%
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Mask sensitivity.} Two checks predate Unplanned + Guided. Requiring support in two views within 3\,cm left 141 regions. P + Guided, P + Self and N + Self had 14/14, 23/5 and 26/4 gains/losses. Allowing one view left 214 regions with 20/14, 29/6 and 35/6.
+
+\noindent\begin{minipage}{\linewidth}
+\captionsetup{type=table}\caption{Depth cutoffs. Cells show upward / downward crossings over all 169 regions. Parentheses give upward crossings within the $n$ regions where both drafts began below the cutoff.}\label{tab:depth-cutoffs}
+{\small\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Cutoff & $n$ & P + Guided & P + Self & N + Guided & N + Self\\
+\midrule
+40\% & 33 & 2 / 5 (1) & 3 / 5 (1) & 1 / 1 (1) & 7 / 3 (5)\\
+50\% & 45 & 4 / 4 (1) & 5 / 2 (2) & 1 / 0 (1) & 12 / 3 (9)\\
+60\% & 67 & 0 / 4 (0) & 4 / 1 (4) & 1 / 3 (1) & 12 / 2 (10)\\
+\bottomrule
+\end{tabular*}\par}
+\end{minipage}\par\smallskip
+
+\noindent\textbf{Accounting.} Dividing revision credits (Table~\ref{tab:repair-work}) by all upward crossings at 50\% gives 236, 197, 939 and 87 credits per recovery in column order. These are aggregate ratios. Of 12 recoveries with Unplanned + Self, nine gained jointly, two worsened color by at least 5\% and one stayed within that band.
+
+\textbf{Direct comparison.} Guided versus Self on planned drafts yielded seven gains and 16 losses (one and nine at stricter thresholds).
+\clearpage
+\section{First builds and archived drafts}\label{app:extension}
+Each room contributes 20 disjoint test views. We selected sets B and C without screening for Object-wise completion. Table~\ref{tab:extension} reports disjoint set means. Standalone charges include all required stages. We count work shared across branches once in the acquisition totals.
+
+\subsection{Set B}
+We used 56 modeling frames in 47430023 and Coffee Room and 180 in room0. The Vanilla Agent rebuild in 47430023 differed despite matching groups. As in Honka, we scored its first export. The planned draft and both repair candidates also differed in bytes on replay. Their movement checks agreed and the largest channel difference was 1/255.
+
+\textbf{Planned drafts.} Draft, Self and Guided scores were 4.5, 4.5 and 5.5 in 47430023, 7.1, 6.7 and 7.1 in Coffee Room, and 7.1, 7.3 and 7.2 in room0. Both edits in room0 and only Guided in 47430023 survived. Neither edit in Coffee Room improved the score.
+
+Shared accounting gave 754 responses and 1,453.57 credits before the later Unplanned + Self and Unplanned + Guided repairs. Seven Atlas requests yielded 21 images. We used seven crops for mesh generation.
+
+\subsection{Set C}\label{app:second}
+All three rooms used 56 modeling views. Set C included Unplanned + Self from the start. All three Vanilla Agent scenes replayed byte for byte. In 41069021, a script name conflicted with a preview utility. We kept the script, renamed the utility and verified both inputs. This packaging interruption added 60.3\,s outside the reported time.
+
+\textbf{Reviews and decisions.} In 48018375 the planned draft scored 6.2, Guided 6.8 and Self 6.5. In 41069021 the scores were 6.4, 6.7 and 6.8. In Olohuone the draft scored 5.2. Both revisions changed a protected bookcase group and added seven groups. They failed structural checks before review. Scores for the three unplanned drafts and their Self revisions were $6.3\to6.4$, $6.5\to7.3$ and $5.8\to6.3$, respectively.
+
+After counting shared work once, initial runs in C used 964 responses and 1,800.81 credits. Each room contributed one screened Atlas request and one crop for generation. These charges exclude supervision, screening, diagnostic scoring and Atlas fees.
+
+\subsection{Autonomous revision of the unplanned drafts}\label{app:combined}\label{app:unplanned}
+In A and B we verified the six archived drafts, sources, calibration, groups and splits by hash. Only 47430023 had requested candidates, five meshes for three objects. Each fresh editor received no critique or plan-derived fits. We recorded the selected hash before scoring.
+
+\begin{table}[!h]
+\centering\small
+\caption{Unplanned drafts and selected Self revisions in A and B. A single review per stage uses modeling views and scores out of ten. Quality uses 20 held-out poses per room. Minutes and credits include drafting. CD is in mm and $D$ is a percentage.}\label{tab:combined-room}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrr@{}}
+\toprule
+& &\multicolumn{2}{c}{LPIPS}&\multicolumn{2}{c}{CD}&\multicolumn{2}{c}{$D$}&\multicolumn{2}{c}{Full path}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(l){9-10}
+Room & Score & Draft & Final & Draft & Final & Draft & Final & Min & Credits\\
+\midrule
+Bathroom & $4.5\!\to\!5.2$ & .3258 & .3067 & 58.33 & 58.34 & 35.41 & 35.53 & 40.35 & 216.49\\
+Honka & $6.5\!\to\!6.6$ & .2939 & .2923 & 48.86 & 48.72 & 75.55 & 75.47 & 45.84 & 217.31\\
+room1 & $7.1\!\to\!7.3$ & .1713 & .1567 & 12.58 & 12.15 & 90.61 & 91.93 & 44.25 & 208.80\\
+47430023 & $5.4\!\to\!5.8$ & .5202 & .5391 & 101.26 & 101.02 & 51.93 & 52.55 & 41.83 & 221.94\\
+Coffee Room & $6.5\!\to\!7.1$ & .2864 & .2786 & 34.82 & 31.33 & 68.31 & 76.33 & 44.30 & 214.93\\
+room0 & $7.2\!\to\!7.3$ & .2468 & .2184 & 20.67 & 17.41 & 82.21 & 86.71 & 41.83 & 205.98\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+These six revisions added 695.08 credits, including 48.47 for initial reviews, 597.59 for edits and 49.02 for final reviews. Across all nine rooms Self passed selection on every unplanned draft. LPIPS fell in eight rooms and 135 of 180 views, CD fell by 1.00\,mm on average, and depth agreement increased by 1.67 points.
+\clearpage
+\subtitleline{RQ2 and RQ3 \textbar\ Paired comparisons and repeats}
+\section{Completing the design and testing repeatability}\label{app:replication}
+
+\textbf{Completing the nine-room comparison.} We added Guided to the nine archived unplanned drafts after inspecting the original results. Each handoff used the original review, ten image pairs, calibrated geometry, source, optional assets and fitted lighting. We supplied the findings and prioritized the cited pairs instead of attaching pairs 1, 4, 7 and 10. The editor received no planning graph or plan-derived mesh fits. We used the original repair deadline and selection rule. Honka reverted to its original draft. All nine proposals count toward the cost.
+
+\begin{table}[!h]
+\centering\small
+\caption{Unplanned + Guided on first builds. Minutes and credits include drafting. The last three columns give Guided minus Self on the same draft. CD is in mm, $D$ in percent and $\Delta D$ in percentage points.}\label{tab:ug}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+Room & LPIPS & CD & $D$ & Min & Credits & $\Delta$LPIPS & $\Delta$CD & $\Delta D$\\
+\midrule
+42444953 & .28959 & 58.53 & 35.40 & 40.4 & 209.62 & $-.01712$ & $+0.20$ & $-0.13$\\
+Honka & .29385 & 48.86 & 75.55 & 43.1 & 204.86 & $+.00155$ & $+0.14$ & $+0.08$\\
+room1 & .16722 & 11.81 & 92.37 & 44.9 & 196.90 & $+.01053$ & $-0.34$ & $+0.44$\\
+47430023 & .52642 & 101.21 & 51.97 & 41.8 & 197.80 & $-.01269$ & $+0.19$ & $-0.58$\\
+Coffee & .27090 & 32.20 & 74.27 & 45.2 & 206.08 & $-.00768$ & $+0.87$ & $-2.06$\\
+room0 & .19162 & 20.40 & 83.02 & 42.8 & 199.85 & $-.02674$ & $+2.99$ & $-3.69$\\
+48018375 & .39930 & 130.36 & 52.85 & 41.6 & 203.62 & $-.00478$ & $+8.35$ & $+6.17$\\
+41069021 & .32847 & 46.81 & 64.70 & 42.0 & 210.15 & $-.00107$ & $+0.03$ & $+0.01$\\
+Olohuone & .32184 & 96.30 & 48.90 & 51.6 & 197.22 & $-.00175$ & $-2.29$ & $+0.99$\\
+\midrule
+Mean or total & .30991 & 60.72 & 64.34 & 393.3 & 1,826.10 & $-.00664$ & $+1.13$ & $+0.14$\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{Reading the interaction}
+For each room we subtract the Self result from the Guided result, first with planning and then without. Subtracting the second gap from the first gives the interaction in Table~\ref{tab:interaction}. Both LPIPS and CD retained the sign of their interaction when dropping any one room. Replacing C with new builds checks sensitivity to the initial drafts (Appendix~\ref{app:replace}).
+
+\textbf{Resources.} In Table~\ref{tab:repair-work}, Guided minus Self averaged $+1.269$ minutes and $-4.64$ credits per room with planning, versus $+0.018$ minutes and $-11.64$ credits without. The differences between these gaps averaged $+1.250$ minutes and $+7.00$ credits before rounding. These contrasts measure the cost of using guidance when both paths already pay for review.
+
+\textbf{Sensitivity.} At stricter thresholds (5~pp in depth and 10\% in MSE), Self still had more joint gains on each type of draft (Table~\ref{tab:pair-robust}). Guided preserved all qualifying regions on unplanned drafts at a 50\% depth cutoff, but lost one at 40\% and three at 60\% (Appendix~\ref{app:region-checks}).
+
+\textbf{What can a comparison establish?} RQ2 measures draft quality before review, with planning and asset scheduling varying together. RQ3 changes critique and view order together on each draft. Unplanned + Self still receives the survey, fitting tools and independent selection. Its comparison with Planned + Guided changes both decisions. It cannot establish the value of removing all structure.
+\clearpage
+\subtitleline{RQ3 \textbar\ Does stronger targeting yield more gains?}
+\subsection{Which rooms account for the observed repairs?}\label{app:room-recovery}
+We compare the targeting gap before selection with joint gains after selection. The gap counts edits to mesh nodes. Gains count fixed survey regions. These measures are paired by draft. They cannot identify the effect of editing any one node. Each room contributes two pairs that share observations.
+
+\begin{table}[!h]
+\centering\small
+\caption{First builds. $\Delta$ gap is Guided minus Self in proposal targeting (pp). The Guided and Self columns show joint gains / losses against their shared draft after selection. The last row gives room means for gaps and pooled counts for regions.}\label{tab:room-joint}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrr@{}}
+\toprule
+&&&\multicolumn{3}{c}{Planned draft}&\multicolumn{3}{c}{Unplanned draft}\\
+\cmidrule(lr){4-6}\cmidrule(lr){7-9}
+Set & Room & Regions & $\Delta$ gap & Guided & Self & $\Delta$ gap & Guided & Self\\
+\midrule
+A & 42444953 & 6 & $+24.78$ & 0 / 0 & 0 / 0 & $+26.54$ & 0 / 0 & 0 / 0\\
+ & Honka & 48 & $+19.58$ & 8 / 8 & 9 / 6 & $-1.60$ & 0 / 0 & 4 / 0\\
+ & room1 & 23 & $+3.64$ & 6 / 1 & 7 / 0 & $+6.25$ & 3 / 0 & 6 / 0\\
+\midrule
+B & 47430023 & 7 & $+30.23$ & 0 / 0 & 0 / 0 & $+25.71$ & 0 / 0 & 3 / 1\\
+ & Coffee Room & 25 & $+27.59$ & 0 / 0 & 0 / 0 & $+5.10$ & 3 / 3 & 4 / 1\\
+ & room0 & 26 & $+25.52$ & 2 / 6 & 8 / 0 & $-6.58$ & 3 / 1 & 10 / 2\\
+\midrule
+C & 48018375 & 14 & $-17.27$ & 0 / 0 & 2 / 0 & $+0.58$ & 0 / 0 & 3 / 0\\
+ & 41069021 & 12 & $+11.26$ & 1 / 0 & 0 / 0 & $+14.76$ & 0 / 0 & 0 / 0\\
+ & Olohuone & 8 & $+14.46$ & 0 / 0 & 0 / 0 & $+9.07$ & 0 / 0 & 0 / 0\\
+\midrule
+ & All rooms & 169 & $+15.53$ & 17 / 15 & 26 / 6 & $+8.87$ & 9 / 4 & 30 / 4\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Targeting and outcomes.} Among the 15 pairs with a larger targeting gap for Guided, it led on joint gains once (planned 41069021), tied seven times at zero and trailed seven times. The planned split was 1/4/3 and the unplanned split was 0/3/4. Self led in the other three pairs. This grouping describes the first builds.
+\par\textbf{Room dependence.} Six of Self's nine extra gains on planned drafts came from room0. Excluding both Replica rooms leaves 11 gains for Self and nine for Guided on planned drafts, versus 14 and three on unplanned drafts.
+
+\begin{table}[!h]
+\centering\small
+\caption{Depth recoveries and regressions on unplanned drafts. The first pair of counts gives the initial populations. Up and Down count changes within those populations. Five rooms had no crossings and are pooled.}\label{tab:room-recovery}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Initial $D_{\rm reg}$}&\multicolumn{2}{c}{Guided}&\multicolumn{2}{c}{Self}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Room & $<50\%$ & $\geq50\%$ & Up & Down & Up & Down\\
+\midrule
+Honka & 17 & 31 & 0 & 0 & 3 & 2\\
+Replica room1 & 5 & 18 & 0 & 0 & 3 & 1\\
+Coffee Room & 4 & 21 & 1 & 0 & 2 & 0\\
+Replica room0 & 7 & 19 & 0 & 0 & 4 & 0\\
+Other five rooms & 23 & 24 & 0 & 0 & 0 & 0\\
+\midrule
+All rooms & 56 & 113 & 1 & 0 & 12 & 3\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{What the repeats test.} The 12 recoveries under Unplanned + Self came from two Replica and two MuSHRoom scenes. None belonged to set C. Repeated edits of Honka, room0 and room1 used planned drafts only. Neither repeat design tests whether those 12 recoveries recur. The counts describe first builds only.
+\clearpage
+\subtitleline{RQ3 \textbar\ Repeat the edit on a frozen draft}
+\subsection{Does targeting persist when the quality ranking changes?}\label{app:frozen}
+We selected Honka and Replica room0 and room1 because they contained 47 of the 50 distinct regions with a joint gain or loss for either planned edit. This deliberately enriches the sample for large first-round effects. We report all 97 eligible regions in these rooms. For each policy we restored the original immutable packet, the editable source from the builder and the same initial assessment. Six new editing sessions received no prior revisions. Each passed selection. We did not rerun asset generation or the initial judge.
+
+\begin{table}[!h]
+\centering\small
+\caption{Guided minus Self on the same planned drafts. The targeting contrast compares edit-rate gaps before selection. Positive $D$ and negative CD differences favor Guided. Figure~\ref{fig:repeat} plots targeting and depth agreement.}\label{tab:frozen-pairs}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Targeting (pp)}&\multicolumn{2}{c}{LPIPS}&\multicolumn{2}{c}{CD (mm)}&\multicolumn{2}{c}{$D$ (pp)}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Room & First & Repeat & First & Repeat & First & Repeat & First & Repeat\\
+\midrule
+Honka & $+19.6$ & $+11.5$ & $+.0071$ & $+.0128$ & $-.47$ & $+.80$ & $+.16$ & $-.67$\\
+room0 & $+25.5$ & $+17.7$ & $+.0121$ & $-.0030$ & $+1.35$ & $-1.22$ & $-2.85$ & $+1.73$\\
+room1 & $+3.6$ & $+1.8$ & $-.0105$ & $-.0045$ & $-.39$ & $+.19$ & $+.73$ & $-.74$\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Targeting and geometry on the selected drafts.} Guided had a larger targeting gap in all six pairs. Its mean gap went from 51.1 to 48.4 points, compared with 34.9 to 38.0 for Self. Each room reversed its ranking on both CD and depth agreement. Only room0 reversed on LPIPS.
+
+\begin{table}[!h]
+\centering\small
+\caption{Joint changes across 97 regions of the same three drafts. The last column counts first-run events that recurred on the same region. The final four rows isolate the room with the largest first-run difference in gains.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+Revision & Event & First & Repeat & Recurred / first\\
+\midrule
+Guided & Gain & 16 & 20 & 11/16\\
+Guided & Loss & 15 & 7 & 4/15\\
+Self & Gain & 24 & 23 & 15/24\\
+Self & Loss & 6 & 4 & 1/6\\
+\midrule
+Guided (room0) & Gain & 2 & 9 & 1/2\\
+Guided (room0) & Loss & 6 & 0 & \multicolumn{1}{r}{0/6}\\
+Self (room0) & Gain & 8 & 7 & 3/8\\
+Self (room0) & Loss & 0 & 1 & \multicolumn{1}{r}{\textemdash}\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Magnitude of variation.} For each region and policy we compare $D_{\rm reg}$ across runs. For each region and run we compare policies. We average absolute differences in each set of $97\times2$ comparisons. Within-policy and between-policy differences were 4.23 and 4.21 points. The per-room pairs were 2.58 and 2.72 for Honka, 7.69 and 6.80 for room0, and 3.78 and 4.39 for room1. The analogous pooled RGB MSE differences were 601 and 603. These are descriptive distances, with two draws per policy and correlated surfaces.
+\par\textbf{Honka chair 108.} Across five held-out views, depth agreement rose from 13.81\% to 19.94\% with Guided and 19.98\% with Self. RGB MSE went from 4,644 to 6,017 and 3,888, respectively. On repeat it fell to 4,038 and 3,557 (\texttt{local-effects.csv}). Lighting and edits elsewhere may affect this region.\par
+\textbf{Examples from Figure~\ref{fig:object-repair}.} The charcoal cushion began at 74.53\%. Guided reached 35.57\% and 75.45\%, Self 73.68\% and 73.71\%. The striped throw began at 71.66\%. Guided reached 79.11\% and 68.30\%, versus 52.94\% and 73.51\% for Self. The second Guided edit still had lower RGB error on the throw (728 versus 2,055).
+\clearpage
+\subtitleline{RQ2 and RQ3 \textbar\ Rebuild from the same views}
+\subsection{Which effects persist from a new survey?}\label{app:fresh}
+We rebuilt set C from its original RGB-D inputs. Each build used a new survey shared between two editors, one with an explicit plan and one without. Each draft had a separate initial assessment shared by its two revisions. Guided received the findings and prioritized views. Self diagnosed its own errors. No editor saw its earlier output. We retained the original reference regions and camera splits. Repeated builds add no independent rooms.
+
+\begin{table}[!h]
+\centering\footnotesize
+\caption{First and second builds of the same three rooms. Every entry is a mean per room, including cumulative path minutes and model credits. Scores describe the selected output, including rollbacks.}\label{tab:second-build}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{LPIPS}&\multicolumn{2}{c}{CD (mm)}&\multicolumn{2}{c}{$D$ (\%)}&\multicolumn{2}{c}{Minutes}&\multicolumn{2}{c}{Credits}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+Path & 1 & 2 & 1 & 2 & 1 & 2 & 1 & 2 & 1 & 2\\
+\midrule
+Planned draft & .37578 & .36964 & 94.50 & 94.63 & 49.97 & 49.72 & 29.5 & 30.3 & 96.5 & 94.0\\
+Unplanned draft & .36546 & .37908 & 89.60 & 92.76 & 52.90 & 55.32 & 23.5 & 25.9 & 99.0 & 99.0\\
+\midrule
+Planned + Guided & .36641 & .36580 & 94.50 & 94.06 & 49.99 & 49.76 & 55.1 & 57.2 & 207.1 & 203.6\\
+Planned + Self & .37076 & .36389 & 94.52 & 93.86 & 50.01 & 50.35 & 54.2 & 55.7 & 205.6 & 209.7\\
+Unplanned + Guided & .34987 & .35809 & 91.15 & 92.63 & 55.48 & 55.18 & 45.0 & 47.7 & 203.7 & 211.2\\
+Unplanned + Self & .35240 & .36383 & 89.12 & 92.33 & 53.09 & 55.69 & 44.9 & 47.8 & 215.1 & 214.0\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Planning.} In all six paired drafts, omitting the plan reduced CD and time but increased model credits. The mean time saving fell from 5.98 to 4.36 minutes. The LPIPS ranking switched in every room. In 41069021, unplanned drafting went from 1.01 points behind on depth to 10.55 ahead. In Olohuone it went from 2.09 ahead to 3.56 behind.
+
+\begin{table}[!h]
+\centering\small
+\caption{Guided minus Self (pp). The first four numeric columns compare targeting gaps before selection. The last four compare room depth agreement after selection. P and N denote planned and unplanned drafts.}\label{tab:target-rebuild}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{P targeting}&\multicolumn{2}{c}{N targeting}&\multicolumn{2}{c}{P depth}&\multicolumn{2}{c}{N depth}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Room & First & Repeat & First & Repeat & First & Repeat & First & Repeat\\
+\midrule
+48018375 & $-17.27$ & $+15.25$ & $+0.58$ & $+40.68$ & $-0.04$ & $-0.10$ & $+6.17$ & $-0.60$\\
+41069021 & $+11.26$ & $+13.70$ & $+14.76$ & $+22.56$ & $-0.04$ & $+0.01$ & $+0.01$ & $-0.04$\\
+Olohuone & $+14.46$ & $+27.80$ & $+9.07$ & $+12.26$ & $0.00$ & $-1.66$ & $+0.99$ & $-0.91$\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Critique.} On the rebuilt drafts Guided had the larger targeting gap in all six pairs. On unplanned drafts its mean depth advantage of 2.39 points became a deficit of 0.51. The three rooms reversed direction, though one margin was only 0.01. Both planned revisions in Olohuone rolled back on the first build and passed on the second. In 41069021 the second planned Self revision tied the draft at 6.5 and reverted.
+
+\textbf{Sparse joint changes.} Among 34 matched regions, planned Guided and Self gained jointly in one and two regions on the first build, then zero and one. Unplanned Guided and Self went from zero and three gains to one and zero. No cell recorded a joint loss or a crossing of the 50\% depth threshold in either build. These rooms alone cannot establish a reliable difference in correction rates.
+
+\textbf{Independent annotations.} Both rebuilt drafts matched 27 of 32 observable boxes at .25 IoU. Planned revisions retained all 27. Both unplanned revisions lost the TV match in 48018375, leaving 26. At .50 IoU the planned and unplanned counts stayed at 20 and 19. Matching is one-to-one and class-agnostic.
+\clearpage
+\subtitleline{Robustness \textbar\ Keeping the room count fixed}
+\subsection{Do the nine-room findings survive replacement of three builds?}\label{app:replace}
+We replace all six internal paths in set C with the corresponding second builds. Sets A and B retain their original drafts and edits. Each room still contributes once, regardless of the direction of change. We keep the selected repeats of individual edits separate.
+
+\begin{table}[!h]
+\centering\small
+\caption{Nine rooms with the original versus rebuilt set C. Metrics weight rooms equally. Joint gains and losses compare each selected output with its own draft over the same 169 regions.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{LPIPS}&\multicolumn{2}{c}{CD (mm)}&\multicolumn{2}{c}{$D$ (\%)}&\multicolumn{2}{c}{Gains / losses}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Path & Orig. & New & Orig. & New & Orig. & New & Orig. & New\\
+\midrule
+Planned + Guided & .32023 & .32003 & 61.49 & 61.35 & 60.94 & 60.86 & 17 / 15 & 16 / 15\\
+Planned + Self & .31955 & .31726 & 61.58 & 61.35 & 61.09 & 61.20 & 26 / 6 & 25 / 6\\
+Unplanned + Guided & .30991 & .31265 & 60.72 & 61.21 & 64.34 & 64.23 & 9 / 4 & 10 / 4\\
+Unplanned + Self & .31655 & .32036 & 59.59 & 60.66 & 64.20 & 65.06 & 30 / 4 & 27 / 4\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Direction and size.} After substitution, Guided had the larger targeting gap in nine planned and seven unplanned pairs. Self retained more joint gains on both draft types. All 50\% threshold crossings occurred outside C. On unplanned drafts, Guided's depth contrast went from $+0.14$ to $-0.83$~pp. Unplanned + Self versus Planned + Guided changed from $-.00368$ to $+.00033$ LPIPS.
+
+\textbf{Interaction.} The nine-room interaction shifted from $+.00731$ to $+.01047$ for LPIPS, from $-1.21$ to $-0.55$\,mm for CD, and from $-0.29$ to $+0.49$ points for depth. Within C, the LPIPS interaction reversed ($-.00183$ to $+.00765$) and the CD interaction shrank ($-2.06$ to $-0.09$\,mm). The two nine-room averages share six rooms. They offer limited independent confirmation.
+
+\begin{table}[!h]
+\centering\small
+\caption{Room sensitivity of Unplanned + Guided on first builds. We subtract the comparison path. The last two columns give the range of nine means, each omitting one room. Wins count rooms with lower LPIPS or CD, or higher depth agreement. See also Table~\ref{tab:omit-nine}.}\label{tab:ug-omit}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+Comparison path & Metric & Wins & Mean & Median & Minimum & Maximum\\
+\midrule
+Unplanned + Self & LPIPS & 7/9 & $-.006637$ & $-.004778$ & $-.008783$ & $-.004125$\\
+& CD (mm) & 2/9 & $+1.13$ & $+0.19$ & $+0.23$ & $+1.56$\\
+& $D$ (pp) & 5/9 & $+0.14$ & $+0.01$ & $-0.62$ & $+0.62$\\
+\midrule
+Planned + Guided & LPIPS & 7/9 & $-.010314$ & $-.014011$ & $-.013900$ & $-.007201$\\
+& CD (mm) & 6/9 & $-0.77$ & $-1.37$ & $-2.67$ & $+0.60$\\
+& $D$ (pp) & 8/9 & $+3.40$ & $+1.40$ & $+2.15$ & $+3.95$\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Where does the appearance difference arise?} We compare selected Guided and Self renders against the same observations. On the original unplanned drafts, pixels projected to initially flagged nodes comprise 73.4\% of RGB area on average. Using the full image denominator, their contribution to the Guided minus Self MSE was $-72.0$, versus $-124.7$ elsewhere. A change in an occluder or a light can affect both sets. This decomposition concerns squared RGB errors and does not allocate LPIPS to individual objects.
+
+\textbf{Interpretation.} On the same unplanned drafts, Guided has lower mean LPIPS and higher mean CD than Self under every single-room omission. The depth contrast can favor either policy. The LPIPS advantage also coexists with fewer joint gains, so conclusions about appearance at room scale do not transfer directly to individual regions.
+\clearpage
+\subtitleline{Repeat runs \textbar\ What the records support}
+\subsection{Accounting and verification of the additional runs}\label{app:checklist}
+We first completed Unplanned + Guided and both repeated planned revisions in Replica room0. We checked the draft and asset hashes, ten modeling pairs, initial review, usage, replay, movement and selection before proceeding. All selected scenes were scored at 20 withheld cameras. The counts below give incremental usage. A standalone path includes reused work at its original cost.
+
+The three rebuilds used a new survey per room. Atlas received one screened object in 48018375, one in 41069021 and none in Olohuone. Atlas, instance charges and supervision are outside the model ledger.
+
+\begin{table}[!h]
+\small\centering
+\caption{Additional model use. We count each response once, including rejected proposals. The rebuild row includes independent surveys, planning, both drafts, both initial assessments and three edits per room. The fourth edit is itemized separately. EC2, Atlas, human effort and paper preparation are outside this model ledger.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Additional work & Rooms & Revisions & Responses & Credits\\
+\midrule
+Two edits of a frozen planned draft & 3 & 6 & 306 & 551.22\\
+Rebuilds through three revisions & 3 & 9 & 777 & 1,509.75\\
+Unplanned + Guided on original drafts & 9 & 9 & 497 & 861.92\\
+Unplanned + Guided on rebuilt drafts & 3 & 3 & 179 & 309.07\\
+\midrule
+Total from unrounded charges & 9 distinct & 27 & 1,759 & 3,231.95\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Integrity.} We reconciled 72 receipts to unique response IDs and token charges. Twelve acceptance records covered 1,226 distinct files. Of 27 revisions, 25 passed selection. The other two tied their initial assessments. We kept both proposals and scored the selected drafts. An offline reconstruction of the original measurements agreed with the archived tables for 1,288 region--view pairs, 1,168 mesh correspondences and 306 box comparisons.
+
+\subsubsection{How much does the set of displayed views matter?}
+We prepared a diagnostic sample for a possible observer study. It contains 96 draft--region pairs, deliberately enriched for changes, with three views per pair chosen for the most eligible depth points. We compare each edit with its draft on these three views and on all eligible views. This is an automatic check of view selection.
+
+Of 192 comparisons, 24 changed automatic category on the three displayed poses. Of 77 joint gains or losses, 70 retained their classification. Appendix~\ref{app:views} illustrates how the ranking changes across views of a single object. No human ratings were collected.
+
+\subsubsection{What can be reproduced from the numerical archive?}
+
+Run \texttt{python3 comparisons/replicate\_tables.py} from the source bundle root with Python 3.10 or newer. It regenerates the comparison tables in \texttt{outputs/replicate-01/}, including the view check in \texttt{blind-reference.csv}. The script \texttt{comparisons/blind\_sample.py} verifies the sample. The per-room files in \texttt{measurements/} record set A scores. Run \texttt{python3 judge\_consistency.py} to check repeated scoring. The bundle omits individual assignments, keys, raw images and 3D assets. It supports checking summaries without rerunning the editors.
+
+\textbf{CSV notation.} Older records use \texttt{3DHome Draft} for the planned draft and \texttt{3DHome Final} for Planned + Guided. In \texttt{outputs/replicate-01/}, V denotes Vanilla Agent. P and N denote planned and unplanned drafts. G and S denote Planned + Guided and Planned + Self. B and U denote Unplanned + Guided and Unplanned + Self. See \texttt{paths.csv} for standalone costs, \texttt{usage.csv} for incremental charges, and \texttt{targets.csv} and \texttt{local-effects.csv} for Table~\ref{tab:room-joint}.
+\clearpage
+\subtitleline{RQ3 \textbar\ The same repair from another viewpoint}
+\subsection{When does a single view reverse the multiview ranking?}\label{app:views}
+For the striped throw in Replica room1 (survey region 56), Guided had higher depth agreement than Self in all 14 eligible views. Its color error was lower in 11. The three views with the most valid depth points include two exceptions (Table~\ref{tab:throw-views}). Figure~\ref{fig:object-repair} uses frame 1117, the view with the most reference points in which both rankings agree with the multiview means. We chose this view after scoring. Figure~\ref{fig:counterview} shows frame 850, which had the most points overall.
+
+\begin{table}[!h]
+\centering\small
+\caption{Three highest-support views of the throw. Lower RGB MSE and higher depth agreement are better. The last row averages all 14 eligible views equally.}\label{tab:throw-views}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{Depth agreement (\%)} & \multicolumn{2}{c}{RGB MSE}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Frame & Reference points & Self & Guided & Self & Guided\\
+\midrule
+850 & 1,337 & 33.43 & 66.27 & 1,181 & 1,385\\
+1117 & 1,161 & 77.95 & 96.99 & 1,261 & 693\\
+865 & 1,121 & 34.97 & 68.15 & 1,120 & 1,318\\
+\midrule
+All 14 & --- & 52.94 & 79.11 & 1,143 & 857\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{figure}[!h]
+\centering
+\includegraphics[width=.722\linewidth]{objects-repair.pdf}
+\caption{Original views and single-view depth maps for Figure~\ref{fig:object-repair}. The numbers beneath the images are multiview averages. In row A, the color ranking at frame 850 reverses the aggregate ranking. Rows B and C retain the same poses as the main figure.}\label{fig:counterview}
+\end{figure}
+
+\noindent\textbf{Source.} The main figure uses archived crops for regions 56 and 64 in room1 and 58 in room0. All four columns in A omit the same invalid lower border. The per-view measurements in \texttt{outputs/object-audit-nine/views.csv} precede display cropping. We report automatic measurements only.
+\clearpage
+\section{Sensitivity to room selection}\label{sec:robust}
+We omit one room at a time and recompute each mean over eight rooms. Table~\ref{tab:ug-omit} gives both contrasts involving Unplanned + Guided. Appendix~\ref{app:replace} examines run variation.
+
+\begin{table}[!h]
+\centering\small
+\renewcommand{\arraystretch}{1.05}
+\caption{Room-level differences, first workflow minus second. Wins, ties and losses (W/T/L) refer to the first workflow. Lower LPIPS and CD and higher depth agreement $D$ are better. The last two columns span the nine leave-one-room-out means.}\label{tab:omit-nine}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+Metric & W/T/L & Mean & Median & Minimum & Maximum\\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Unplanned draft vs.\ planned draft}}\\
+LPIPS & 7/0/2 & $-0.017214$ & $-0.012066$ & $-0.023600$ & $-0.007723$\\
+CD (mm) & 6/0/3 & $-1.12$ & $-0.64$ & $-3.00$ & $+0.35$\\
+$D$ (points) & 6/0/3 & $+1.74$ & $+0.76$ & $+0.99$ & $+2.09$\\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Guided vs.\ Self on the same planned draft}}\\
+LPIPS & 3/2/4 & $+0.000674$ & $0.000000$ & $-0.000754$ & $+0.003256$\\
+CD (mm) & 4/2/3 & $-0.08$ & $0.00$ & $-0.26$ & $+0.06$\\
+$D$ (points) & 4/2/3 & $-0.15$ & $0.00$ & $-0.27$ & $+0.18$\\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Unplanned + Self vs.\ Planned + Guided}}\\
+LPIPS & 5/0/4 & $-0.003677$ & $-0.004312$ & $-0.007393$ & $+0.000047$\\
+CD (mm) & 7/0/2 & $-1.90$ & $-2.14$ & $-3.91$ & $-0.65$\\
+$D$ (points) & 8/0/1 & $+3.26$ & $+3.02$ & $+2.76$ & $+3.79$\\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Unplanned + Self vs.\ Planned + Self}}\\
+LPIPS & 5/0/4 & $-0.003003$ & $-0.000526$ & $-0.006635$ & $+0.001187$\\
+CD (mm) & 7/0/2 & $-1.99$ & $-2.04$ & $-4.01$ & $-0.59$\\
+$D$ (points) & 8/0/1 & $+3.11$ & $+2.43$ & $+2.59$ & $+3.62$\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Appearance.} In Olohuone both planned revisions returned the draft, while Unplanned + Self improved on Planned + Guided by .03347 LPIPS. Without this room, each workflow wins four rooms. The mean difference changes from $-.003677$ to $+.000047$. Depth and CD still favor Unplanned + Self by 3.29 points and 1.75\,mm.
+
+\begin{table}[!h]
+\centering\small
+\renewcommand{\arraystretch}{1.08}
+\caption{Unplanned + Self minus Planned + Guided by room set. Time and model use are percentage changes in totals relative to Planned + Guided. The last three rows overlap and do not supply independent replications.}\label{tab:sets-nine}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Rooms & LPIPS & CD (mm) & $D$ (points) & Minutes (\%) & Credits (\%)\\
+\midrule
+A. Original & $-0.00473$ & $+4.61$ & $+2.04$ & $-20.2$ & $+15.3$\\
+B. First extension & $+0.00771$ & $-4.94$ & $+4.64$ & $-17.4$ & $+2.3$\\
+C. Second extension & $-0.01401$ & $-5.37$ & $+3.10$ & $-18.4$ & $+3.9$\\
+\midrule
+A + B. First six & $+0.00149$ & $-0.17$ & $+3.34$ & $-18.8$ & $+8.4$\\
+B + C. Later six & $-0.00315$ & $-5.16$ & $+3.87$ & $-17.9$ & $+3.1$\\
+All nine & $-0.00368$ & $-1.90$ & $+3.26$ & $-18.7$ & $+6.9$\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Original room selection.} Excluding A leaves six cases chosen without regard to Object-wise success. Unplanned + Self still saved 17.9\% of active time and gained 3.87 points in $D$. Its CD was 4.61\,mm worse in A and about 5\,mm better in each extension.
+
+\textbf{Dataset mix.} Weighting the three dataset means equally instead of the nine rooms gave Unplanned + Self a 3.21-point depth advantage and 1.67\,mm lower CD than Planned + Guided. Omitting each dataset in turn left a depth advantage of 3.19 to 3.37 points and a CD reduction of 1.27 to 2.27\,mm.
+
+\textbf{Targeting and delivery.} On planned drafts, Guided increased the targeting gap over Self by 13.7 to 19.6 points across omissions. For the same pair, each quality difference changed sign across omissions. Among the six rooms where both edits survived, Guided led by .00094 LPIPS. This subset conditions on successful selection. Our primary comparison retains all rollbacks.
+\clearpage
+\section{Additional controls on tools and session boundaries}\label{sec:ablations}
+Basic edit changes the tools available after a shared critique. Continuous keeps planning, construction and repair in one context. Both retain separate review. These controls address different questions from RQ2 and RQ3. Neither reproduces Vanilla Agent (Table~\ref{tab:internal}).
+
+\begin{table}[!h]
+\centering\small
+\caption{Mean scores across the paired workflow and controls. The three repairs in the middle block share the planned draft. Continuous builds its own draft and retains planning and independent review.}\label{tab:internal}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Condition & $D$ (\%) $\uparrow$ & F1 $\uparrow$ & CD (mm) $\downarrow$ & SSIM $\uparrow$ & PSNR (dB) $\uparrow$ & LPIPS $\downarrow$\\
+\midrule
+Planned draft & 65.01 & .821 & 35.60 & .681 & 13.00 & .3078\\
+Unplanned draft & 67.19 & .786 & 39.93 & .686 & 13.68 & .2636\\
+\midrule
+Planned + Self & 65.24 & .822 & 35.40 & .690 & 15.23 & .2582\\
+Basic edit & 65.05 & .823 & 35.53 & .690 & 15.00 & .2561\\
+Planned + Guided & 65.60 & .826 & 35.13 & .682 & 14.44 & .2566\\
+\midrule
+Continuous & 64.76 & .803 & 37.20 & .699 & 15.04 & .2555\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{Repair tools with a shared critique (RQ3)}
+Basic edit and Planned + Guided received the same draft and critique. Only Planned + Guided received supplementary meshes, material and lighting evidence and stronger asset reporting requirements. The two editors changed 140 of the 165 nodes changed by either. Their revisions differed geometrically on 131 of these 140 nodes (Appendix~\ref{app:targets}).
+
+Planned + Guided improved mean depth agreement by 0.54 points and CD by 0.40\,mm over Basic edit. Its mean LPIPS was 0.0006 higher. The full path took 14.27 more minutes, including 10.96 for mesh generation. Spending was similar (557.14 versus 564.14 model credits).
+\subsection{Does retaining a single context help?}\label{sec:single}
+Continuous kept planning, construction and repair in one conversation. Independent reviewers assessed each draft. The two paths used the same measured survey and modeling tools. Continuous constructed its own draft. The comparison changes the context carried between stages while retaining the planning task.
+
+\textbf{Software and limits.} We matched each room to its archived controller, including the earlier version used for 42444953. Both paths used GPT-6.3 Astra at high reasoning effort, the same Blender and Python tools, TRELLIS.2, Atlas eligibility, material and light fitting, paper simulation and geometry checks. Planning allowed 300\,s without tools. Construction and each review allowed 1,200\,s. Repair targeted 600\,s with a 1,200\,s ceiling. Both paths kept the \$5 draft target including \$0.17 for checks, three candidate objects with up to two observed views each and 900\,s per mesh batch.
+
+\begin{table}[!h]
+\centering\small
+\caption{Continuous ablation minus Planned + Guided. $D$ and coverage differences are in percentage points. Lower CD (mm) and LPIPS are better. Differences use unrounded values. Each room contributes one pair.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Room & $\Delta D$ & $\Delta$Cover & $\Delta$F1 & $\Delta$CD & $\Delta$SSIM & $\Delta$LPIPS\\
+\midrule
+42444953 & $-3.968$ & $-0.026$ & $-.0665$ & $+4.57$ & $+.0374$ & $-.0022$\\
+Honka & $+0.406$ & $0.000$ & $-.0041$ & $+0.23$ & $+.0148$ & $+.0034$\\
+room1 & $+1.031$ & $0.000$ & $+.0025$ & $+1.41$ & $-.0016$ & $-.0048$\\
+\midrule
+Mean & $-0.844$ & $-0.009$ & $-.0227$ & $+2.07$ & $+.0169$ & $-.0012$\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Timing.} Two Continuous sessions resumed after a renderer naming conflict without repeating model decisions. The primary timing includes 4.77 minutes of restart gaps in 42444953 and 5.80 in room1. Excluding them gives 158.06 minutes. We charge cached work at its original runtime. The editor did not receive the original plan or decisions.
+Continuous led on depth agreement in Honka and room1, but trailed by 3.97 points on 42444953. Mean CD already differed by 1.56\,mm at the two drafts and by 2.07\,mm after repair. The final gap includes differences that preceded the critique.
+\clearpage
+\subtitleline{Set A \textbar\ How edit and review decisions are measured}
+\section{Sensitivity of edit counts and selection in set A}\label{app:targets}
+We match Basic edit and Planned + Guided by node name on the same planned drafts and critiques. We exclude the new bathroom pendant. Table~\ref{tab:targets} compares Guided with Self over nine rooms.
+
+\begin{table}[!h]
+\centering\small
+\caption{Sensitivity to how we identify an edit. Rates refer to Planned + Guided. The last column gives the number of original nodes changed by both editors divided by the number changed by either.}\label{tab:criteria}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Criterion & Named (244) & Others (90) & Both / either\\
+\midrule
+Editor reports a change & 201 (82.4\%) & 21 (23.3\%) & 214/239 (89.5\%)\\
+Face count differs or a bound shifts over 1\,mm & 132 (54.1\%) & 13 (14.4\%) & 140/165 (84.8\%)\\
+Face count differs & 80 (32.8\%) & 8 (8.9\%) & 83/122 (68.0\%)\\
+A bound shifts over 1\,cm & 74 (30.3\%) & 7 (7.8\%) & 72/94 (76.6\%)\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Measurement.} We compared the union of names in each action log with face counts and the six world-space box limits measured on reopening. The logs included every detected geometric change.
+
+\textbf{Overlap by review status.} Both editors changed 128 of the 147 named nodes changed by either editor (87.1\%). They also changed 12 of 18 such nodes outside the findings (66.7\%). Among the 140 common targets, final face counts differed for 103. Comparing both count and bounds between revisions identified differences for 25/29, 85/89 and 21/22 targets in room order.
+
+\textbf{Self-Refinement.} The autonomous editor changed face counts on 85/244 named and 15/90 other nodes, a gap of 18.2 points versus 23.9 with guidance. For box shifts over 1\,cm, the counts were 45/244 and 4/90, a gap of 14.0 points versus 22.6. Among nodes with such shifts, the share named was similar (45/49 versus 74/81). Reviewers and editors can independently notice the same defect.
+
+\subsection{Which defects remained after repair?}
+All three primary revisions met the relative rule in the original reviews. None met the strict rule (Appendix~\ref{sec:review}). The second reviews mentioned 192 of the 244 originally named nodes. A new mention may concern a different defect. Counts alone cannot establish resolution.
+
+\begin{table}[!h]
+\centering\small
+\caption{Modeling-view reviews before and after editing. Below we trace one finding per room.}\label{tab:reviews}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Room & Score out of 10 & Findings & Unverified items & Retained & Strict pass\\
+\midrule
+42444953 & $4.5\to5.5$ & $9\to10$ & $4\to7$ & Yes & No\\
+Honka & $6.3\to6.5$ & $17\to15$ & $16\to16$ & Yes & No\\
+room1 & $6.5\to7.2$ & $9\to8$ & $8\to6$ & Yes & No\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\noindent\textbf{Bathroom.} The editor moved the entrance wall and shortened the wall by the basin. The reviewer still saw obstructions at views 0, 495 and 557 despite the large LPIPS gain.
+
+\textbf{Honka.} The editor rebuilt chair frames and crossed seat bands. The next review still reported broad chair backs, simplified straps and incorrect angles.
+
+\textbf{Room1.} The editor flipped the image in forest print 40 and adjusted the frame. The next review flagged dull glazing and a dark image.
+
+\subsection{How stable are the named targets?}\label{sec:stability}
+On the same drafts we also matched the reviewer findings in two repeat rounds. We compared the same proposals under those alternative target lists. Draft-level mean pairwise Jaccard overlaps were .89 in the bathroom, .57 in Honka and .91 in room1. The pooled Guided advantage over Self ranged from 9.0 to 12.8 points across repeats and matching rules. With exact names alone, the association reversed in Honka for one review. No editor acted on these repeat critiques.
+\clearpage
+\subtitleline{RQ3 \textbar\ How stable is the selection rule in set A?}
+\subsection{How often does repeating the model review change selection?}\label{app:judge}
+We froze 15 packets in A (Table~\ref{tab:judge}). Basic edit and Planned + Guided share a draft and an initial review. Continuous has a separate draft. Each packet contains the original instructions, inventory and ten image pairs, verified by digest. In two additional rounds a fresh session scored each packet at the original reasoning setting. It saw no earlier verdicts, competing exports or test views. Editors did not run again.
+
+\begin{table}[!h]
+\centering\small
+\caption{Scores out of ten in order of original review, first repeat and second repeat. A dash marks an invalid response. Compare Basic and Planned + Guided to the shared draft, and Continuous to its own draft.}\label{tab:judge}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccc@{}}
+\toprule
+& \multicolumn{3}{c}{Shared starting point} & \multicolumn{2}{c}{Continuous}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-6}
+Room & Draft & Basic & Planned + Guided & Draft & Revision\\
+\midrule
+42444953 & 4.5 / 4.5 / 5.2 & 5.8 / 5.5 / 5.5 & 5.5 / 5.5 / 4.5 & 4.5 / 4.5 / 5.1 & 5.5 / 5.5 / 5.2\\
+Honka & 6.3 / 6.4 / 6.4 & 6.6 / 6.7 / 6.8 & 6.5 / --- / 6.5 & 6.4 / 6.4 / 6.2 & 6.5 / 6.7 / 6.5\\
+room1 & 6.5 / 6.7 / 7.2 & 7.4 / 7.2 / 7.4 & 7.2 / 7.4 / 7.3 & 6.5 / 6.7 / 6.8 & 7.2 / 7.2 / 7.2\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Score agreement.} One Honka response contained invalid JSON. We counted its cost and excluded it without a retry. Across the 14 packets with three valid scores, the intraclass correlation for absolute agreement of a single score (two-way ICC(A,1)) was 0.928. The mean within-packet sample standard deviation was 0.20 points. This pooled ICC includes differences between rooms. All 44 valid reviews failed the strict visual criterion, so we cannot assess agreement on passing cases.
+
+\textbf{Selection.} Holding technical checks fixed, we applied the strict score increase rule within each round. The original reviews retained nine edits. Of 18 repeat decisions, 16 retained the edit, one restored the draft and one was undefined. For Planned + Guided alone the counts were four, one and one. Pairing every valid Planned + Guided score with every valid draft score would retain the edit in 6/9, 6/6 and 8/9 combinations in room order. These combinations reuse scores.
+
+\textbf{Why the bathroom matters.} All three reviews cited obstructions at views 0, 495 and 557. Score margins were $+1.0$, $+1.0$ and $-0.7$. Selecting the draft in the last round changes bathroom LPIPS from .3060 to .4189, raising mean LPIPS to .2943 and mean CD to 35.21\,mm. In the first repeat, either choice in Honka gives mean LPIPS between .2566 and .2584.
+
+\subsection{Would averaging valid reviews change selection?}\label{app:judge-mean}
+The original runs used one review at each checkpoint. As a post hoc check, we compare mean scores over rounds with valid draft and revision scores, keeping technical checks fixed. This gives three paired rounds for eight edits and two for Planned + Guided in Honka. All nine selections survive averaging. Using valid repeats alone gives the same choices, with one valid pair for Planned + Guided in Honka. Table~\ref{tab:judge-exports} also tests requiring three valid pairs.
+
+\begin{table}[!h]
+\centering\small
+\caption{Consequences for Planned + Guided on the same 60 held-out poses. Metrics give each room equal weight. The first row reports the original experiment. All other rows reuse archived exports.}\label{tab:judge-exports}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrr@{}}
+\toprule
+Selection rule & Draft restored & LPIPS $\downarrow$ & CD (mm) $\downarrow$\\
+\midrule
+Original single review & None & 0.2566 & 35.13\\
+Second repeat alone & Bathroom & 0.2943 & 35.21\\
+Mean over valid pairs & None & 0.2566 & 35.13\\
+Mean over valid repeats only & None & 0.2566 & 35.13\\
+Mean requiring all three pairs & Honka & 0.2584 & 35.37\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The 30 repeat reviews cost 245.31 model credits, including the invalid response. We exclude these retrospective checks from workflow costs. They assess one automated reviewer on frozen inputs. They cannot establish human agreement or predict how a different critique would change the editor's work.
+\end{document}
